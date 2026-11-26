@@ -1,0 +1,4 @@
+{
+  "video_youtube_id": "",
+  "_note": "Put the YouTube video id here (the part after v= in the URL) and the page will embed YouTube instead of playing the 11 MB file from this repo. Leave it empty to keep serving the local file."
+}

@@ -430,6 +430,17 @@ collections:
   # monthly spreadsheet into mf-pulse-data.json by build/mf_pulse_refresh.py,
   # and nothing in this screen can change those. If you want to correct a
   # number, correct it at AMFI or tell Claude the parse is wrong.
+  - name: "quiet_army"
+    label: "The quiet army (MFD report page)"
+    files:
+      - name: "video"
+        label: "The summary video"
+        file: "content/quiet-army.json"
+        description: "The /quiet-army page plays an 8 minute summary of the Wealthy and Deloitte MFD report. It currently serves an 11 MB file from this repo. Upload the same video to YouTube and paste its id here, and the page will embed YouTube instead: faster for readers on a phone, and the views count on the channel."
+        fields:
+          - { name: "video_youtube_id", label: "YouTube video id", widget: "string", required: false, hint: "Just the id, not the whole link. From https://www.youtube.com/watch?v=dQw4w9WgXcQ you would paste dQw4w9WgXcQ. Leave this empty to keep playing the file hosted on the site." }
+          - { name: "_note", label: "Note to self", widget: "text", required: false }
+
   - name: "mf_pulse"
     label: "MF Industry Pulse"
     files:

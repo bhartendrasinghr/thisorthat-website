@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QDF1DKH66W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QDF1DKH66W', {
+    page_type: 'report',
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+</script>
+<script src="/analytics.js" defer></script>
+<title>The quiet army: what 678 mutual fund distributors told Deloitte, ThisOrThat with Bhartendra</title>
+<meta name="description" content="1.88 lakh people decide whether India invests. The Human Link, by Wealthy and Monitor Deloitte, surveyed 678 of them across 17 cities. Every finding, chart by chart, plus the full report to download." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
+<meta property="og:title" content="The quiet army" />
+<meta property="og:description" content="1.88 lakh people decide whether India invests. 678 of them told Deloitte what the job actually looks like." />
+<meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
+<meta property="og:url" content="https://thisorthatshow.in/quiet-army.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The quiet army" />
+<meta name="twitter:description" content="1.88 lakh people decide whether India invests. 678 of them told Deloitte what the job looks like." />
+<meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
+<link rel="canonical" href="https://thisorthatshow.in/quiet-army.html" />
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Caveat:wght@400;600;700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/tw.css" />
+<style>
+  :root {
+    --marigold:#FFC21F; --marigold-050:#FFF7DE; --marigold-600:#D99B00;
+    --thisblue:#0249B1; --blue-050:#E6EEFA; --blue-200:#B6CDF0; --blue-800:#03316F;
+    --thatred:#FF302D; --red-050:#FFE9E8; --red-700:#B81B18;
+    --paper:#FCFBF8; --paper2:#F6F4EE; --card:#FEFDFB;
+    --ink:#1A1813; --ink-2:#2C2A23; --ink-3:#57534A; --ink-4:#8A8275;
+    --line:#E1DDD1; --line-soft:#EDEAE1;
+    --goldink:#8F6600; --gainink:#1B7A50; --loss:#E0211E;
+  }
+  body { font-family:'Hanken Grotesk',system-ui,sans-serif; background:var(--paper); color:var(--ink-2); }
+  h1,h2,h3 { font-family:'Bricolage Grotesque',Georgia,serif; text-wrap:balance; color:var(--ink); }
+  p { text-wrap:pretty; }
+  .qa-mono { font-family:'IBM Plex Mono',monospace; font-variant-numeric:tabular-nums; }
+  .qa-script { font-family:'Caveat',cursive; }
+  .qa-wrap { max-width:1060px; margin:0 auto; padding-left:24px; padding-right:24px; }
+  .qa-eyebrow { font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:.16em;
+                text-transform:uppercase; color:var(--goldink); }
+  .qa-sec { padding:72px 0; border-top:1px solid var(--line-soft); }
+  .qa-num { font-family:'IBM Plex Mono',monospace; font-weight:700; letter-spacing:-.02em;
+            font-variant-numeric:tabular-nums; color:var(--ink); }
+  .qa-card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px; }
+  .qa-card-feature { background:var(--card); border:1.5px solid var(--ink); border-radius:18px; padding:24px; }
+  .qa-grid { display:grid; gap:16px; }
+  .qa-source { font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--ink-4); line-height:1.6; }
+  /* bars */
+  .qa-bar-row { display:flex; align-items:center; gap:14px; padding:7px 0; }
+  .qa-bar-label { flex:0 0 auto; width:148px; font-size:13.5px; color:var(--ink-3); }
+  /* Both of these are spans, so they must be blockified by hand. A flex child
+     is blockified for free, which is why the track showed; its child is not,
+     so the fill stayed inline and silently ignored width and height. */
+  .qa-bar-track { display:block; flex:1 1 auto; height:22px; background:var(--paper2); border-radius:6px; overflow:hidden; }
+  .qa-bar-fill { display:block; height:100%; border-radius:6px; }
+  .qa-bar-val { flex:0 0 auto; width:58px; text-align:right; font-family:'IBM Plex Mono',monospace;
+                font-weight:700; font-size:14px; color:var(--ink); }
+  /* dot matrix */
+  .qa-dots { display:grid; grid-template-columns:repeat(20,1fr); gap:4px; max-width:420px; }
+  .qa-dot { aspect-ratio:1; border-radius:2px; background:var(--marigold-600); opacity:.34; }
+  .qa-dot.on { background:var(--thisblue); opacity:1; }
+  @media (max-width:640px){
+    .qa-bar-label { width:108px; font-size:12.5px; }
+    .qa-bar-val { width:50px; font-size:13px; }
+    .qa-dots { grid-template-columns:repeat(20,1fr); gap:3px; }
+  }
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky top-0 z-50 backdrop-blur bg-cream/85 border-b border-navy/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
+      <div class="leading-tight">
+        <div class="font-bold text-navy-ink text-[15px]">ThisOrThat</div>
+        <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="">Episodes</a><a href="guests.html" class="">Guests</a><a href="market-pulse.html" class="">Pulse</a><a href="calculators.html" class="">Plan</a><a href="funds.html" class="">Funds</a><a href="articles.html" class="">Writing</a><a href="about.html" class="">About</a></nav>
+    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:brightness-95 transition">Talk to a human</a>
+    <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-navy-ink p-2 -mr-2">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ─────────────── hero ─────────────── -->
+<section style="background:var(--marigold)">
+  <div class="qa-wrap" style="padding-top:72px;padding-bottom:64px">
+    <p class="qa-mono" style="font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin:0 0 20px">The Human Link &middot; MFD Report 2026</p>
+    <h1 style="font-size:clamp(44px,8vw,80px);font-weight:800;line-height:1.02;letter-spacing:-.035em;margin:0">The quiet army</h1>
+    <p style="font-size:clamp(18px,2.4vw,23px);line-height:1.5;font-weight:600;color:var(--ink-2);margin:20px 0 0;max-width:40ch">
+      1.88 lakh people decide whether India invests. Six hundred and seventy eight of them were asked what the job actually looks like.
+    </p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+      <span class="qa-mono" style="background:var(--ink);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:8px 14px;border-radius:999px">678 DISTRIBUTORS</span>
+      <span class="qa-mono" style="background:var(--ink);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:8px 14px;border-radius:999px">17 CITIES</span>
+      <span class="qa-mono" style="background:var(--ink);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:8px 14px;border-radius:999px">25 INVESTORS INTERVIEWED</span>
+    </div>
+    <p style="font-size:14px;color:var(--ink-2);margin:28px 0 0;max-width:62ch">
+      A study by <strong>Wealthy</strong> and <strong>Monitor Deloitte</strong>, published 2026. We have read it so you do not have to, and put every finding that matters on this page. The full report is at the bottom, free.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────── the film ─────────────── -->
+<section style="background:var(--ink)">
+  <div class="qa-wrap" style="padding-top:56px;padding-bottom:56px">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;margin-bottom:24px">
+      <div style="flex:1 1 380px;min-width:0">
+        <p class="qa-mono" style="font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--marigold);margin:0 0 10px">Watch first</p>
+        <h2 style="font-size:clamp(26px,4vw,38px);font-weight:800;line-height:1.1;letter-spacing:-.03em;color:#fff;margin:0">The whole report in eight minutes</h2>
+      </div>
+      <p style="flex:1 1 280px;font-size:15px;line-height:1.6;color:#C9C4B6;margin:0">
+        Every chart below, narrated in order. If you only have time for one thing on this page, make it this.
+      </p>
+    </div>
+
+    <div id="qa-video-slot" style="border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.12)">
+      <video controls preload="none" playsinline
+             poster="reports/quiet-army-poster.jpg"
+             style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000">
+        <source src="reports/quiet-army-summary.mp4" type="video/mp4" />
+        Your browser cannot play this video. <a href="reports/quiet-army-summary.mp4" style="color:var(--marigold)">Download it instead.</a>
+      </video>
+    </div>
+    <p class="qa-mono" style="font-size:11px;color:#8A8275;margin:12px 0 0">8 min 01 sec &middot; This or That with Bhartendra</p>
+  </div>
+</section>
+
+<!-- ─────────────── 01 the gap ─────────────── -->
+<section class="qa-sec" style="border-top:none">
+  <div class="qa-wrap">
+    <p class="qa-eyebrow" style="margin:0 0 12px">01 &middot; The size of the hole</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px">Awareness is not the barrier any more. Confidence is.</h2>
+    <p style="font-size:18px;line-height:1.65;color:var(--ink-3);max-width:68ch;margin:0 0 40px">
+      Just over half of Indian households know what a mutual fund is. Under seven in a hundred own one. The gap between knowing and doing is the whole job, and it is a job done by people, one conversation at a time.
+    </p>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-bottom:40px">
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:40px;margin:0">53%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">of households know about mutual funds or ETFs</p>
+      </div>
+      <div class="qa-card" style="border-color:var(--thisblue);border-width:1.5px">
+        <p class="qa-num" style="font-size:40px;margin:0;color:var(--thisblue)">6.7%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">actually invest in them</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:40px;margin:0">4%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">of all Indians are mutual fund investors, about 6.14 crore people</p>
+      </div>
+    </div>
+
+    <div class="qa-card-feature" style="margin-bottom:40px">
+      <p class="qa-eyebrow" style="margin:0 0 8px">Four in every hundred</p>
+      <p style="font-size:15px;line-height:1.6;color:var(--ink-3);margin:0 0 18px;max-width:60ch">Every square is one Indian in a hundred. The blue ones invest in mutual funds.</p>
+      <div class="qa-dots" id="qa-dotgrid" aria-hidden="true"></div>
+      <p class="qa-source" style="margin:16px 0 0">6.14 crore unique investors, March 2026, against a population of about 146 crore. Source: AMFI-Crisil Factbook 2026; UN Population Fund, via the report (p. 28).</p>
+    </div>
+
+    <h3 style="font-size:24px;font-weight:700;letter-spacing:-.02em;margin:0 0 6px">India is a third of the way to average, and a sixth of the way to America</h3>
+    <p style="font-size:15px;color:var(--ink-3);margin:0 0 20px">Mutual fund assets as a percentage of GDP, December 2025</p>
+    <div style="margin-bottom:8px">
+      <div class="qa-bar-row"><span class="qa-bar-label">United States</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:100%;background:var(--ink-4)"></span></span><span class="qa-bar-val">145.5%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Canada</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:71.9%;background:var(--ink-4)"></span></span><span class="qa-bar-val">104.6%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Brazil</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:58.9%;background:var(--ink-4)"></span></span><span class="qa-bar-val">85.8%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="font-weight:700;color:var(--ink)">World average</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:51.1%;background:var(--marigold-600)"></span></span><span class="qa-bar-val">74.4%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">United Kingdom</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:42.3%;background:var(--ink-4)"></span></span><span class="qa-bar-val">61.6%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Japan</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:42.1%;background:var(--ink-4)"></span></span><span class="qa-bar-val">61.2%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">South Korea</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:31.8%;background:var(--ink-4)"></span></span><span class="qa-bar-val">46.2%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="font-weight:700;color:var(--thatred)">India</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:15.5%;background:var(--thatred)"></span></span><span class="qa-bar-val" style="color:var(--thatred)">22.6%</span></div>
+    </div>
+    <p class="qa-source" style="margin:12px 0 32px">Source: AMFI-Crisil Factbook 2026, World Bank, Crisil Intelligence; Monitor Deloitte analysis, via the report (p. 28, figure 5.1).</p>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      <div class="qa-card" style="background:var(--blue-050);border-color:var(--blue-200)">
+        <p class="qa-eyebrow" style="color:var(--blue-800);margin:0 0 8px">The distribution problem</p>
+        <p class="qa-num" style="font-size:34px;margin:0;color:var(--thisblue)">1 in 7,800</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">Indians is a mutual fund distributor. There are about 1.88 lakh of them, up 80% in five years from 1.03 lakh in March 2021.</p>
+      </div>
+      <div class="qa-card" style="background:var(--marigold-050);border-color:var(--marigold)">
+        <p class="qa-eyebrow" style="margin:0 0 8px">What the ambition needs</p>
+        <p class="qa-num" style="font-size:34px;margin:0;color:var(--goldink)">10 lakh</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">distributors, on AMFI's own roadmap, to carry India to 30 crore investors. That is eight lakh people who do not exist yet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── 02 who they are ─────────────── -->
+<section class="qa-sec" style="background:var(--paper2)">
+  <div class="qa-wrap">
+    <p class="qa-eyebrow" style="margin:0 0 12px">02 &middot; Who they actually are</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px">Mostly one person, mostly alone, mostly small</h2>
+    <p style="font-size:18px;line-height:1.65;color:var(--ink-3);max-width:68ch;margin:0 0 40px">
+      The picture of a distributor as a salesman with a bag of forms is thirty years out of date. Almost nobody starts here. They arrive from somewhere else in finance, they are well educated, and they run the whole business on their own.
+    </p>
+
+    <h3 style="font-size:22px;font-weight:700;letter-spacing:-.02em;margin:0 0 6px">Almost nobody sets out to be a distributor</h3>
+    <p style="font-size:15px;color:var(--ink-3);margin:0 0 20px">What they did before, % of MFDs surveyed</p>
+    <div style="margin-bottom:8px">
+      <div class="qa-bar-row"><span class="qa-bar-label">Insurance agent</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:100%;background:var(--thisblue)"></span></span><span class="qa-bar-val">30%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Bank or wealth RM</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:73%;background:var(--thisblue)"></span></span><span class="qa-bar-val">22%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Stock broker</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:60%;background:var(--thisblue)"></span></span><span class="qa-bar-val">18%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">IT professional</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:23%;background:var(--ink-4)"></span></span><span class="qa-bar-val">7%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="font-weight:700;color:var(--thatred)">Started here</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:20%;background:var(--thatred)"></span></span><span class="qa-bar-val" style="color:var(--thatred)">6%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">CA or tax consultant</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:20%;background:var(--ink-4)"></span></span><span class="qa-bar-val">6%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Loan or card sales</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:20%;background:var(--ink-4)"></span></span><span class="qa-bar-val">6%</span></div>
+    </div>
+    <p class="qa-source" style="margin:12px 0 36px">71% previously worked in insurance, banking or broking. n = 678. Source: MFD Survey; Monitor Deloitte analysis, via the report (p. 13, figure 2.1).</p>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">72%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">run the practice entirely on their own. A further 13% work with a spouse or family member.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">88%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">are graduates or postgraduates. 13% are chartered accountants, tax consultants or IT professionals.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">64%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">manage under &#8377;10 crore. Fewer than 4% manage more than &#8377;75 crore.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">51%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">of individual ARN holders are based beyond the top 30 cities, where only 19% of the industry's money is.</p>
+      </div>
+    </div>
+    <p class="qa-source" style="margin:16px 0 0">Source: MFD Survey; AMFI-Crisil Factbook 2026; Cafemutual, via the report (pp. 13 to 14 and p. 9).</p>
+  </div>
+</section>
+
+<!-- ─────────────── 03 the stickiness gap ─────────────── -->
+<section class="qa-sec">
+  <div class="qa-wrap">
+    <p class="qa-eyebrow" style="margin:0 0 12px">03 &middot; What the job is actually worth</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px">Money that arrives through a person stays longer</h2>
+    <p style="font-size:18px;line-height:1.65;color:var(--ink-3);max-width:68ch;margin:0 0 36px">
+      This is the finding that justifies the whole profession, and it is the one most arguments about commission never get to. Investing is not the hard part. Staying invested is. On that measure, the gap is not close.
+    </p>
+
+    <div class="qa-card-feature" style="margin-bottom:16px">
+      <p class="qa-eyebrow" style="margin:0 0 4px">Share of assets held for more than five years, March 2026</p>
+      <h3 style="font-size:21px;font-weight:700;letter-spacing:-.02em;margin:0 0 24px">All mutual fund assets</h3>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--thisblue);font-weight:700">Through an MFD</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:68%;background:var(--thisblue)"></span></span><span class="qa-bar-val" style="color:var(--thisblue)">23.5%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--thatred);font-weight:700">Direct</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:40.6%;background:var(--thatred)"></span></span><span class="qa-bar-val" style="color:var(--thatred)">14.0%</span></div>
+      <p class="qa-mono" style="font-size:13px;color:var(--gainink);font-weight:700;margin:10px 0 0">+9.5 percentage points</p>
+    </div>
+
+    <div class="qa-card-feature" style="margin-bottom:12px;border-color:var(--marigold);border-width:2px;background:var(--marigold-050)">
+      <p class="qa-eyebrow" style="margin:0 0 4px">And on SIPs, where it matters most</p>
+      <h3 style="font-size:21px;font-weight:700;letter-spacing:-.02em;margin:0 0 24px">SIP assets only</h3>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--thisblue);font-weight:700">Through an MFD</span><span class="qa-bar-track" style="background:#fff"><span class="qa-bar-fill" style="width:100%;background:var(--thisblue)"></span></span><span class="qa-bar-val" style="color:var(--thisblue)">34.4%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--thatred);font-weight:700">Direct</span><span class="qa-bar-track" style="background:#fff"><span class="qa-bar-fill" style="width:57.8%;background:var(--thatred)"></span></span><span class="qa-bar-val" style="color:var(--thatred)">19.9%</span></div>
+      <p class="qa-mono" style="font-size:13px;color:var(--gainink);font-weight:700;margin:10px 0 0">+14.5 percentage points</p>
+    </div>
+    <p class="qa-source" style="margin:0 0 40px">Source: AMFI-Crisil Factbook 2026; Monitor Deloitte analysis, via the report (p. 11, figure 1.4).</p>
+
+    <h3 style="font-size:24px;font-weight:700;letter-spacing:-.02em;margin:0 0 20px">What they do when markets fall</h3>
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0;color:var(--thisblue)">44%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">increase how often they talk to clients during bear markets.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0;color:var(--thisblue)">52%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">actively encourage clients to continue or start SIPs when things look bad.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0;color:var(--gainink)">62%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">grew their monthly SIP book last year, in a year markets turned. Only 5% saw it shrink.</p>
+      </div>
+    </div>
+    <p class="qa-source" style="margin:16px 0 0">n = 678; SIP panel n = 671. MFDs could give more than one answer. Source: MFD Survey; Monitor Deloitte analysis, via the report (p. 10, figure 1.3).</p>
+  </div>
+</section>
+
+<!-- ─────────────── 04 what stops people ─────────────── -->
+<section class="qa-sec" style="background:var(--ink)">
+  <div class="qa-wrap">
+    <p class="qa-mono" style="font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--marigold);margin:0 0 12px">04 &middot; What actually stops people</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px;color:#fff">It is fear and trust, not fees and apps</h2>
+    <p style="font-size:18px;line-height:1.65;color:#C9C4B6;max-width:68ch;margin:0 0 40px">
+      Ask the industry why more Indians do not invest and you will hear about cost, access and technology. Ask the people who sit across the table and you get a different answer entirely.
+    </p>
+
+    <div style="margin-bottom:8px">
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:#C9C4B6;font-weight:700">Market volatility</span><span class="qa-bar-track" style="background:rgba(255,255,255,.1)"><span class="qa-bar-fill" style="width:100%;background:var(--marigold)"></span></span><span class="qa-bar-val" style="color:var(--marigold)">50%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:#C9C4B6;font-weight:700">Lack of trust</span><span class="qa-bar-track" style="background:rgba(255,255,255,.1)"><span class="qa-bar-fill" style="width:94%;background:var(--marigold)"></span></span><span class="qa-bar-val" style="color:var(--marigold)">47%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:#C9C4B6">Prefer FDs and gold</span><span class="qa-bar-track" style="background:rgba(255,255,255,.1)"><span class="qa-bar-fill" style="width:80%;background:#6F6A5E"></span></span><span class="qa-bar-val" style="color:#C9C4B6">40%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:#C9C4B6">Paperwork and KYC</span><span class="qa-bar-track" style="background:rgba(255,255,255,.1)"><span class="qa-bar-fill" style="width:74%;background:#6F6A5E"></span></span><span class="qa-bar-val" style="color:#C9C4B6">37%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:#C9C4B6">Would rather DIY</span><span class="qa-bar-track" style="background:rgba(255,255,255,.1)"><span class="qa-bar-fill" style="width:48%;background:#6F6A5E"></span></span><span class="qa-bar-val" style="color:#C9C4B6">24%</span></div>
+    </div>
+    <p class="qa-source" style="color:#8A8275;margin:12px 0 36px">Barriers MFDs face in acquiring new clients. n = 678, multiple responses allowed. Source: MFD Survey; Monitor Deloitte analysis, via the report (p. 15, figure 2.6).</p>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      <div style="background:rgba(255,255,255,.06);border-radius:18px;padding:24px">
+        <p class="qa-mono" style="font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--marigold);margin:0 0 10px">The myth</p>
+        <p style="font-size:16px;line-height:1.6;color:#C9C4B6;margin:0">Everyone is leaving for direct plans and apps.</p>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border-radius:18px;padding:24px;border:1.5px solid var(--marigold)">
+        <p class="qa-mono" style="font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--marigold);margin:0 0 10px">The number</p>
+        <p class="qa-num" style="font-size:38px;margin:0;color:#fff">10%</p>
+        <p style="font-size:15px;line-height:1.6;color:#C9C4B6;margin:8px 0 0">of MFDs cite a move to direct or DIY as a reason clients stopped investing or redeemed. The top reason, at 45%, is that the client reached their goal.</p>
+      </div>
+    </div>
+    <p class="qa-source" style="color:#8A8275;margin:16px 0 0">Source: MFD Survey, via the report (p. 15, figure 2.8).</p>
+  </div>
+</section>
+
+<!-- ─────────────── 05 three kinds ─────────────── -->
+<section class="qa-sec" style="background:var(--paper2)">
+  <div class="qa-wrap">
+    <p class="qa-eyebrow" style="margin:0 0 12px">05 &middot; Three kinds of distributor</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px">Not one profession. Three.</h2>
+    <p style="font-size:18px;line-height:1.65;color:var(--ink-3);max-width:68ch;margin:0 0 36px">
+      Deloitte sorted all 678 into three groups by what they actually prioritise. The split is the most useful page in the report, because the three want completely different things from the industry.
+    </p>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+      <div class="qa-card">
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:14px">
+          <span class="qa-num" style="font-size:30px;color:var(--ink-4)">38%</span>
+          <span class="qa-eyebrow" style="color:var(--ink-4)">Transaction led</span>
+        </div>
+        <h3 style="font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0 0 10px">Dependable product facilitators</h3>
+        <p style="font-size:14.5px;line-height:1.6;color:var(--ink-3);margin:0 0 14px">Execution and relationship service, simpler systems.</p>
+        <p class="qa-mono" style="font-size:13px;color:var(--ink-3);margin:0;line-height:1.9">65% manual or basic digital<br/>53% role still transaction led<br/>13% manage &#8377;25 crore or more</p>
+      </div>
+      <div class="qa-card" style="border-color:var(--thisblue);border-width:1.5px">
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:14px">
+          <span class="qa-num" style="font-size:30px;color:var(--thisblue)">36%</span>
+          <span class="qa-eyebrow" style="color:var(--blue-800)">Solutions led</span>
+        </div>
+        <h3 style="font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0 0 10px">Client solutions partners</h3>
+        <p style="font-size:14.5px;line-height:1.6;color:var(--ink-3);margin:0 0 14px">Investor education, portfolio guidance, a wider product shelf.</p>
+        <p class="qa-mono" style="font-size:13px;color:var(--ink-3);margin:0;line-height:1.9">95% say their role has expanded<br/>72% invested in client education<br/>66% invested in a CRM</p>
+      </div>
+      <div class="qa-card" style="border-color:var(--marigold);border-width:1.5px;background:var(--marigold-050)">
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:14px">
+          <span class="qa-num" style="font-size:30px;color:var(--goldink)">26%</span>
+          <span class="qa-eyebrow">Scale building</span>
+        </div>
+        <h3 style="font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0 0 10px">Growth focused practice builders</h3>
+        <p style="font-size:14.5px;line-height:1.6;color:var(--ink-3);margin:0 0 14px">Expansion, technology, the capacity to serve many more clients.</p>
+        <p class="qa-mono" style="font-size:13px;color:var(--ink-3);margin:0;line-height:1.9">82% prioritise growing the business<br/>74% digitally enabled or higher<br/>33% have an employee based team</p>
+      </div>
+    </div>
+    <p class="qa-source" style="margin:16px 0 0">Score based classification of 678 respondents by dominant practice orientation. Source: Monitor Deloitte analysis, via the report (p. 17, figure 2.11).</p>
+  </div>
+</section>
+
+<!-- ─────────────── 06 technology ─────────────── -->
+<section class="qa-sec">
+  <div class="qa-wrap">
+    <p class="qa-eyebrow" style="margin:0 0 12px">06 &middot; The machines already arrived</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px">Four in five already use AI. Almost none of them use it for compliance.</h2>
+    <p style="font-size:18px;line-height:1.65;color:var(--ink-3);max-width:68ch;margin:0 0 36px">
+      This is the quietest surprise in the report. AI adoption among a profession stereotyped as low tech is higher than in most Indian white collar work, and it is higher in Tier 2 cities than in Tier 1.
+    </p>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:36px">
+      <div class="qa-card" style="border-color:var(--thisblue);border-width:1.5px">
+        <p class="qa-num" style="font-size:38px;margin:0;color:var(--thisblue)">79%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">use AI tools. 30% use them extensively.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">83%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">adoption in Tier 2 cities, against 76% in Tier 1. The smaller towns are ahead.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">1%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">say they have never heard of these tools.</p>
+      </div>
+    </div>
+
+    <h3 style="font-size:22px;font-weight:700;letter-spacing:-.02em;margin:0 0 6px">What they use it for</h3>
+    <p style="font-size:15px;color:var(--ink-3);margin:0 0 20px">% of MFDs who use AI tools</p>
+    <div style="margin-bottom:8px">
+      <div class="qa-bar-row"><span class="qa-bar-label">Content creation</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:100%;background:var(--thisblue)"></span></span><span class="qa-bar-val">58%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Research</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:98%;background:var(--thisblue)"></span></span><span class="qa-bar-val">57%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Client communication</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:84%;background:var(--thisblue)"></span></span><span class="qa-bar-val">49%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label">Portfolio analysis</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:83%;background:var(--thisblue)"></span></span><span class="qa-bar-val">48%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="font-weight:700;color:var(--thatred)">Compliance</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:31%;background:var(--thatred)"></span></span><span class="qa-bar-val" style="color:var(--thatred)">18%</span></div>
+    </div>
+    <p class="qa-source" style="margin:12px 0 36px">Multiple responses allowed. Source: MFD Survey; Monitor Deloitte analysis, via the report (p. 25, figure 4.6).</p>
+
+    <div class="qa-card-feature">
+      <p class="qa-eyebrow" style="margin:0 0 10px">And it shows up in the business</p>
+      <h3 style="font-size:22px;font-weight:700;letter-spacing:-.02em;margin:0 0 20px">Digitally integrated practices against basic ones</h3>
+      <div class="qa-bar-row"><span class="qa-bar-label">Confident about growth</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:64%;background:var(--gainink)"></span></span><span class="qa-bar-val">64%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--ink-4)">&nbsp;&nbsp;basic digital</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:23%;background:var(--ink-4)"></span></span><span class="qa-bar-val" style="color:var(--ink-4)">23%</span></div>
+      <div class="qa-bar-row" style="margin-top:10px"><span class="qa-bar-label">SIP book grew</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:72%;background:var(--gainink)"></span></span><span class="qa-bar-val">72%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--ink-4)">&nbsp;&nbsp;basic digital</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:59%;background:var(--ink-4)"></span></span><span class="qa-bar-val" style="color:var(--ink-4)">59%</span></div>
+      <div class="qa-bar-row" style="margin-top:10px"><span class="qa-bar-label">Finding clients harder</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:28%;background:var(--thatred)"></span></span><span class="qa-bar-val">28%</span></div>
+      <div class="qa-bar-row"><span class="qa-bar-label" style="color:var(--ink-4)">&nbsp;&nbsp;basic digital</span><span class="qa-bar-track"><span class="qa-bar-fill" style="width:52%;background:var(--ink-4)"></span></span><span class="qa-bar-val" style="color:var(--ink-4)">52%</span></div>
+      <p class="qa-source" style="margin:16px 0 0">Fully integrated n = 172, basic digital n = 241. Self reported; these are associations, not proof of cause. Source: MFD Survey; Monitor Deloitte analysis, via the report (p. 23, figure 4.2).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── 07 what comes next ─────────────── -->
+<section class="qa-sec" style="background:var(--paper2)">
+  <div class="qa-wrap">
+    <p class="qa-eyebrow" style="margin:0 0 12px">07 &middot; What they think happens next</p>
+    <h2 style="font-size:clamp(30px,5vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.03em;margin:0 0 16px">Confident about the work. Unclear about who inherits it.</h2>
+
+    <div class="qa-grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-bottom:36px">
+      <div class="qa-card" style="border-color:var(--gainink);border-width:1.5px">
+        <p class="qa-num" style="font-size:38px;margin:0;color:var(--gainink)">74%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">are confident or highly confident about growing over the next three years. It peaks at 82% among those with six to ten years in the job.</p>
+      </div>
+      <div class="qa-card">
+        <p class="qa-num" style="font-size:38px;margin:0">90%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">of those who name direct platforms and fintech apps as a challenge are still confident about growth. The apps do not frighten them.</p>
+      </div>
+      <div class="qa-card" style="border-color:var(--thatred);border-width:1.5px">
+        <p class="qa-num" style="font-size:38px;margin:0;color:var(--thatred)">59%</p>
+        <p style="font-size:14.5px;color:var(--ink-3);margin:8px 0 0;line-height:1.5">is where confidence drops, among those worried about distribution income. Fee pressure is the one thing that does frighten them.</p>
+      </div>
+    </div>
+
+    <div class="qa-card-feature" style="background:var(--card)">
+      <p class="qa-eyebrow" style="margin:0 0 10px">The unanswered question</p>
+      <h3 style="font-size:24px;font-weight:700;letter-spacing:-.02em;margin:0 0 14px">Who takes over?</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:0;border-radius:10px;overflow:hidden;margin-bottom:14px">
+        <div style="flex:25 1 0;background:var(--gainink);color:#fff;padding:14px 12px;min-width:84px">
+          <p class="qa-mono" style="font-size:19px;font-weight:700;margin:0">25%</p>
+          <p style="font-size:12px;margin:4px 0 0;line-height:1.35">next generation already in</p>
+        </div>
+        <div style="flex:22 1 0;background:var(--marigold);color:var(--ink);padding:14px 12px;min-width:84px">
+          <p class="qa-mono" style="font-size:19px;font-weight:700;margin:0">22%</p>
+          <p style="font-size:12px;margin:4px 0 0;line-height:1.35">actively preparing them</p>
+        </div>
+        <div style="flex:53 1 0;background:var(--line);color:var(--ink-2);padding:14px 12px;min-width:84px">
+          <p class="qa-mono" style="font-size:19px;font-weight:700;margin:0">53%</p>
+          <p style="font-size:12px;margin:4px 0 0;line-height:1.35">unresolved: a partner, an employee, a sale, or no plan at all</p>
+        </div>
+      </div>
+      <p style="font-size:15px;line-height:1.6;color:var(--ink-3);margin:0">A distributor's book is a real business with recurring income and relationships that took decades to build. Just over half of them have not settled what happens to it.</p>
+      <p class="qa-source" style="margin:14px 0 0">n = 587 eligible respondents. Source: MFD Survey, via the report (p. 31).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── the one line ─────────────── -->
+<section style="background:var(--marigold)">
+  <div class="qa-wrap" style="padding-top:64px;padding-bottom:64px">
+    <p class="qa-eyebrow" style="color:var(--ink-2);margin:0 0 16px">If you remember one thing</p>
+    <p style="font-family:'Bricolage Grotesque',Georgia,serif;font-size:clamp(26px,4.4vw,42px);font-weight:800;line-height:1.14;letter-spacing:-.03em;color:var(--ink);margin:0;max-width:24ch">
+      India does not have a product problem. It has a <span class="qa-script" style="font-weight:700;font-size:1.12em">trust</span> problem, and trust does not scale through an app.
+    </p>
+    <p style="font-size:17px;line-height:1.6;color:var(--ink-2);margin:24px 0 0;max-width:60ch">
+      Half the country knows what a mutual fund is. Fewer than seven in a hundred own one. The difference is made by 1.88 lakh people having an awkward conversation, one household at a time, and the country needs about eight lakh more of them.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────── download ─────────────── -->
+<section class="qa-sec" style="border-top:none">
+  <div class="qa-wrap">
+    <div class="qa-card-feature" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center">
+      <div style="flex:1 1 320px;min-width:0">
+        <p class="qa-eyebrow" style="margin:0 0 10px">The full report</p>
+        <h2 style="font-size:28px;font-weight:800;letter-spacing:-.025em;margin:0 0 12px">The Human Link: Voice of the Mutual Fund Distributor in 2026</h2>
+        <p style="font-size:15.5px;line-height:1.65;color:var(--ink-3);margin:0 0 6px">
+          Wealthy and Monitor Deloitte. 36 pages, five chapters, 678 distributors surveyed across 17 cities, with forewords from AMFI's chairman and chief executive and SEBI's executive director.
+        </p>
+        <p class="qa-source" style="margin:10px 0 0">Published by Wealthy (Buildwealth Technologies Private Limited) and Deloitte Touche Tohmatsu India LLP. We did not write it, commission it or pay for it. Everything on this page above is drawn from it, with page references.</p>
+      </div>
+      <div style="flex:0 0 auto;display:flex;flex-direction:column;gap:10px">
+        <a href="reports/the-human-link-wealthy-monitor-deloitte-2026.pdf" download
+           data-analytics="report_download"
+           style="display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--thisblue);color:#fff;font-size:16px;font-weight:700;padding:15px 26px;border-radius:999px;text-decoration:none">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>
+          Download the PDF
+        </a>
+        <p class="qa-mono" style="font-size:11.5px;color:var(--ink-4);text-align:center;margin:0">1.8 MB &middot; 36 pages</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-navy-ink text-cream">
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    <div class="font-display font-extrabold text-[16px]">ThisOrThat</div>
+    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-4 max-w-[76ch]">
+      Every figure on this page comes from <em>The Human Link: Voice of the Mutual Fund Distributor in 2026</em>, by Wealthy and Monitor Deloitte, with the page or figure number given beside it. The report's own note says its survey findings are directional and reflect 678 responses, not industry wide estimates. We have kept that framing.
+    </p>
+    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-3 max-w-[76ch]">
+      Nothing here is investment advice, a recommendation, or a forecast. It describes a study that has already been published. Before acting on any of it, speak to a SEBI registered investment adviser.
+    </p>
+    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-3 max-w-[76ch]">
+      Want the numbers behind your own money instead?
+      <a href="market-pulse.html" class="underline font-semibold text-cream/85">Market Pulse</a> tracks what the market did this month, and
+      <a href="mf-pulse.html" class="underline font-semibold text-cream/85">MF Industry Pulse</a> tracks where the industry's money went.
+    </p>
+    <p class="text-[12px] text-cream/40 mt-5">&copy; 2026 ThisOrThat.</p>
+  </div>
+</footer>
+
+<script>
+/* The four-in-a-hundred grid. Drawn rather than written out, because a
+   hundred hand-typed divs is a hundred chances to miscount. */
+(function () {
+  var g = document.getElementById('qa-dotgrid');
+  if (!g) return;
+  var html = '';
+  for (var i = 0; i < 100; i++) html += '<span class="qa-dot' + (i >= 96 ? ' on' : '') + '"></span>';
+  g.innerHTML = html;
+})();
+
+/* The video source is swappable from the CMS. If a YouTube id is set in
+   content/quiet-army.json, it replaces the self hosted file: an eight minute
+   720p mp4 is a lot to serve from the repo, and YouTube does it better and
+   feeds the channel at the same time. Until then the local file plays. */
+(function () {
+  fetch('content/quiet-army.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (c) {
+      if (!c || !c.video_youtube_id) return;
+      var slot = document.getElementById('qa-video-slot');
+      if (!slot) return;
+      slot.innerHTML = '<iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" ' +
+        'src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(c.video_youtube_id) + '" ' +
+        'title="The quiet army, the report in eight minutes" loading="lazy" ' +
+        'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ' +
+        'allowfullscreen></iframe>';
+    })
+    .catch(function () { /* the local file is already in the page */ });
+})();
+</script>
+</body>
+</html>

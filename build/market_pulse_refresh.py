@@ -298,7 +298,7 @@ def needs_a_person(doc, today):
         'commercial use; worldgovernmentbonds.com renders its table in JavaScript, so a '
         'build box sees no numbers. Read the level and the change since 1 January off '
         'either, and update the scoreboard tile with it too.')
-    due('RBI repo rate and stance', (repo_c or {}).get('asof'), 45,
+    due('RBI repo rate and stance', (repo_c or {}).get('asof'), 70,
         'Moves only at an MPC meeting, so check the date of the last one. The stance '
         'wording matters as much as the rate: it is the sentence that tells a reader '
         'which way the next move leans.')

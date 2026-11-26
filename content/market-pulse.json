@@ -2,46 +2,46 @@
   "edition": "October 2026",
   "updated": "2026-11-08",
   "title": "What moved your money this month",
-  "intro": "2026 has been driven by an energy shock and an AI chip boom. India benefits from neither: it imports oil and has little chip exposure. September was a broad risk-off month, and only 16% of Indian sectors went up.",
+  "intro": "2026 has been driven by an energy shock and an AI chip boom. India benefits from neither: it imports most of its oil and has little chip exposure. The result is a year where the index went sideways while the cost of money went up.",
   "scoreboard_note": "in rupees, for an Indian investor",
   "scoreboard": [
     {
       "k": "Nifty 50",
-      "v": "−4.3%",
-      "sub": "Nifty 50, 1 Jan to 6 Nov",
+      "v": "−1.0%",
+      "sub": "Nifty 50, 1 Jan to 26 Nov",
       "tone": "down",
       "auto": true,
-      "asof": "2026-11-06",
+      "asof": "2026-11-26",
       "plain": "India's 50 biggest companies",
       "means": "If you hold an index fund or most equity mutual funds, this is roughly what your year looks like."
     },
     {
       "k": "S&P 500 in ₹",
-      "v": "+12.4%",
-      "sub": "+7.4% in dollars, rupee −4.4%",
+      "v": "+8.0%",
+      "sub": "+5.2% in dollars, rupee −2.6%",
       "tone": "up",
       "auto": true,
-      "asof": "2026-11-05",
+      "asof": "2026-11-24",
       "plain": "The same money, put in America instead",
       "means": "American shares did well, and a weaker rupee made them worth even more back home. This is the cost of having everything in one country."
     },
     {
       "k": "Gold in ₹",
-      "v": "−1.9%",
-      "sub": "−6.2% in dollars, rupee −4.4%",
+      "v": "−15.7%",
+      "sub": "−17.9% in dollars, rupee −2.6%",
       "tone": "down",
       "auto": true,
-      "asof": "2026-11-08",
+      "asof": "2026-11-26",
       "plain": "Gold, in your currency",
       "means": "Gold went nowhere globally. For an Indian it still held its value, because the rupee fell and gold is priced in dollars."
     },
     {
       "k": "Rupee per dollar",
-      "v": "−4.4%",
-      "sub": "₹94.11 per dollar, from ₹89.98 on 1 Jan",
+      "v": "−2.6%",
+      "sub": "₹92.35 per dollar, from ₹89.98 on 1 Jan",
       "tone": "down",
       "auto": true,
-      "asof": "2026-11-06",
+      "asof": "2026-11-26",
       "plain": "What your rupee is worth abroad",
       "means": "Your money buys this much less outside India than in January. Imported goods, foreign travel and overseas education all cost more."
     },
@@ -57,41 +57,41 @@
     },
     {
       "k": "Crude (energy)",
-      "v": "+74%",
-      "sub": "Brent spot, 1 Jan to 3 Nov",
+      "v": "+50%",
+      "sub": "Brent spot, 1 Jan to 24 Nov",
       "tone": "down",
       "auto": true,
-      "asof": "2026-11-03",
+      "asof": "2026-11-24",
       "plain": "The price of oil",
       "means": "India buys over 80% of its oil from abroad. When oil rises, transport, packaging and food all follow, and the rupee weakens paying for it."
     },
     {
       "k": "Stocks up YTD",
-      "v": "37%",
-      "sub": "of 1,923 NSE companies, split adjusted",
+      "v": "36%",
+      "sub": "of 1,940 NSE companies, split adjusted",
       "tone": "down",
       "auto": true,
-      "asof": "2026-11-06",
+      "asof": "2026-11-26",
       "plain": "How many shares are actually up",
       "means": "Out of every 100 listed companies, this many are higher than in January. When this is low, most portfolios are doing worse than the headline index suggests."
     },
     {
       "k": "Indices up on the day",
-      "v": "66%",
-      "sub": "of 149 NSE indices, on 6 Nov",
+      "v": "70%",
+      "sub": "of 151 NSE indices, on 26 Nov",
       "tone": "down",
       "auto": true,
-      "asof": "2026-11-06",
+      "asof": "2026-11-26",
       "plain": "How broad the last day was",
       "means": "On the most recent trading day, this share of market sectors rose. A low number means the fall was everywhere, not in one corner."
     },
     {
       "k": "Nifty 50 P/E",
-      "v": "20.6",
-      "sub": "P/B 3.07 · yield 1.41%",
+      "v": "21.1",
+      "sub": "P/B 3.18 · yield 1.32%",
       "tone": "flat",
       "auto": true,
-      "asof": "2026-11-06",
+      "asof": "2026-11-26",
       "plain": "What you pay for ₹1 of profit",
       "means": "Buy the index today and you pay this many rupees for each rupee of annual profit those companies make. Higher means you are paying more for the same earnings."
     }
@@ -165,25 +165,25 @@
       "cards": [
         {
           "k": "Crude oil (energy)",
-          "v": "+74.5%",
+          "v": "+49.6%",
           "sub": "YTD, USD, spot",
           "tag": "headwind",
           "why": "India imports over 80% of its oil. Higher oil means higher inflation, a weaker rupee and pressure on margins.",
           "freq": "Daily",
           "src": "FRED, EIA series",
           "auto": true,
-          "asof": "2026-11-03"
+          "asof": "2026-11-24"
         },
         {
           "k": "USD/INR",
-          "v": "−4.4%",
-          "sub": "₹94.11 per dollar, from ₹89.98 on 1 Jan",
+          "v": "−2.6%",
+          "sub": "₹92.35 per dollar, from ₹89.98 on 1 Jan",
           "tag": "mixed",
           "why": "Imports get costlier, but dollar assets gain in rupee terms. A slow grind, not a shock: volatility is about 5%.",
           "freq": "Monthly",
           "src": "First Global",
           "auto": true,
-          "asof": "2026-11-06",
+          "asof": "2026-11-26",
           "plain": "What your rupee is worth abroad",
           "means": "Imported things cost more. Money already invested abroad is worth more in rupees."
         },
@@ -202,34 +202,34 @@
         },
         {
           "k": "US 10-year yield",
-          "v": "4.86%",
-          "sub": "+67 bps YTD",
+          "v": "4.85%",
+          "sub": "+66 bps YTD",
           "tag": "headwind",
           "why": "High US rates pull money out of emerging markets, including India.",
           "freq": "Daily",
           "src": "US Treasury",
           "auto": true,
-          "asof": "2026-11-06",
+          "asof": "2026-11-25",
           "plain": "What the American government pays to borrow",
           "means": "When America pays more for safe money, global investors move money out of India to get it."
         },
         {
           "k": "Dollar index",
-          "v": "+1.6%",
-          "sub": "Fed broad index, YTD to 30 Oct",
+          "v": "+3.2%",
+          "sub": "Fed broad index, YTD to 20 Nov",
           "tag": "headwind",
           "why": "A strong dollar usually means a weaker rupee and foreign selling.",
           "freq": "Daily",
           "src": "FRED",
           "auto": true,
-          "asof": "2026-10-30",
+          "asof": "2026-11-20",
           "plain": "How strong the dollar is worldwide",
           "means": "A strong dollar usually means a weaker rupee and foreign investors pulling money out of India."
         },
         {
           "k": "RBI repo rate",
           "v": "5.50%",
-          "sub": "Stance: calibrated tightening",
+          "sub": "Stance: calibrated tightening. Next MPC decision, 4 December.",
           "tag": "watch",
           "why": "The base price of money. Moves FD rates, EMIs, bond prices and stock valuations.",
           "freq": "Each RBI meeting",
@@ -241,27 +241,27 @@
         },
         {
           "k": "CPI inflation",
-          "v": "5.54%",
-          "sub": "September 2026, food 7.74%",
+          "v": "6.09%",
+          "sub": "October 2026, food 8.94%",
           "tag": "watch",
           "why": "Drives RBI decisions. Core shows whether price rises are spreading or temporary.",
           "freq": "Monthly",
           "src": "MoSPI",
           "auto": false,
-          "asof": "2026-10-12",
+          "asof": "2026-11-12",
           "plain": "How fast prices are rising",
           "means": "If this is higher than what your savings earn, your money is quietly shrinking even while the number in the account grows."
         },
         {
           "k": "Real interest rate",
-          "v": "−0.04%",
+          "v": "−0.59%",
           "sub": "Repo minus CPI",
           "tag": "watch",
           "why": "Negative real rates push money into stocks, gold and property.",
           "freq": "Monthly",
           "src": "Derived",
           "auto": true,
-          "asof": "2026-10-12",
+          "asof": "2026-11-12",
           "plain": "Your return after inflation",
           "means": "Interest earned minus prices rising. If this is near zero, a fixed deposit is barely keeping you level."
         }
@@ -452,18 +452,18 @@
     }
   ],
   "sources": "NSE daily index and bhavcopy archives, FRED, MoSPI, the RBI, the FBIL reference rate for the 1 January rupee level, and market data for gold, Brent, the dollar index and India's 10-year. The two licensed charts come from the First Global Monthly Action Report (Sep 2026) and DSP Netra (Sep 2026) and carry their own dates. Rupee conversions are our calculation, compounded rather than added. Figures marked ≈ are approximate. Breadth is computed from NSE daily data. For education only, not investment advice.",
-  "auto_refreshed": "2026-11-08",
+  "auto_refreshed": "2026-11-26",
   "fx_year_open": 89.9792,
   "short": {
     "heading": "The short version",
     "points": [
       {
-        "t": "Your equity funds are probably down this year.",
-        "b": "India's 50 biggest companies are about 15% lower than in January. Most diversified equity funds will look similar."
+        "t": "Your equity funds have had a flat to down year.",
+        "b": "India's 50 biggest companies are still below where they started in January, and most diversified equity funds will look similar. The live figure is in the scoreboard at the top of this page."
       },
       {
         "t": "It started with oil, not with shares.",
-        "b": "Oil nearly doubled. India imports most of its oil, so the rupee fell paying for it, prices rose, interest rates stayed high, and shares got cheaper as a result. One thing pulled the next."
+        "b": "Oil was the shock that set the tone. India imports most of its oil, so the rupee fell paying for it, prices rose, interest rates stayed high, and shares got cheaper as a result. One thing pulled the next."
       },
       {
         "t": "Nothing here says sell.",
