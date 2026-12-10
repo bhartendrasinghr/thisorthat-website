@@ -1,253 +1,244 @@
 {
- "generated": "2026-11-11",
- "month": "October 2026",
- "month_short": "Oct 2026",
- "asof": "2026-10-31",
- "prev_month_short": "Sep 2026",
- "year_ago_short": "Oct 2025",
- "source_file": "amoct2026repo.xls",
- "next_month": "November 2026",
- "next_due": "2026-12-10",
+ "generated": "2026-12-10",
+ "month": "November 2026",
+ "month_short": "Nov 2026",
+ "asof": "2026-11-30",
+ "prev_month_short": "Oct 2026",
+ "year_ago_short": "Nov 2025",
+ "source_file": "amnov2026repo.xls",
+ "next_month": "December 2026",
+ "next_due": "2027-01-10",
  "industry": {
-  "aum": 8338858.05550134,
-  "aum_prev": 8264116.632060861,
-  "aum_mom": 0.9,
-  "aum_yoy": 4.4,
-  "flow": 173828.98463170003,
-  "flow_prev": -133375.56520788925,
-  "folios": 287811511.0,
-  "folios_prev": 286231680.0,
-  "schemes": 2015.0
+  "aum": 8888835.316524241,
+  "aum_prev": 8338858.05550132,
+  "aum_mom": 6.6,
+  "aum_yoy": 10.0,
+  "flow": -4178.715949470658,
+  "flow_prev": 173828.98463166005,
+  "folios": 289598432.0,
+  "folios_prev": 287811511.0,
+  "schemes": 2028.0
  },
  "equity": {
-  "flow": 32993.63726012001,
-  "flow_prev": 38306.55204863,
-  "flow_mom": -13.9
+  "flow": 6929.259586529987,
+  "flow_prev": 32993.63726012001,
+  "flow_mom": -79.0
  },
  "passive": {
-  "flow": 23383.564798800006,
-  "flow_prev": 11887.370422300013,
-  "flow_mom": 96.7,
-  "aum": 1479681.27048549,
-  "share": 17.7
+  "flow": 14685.146038769986,
+  "flow_prev": 23383.564798760006,
+  "flow_mom": -37.2,
+  "aum": 1595357.03007291,
+  "share": 17.9
  },
  "segments": [
   {
    "k": "Equity",
-   "aum": 3714550.4497845196,
-   "aum_prev": 3754274.5706320098,
-   "mom": -1.1,
-   "yoy": 5.6
+   "aum": 4095413.7966583604,
+   "aum_prev": 3714550.4497845196,
+   "mom": 10.3,
+   "yoy": 14.9
   },
   {
    "k": "Debt",
-   "aum": 1881341.3732183904,
-   "aum_prev": 1764044.2923500899,
-   "mom": 6.6,
-   "yoy": -3.6
+   "aum": 1864615.5782782396,
+   "aum_prev": 1881341.3732183904,
+   "mom": -0.9,
+   "yoy": -3.7
   },
   {
    "k": "Passive (index + ETF)",
-   "aum": 1479681.27048549,
-   "aum_prev": 1470443.04553041,
-   "mom": 0.6,
-   "yoy": 11.2
+   "aum": 1595357.03007291,
+   "aum_prev": 1479681.27048547,
+   "mom": 7.8,
+   "yoy": 16.3
   },
   {
    "k": "Hybrid",
-   "aum": 1148634.3016120503,
-   "aum_prev": 1152157.70906092,
-   "mom": -0.3,
-   "yoy": 7.4
+   "aum": 1216554.64499004,
+   "aum_prev": 1148634.3016120503,
+   "mom": 5.9,
+   "yoy": 11.8
   },
   {
    "k": "Industry",
-   "aum": 8338858.05550134,
-   "aum_prev": 8264116.632060861,
-   "mom": 0.9,
-   "yoy": 4.4,
+   "aum": 8888835.316524241,
+   "aum_prev": 8338858.05550132,
+   "mom": 6.6,
+   "yoy": 10.0,
    "total": true
   }
  ],
  "equity_cats": [
   {
-   "k": "Large and mid cap",
-   "flow": 8484.23422689,
-   "flow_prev": 4271.21798657,
-   "aum": 355311.15463169,
-   "aum_mom": 0.3,
-   "folios": 14602910.0,
-   "schemes": 36.0
-  },
-  {
    "k": "Small cap",
-   "flow": 6407.49692256,
-   "flow_prev": 9038.56965613001,
-   "aum": 440874.57142328,
-   "aum_mom": -4.5,
-   "folios": 30704519.0,
-   "schemes": 36.0
-  },
-  {
-   "k": "Flexi cap",
-   "flow": 4979.95390695,
-   "flow_prev": 6701.80370286,
-   "aum": 591363.71520664,
-   "aum_mom": 0.5,
-   "folios": 25180630.0,
-   "schemes": 47.0
+   "flow": 5258.28730483,
+   "flow_prev": 6407.49692256,
+   "aum": 476963.63312273,
+   "aum_mom": 8.2,
+   "folios": 30914431.0,
+   "schemes": 37.0
   },
   {
    "k": "Mid cap",
-   "flow": 4892.62392218,
-   "flow_prev": 7834.84356365,
-   "aum": 503433.67294577,
-   "aum_mom": -2.1,
-   "folios": 26983457.0,
+   "flow": 3800.97325081,
+   "flow_prev": 4892.62392218,
+   "aum": 553045.22997357,
+   "aum_mom": 9.9,
+   "folios": 27123328.0,
    "schemes": 34.0
   },
   {
+   "k": "Flexi cap",
+   "flow": 3122.01476273,
+   "flow_prev": 4979.95390695,
+   "aum": 659069.18089341,
+   "aum_mom": 11.4,
+   "folios": 25358229.0,
+   "schemes": 47.0
+  },
+  {
    "k": "Multi cap",
-   "flow": 2977.86465839,
-   "flow_prev": 3859.55339903,
-   "aum": 243406.36791839,
-   "aum_mom": -1.9,
-   "folios": 12155011.0,
+   "flow": 1718.63611436,
+   "flow_prev": 2977.86465839,
+   "aum": 269679.86689333,
+   "aum_mom": 10.8,
+   "folios": 12228762.0,
    "schemes": 33.0
   },
   {
+   "k": "Large and mid cap",
+   "flow": 1263.9729512,
+   "flow_prev": 8484.23422689,
+   "aum": 393836.3121742,
+   "aum_mom": 10.8,
+   "folios": 14691385.0,
+   "schemes": 37.0
+  },
+  {
+   "k": "Focused",
+   "flow": 363.089348960002,
+   "flow_prev": 925.350098240002,
+   "aum": 200224.70182409,
+   "aum_mom": 11.0,
+   "folios": 5701810.0,
+   "schemes": 28.0
+  },
+  {
+   "k": "Dividend yield",
+   "flow": -173.54766048,
+   "flow_prev": -92.8227940600004,
+   "aum": 32779.07485539,
+   "aum_mom": 8.9,
+   "folios": 1171214.0,
+   "schemes": 12.0
+  },
+  {
+   "k": "Sectoral",
+   "flow": -414.597203410001,
+   "flow_prev": 551.592410040001,
+   "aum": 162280.10468182,
+   "aum_mom": 9.8,
+   "folios": 9810301.0,
+   "schemes": 60.0
+  },
+  {
    "k": "Contra",
-   "flow": 1694.12547186,
-   "flow_prev": -97.880085679999,
-   "aum": 72471.7033307,
-   "aum_mom": 1.2,
-   "folios": 4186323.0,
+   "flow": -457.9594446,
+   "flow_prev": 1694.12547186,
+   "aum": 79585.51892475,
+   "aum_mom": 9.8,
+   "folios": 4149636.0,
    "schemes": 6.0
   },
   {
+   "k": "Value",
+   "flow": -502.489336400001,
+   "flow_prev": 556.223512760001,
+   "aum": 151811.27200525,
+   "aum_mom": 11.1,
+   "folios": 5035180.0,
+   "schemes": 24.0
+  },
+  {
+   "k": "ELSS tax saver",
+   "flow": -1283.37501343,
+   "flow_prev": -577.87649577,
+   "aum": 253587.29279281,
+   "aum_mom": 10.9,
+   "folios": 15987694.0,
+   "schemes": 39.0
+  },
+  {
    "k": "Thematic",
-   "flow": 1162.47967968001,
-   "flow_prev": 1800.06624541999,
-   "aum": 390452.70970565,
-   "aum_mom": -2.3,
-   "folios": 23667997.0,
+   "flow": -2244.90454715001,
+   "flow_prev": 1162.47967968001,
+   "aum": 423053.1212503,
+   "aum_mom": 8.3,
+   "folios": 23634735.0,
    "schemes": 194.0
   },
   {
    "k": "Large cap",
-   "flow": 1032.3917404,
-   "flow_prev": 859.466937649999,
-   "aum": 393541.42768425,
-   "aum_mom": 0.8,
-   "folios": 16929204.0,
+   "flow": -3520.84094089,
+   "flow_prev": 1032.3917404,
+   "aum": 439498.48726671,
+   "aum_mom": 11.7,
+   "folios": 16859483.0,
    "schemes": 35.0
-  },
-  {
-   "k": "Focused",
-   "flow": 925.350098240002,
-   "flow_prev": 1390.83819212,
-   "aum": 180369.09434557,
-   "aum_mom": 0.3,
-   "folios": 5672287.0,
-   "schemes": 28.0
-  },
-  {
-   "k": "Value",
-   "flow": 556.223512760001,
-   "flow_prev": 1290.89298448,
-   "aum": 136702.45684321,
-   "aum_mom": -0.6,
-   "folios": 4974517.0,
-   "schemes": 24.0
-  },
-  {
-   "k": "Sectoral",
-   "flow": 551.592410040001,
-   "flow_prev": 1840.01517395,
-   "aum": 147816.35825613,
-   "aum_mom": 0.3,
-   "folios": 9640641.0,
-   "schemes": 60.0
-  },
-  {
-   "k": "Dividend yield",
-   "flow": -92.8227940600004,
-   "flow_prev": 179.30573513,
-   "aum": 30095.48452541,
-   "aum_mom": -1.8,
-   "folios": 1179983.0,
-   "schemes": 12.0
-  },
-  {
-   "k": "ELSS tax saver",
-   "flow": -577.87649577,
-   "flow_prev": -662.14144268,
-   "aum": 228711.73296783,
-   "aum_mom": -0.8,
-   "folios": 16059746.0,
-   "schemes": 39.0
   }
  ],
  "passive_rows": [
   {
-   "k": "Equity ETF",
-   "flow": 12973.7784257,
-   "aum": 806596.25620159,
-   "aum_prev": 781161.50910397,
-   "folios": 19783263.0,
+   "k": "Silver ETF",
+   "flow": 9278.28168291,
+   "aum": 67353.63221835,
+   "aum_prev": 70220.71973337,
+   "folios": 5626889.0,
    "aum_yoy": null
   },
   {
    "k": "Gold ETF",
-   "flow": 3474.02593288,
-   "aum": 179894.44297227,
-   "aum_prev": 186310.43770096,
-   "folios": 12741422.0,
-   "aum_yoy": 76.2
-  },
-  {
-   "k": "Silver ETF",
-   "flow": 3092.21988204,
-   "aum": 70220.71973337,
-   "aum_prev": 81636.34333623,
-   "folios": 5353882.0,
-   "aum_yoy": null
+   "flow": 9076.7702449,
+   "aum": 169192.52678401,
+   "aum_prev": 179894.44297227,
+   "folios": 13337265.0,
+   "aum_yoy": 53.1
   },
   {
    "k": "Equity index fund",
-   "flow": 1947.81398697,
-   "aum": 240654.56160088,
-   "aum_prev": 239806.84250883,
-   "folios": 15825081.0,
+   "flow": -91.8536661700018,
+   "aum": 266805.28477617,
+   "aum_prev": 240654.56160086,
+   "folios": 15845453.0,
    "aum_yoy": null
   },
   {
-   "k": "Debt index fund",
-   "flow": 1134.42247487,
-   "aum": 81652.61875331,
-   "aum_prev": 80576.73864291,
-   "folios": 189176.0,
+   "k": "Equity ETF",
+   "flow": -824.5295377,
+   "aum": 910893.72009552,
+   "aum_prev": 806596.25620159,
+   "folios": 19632410.0,
    "aum_yoy": null
   },
   {
    "k": "Debt ETF",
-   "flow": 751.110720050005,
-   "aum": 94110.97898896,
-   "aum_prev": 93798.38249424,
-   "folios": 1728038.0,
+   "flow": -1043.28350924001,
+   "aum": 94500.11994425,
+   "aum_prev": 94110.97898896,
+   "folios": 1724136.0,
+   "aum_yoy": null
+  },
+  {
+   "k": "Debt index fund",
+   "flow": -1735.69036032,
+   "aum": 80460.29840834,
+   "aum_prev": 81652.61875331,
+   "folios": 187725.0,
    "aum_yoy": null
   }
  ],
  "months": [
-  {
-   "m": "Apr 2026",
-   "m_iso": "2026-04-30",
-   "equity": 38440.201509649996,
-   "debt": 247490.03311604998,
-   "hybrid": 20565.24143266,
-   "passive": 18421.02453555,
-   "total": 322402.97776998003
-  },
   {
    "m": "May 2026",
    "m_iso": "2026-05-31",
@@ -299,71 +290,27 @@
    "equity": 32993.63726012001,
    "debt": 113437.89096667,
    "hybrid": 3514.0584052299882,
-   "passive": 23383.564798800006,
-   "total": 173828.98463170003
+   "passive": 23383.564798760006,
+   "total": 173828.98463166005
+  },
+  {
+   "m": "Nov 2026",
+   "m_iso": "2026-11-30",
+   "equity": 6929.259586529987,
+   "debt": -28667.24480974062,
+   "hybrid": 2783.425772059984,
+   "passive": 14685.146038769986,
+   "total": -4178.715949470658
   }
  ],
- "nfo": {
-  "groups": [
-   {
-    "k": "Open Ended Schemes",
-    "count": 2,
-    "raised": 693.0
-   },
-   {
-    "k": "Equity Schemes",
-    "count": 1,
-    "raised": 1488.0
-   },
-   {
-    "k": "Hybrid Schemes",
-    "count": 1,
-    "raised": 27.0
-   },
-   {
-    "k": "Life Cycle Funds",
-    "count": 1,
-    "raised": 86.0
-   },
-   {
-    "k": "Index Funds",
-    "count": 11,
-    "raised": 261.0
-   },
-   {
-    "k": "Exchange Traded Funds (ETFs)",
-    "count": 7,
-    "raised": 65.0
-   },
-   {
-    "k": "Close Ended Schemes",
-    "count": 2,
-    "raised": 1064.0
-   },
-   {
-    "k": "Funds of Funds Schemes",
-    "count": 3,
-    "raised": 145.0
-   }
-  ],
-  "mf": {
-   "count": 23,
-   "raised": 2620.0
-  },
-  "fof": null,
-  "grand": {
-   "count": 28,
-   "raised": 3829.0
-  }
- },
  "market": {
-  "nifty": 25255.05,
-  "asof": "2026-11-11",
-  "week": 5.4,
-  "year": -2.4,
-  "week_from": "2026-11-04",
-  "year_from": "2025-11-12",
-  "nifty_week_ago": 23960.6,
-  "nifty_year_ago": 25875.8
+  "nifty": 25719.45,
+  "asof": "2026-12-10",
+  "week": 0.3,
+  "year": -0.7,
+  "week_from": "2026-12-03",
+  "year_from": "2025-12-11",
+  "nifty_week_ago": 25648.5,
+  "nifty_year_ago": 25898.55
  }
 }
