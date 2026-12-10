@@ -281,7 +281,8 @@ def build_sitemap():
     skip = {'404.html', 'admin', 'brand.html', 'episode-detail.html',
             'article-detail.html', 'guest-detail.html'}
     core = sorted(p.name for p in ROOT.glob('*.html')
-                  if p.name not in skip and not p.name.endswith('-mock.html'))
+                  if p.name not in skip and not p.name.endswith('-mock.html')
+                  and 'content="noindex' not in p.read_text(encoding='utf-8', errors='ignore')[:600])
     urls = [f'{site}/' if p == 'index.html' else f'{site}/{p}' for p in core]
     today = _dt.date.today().isoformat()
     entries = '\n'.join(
