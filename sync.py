@@ -14,6 +14,12 @@ from datetime import datetime, timezone
 
 CHANNEL_HANDLE = '@ThisOrThatPodcastIndia'
 CHANNEL_ID = 'UC3JSfV8-K_ns4XI3uqfbrCQ'
+
+# Only videos in this playlist appear on the website (Bhartendra, 10 Dec 2026:
+# "If it's part of the podcast playlist, it goes on the website"). Solo videos,
+# The Week That Was, clips and shorts live in other playlists and stay off.
+# To put a video on the site, add it to this playlist on YouTube.
+PODCAST_PLAYLIST_ID = 'PLOp-p9bZQUBFEEYGztpmsaGGtPdcqlMSj'  # "Full Podcast Episodes"
 OUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'episodes.js')
 
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
@@ -195,6 +201,35 @@ def fetch_channel_videos():
             break
     return all_videos
 
+def fetch_playlist_ids(playlist_id=PODCAST_PLAYLIST_ID):
+    """Every video ID in the podcast playlist, in playlist order."""
+    html = fetch(f'https://www.youtube.com/playlist?list={playlist_id}')
+    pat = re.compile(r'"watchEndpoint":\{"videoId":"([\w-]{11})","playlistId":"' + re.escape(playlist_id) + '"')
+    cont_pat = re.compile(r'"continuationCommand":\{"token":"([^"]+)"')
+    ids = pat.findall(html)
+    api_key = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', html).group(1)
+    client_version = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', html).group(1)
+    m = cont_pat.search(html)
+    cont, pages = (m.group(1) if m else None), 0
+    while cont and pages < 20:
+        pages += 1
+        payload = json.dumps({
+            'context': {'client': {'clientName':'WEB','clientVersion':client_version}},
+            'continuation': cont
+        }).encode()
+        req = urllib.request.Request(
+            f'https://www.youtube.com/youtubei/v1/browse?key={api_key}',
+            data=payload,
+            headers={'Content-Type':'application/json','User-Agent':UA}
+        )
+        txt = json.dumps(json.loads(urllib.request.urlopen(req).read()), separators=(',', ':'))
+        more = pat.findall(txt)
+        if not more: break
+        ids.extend(more)
+        m = cont_pat.search(txt)
+        cont = m.group(1) if m else None
+    return list(dict.fromkeys(ids))
+
 def parse_items(content):
     out, cont = [], None
     for item in content:
@@ -363,8 +398,13 @@ def initials_of(name):
 def main():
     print(f'→ Syncing from YouTube channel {CHANNEL_HANDLE} …')
     raw = fetch_channel_videos()
-    raw = [v for v in raw if v['id'] not in EXCLUDE_IDS]
-    print(f'  Found {len(raw)} long-form episodes (after excluding clips)')
+    playlist = set(fetch_playlist_ids())
+    if len(playlist) < 10:
+        # A broken scrape must never wipe the episode list on the live site.
+        raise RuntimeError(f'Podcast playlist returned only {len(playlist)} videos; refusing to sync')
+    print(f'  Podcast playlist has {len(playlist)} videos')
+    raw = [v for v in raw if v['id'] in playlist and v['id'] not in EXCLUDE_IDS]
+    print(f'  Found {len(raw)} podcast episodes (only videos in the podcast playlist)')
 
     episodes = []
     for i, v in enumerate(raw):

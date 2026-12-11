@@ -1,8 +1,8 @@
 {
-  "edition": "October 2026",
-  "updated": "2026-11-08",
+  "edition": "November 2026",
+  "updated": "2026-12-10",
   "title": "What moved your money this month",
-  "intro": "2026 has been driven by an energy shock and an AI chip boom. India benefits from neither: it imports most of its oil and has little chip exposure. The result is a year where the index went sideways while the cost of money went up.",
+  "intro": "November brought some relief. Oil fell more than 20% from its late-October high, and the rupee won back 2.8%. But prices were already rising: inflation crossed the RBI's 6% limit in October, so on 4 December the RBI raised its main interest rate by half a point, to 6%.",
   "scoreboard_note": "in rupees, for an Indian investor",
   "scoreboard": [
     {
@@ -47,11 +47,11 @@
     },
     {
       "k": "10-yr G-sec",
-      "v": "7.2%",
-      "sub": "+59 bps this year",
+      "v": "7.27%",
+      "sub": "+66 bps this year",
       "tone": "flat",
       "auto": false,
-      "asof": "2026-11-06",
+      "asof": "2026-11-27",
       "plain": "What the government pays to borrow",
       "means": "This sets the floor under everything else: your FD rate, your home loan, what a safe investment should return."
     },
@@ -101,44 +101,44 @@
     {
       "n": "01",
       "k": "Crude oil",
-      "v": "+86%",
+      "v": "+50%",
       "dir": "up",
-      "why": "US-Iran conflict, Hormuz disruption"
+      "why": "Up for the year, but down over 20% from its October high"
     },
     {
       "n": "02",
       "k": "Rupee",
-      "v": "−6.4%",
+      "v": "−2.6%",
       "dir": "down",
-      "why": "A higher oil bill means more demand for dollars"
+      "why": "Down for the year, but it won back 2.8% in November"
     },
     {
       "n": "03",
       "k": "Inflation",
-      "v": "Rising",
+      "v": "6.09%",
       "dir": "up",
-      "why": "Costlier fuel, transport and imports"
+      "why": "October, above the RBI's 6% limit. Food at 8.94%"
     },
     {
       "n": "04",
-      "k": "Bond yields",
-      "v": "7.2%",
+      "k": "Interest rates",
+      "v": "6.00%",
       "dir": "up",
-      "why": "Rates stay higher for longer"
+      "why": "RBI raised its repo rate by 0.5% on 4 December"
     },
     {
       "n": "05",
       "k": "Valuation",
-      "v": "Lower",
+      "v": "P/E 21.1",
       "dir": "down",
-      "why": "Buyers pay less per rupee of profit"
+      "why": "Shares cost less per rupee of profit than a year ago"
     },
     {
       "n": "06",
       "k": "Market returns",
-      "v": "≈ −8%",
+      "v": "≈ −1%",
       "dir": "down",
-      "why": "Sensex year to date, in rupees"
+      "why": "Nifty 50 year to date, in rupees"
     }
   ],
   "control": {
@@ -189,14 +189,14 @@
         },
         {
           "k": "India 10-year G-sec",
-          "v": "7.2%",
-          "sub": "+59 bps YTD",
+          "v": "7.27%",
+          "sub": "+66 bps YTD",
           "tag": "headwind",
           "why": "The risk-free benchmark. Rising yields hurt long-duration debt funds and make stocks less attractive.",
           "freq": "Daily",
           "src": "Market data",
           "auto": false,
-          "asof": "2026-11-06",
+          "asof": "2026-11-27",
           "plain": "What the Indian government pays to borrow",
           "means": "The safest return available in India. When it rises, shares have to work harder to look worth the risk."
         },
@@ -228,21 +228,21 @@
         },
         {
           "k": "RBI repo rate",
-          "v": "5.50%",
-          "sub": "Stance: calibrated tightening. Next MPC decision, 4 December.",
-          "tag": "watch",
+          "v": "6.00%",
+          "sub": "Raised 50 bps on 4 December. Stance: calibrated tightening.",
+          "tag": "headwind",
           "why": "The base price of money. Moves FD rates, EMIs, bond prices and stock valuations.",
           "freq": "Each RBI meeting",
           "src": "RBI",
           "auto": false,
-          "asof": "2026-10-07",
+          "asof": "2026-12-04",
           "plain": "The RBI's main interest rate",
           "means": "The price of money in India. It moves your EMI, your FD rate and, eventually, share prices."
         },
         {
           "k": "CPI inflation",
           "v": "6.09%",
-          "sub": "October 2026, food 8.94%",
+          "sub": "October 2026, food 8.94%. Above the RBI's 6% upper limit. November figure due 12 December.",
           "tag": "watch",
           "why": "Drives RBI decisions. Core shows whether price rises are spreading or temporary.",
           "freq": "Monthly",
@@ -386,17 +386,17 @@
     {
       "n": "01",
       "k": "Energy prices",
-      "v": "Cheap oil is one of India's biggest tailwinds. When it falls, most of the chain runs in reverse."
+      "v": "Oil is over 20% below its October high. If that holds, most of the chain runs in reverse."
     },
     {
       "n": "02",
       "k": "A stable rupee",
-      "v": "Three losing years so far. Stability would ease imported inflation and foreign selling."
+      "v": "It gained 2.8% in November. One good month is not a trend, but stability would ease imported inflation."
     },
     {
       "n": "03",
-      "k": "Indian yields peaking",
-      "v": "Up 60 bps this year. A peak would help long-duration debt and equity valuations."
+      "k": "How far the RBI goes",
+      "v": "The repo rate is now 6%. Another hike lifts EMIs and FD rates again. A pause would help bonds and share prices."
     }
   ],
   "ten": [
@@ -462,8 +462,8 @@
         "b": "India's 50 biggest companies are still below where they started in January, and most diversified equity funds will look similar. The live figure is in the scoreboard at the top of this page."
       },
       {
-        "t": "It started with oil, not with shares.",
-        "b": "Oil was the shock that set the tone. India imports most of its oil, so the rupee fell paying for it, prices rose, interest rates stayed high, and shares got cheaper as a result. One thing pulled the next."
+        "t": "Oil eased in November. Interest rates went up anyway.",
+        "b": "Oil fell from its October high and the rupee steadied. But prices were already rising, so the RBI raised rates on 4 December. Loans get a little costlier from here, and new fixed deposits should pay a little more."
       },
       {
         "t": "Nothing here says sell.",

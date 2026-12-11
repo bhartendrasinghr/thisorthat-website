@@ -236,6 +236,29 @@ def main(argv=None):
               ensure_ascii=False, indent=1, sort_keys=True)
     write_slug_js(slugs)
 
+    # Videos that once had a page but are no longer podcast episodes (for
+    # example a solo video taken out of the podcast playlist). Their URL may
+    # already be shared or indexed, so it becomes a small page that sends the
+    # visitor to the video on YouTube and tells Google not to index it.
+    on_site = {ep['id'] for ep in eps}
+    moved = 0
+    for vid, slug in slugs.items():
+        if vid in on_site:
+            continue
+        yt = f'https://www.youtube.com/watch?v={vid}'
+        stub = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">\n'
+                '<meta name="robots" content="noindex, follow">\n'
+                f'<link rel="canonical" href="{yt}">\n'
+                f'<meta http-equiv="refresh" content="0; url={yt}">\n'
+                '<title>This video is on YouTube | ThisOrThat</title></head>\n'
+                f'<body><p>This video is not part of the podcast. <a href="{yt}">Watch it on YouTube</a> '
+                'or see <a href="/episodes">all podcast episodes</a>.</p></body></html>\n')
+        path = os.path.join(ROOT, f'{slug}.html')
+        old = open(path, encoding='utf-8').read() if os.path.exists(path) else None
+        if old != stub:
+            open(path, 'w', encoding='utf-8').write(stub)
+            moved += 1
+
     # Any ep-*.html left over from an episode that has since been removed.
     live = {f'{s}.html' for s in slugs.values()}
     stale = [f for f in os.listdir(ROOT)
@@ -244,7 +267,8 @@ def main(argv=None):
         os.remove(os.path.join(ROOT, f))
 
     print(f'  {len(eps)} episode pages ({new} new slug(s), {written} rewritten'
-          + (f', {len(stale)} removed' if stale else '') + ')')
+          + (f', {len(stale)} removed' if stale else '')
+          + (f', {len(slugs) - len(on_site)} sent to YouTube' if len(slugs) > len(on_site) else '') + ')')
     return slugs
 
 

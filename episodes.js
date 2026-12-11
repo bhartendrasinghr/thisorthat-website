@@ -4,7 +4,7 @@
 window.SYNCED_AT = "2026-12-10T17:11:09+00:00";
 window.EPISODES = [
   {
-    "n": 88,
+    "n": 67,
     "id": "7uG-iJQdpmU",
     "title": "Why Investors Stop SIPs at the Wrong Time | Krishan Sharma",
     "guest": "Krishnan Sharma",
@@ -14,7 +14,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/7uG-iJQdpmU/hqdefault.jpg"
   },
   {
-    "n": 87,
+    "n": 66,
     "id": "HZqrNCLTWys",
     "title": "The Biggest Investing Mistake Nobody Talks About I Krishan Sharma",
     "guest": "Krishnan Sharma",
@@ -24,37 +24,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/HZqrNCLTWys/hqdefault.jpg"
   },
   {
-    "n": 86,
-    "id": "j44RSYZCwlU",
-    "title": "Contra Funds Explained: 5 Questions to Answer Before You Buy One (New SEBI Rule, 10-Year Data)",
-    "guest": "Bhartendra (solo)",
-    "cat": "Investing",
-    "views": null,
-    "published": "8d ago",
-    "thumb": "https://i.ytimg.com/vi/j44RSYZCwlU/hqdefault.jpg"
-  },
-  {
-    "n": 85,
-    "id": "yGUV5R2ItkQ",
-    "title": "Gold Is Down 35% From Its Record. Should You Sell, Hold or Buy? 40 Years of Data",
-    "guest": "Bhartendra (solo)",
-    "cat": "Commodities",
-    "views": null,
-    "published": "9d ago",
-    "thumb": "https://i.ytimg.com/vi/yGUV5R2ItkQ/hqdefault.jpg"
-  },
-  {
-    "n": 84,
-    "id": "i3tp4Ot5Xk0",
-    "title": "Bought Gold in January? The Full Gold Story + Your EMI | The Week That Was, 23 to 27 Nov 2026",
-    "guest": "The Week That Was",
-    "cat": "Commodities",
-    "views": null,
-    "published": "11d ago",
-    "thumb": "https://i.ytimg.com/vi/i3tp4Ot5Xk0/hqdefault.jpg"
-  },
-  {
-    "n": 83,
+    "n": 65,
     "id": "DMKYbjzJQwo",
     "title": "What a Good Distributor Does That an App Can't | Wealthy Co-founders",
     "guest": "Wealthy Co-founders",
@@ -64,17 +34,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/DMKYbjzJQwo/hqdefault.jpg"
   },
   {
-    "n": 82,
-    "id": "-TqvAMkPS60",
-    "title": "Nasdaq's Worst Week Since 2020, Nifty Up 4 Weeks in a Row | The Week That Was, 16–20 Nov 2026",
-    "guest": "Bhartendra (solo)",
-    "cat": "Global",
-    "views": null,
-    "published": "2w ago",
-    "thumb": "https://i.ytimg.com/vi/-TqvAMkPS60/hqdefault.jpg"
-  },
-  {
-    "n": 81,
+    "n": 64,
     "id": "WQukkSuHtaY",
     "title": "Why Investors Sell Winners and Keep Losers (And When to Actually Sell) | Aditya Agarwala",
     "guest": "Aditya Agarwala",
@@ -84,17 +44,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/WQukkSuHtaY/hqdefault.jpg"
   },
   {
-    "n": 80,
-    "id": "bK3VAxiOqSY",
-    "title": "Nvidia’s CEO Quits, Inflation Crosses 6%: The Week That Was (9 to 13 Nov)",
-    "guest": "Bhartendra (solo)",
-    "cat": "Investing",
-    "views": null,
-    "published": "3w ago",
-    "thumb": "https://i.ytimg.com/vi/bK3VAxiOqSY/hqdefault.jpg"
-  },
-  {
-    "n": 79,
+    "n": 63,
     "id": "8mUNIOWAOlQ",
     "title": "3 Buckets for Retirement Income: How to Make Your Corpus Last | Nisha Sanghavi, CFP",
     "guest": "Nisha Sanghavi",
@@ -104,47 +54,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/8mUNIOWAOlQ/hqdefault.jpg"
   },
   {
-    "n": 78,
-    "id": "saX6zmpYRQ4",
-    "title": "Nifty Fell 52% in 2008. Profits Rose 1%. Here’s What 26 Years Teach Us",
-    "guest": "Bhartendra (solo)",
-    "cat": "Global",
-    "views": null,
-    "published": "1mo ago",
-    "thumb": "https://i.ytimg.com/vi/saX6zmpYRQ4/hqdefault.jpg"
-  },
-  {
-    "n": 77,
-    "id": "NVs2B6LEiSM",
-    "title": "₹70,000 Crore Left India. Why Did ₹22,693 Crore Return in Just 5 Days?",
-    "guest": "Bhartendra (solo)",
-    "cat": "Wealth",
-    "views": null,
-    "published": "1mo ago",
-    "thumb": "https://i.ytimg.com/vi/NVs2B6LEiSM/hqdefault.jpg"
-  },
-  {
-    "n": 76,
-    "id": "ylrxIm7GFiU",
-    "title": "Is this the wrong time to invest in India? | Debashish Bose",
-    "guest": "Debashish Bose",
-    "cat": "Investing",
-    "views": null,
-    "published": "1mo ago",
-    "thumb": "https://i.ytimg.com/vi/ylrxIm7GFiU/hqdefault.jpg"
-  },
-  {
-    "n": 75,
-    "id": "YfdfMFavW8s",
-    "title": "Markets haven't paid for a year. What should a fund investor do? | Suranjana Borthakur",
-    "guest": "Suranjana Borthakur",
-    "cat": "Markets",
-    "views": null,
-    "published": "1mo ago",
-    "thumb": "https://i.ytimg.com/vi/YfdfMFavW8s/hqdefault.jpg"
-  },
-  {
-    "n": 74,
+    "n": 62,
     "id": "TVhqihCnt6U",
     "title": "25 Years in Markets. Never Seen This Much Negativity on India | Debashish Bose",
     "guest": "Debashish Bose",
@@ -154,17 +64,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/TVhqihCnt6U/hqdefault.jpg"
   },
   {
-    "n": 73,
-    "id": "_kvwKOD5cjg",
-    "title": "Do IPOs Actually Make Money? I Checked All 541 (2016–2026)",
-    "guest": "Bhartendra (solo)",
-    "cat": "Investing",
-    "views": null,
-    "published": "1mo ago",
-    "thumb": "https://i.ytimg.com/vi/_kvwKOD5cjg/hqdefault.jpg"
-  },
-  {
-    "n": 72,
+    "n": 61,
     "id": "vB5XU4yRYSs",
     "title": "Mutual Fund Returns Disappointing? Here’s How Wealth Is Really Built | Suranjana Borthakur",
     "guest": "Suranjana Borthakur",
@@ -174,7 +74,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/vB5XU4yRYSs/hqdefault.jpg"
   },
   {
-    "n": 71,
+    "n": 60,
     "id": "lUDOMLKgSF0",
     "title": "Is 70% Equity Too Risky Now? Debashish Bose on Protecting Your Wealth",
     "guest": "Debashish Bose",
@@ -184,7 +84,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/lUDOMLKgSF0/hqdefault.jpg"
   },
   {
-    "n": 70,
+    "n": 59,
     "id": "Ovln0QK254I",
     "title": "Unlisted Shares & Pre-IPO: What Investors Get Wrong",
     "guest": "Bhartendra (solo)",
@@ -194,7 +94,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/Ovln0QK254I/hqdefault.jpg"
   },
   {
-    "n": 69,
+    "n": 58,
     "id": "pY0lhj6OCNw",
     "title": "How Do Fund Managers Generate Alpha? Quant Investing Explained",
     "guest": "Bhautik Ambani",
@@ -204,17 +104,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/pY0lhj6OCNw/hqdefault.jpg"
   },
   {
-    "n": 68,
-    "id": "YApFoPv4ZuM",
-    "title": "China's Economic Shift: Impact on Global Markets & India",
-    "guest": "Bhartendra (solo)",
-    "cat": "Global",
-    "views": null,
-    "published": "3mo ago",
-    "thumb": "https://i.ytimg.com/vi/YApFoPv4ZuM/hqdefault.jpg"
-  },
-  {
-    "n": 67,
+    "n": 57,
     "id": "LH_p3Qfvejk",
     "title": "How to Pursue Equity Growth Without Taking Unlimited Risk",
     "guest": "CA Govind Jhawar",
@@ -224,17 +114,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/LH_p3Qfvejk/hqdefault.jpg"
   },
   {
-    "n": 66,
-    "id": "4sG6i2dmFCg",
-    "title": "Finding the Best Fund: A Guide for Indian Investors",
-    "guest": "Bhartendra (solo)",
-    "cat": "Investing",
-    "views": null,
-    "published": "3mo ago",
-    "thumb": "https://i.ytimg.com/vi/4sG6i2dmFCg/hqdefault.jpg"
-  },
-  {
-    "n": 65,
+    "n": 56,
     "id": "ykY1EPd_egk",
     "title": "The Future of Investing: AI, Advisors and the New Wealth Playbook",
     "guest": "Vineet Malhotra",
@@ -244,7 +124,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/ykY1EPd_egk/hqdefault.jpg"
   },
   {
-    "n": 64,
+    "n": 55,
     "id": "oaiRSZnKaM0",
     "title": "Why Most Investors Stop SIPs at the Worst Time | Gajendra Kothari",
     "guest": "Gajendra Kothari",
@@ -254,7 +134,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/oaiRSZnKaM0/hqdefault.jpg"
   },
   {
-    "n": 63,
+    "n": 54,
     "id": "XVdqTLff-YY",
     "title": "Can India Really Ban Crypto? Regulation, Stablecoins & What Investors Should Know | Part 2",
     "guest": "Manhar Garegrat",
@@ -264,7 +144,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/XVdqTLff-YY/hqdefault.jpg"
   },
   {
-    "n": 62,
+    "n": 53,
     "id": "IelwvNJNG3c",
     "title": "Crypto Simplified: Bitcoin, Ethereum, Stablecoins & the Risks You Must Know",
     "guest": "Manhar Garegrat",
@@ -274,17 +154,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/IelwvNJNG3c/hqdefault.jpg"
   },
   {
-    "n": 61,
-    "id": "L0lmOWVPGTE",
-    "title": "Nominee vs Legal Heir vs Will — The Truth Every Indian Should Know",
-    "guest": "Bhartendra (solo)",
-    "cat": "Investing",
-    "views": null,
-    "published": "4mo ago",
-    "thumb": "https://i.ytimg.com/vi/L0lmOWVPGTE/hqdefault.jpg"
-  },
-  {
-    "n": 60,
+    "n": 52,
     "id": "tbQBKyeGydU",
     "title": "India's 6th Market Crisis in 27 Years | Aashish Somaiyaa",
     "guest": "Aashish Sommaiya",
@@ -294,7 +164,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/tbQBKyeGydU/hqdefault.jpg"
   },
   {
-    "n": 59,
+    "n": 51,
     "id": "Npd0E9rGmmg",
     "title": "Don’t Exit Equity Too Early: Retirement, SIP & Mutual Fund Lessons",
     "guest": "Roopa Venkatkrishnan",
@@ -304,7 +174,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/Npd0E9rGmmg/hqdefault.jpg"
   },
   {
-    "n": 58,
+    "n": 50,
     "id": "GFtYcvEftNQ",
     "title": "₹10,000 SIP for 30 Years: Can Mutual Funds Create ₹22 Crore? | Roopa Venkatkrishnan",
     "guest": "Roopa Venkatkrishnan",
@@ -314,7 +184,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/GFtYcvEftNQ/hqdefault.jpg"
   },
   {
-    "n": 57,
+    "n": 49,
     "id": "sjjwPzGaF0I",
     "title": "Brazil, Taiwan, Korea: The International Investing Trap | Vijai Mantri",
     "guest": "Vijai Mantri",
@@ -324,7 +194,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/sjjwPzGaF0I/hqdefault.jpg"
   },
   {
-    "n": 56,
+    "n": 48,
     "id": "Bnv2OOb5irs",
     "title": "SIP Works. I Have Seen It. | 30 Years of Mutual Fund Lessons | Bhalchandra Joshi",
     "guest": "Bhalchandra Joshi",
@@ -334,7 +204,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/Bnv2OOb5irs/hqdefault.jpg"
   },
   {
-    "n": 55,
+    "n": 47,
     "id": "qR1CZ2dWr5Q",
     "title": "Is The India Story Over? - Groww MF's Equity Head Answers",
     "guest": "Anupam Tiwari",
@@ -344,7 +214,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/qR1CZ2dWr5Q/hqdefault.jpg"
   },
   {
-    "n": 54,
+    "n": 46,
     "id": "C8lNnLi2Ppk",
     "title": "The Truth About This Market (No One Is Telling You This)",
     "guest": "Vijai Mantri",
@@ -354,7 +224,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/C8lNnLi2Ppk/hqdefault.jpg"
   },
   {
-    "n": 53,
+    "n": 45,
     "id": "vIL33wnD5lk",
     "title": "Indian Markets Are Stuck. Here's What Nobody Is Telling You. | Debashish Bose",
     "guest": "Debashish Bose",
@@ -364,7 +234,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/vIL33wnD5lk/hqdefault.jpg"
   },
   {
-    "n": 52,
+    "n": 44,
     "id": "IbD02i7Xvys",
     "title": "Your SIP Isn’t the Problem, You Are.",
     "guest": "Amit Bivalkar",
@@ -374,7 +244,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/IbD02i7Xvys/hqdefault.jpg"
   },
   {
-    "n": 51,
+    "n": 43,
     "id": "6t5iaVbTb6U",
     "title": "Gold इतना महंगा है — फिर भी खरीदना सही है?",
     "guest": "Krishnan Sharma",
@@ -384,7 +254,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/6t5iaVbTb6U/hqdefault.jpg"
   },
   {
-    "n": 50,
+    "n": 42,
     "id": "3-nQQHiUBdo",
     "title": "NASDAQ vs Nifty: Should Indians Invest Globally? | Mahmood Basha, Baroda BNP Paribas",
     "guest": "Mahmood Basha Shaik",
@@ -394,7 +264,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/3-nQQHiUBdo/hqdefault.jpg"
   },
   {
-    "n": 49,
+    "n": 41,
     "id": "ax-QZl75dbA",
     "title": "Buy Good, Buy Cheap, Stay Long — Kalpen Parekh, DSP Mutual Fund",
     "guest": "Kalpen Parekh",
@@ -404,17 +274,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/ax-QZl75dbA/hqdefault.jpg"
   },
   {
-    "n": 48,
-    "id": "63j2xg2IGUU",
-    "title": "5 Money Lessons from 40 Financial Experts",
-    "guest": "Bhartendra (solo)",
-    "cat": "Investing",
-    "views": "3.4K",
-    "published": "8 months ago",
-    "thumb": "https://i.ytimg.com/vi/63j2xg2IGUU/hqdefault.jpg"
-  },
-  {
-    "n": 47,
+    "n": 40,
     "id": "ldoFnNk6Z2g",
     "title": "Global Investing: Hype Hai Ya Opportunity?",
     "guest": "Kirtan Shah",
@@ -424,7 +284,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/ldoFnNk6Z2g/hqdefault.jpg"
   },
   {
-    "n": 46,
+    "n": 39,
     "id": "8jqbn8N1zeY",
     "title": "Why & How of Global Investing | Neil Borate",
     "guest": "Neil Borate",
@@ -434,7 +294,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/8jqbn8N1zeY/hqdefault.jpg"
   },
   {
-    "n": 45,
+    "n": 38,
     "id": "p-fDdN8Tm6w",
     "title": "Budget 2026: Tax Changes & Investing Playbook (Old vs New, HUF, LTCG, Allocation)",
     "guest": "CA Abhishek Mehta",
@@ -444,7 +304,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/p-fDdN8Tm6w/hqdefault.jpg"
   },
   {
-    "n": 44,
+    "n": 37,
     "id": "an4dvf0llMM",
     "title": "Markets Are Flat. Don’t Panic.The Real Wealth Game Is Patience.",
     "guest": "Sneha Jain",
@@ -454,7 +314,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/an4dvf0llMM/hqdefault.jpg"
   },
   {
-    "n": 43,
+    "n": 36,
     "id": "nJkul5ypLTo",
     "title": "Is Your Portfolio Ready for 2026? Metal, Global Investing & Market Reality Check | Vijay Mantri",
     "guest": "Vijai Mantri",
@@ -464,17 +324,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/nJkul5ypLTo/hqdefault.jpg"
   },
   {
-    "n": 42,
-    "id": "dkQ9JW-Py9A",
-    "title": "The biggest retirement risk is having only one income",
-    "guest": "Several guests",
-    "cat": "Retirement",
-    "views": "4.7K",
-    "published": "10 months ago",
-    "thumb": "https://i.ytimg.com/vi/dkQ9JW-Py9A/hqdefault.jpg"
-  },
-  {
-    "n": 41,
+    "n": 35,
     "id": "bah0QU9rHH8",
     "title": "Money Infinite Hai. Time Finite. | How Much Is Enough? | Karan Datta",
     "guest": "Karan Datta",
@@ -484,7 +334,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/bah0QU9rHH8/hqdefault.jpg"
   },
   {
-    "n": 40,
+    "n": 34,
     "id": "rO_wCmULjyM",
     "title": "Why Silver Is Suddenly Expensive | War, Chips & Global Supply Explained",
     "guest": "Karan Datta",
@@ -494,17 +344,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/rO_wCmULjyM/hqdefault.jpg"
   },
   {
-    "n": 39,
-    "id": "0YwE4R-qPqA",
-    "title": "Should You Buy a House or Keep Renting? 3 Expert Views, No Noise",
-    "guest": "Several guests",
-    "cat": "Real Estate",
-    "views": "30K",
-    "published": "10 months ago",
-    "thumb": "https://i.ytimg.com/vi/0YwE4R-qPqA/hqdefault.jpg"
-  },
-  {
-    "n": 38,
+    "n": 33,
     "id": "9SvVl5FALK4",
     "title": "How This Couple Built a ₹10 Crore Portfolio (Without Chasing Returns)",
     "guest": "Vishesh Gandhi",
@@ -514,7 +354,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/9SvVl5FALK4/hqdefault.jpg"
   },
   {
-    "n": 37,
+    "n": 32,
     "id": "zw_R7UEBvIQ",
     "title": "How to Become a Good Investor | Why the “Best Fund” Does Not Exist",
     "guest": "Krishnan Sharma",
@@ -524,7 +364,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/zw_R7UEBvIQ/hqdefault.jpg"
   },
   {
-    "n": 36,
+    "n": 31,
     "id": "LULE5jPzlo0",
     "title": "How Fund Managers Really Think: Stock Picking, Sector Cycles & Alpha Explained | Thomas Priju",
     "guest": "Thomas Priju",
@@ -534,7 +374,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/LULE5jPzlo0/hqdefault.jpg"
   },
   {
-    "n": 35,
+    "n": 30,
     "id": "nT_TwhuIEPo",
     "title": "Why Investing Feels Hard (Even When It’s Simple)",
     "guest": "Mohit Bhatia",
@@ -544,7 +384,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/nT_TwhuIEPo/hqdefault.jpg"
   },
   {
-    "n": 34,
+    "n": 29,
     "id": "QApks7nfIYI",
     "title": "How Ordinary Investors Build Extraordinary Wealth",
     "guest": "Viral Bhatt",
@@ -554,7 +394,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/QApks7nfIYI/hqdefault.jpg"
   },
   {
-    "n": 33,
+    "n": 28,
     "id": "seqzo4v-mlE",
     "title": "The Mindset That Built Financial Freedom at 40 (How He Did It) | Vinayak Sapre",
     "guest": "Vinayak Sapre",
@@ -564,7 +404,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/seqzo4v-mlE/hqdefault.jpg"
   },
   {
-    "n": 32,
+    "n": 27,
     "id": "0zxhAUjt-38",
     "title": "How Your PF Actually Gets Stuck (And What To Do About It)",
     "guest": "Ketan Das",
@@ -574,7 +414,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/0zxhAUjt-38/hqdefault.jpg"
   },
   {
-    "n": 31,
+    "n": 26,
     "id": "eQIdaQ9ml58",
     "title": "What’s the Point of Wealth If You’re Unhealthy?",
     "guest": "Chirag Barjatya",
@@ -584,7 +424,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/eQIdaQ9ml58/hqdefault.jpg"
   },
   {
-    "n": 30,
+    "n": 25,
     "id": "pGdux5kFP3U",
     "title": "Why My Family Has Stayed 100% in Equity | CA Anuj Jain",
     "guest": "CA Anuj Jain",
@@ -594,7 +434,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/pGdux5kFP3U/hqdefault.jpg"
   },
   {
-    "n": 29,
+    "n": 24,
     "id": "YOwd-k4VGPM",
     "title": "Why Mutual Funds Are Enough For Most Investors?",
     "guest": "Neil Borate",
@@ -604,7 +444,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/YOwd-k4VGPM/hqdefault.jpg"
   },
   {
-    "n": 28,
+    "n": 23,
     "id": "djx43Km1TSo",
     "title": "Bad Returns Are the BEST Returns | Vijai Mantri on Advisors, Mutual Fund SIP, Gold vs Equity",
     "guest": "Vijai Mantri",
@@ -614,17 +454,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/djx43Km1TSo/hqdefault.jpg"
   },
   {
-    "n": 27,
-    "id": "7RURrUgKXig",
-    "title": "Hidden Home-Buying Costs & Smart Buying Guide (India) | घर खरीदने से पहले ज़रूर देखें",
-    "guest": "Abhijit More",
-    "cat": "Real Estate",
-    "views": "853",
-    "published": "1 year ago",
-    "thumb": "https://i.ytimg.com/vi/7RURrUgKXig/hqdefault.jpg"
-  },
-  {
-    "n": 26,
+    "n": 22,
     "id": "6H6GsUjCWfE",
     "title": "Stocks vs Mutual Funds: The Truth About SIP & Equity Investing | Sneha Jain",
     "guest": "Sneha Jain",
@@ -634,7 +464,7 @@ window.EPISODES = [
     "thumb": "https://i.ytimg.com/vi/6H6GsUjCWfE/hqdefault.jpg"
   },
   {
-    "n": 25,
+    "n": 21,
     "id": "ejC8nevgQb0",
     "title": "Where to Really Invest in 2025: Equity, Debt, Gold or Real Estate?",
     "guest": "Lakshmi Iyer",
@@ -642,46 +472,6 @@ window.EPISODES = [
     "views": "2.9K",
     "published": "1 year ago",
     "thumb": "https://i.ytimg.com/vi/ejC8nevgQb0/hqdefault.jpg"
-  },
-  {
-    "n": 24,
-    "id": "7YdiFShGRRQ",
-    "title": "How to Create Wealth with Limited Income | Smart Investing Explained",
-    "guest": "Ajit Menon",
-    "cat": "Wealth",
-    "views": "2.3K",
-    "published": "1 year ago",
-    "thumb": "https://i.ytimg.com/vi/7YdiFShGRRQ/hqdefault.jpg"
-  },
-  {
-    "n": 23,
-    "id": "C966CXKS_tU",
-    "title": "Why Retirement Scares Us (And How To Fix It)",
-    "guest": "Ajit Menon",
-    "cat": "Retirement",
-    "views": "1K",
-    "published": "1 year ago",
-    "thumb": "https://i.ytimg.com/vi/C966CXKS_tU/hqdefault.jpg"
-  },
-  {
-    "n": 22,
-    "id": "jCRb7WpH6h4",
-    "title": "1 Crore, 2 Crore, or 5 Crore? Find YOUR Number Today",
-    "guest": "Sneha Jain",
-    "cat": "Wealth",
-    "views": "790",
-    "published": "1 year ago",
-    "thumb": "https://i.ytimg.com/vi/jCRb7WpH6h4/hqdefault.jpg"
-  },
-  {
-    "n": 21,
-    "id": "o1_3k5EkzZg",
-    "title": "The Rupee Keeps Falling… Should You Invest Abroad Too?",
-    "guest": "Devina Mehra",
-    "cat": "Global",
-    "views": "985",
-    "published": "1 year ago",
-    "thumb": "https://i.ytimg.com/vi/o1_3k5EkzZg/hqdefault.jpg"
   },
   {
     "n": 20,
@@ -892,10 +682,10 @@ window.GUESTS = [
     "initials": "VM",
     "eps": 6,
     "ep_ids": [
-      57,
-      54,
-      43,
-      28,
+      49,
+      46,
+      36,
+      23,
       15,
       14
     ],
@@ -907,10 +697,10 @@ window.GUESTS = [
     "initials": "KS",
     "eps": 4,
     "ep_ids": [
-      88,
-      87,
-      51,
-      37
+      67,
+      66,
+      43,
+      32
     ],
     "bg": "bg-mustard text-navy-ink"
   },
@@ -918,12 +708,11 @@ window.GUESTS = [
     "name": "Debashish Bose",
     "role": "Founder & Managing Partner, Infinite Circle Asset Manager",
     "initials": "DB",
-    "eps": 4,
+    "eps": 3,
     "ep_ids": [
-      76,
-      74,
-      71,
-      53
+      62,
+      60,
+      45
     ],
     "bg": "bg-alert text-cream"
   },
@@ -931,37 +720,13 @@ window.GUESTS = [
     "name": "Sneha Jain",
     "role": "CEO, Wealth Trust",
     "initials": "SJ",
-    "eps": 4,
+    "eps": 3,
     "ep_ids": [
-      44,
-      26,
+      37,
       22,
       10
     ],
     "bg": "bg-navy-ink text-mustard"
-  },
-  {
-    "name": "Ajit Menon",
-    "role": "Former CEO, PGIM Mutual Fund",
-    "initials": "AM",
-    "eps": 3,
-    "ep_ids": [
-      24,
-      23,
-      18
-    ],
-    "bg": "bg-navy text-mustard"
-  },
-  {
-    "name": "Suranjana Borthakur",
-    "role": "Head of Distribution, Mirae Asset Management",
-    "initials": "SB",
-    "eps": 2,
-    "ep_ids": [
-      75,
-      72
-    ],
-    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Manhar Garegrat",
@@ -969,10 +734,10 @@ window.GUESTS = [
     "initials": "MG",
     "eps": 2,
     "ep_ids": [
-      63,
-      62
+      54,
+      53
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Aashish Sommaiya",
@@ -980,10 +745,10 @@ window.GUESTS = [
     "initials": "AS",
     "eps": 2,
     "ep_ids": [
-      60,
+      52,
       5
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Roopa Venkatkrishnan",
@@ -991,10 +756,10 @@ window.GUESTS = [
     "initials": "RV",
     "eps": 2,
     "ep_ids": [
-      59,
-      58
+      51,
+      50
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Kirtan Shah",
@@ -1002,10 +767,10 @@ window.GUESTS = [
     "initials": "KS",
     "eps": 2,
     "ep_ids": [
-      47,
+      40,
       6
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Neil Borate",
@@ -1013,21 +778,10 @@ window.GUESTS = [
     "initials": "NB",
     "eps": 2,
     "ep_ids": [
-      46,
-      29
+      39,
+      24
     ],
-    "bg": "bg-alert text-cream"
-  },
-  {
-    "name": "Several guests",
-    "role": "Guest expert",
-    "initials": "SE",
-    "eps": 2,
-    "ep_ids": [
-      42,
-      39
-    ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Karan Datta",
@@ -1035,10 +789,10 @@ window.GUESTS = [
     "initials": "KD",
     "eps": 2,
     "ep_ids": [
-      41,
-      40
+      35,
+      34
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Vishesh Gandhi",
@@ -1046,32 +800,10 @@ window.GUESTS = [
     "initials": "VG",
     "eps": 2,
     "ep_ids": [
-      38,
+      33,
       17
     ],
-    "bg": "bg-mustard text-navy-ink"
-  },
-  {
-    "name": "Abhijit More",
-    "role": "Real Estate Expert",
-    "initials": "AM",
-    "eps": 2,
-    "ep_ids": [
-      27,
-      4
-    ],
     "bg": "bg-alert text-cream"
-  },
-  {
-    "name": "Devina Mehra",
-    "role": "Founder, First Global",
-    "initials": "DM",
-    "eps": 2,
-    "ep_ids": [
-      21,
-      20
-    ],
-    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Mahavir Chopra",
@@ -1082,17 +814,7 @@ window.GUESTS = [
       8,
       7
     ],
-    "bg": "bg-navy text-mustard"
-  },
-  {
-    "name": "The Week That Was",
-    "role": "Guest expert",
-    "initials": "TW",
-    "eps": 1,
-    "ep_ids": [
-      84
-    ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Wealthy Co-founders",
@@ -1100,9 +822,9 @@ window.GUESTS = [
     "initials": "WC",
     "eps": 1,
     "ep_ids": [
-      83
+      65
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Aditya Agarwala",
@@ -1110,9 +832,9 @@ window.GUESTS = [
     "initials": "AA",
     "eps": 1,
     "ep_ids": [
-      81
+      64
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Nisha Sanghavi",
@@ -1120,9 +842,19 @@ window.GUESTS = [
     "initials": "NS",
     "eps": 1,
     "ep_ids": [
-      79
+      63
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-alert text-cream"
+  },
+  {
+    "name": "Suranjana Borthakur",
+    "role": "Head of Distribution, Mirae Asset Management",
+    "initials": "SB",
+    "eps": 1,
+    "ep_ids": [
+      61
+    ],
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Bhautik Ambani",
@@ -1130,19 +862,19 @@ window.GUESTS = [
     "initials": "BA",
     "eps": 1,
     "ep_ids": [
-      69
+      58
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "CA Govind Jhawar",
     "role": "Founder, Finideas Investment Advisor",
-    "initials": "GJ",
+    "initials": "CG",
     "eps": 1,
     "ep_ids": [
-      67
+      57
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Vineet Malhotra",
@@ -1150,9 +882,9 @@ window.GUESTS = [
     "initials": "VM",
     "eps": 1,
     "ep_ids": [
-      65
+      56
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Gajendra Kothari",
@@ -1160,9 +892,9 @@ window.GUESTS = [
     "initials": "GK",
     "eps": 1,
     "ep_ids": [
-      64
+      55
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Bhalchandra Joshi",
@@ -1170,9 +902,9 @@ window.GUESTS = [
     "initials": "BJ",
     "eps": 1,
     "ep_ids": [
-      56
+      48
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Anupam Tiwari",
@@ -1180,9 +912,9 @@ window.GUESTS = [
     "initials": "AT",
     "eps": 1,
     "ep_ids": [
-      55
+      47
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Amit Bivalkar",
@@ -1190,19 +922,19 @@ window.GUESTS = [
     "initials": "AB",
     "eps": 1,
     "ep_ids": [
-      52
+      44
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Mahmood Basha Shaik",
     "role": "Head International Business, Baroda BNP Paribas",
-    "initials": "MS",
+    "initials": "MB",
     "eps": 1,
     "ep_ids": [
-      50
+      42
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Kalpen Parekh",
@@ -1210,19 +942,19 @@ window.GUESTS = [
     "initials": "KP",
     "eps": 1,
     "ep_ids": [
-      49
+      41
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "CA Abhishek Mehta",
     "role": "Mutual Fund Distributor",
-    "initials": "AM",
+    "initials": "CA",
     "eps": 1,
     "ep_ids": [
-      45
+      38
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Thomas Priju",
@@ -1230,9 +962,9 @@ window.GUESTS = [
     "initials": "TP",
     "eps": 1,
     "ep_ids": [
-      36
+      31
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Mohit Bhatia",
@@ -1240,9 +972,9 @@ window.GUESTS = [
     "initials": "MB",
     "eps": 1,
     "ep_ids": [
-      35
+      30
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Viral Bhatt",
@@ -1250,9 +982,9 @@ window.GUESTS = [
     "initials": "VB",
     "eps": 1,
     "ep_ids": [
-      34
+      29
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Vinayak Sapre",
@@ -1260,9 +992,9 @@ window.GUESTS = [
     "initials": "VS",
     "eps": 1,
     "ep_ids": [
-      33
+      28
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Ketan Das",
@@ -1270,9 +1002,9 @@ window.GUESTS = [
     "initials": "KD",
     "eps": 1,
     "ep_ids": [
-      32
+      27
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Chirag Barjatya",
@@ -1280,19 +1012,19 @@ window.GUESTS = [
     "initials": "CB",
     "eps": 1,
     "ep_ids": [
-      31
+      26
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "CA Anuj Jain",
     "role": "Fund Manager & Founder, Green Portfolio",
-    "initials": "AJ",
+    "initials": "CA",
     "eps": 1,
     "ep_ids": [
-      30
+      25
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Lakshmi Iyer",
@@ -1300,7 +1032,17 @@ window.GUESTS = [
     "initials": "LI",
     "eps": 1,
     "ep_ids": [
-      25
+      21
+    ],
+    "bg": "bg-mustard text-navy-ink"
+  },
+  {
+    "name": "Devina Mehra",
+    "role": "Founder, First Global",
+    "initials": "DM",
+    "eps": 1,
+    "ep_ids": [
+      20
     ],
     "bg": "bg-alert text-cream"
   },
@@ -1315,6 +1057,16 @@ window.GUESTS = [
     "bg": "bg-navy-ink text-mustard"
   },
   {
+    "name": "Ajit Menon",
+    "role": "Former CEO, PGIM Mutual Fund",
+    "initials": "AM",
+    "eps": 1,
+    "ep_ids": [
+      18
+    ],
+    "bg": "bg-navy text-mustard"
+  },
+  {
     "name": "Dhirendra Kumar",
     "role": "CEO, Value Research",
     "initials": "DK",
@@ -1322,7 +1074,7 @@ window.GUESTS = [
     "ep_ids": [
       16
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-mustard text-navy-ink"
   },
   {
     "name": "Nimesh Chandan",
@@ -1332,7 +1084,7 @@ window.GUESTS = [
     "ep_ids": [
       13
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Swarup Mohanty",
@@ -1342,7 +1094,7 @@ window.GUESTS = [
     "ep_ids": [
       12
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Niranjan Avasthi",
@@ -1352,17 +1104,27 @@ window.GUESTS = [
     "ep_ids": [
       11
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Lisa Pallavi Barbora",
     "role": "Content Creator, Author",
-    "initials": "LB",
+    "initials": "LP",
     "eps": 1,
     "ep_ids": [
       9
     ],
-    "bg": "bg-navy text-mustard"
+    "bg": "bg-mustard text-navy-ink"
+  },
+  {
+    "name": "Abhijit More",
+    "role": "Real Estate Expert",
+    "initials": "AM",
+    "eps": 1,
+    "ep_ids": [
+      4
+    ],
+    "bg": "bg-alert text-cream"
   },
   {
     "name": "Shaymali Basu",
@@ -1372,7 +1134,7 @@ window.GUESTS = [
     "ep_ids": [
       3
     ],
-    "bg": "bg-mustard text-navy-ink"
+    "bg": "bg-navy-ink text-mustard"
   },
   {
     "name": "Raghav Iyengar",
@@ -1382,7 +1144,7 @@ window.GUESTS = [
     "ep_ids": [
       2
     ],
-    "bg": "bg-alert text-cream"
+    "bg": "bg-navy text-mustard"
   },
   {
     "name": "Mrin Agarwal",
@@ -1392,6 +1154,16 @@ window.GUESTS = [
     "ep_ids": [
       1
     ],
-    "bg": "bg-navy-ink text-mustard"
+    "bg": "bg-mustard text-navy-ink"
   }
 ];
+
+// --- episode slugs, appended by build/episode_pages.py ---
+window.EP_SLUGS = {"07c7HDPBUBE": "ep-010-retirement-planning-in-india-what-you-need-to-know", "0YwE4R-qPqA": "ep-039-should-you-buy-a-house-or-keep-renting-3-expert", "0zxhAUjt-38": "ep-032-how-your-pf-actually-gets-stuck-and-what-to-do", "2IFKptd2Qyw": "ep-002-mutual-fund-investing-insights-i-raghav-iyengar", "3-nQQHiUBdo": "ep-050-nasdaq-vs-nifty-should-indians-invest-globally", "3KvDSkQu-IY": "ep-011-everything-you-need-to-know-about-mutual-fund", "4sG6i2dmFCg": "ep-066-finding-the-best-fund-a-guide-for-indian-investors", "63j2xg2IGUU": "ep-048-5-money-lessons-from-40-financial-experts", "6H6GsUjCWfE": "ep-026-stocks-vs-mutual-funds-the-truth-about-sip-and", "6t5iaVbTb6U": "ep-051-gold", "7RURrUgKXig": "ep-027-hidden-home-buying-costs-and-smart-buying-guide", "7YdiFShGRRQ": "ep-024-how-to-create-wealth-with-limited-income-smart", "7uG-iJQdpmU": "ep-067-why-investors-stop-sips-at-the-wrong-time-krishan", "8jqbn8N1zeY": "ep-046-why-and-how-of-global-investing-neil-borate", "8mUNIOWAOlQ": "ep-063-3-buckets-for-retirement-income-how-to-make-your", "9SvVl5FALK4": "ep-038-how-this-couple-built-a-10-crore-portfolio-without", "Bnv2OOb5irs": "ep-056-sip-works-i-have-seen-it-30-years-of-mutual-fund", "C8lNnLi2Ppk": "ep-054-the-truth-about-this-market-no-one-is-telling-you", "C966CXKS_tU": "ep-023-why-retirement-scares-us-and-how-to-fix-it", "DMKYbjzJQwo": "ep-065-what-a-good-distributor-does-that-an-app-cant", "Fy5Wzb40QhQ": "ep-016-how-to-become-rich-in-india-using-mutual-funds-i", "GFtYcvEftNQ": "ep-058-10-000-sip-for-30-years-can-mutual-funds-create-22", "HX4Ln_yjQBc": "ep-019-step-up-sip-to-10-crore-pooja-bhinde-on-money", "HZqrNCLTWys": "ep-066-the-biggest-investing-mistake-nobody-talks-about-i", "IbD02i7Xvys": "ep-052-your-sip-isnt-the-problem-you-are", "IelwvNJNG3c": "ep-062-crypto-simplified-bitcoin-ethereum-stablecoins-and", "L0lmOWVPGTE": "ep-061-nominee-vs-legal-heir-vs-will-the-truth-every", "LH_p3Qfvejk": "ep-067-how-to-pursue-equity-growth-without-taking", "LJBgwAlx_MM": "ep-008-dont-buy-health-insurance-before-watching-thisi", "LULE5jPzlo0": "ep-036-how-fund-managers-really-think-stock-picking-sector", "Ms_2WqYOIsY": "ep-004-should-you-buy-house-i", "Npd0E9rGmmg": "ep-059-dont-exit-equity-too-early-retirement-sip-and", "OlrHz1Og_kY": "ep-013-ways-to-win-in-investing-behavioral-edge-explained", "Ovln0QK254I": "ep-070-unlisted-shares-and-pre-ipo-what-investors-get-wrong", "Q7UlCPypYlo": "ep-014-why-investors-earn-just-7-from-funds-that-deliver", "QApks7nfIYI": "ep-034-how-ordinary-investors-build-extraordinary-wealth", "TVhqihCnt6U": "ep-074-25-years-in-markets-never-seen-this-much-negativity", "U9ZrWEL-Jqo": "ep-003-master-your-emotions-and-build-wealth-expert-wisdom", "WQukkSuHtaY": "ep-064-why-investors-sell-winners-and-keep-losers-and-when", "WhrfDxA1d7A": "ep-007-how-to-choose-the-right-insurance-mahavir-chopra", "XVdqTLff-YY": "ep-063-can-india-really-ban-crypto-regulation-stablecoins", "YApFoPv4ZuM": "ep-068-chinas-economic-shift-impact-on-global-markets-and", "YH2ZegF1ewk": "ep-001-essentials-of-financial-planning-with-mrin-agarwal", "YOwd-k4VGPM": "ep-029-why-mutual-funds-are-enough-for-most-investors", "_kvwKOD5cjg": "ep-073-do-ipos-actually-make-money-i-checked-all-541-2016", "_pO65w9FnTo": "ep-012-the-truth-about-making-money-with-mutual-funds", "an4dvf0llMM": "ep-044-markets-are-flat-dont-panic-the-real-wealth-game-is", "ax-QZl75dbA": "ep-049-buy-good-buy-cheap-stay-long-kalpen-parekh-dsp", "baM9f9oeNEc": "ep-020-why-smart-investors-dont-bet-only-on-india-devina", "bah0QU9rHH8": "ep-041-money-infinite-hai-time-finite-how-much-is-enough", "ch96iqz4wj8": "ep-017-how-he-built-10-crore-with-just-mutual-funds-sip", "djx43Km1TSo": "ep-028-bad-returns-are-the-best-returns-vijai-mantri-on", "dkQ9JW-Py9A": "ep-042-the-biggest-retirement-risk-is-having-only-one", "eQIdaQ9ml58": "ep-031-whats-the-point-of-wealth-if-youre-unhealthy", "ejC8nevgQb0": "ep-025-where-to-really-invest-in-2025-equity-debt-gold-or", "jCRb7WpH6h4": "ep-022-1-crore-2-crore-or-5-crore-find-your-number-today", "jg9yRvRDqW0": "ep-009-women-money-and-mindset-lisa-pallavi-barbora-on", "lUDOMLKgSF0": "ep-071-is-70-equity-too-risky-now-debashish-bose-on", "ldoFnNk6Z2g": "ep-047-global-investing-hype-hai-ya-opportunity", "nJkul5ypLTo": "ep-043-is-your-portfolio-ready-for-2026-metal-global", "nT_TwhuIEPo": "ep-035-why-investing-feels-hard-even-when-its-simple", "o1_3k5EkzZg": "ep-021-the-rupee-keeps-falling-should-you-invest-abroad-too", "oJ0kHSqJaqc": "ep-015-how-to-build-a-wealth-ready-portfolio-vijai-mantri", "oaiRSZnKaM0": "ep-064-why-most-investors-stop-sips-at-the-worst-time", "p-fDdN8Tm6w": "ep-045-budget-2026-tax-changes-and-investing-playbook-old", "pGdux5kFP3U": "ep-030-why-my-family-has-stayed-100-in-equity-ca-anuj-jain", "pY0lhj6OCNw": "ep-069-how-do-fund-managers-generate-alpha-quant-investing", "qCMA_zCb-38": "ep-005-many-paths-to-financial-heaven-i-aashish-sommaiya", "qR1CZ2dWr5Q": "ep-055-is-the-india-story-over-groww-mfs-equity-head", "rO_wCmULjyM": "ep-040-why-silver-is-suddenly-expensive-war-chips-and", "seqzo4v-mlE": "ep-033-the-mindset-that-built-financial-freedom-at-40-how", "sjjwPzGaF0I": "ep-057-brazil-taiwan-korea-the-international-investing", "tbQBKyeGydU": "ep-060-indias-6th-market-crisis-in-27-years-aashish", "ukI6xDsrjyI": "ep-018-ajit-menon-investment-strategy-7-ways-to-build", "vB5XU4yRYSs": "ep-072-mutual-fund-returns-disappointing-heres-how-wealth", "vIL33wnD5lk": "ep-053-indian-markets-are-stuck-heres-what-nobody-is", "y467zmb9coo": "ep-006-wealth-and-freedom-you-can-have-both-i-kirtan-shah", "ykY1EPd_egk": "ep-065-the-future-of-investing-ai-advisors-and-the-new", "zw_R7UEBvIQ": "ep-037-how-to-become-a-good-investor-why-the-best-fund"};
+// The canonical URL for an episode. Falls back to the old query-string
+// shell for an episode that has no slug yet, so a link is never dead.
+window.epHref = function (id) {
+  var s = window.EP_SLUGS && window.EP_SLUGS[id];
+  return s ? s + '.html' : 'episode-detail.html?v=' + encodeURIComponent(id);
+};
+// --- end episode slugs ---
