@@ -92,7 +92,7 @@
         <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
       </div>
     </a>
-    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink/80"><a href="episodes.html" class="hover:text-ink">Episodes</a><a href="guests.html" class="hover:text-ink">Guests</a><a href="market-pulse.html" class="hover:text-ink">Pulse</a><a href="calculators.html" class="hover:text-ink">Plan</a><a href="funds.html" class="hover:text-ink">Funds</a><a href="articles.html" class="hover:text-ink">Writing</a><a href="about.html" class="hover:text-ink">About</a></nav>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink/80"><a href="episodes.html" class="hover:text-ink">Episodes</a><a href="guests.html" class="hover:text-ink">Guests</a><a href="be-a-guest.html" class="hover:text-ink hidden xl:inline" aria-current="page">Be a guest</a><a href="market-pulse.html" class="hover:text-ink">Pulse</a><a href="calculators.html" class="hover:text-ink">Plan</a><a href="funds.html" class="hover:text-ink">Funds</a><a href="articles.html" class="hover:text-ink">Writing</a><a href="about.html" class="hover:text-ink">About</a></nav>
     <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:bg-mustard-soft transition">Talk to a human</a>
     <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" target="_blank" class="hidden lg:inline-flex border border-thisblue/35 text-thisblue text-sm font-semibold px-4 py-2 rounded-full hover:bg-thisblue hover:text-warmpaper transition">Subscribe</a>
     <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-ink p-2 -mr-2">
@@ -104,7 +104,7 @@
 
 <!-- MOBILE MENU -->
 <div id="mobile-menu" class="md:hidden hidden fixed inset-x-0 top-[73px] z-40 bg-cream border-b border-navy/10 shadow-lg">
-  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
+  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
 </div>
 
 <!-- HERO -->
@@ -127,6 +127,7 @@
         <p>This or That with Bhartendra started in 2025 as a show about money: talking about it honestly, asking the questions that actually matter, and picking a side instead of hedging.</p>
         <p>Money is never the whole story, so the same lens now turns to work and life. How you earn, how you decide, how you lead and how you speak are part of the same conversation as what you invest in.</p>
         <p>Each episode is a long conversation, published on YouTube. The people who watch want to make better decisions about their money, work and life, and would rather hear an honest view than a sales pitch.</p>
+        <p><strong class="text-ink">Who fits:</strong> people who have done real work on their subject, whether that is running a business, leading teams, managing money, advising clients, doing research or living through the thing itself, and who can share what they learned in a way others can use.</p>
       </div>
       <div class="mt-6 flex flex-wrap gap-2">
         <span class="topic-chip">Money and investing</span>
@@ -140,7 +141,7 @@
     <div class="bg-white rounded-2xl border border-navy/10 p-6 md:p-8 self-start">
       <div class="text-[11px] uppercase tracking-[0.3em] text-goldink font-bold">How it works</div>
       <ol class="mt-5 space-y-4 text-[15px] text-ink/80">
-        <li class="flex gap-3"><span class="font-mono font-bold text-ink">1.</span><span>Fill in the short form below, for yourself or for someone you represent. Four answers are enough to start.</span></li>
+        <li class="flex gap-3"><span class="font-mono font-bold text-ink">1.</span><span>Fill in the short form below, for yourself or for someone you represent. Five short answers are enough to start.</span></li>
         <li class="flex gap-3"><span class="font-mono font-bold text-ink">2.</span><span>I read every request myself and go through them once a week.</span></li>
         <li class="flex gap-3"><span class="font-mono font-bold text-ink">3.</span><span>Whoever sent the request hears back either way. If it fits, we pick a date and I send an outline before we record.</span></li>
       </ol>
@@ -171,6 +172,11 @@
         <div>
           <label for="g-name" data-self="Your name" data-behalf="Guest's name">Your name</label>
           <input id="g-name" class="fld" autocomplete="name" maxlength="120" />
+        </div>
+        <div>
+          <label for="g-profile" data-self="Your LinkedIn or website" data-behalf="Guest's LinkedIn or website">Your LinkedIn or website</label>
+          <input id="g-profile" type="url" class="fld" maxlength="500" placeholder="https://" />
+          <p class="hint mt-1.5">So I can read about the work before I reply.</p>
         </div>
         <fieldset>
           <legend>Topic area</legend>
@@ -208,8 +214,8 @@
             </div>
           </div>
           <div>
-            <label for="g-link">A link that shows the guest's work</label>
-            <input id="g-link" type="url" class="fld" maxlength="500" placeholder="LinkedIn, a past talk, podcast or interview" />
+            <label for="g-link">A past talk, podcast or interview</label>
+            <input id="g-link" type="url" class="fld" maxlength="500" placeholder="https://" />
           </div>
           <div>
             <label for="g-why">Why would this show's audience care?</label>
@@ -285,7 +291,7 @@
 
 <script>
 /* Be a guest. Posts to /api/guest-request, which stores the request and emails Bhartendra.
-   Four answers are required (name, topic area, topic, email); everything else is optional.
+   Five answers are required (name, profile link, topic area, topic, email); the rest is optional.
    Many requests come from a PR agency or the guest's team, so the form asks who is filling
    it in and shows two light extra fields when it is someone other than the guest. */
 (function () {
@@ -309,6 +315,7 @@
     return {
       mode: mode(),
       name: $('g-name').value.trim(),
+      profile: $('g-profile').value.trim(),
       area: picked('area'),
       topic: $('g-topic').value.trim(),
       email: $('g-email').value.trim(),
@@ -334,14 +341,18 @@
   function validate() {
     const d = payload();
     if (!d.name) return fail(d.mode === 'behalf' ? 'Add the guest\'s name.' : 'A name would help, even just your first.', 'g-name');
+    if (!d.profile) return fail(d.mode === 'behalf' ? 'Add the guest\'s LinkedIn or website.' : 'Add your LinkedIn or website.', 'g-profile');
+    const fix = (k, id) => {
+      if (!d[k] || /^https?:\/\/\S+$/i.test(d[k])) return true;
+      if (/^[\w.-]+\.[a-z]{2,}(\/\S*)?$/i.test(d[k])) { d[k] = 'https://' + d[k]; $(id).value = d[k]; return true; }
+      return false;
+    };
+    if (!fix('profile', 'g-profile')) return fail('That link does not look quite right. Paste the full address.', 'g-profile');
     if (!d.area) return fail('Pick the topic area that fits best. Something else is fine.');
     if (!d.topic) return fail('Give the topic in one line. It does not need to be polished.', 'g-topic');
     if (!d.email) return fail('Leave an email, or a reply has nowhere to go.', 'g-email');
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return fail('That email does not look quite right.', 'g-email');
-    if (d.link && !/^https?:\/\/\S+$/i.test(d.link)) {
-      if (/^[\w.-]+\.[a-z]{2,}(\/\S*)?$/i.test(d.link)) { d.link = 'https://' + d.link; $('g-link').value = d.link; }
-      else return fail('That link does not look quite right. Paste the full address.', 'g-link');
-    }
+    if (!fix('link', 'g-link')) return fail('The talk or interview link does not look quite right. Paste the full address.', 'g-link');
     $('guest-error').classList.add('hidden');
     return d;
   }

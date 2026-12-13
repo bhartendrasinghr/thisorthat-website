@@ -2,7 +2,7 @@
 // Many come from a PR agency or the guest's team rather than the guest, so a
 // request records who filled it in (mode: self or behalf), who they are, and
 // whether the guest has agreed. The reply contact is always the person who wrote.
-// Only four answers are required (name, topic area, topic, email); the rest is
+// Five answers are required (name, profile link, topic area, topic, email); the rest is
 // optional so a request takes a couple of minutes.
 //
 // Kept apart from api/lead.js and api/message.js on purpose. A lead wants an
@@ -31,11 +31,11 @@ const agreedText = (g) => g.mode !== 'behalf' ? '' : g.guest_agreed === 'yes' ? 
 
 function toCsv(rows) {
   const cell = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-  const head = ['When (UTC)', 'Guest', 'Role and company', 'Topic area', 'Topic', 'Why the audience would care', 'Link',
+  const head = ['When (UTC)', 'Guest', 'Role and company', 'Profile', 'Topic area', 'Topic', 'Why the audience would care', 'Past talk',
     'Sent by', 'Sender name and agency', 'Guest agreed', 'Reply email', 'Reply phone', 'Status'];
   const body = rows.map(g => [
     (g.at || '').replace('T', ' ').slice(0, 19),
-    g.name, g.role, g.area, g.topic, g.why, g.link,
+    g.name, g.role, g.profile, g.area, g.topic, g.why, g.link,
     g.mode === 'behalf' ? 'On behalf of guest' : 'Guest',
     g.rep, agreedText(g),
     g.email, g.phone, 'New'
@@ -71,7 +71,8 @@ async function emailRequest(g) {
     <table style="font-size:14px;border-collapse:collapse">
       ${row('Topic area', esc(g.area))}
       ${row('Topic', esc(g.topic))}
-      ${row('Link', g.link ? `<a href="${esc(g.link)}" style="color:#0249B1">${esc(g.link)}</a>` : '')}
+      ${row('Profile', g.profile ? `<a href="${esc(g.profile)}" style="color:#0249B1">${esc(g.profile)}</a>` : '')}
+      ${row('Past talk', g.link ? `<a href="${esc(g.link)}" style="color:#0249B1">${esc(g.link)}</a>` : '')}
       ${row('Sent by', g.mode === 'behalf' ? (esc(g.rep) || 'Someone on the guest\'s behalf') : 'The guest')}
       ${row('Guest agreed', esc(agreedText(g)))}
       ${row('Reply to', `<a href="mailto:${esc(g.email)}" style="color:#0249B1">${esc(g.email)}</a>`)}
@@ -121,6 +122,7 @@ export default async function handler(req, res) {
       area: AREAS.includes(b.area) ? b.area : '',
       topic: clip(b.topic, 200),
       role: clip(b.role, 200),
+      profile: safeLink(clip(b.profile, 500)),
       link: safeLink(clip(b.link, 500)),
       why: clip(b.why, 3000),
       rep: behalf ? clip(b.rep, 200) : '',
@@ -132,6 +134,7 @@ export default async function handler(req, res) {
     };
 
     if (!g.name) return res.status(400).json({ ok: false, error: 'name' });
+    if (!g.profile) return res.status(400).json({ ok: false, error: 'profile' });
     if (!g.area) return res.status(400).json({ ok: false, error: 'area' });
     if (!g.topic) return res.status(400).json({ ok: false, error: 'topic' });
     if (!isEmail(g.email)) return res.status(400).json({ ok: false, error: 'email' });
@@ -172,12 +175,12 @@ export default async function handler(req, res) {
       const trs = rows.map(g => `
         <tr>
           <td>${esc((g.at || '').replace('T', ' ').slice(0, 16))}</td>
-          <td><strong>${esc(g.name)}</strong><br><span style="color:#57534A">${esc(g.role)}</span></td>
+          <td><strong>${esc(g.name)}</strong><br><span style="color:#57534A">${esc(g.role)}</span>${g.profile ? `<br><a href="${esc(g.profile)}" rel="noopener noreferrer" target="_blank">profile</a>` : ''}</td>
           <td>${g.mode === 'behalf' ? (esc(g.rep) || 'On behalf of guest') + (agreedText(g) ? '<br><span style="color:#57534A">Guest agreed: ' + esc(agreedText(g)) + '</span>' : '') : 'The guest'}</td>
           <td>${esc(g.email)}${g.phone ? '<br>' + esc(g.phone) : ''}</td>
           <td><span style="color:#8F6600;font-weight:700">${esc(g.area)}</span><br><strong>${esc(g.topic)}</strong></td>
           <td style="max-width:360px">${esc(g.why)}</td>
-          <td>${g.link ? `<a href="${esc(g.link)}" rel="noopener noreferrer" target="_blank">link</a>` : ''}</td>
+          <td>${g.link ? `<a href="${esc(g.link)}" rel="noopener noreferrer" target="_blank">past talk</a>` : ''}</td>
         </tr>`).join('');
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
       res.setHeader('X-Robots-Tag', 'noindex');
@@ -192,7 +195,7 @@ export default async function handler(req, res) {
           <a href="?key=${encodeURIComponent(key)}&amp;format=csv" style="display:inline-block;background:#1A1813;color:#FCFBF8;font-weight:700;font-size:13px;padding:9px 16px;border-radius:99px;text-decoration:none">Download CSV</a>
           <a href="?key=${encodeURIComponent(key)}&amp;format=json" style="margin-left:10px;font-size:13px;color:#57534A">or JSON</a>
         </p>
-        <table><tr><th>When (UTC)</th><th>Guest</th><th>Sent by</th><th>Reply to</th><th>Topic</th><th>Why the audience would care</th><th>Link</th></tr>${trs}</table>
+        <table><tr><th>When (UTC)</th><th>Guest</th><th>Sent by</th><th>Reply to</th><th>Topic</th><th>Why the audience would care</th><th>Past talk</th></tr>${trs}</table>
         </body></html>`);
     } catch (err) {
       console.error('guest request list failed:', err);
