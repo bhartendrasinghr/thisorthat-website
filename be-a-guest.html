@@ -41,14 +41,14 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="ThisOrThat with Bhartendra" />
 <meta property="og:title" content="Be a guest, ThisOrThat with Bhartendra" />
-<meta property="og:description" content="Want to come on This or That with Bhartendra? Tell us about you and the money decision you would argue on the show." />
+<meta property="og:description" content="Want to come on This or That with Bhartendra, or pitching a guest who should? Tell us who they are and the money decision they would argue on the show." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/be-a-guest.html" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Be a guest, ThisOrThat with Bhartendra" />
-<meta name="twitter:description" content="Want to come on This or That with Bhartendra? Tell us about you and the money decision you would argue on the show." />
+<meta name="twitter:description" content="Want to come on This or That with Bhartendra, or pitching a guest who should? Tell us who they are and the money decision they would argue on the show." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
-<meta name="description" content="Want to come on This or That with Bhartendra? Tell us about you and the money decision you would argue on the show." />
+<meta name="description" content="Want to come on This or That with Bhartendra, or pitching a guest who should? Tell us who they are and the money decision they would argue on the show." />
 <link rel="icon" type="image/png" href="logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -64,6 +64,14 @@
   #guest-form label .opt { font-weight: 500; color: rgba(26,24,19,0.55); margin-left: 4px; }
   #guest-form .hint { font-size: 13px; color: rgba(26,24,19,0.6); margin: -2px 0 6px; }
   #guest-form textarea.fld { resize: vertical; min-height: 130px; line-height: 1.55; }
+  #guest-form legend { font-size: 13px; font-weight: 700; }
+  #guest-form label.choice { display: flex; align-items: flex-start; gap: 10px; margin: 0; padding: 12px 14px; border: 1.5px solid #E1DDD1; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; background: #fff; }
+  #guest-form label.choice:has(input:checked) { border-color: #1A1813; background: #F6F4EE; }
+  #guest-form label.choice input { margin-top: 4px; accent-color: #0249B1; }
+  #guest-form label.choice .sub { font-size: 13px; font-weight: 500; color: rgba(26,24,19,0.6); }
+  #guest-form .part { margin-top: 32px; padding-top: 24px; border-top: 1px solid #E1DDD1; }
+  #guest-form .part.hidden { display: none; }
+  #guest-form .part-title { font-family: 'Bricolage Grotesque', serif; font-size: 18px; font-weight: 700; margin-bottom: 16px; }
 </style>
 <link rel="stylesheet" href="/tw.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Be a guest","item":"https://thisorthatshow.in/be-a-guest.html"}]}]}</script>
@@ -99,8 +107,8 @@
 <section class="bg-marigold py-14 border-b border-ink/10">
   <div class="max-w-7xl mx-auto px-6">
     <div class="text-xs uppercase tracking-[0.3em] text-thisblue font-bold">Be a guest</div>
-    <h1 class="font-serif text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">Want to come on the show?</h1>
-    <p class="mt-5 text-ink/80 text-base md:text-lg max-w-2xl">Every episode takes one money decision and picks a side. If you have done real work on one of those decisions, as a fund manager, adviser, founder, researcher, or someone who has lived it, I would like to hear from you.</p>
+    <h1 class="font-serif text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">Want to come on the show, or know someone who should?</h1>
+    <p class="mt-5 text-ink/80 text-base md:text-lg max-w-2xl">Every episode takes one money decision and picks a side. If you have done real work on one of those decisions, as a fund manager, adviser, founder, researcher, or someone who has lived it, I would like to hear from you. The same goes if you represent someone like that, as their PR agency, their team or a colleague.</p>
   </div>
 </section>
 
@@ -109,7 +117,7 @@
   <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-10">
     <div>
       <div class="text-[11px] uppercase tracking-[0.3em] text-goldink font-bold">What I look for</div>
-      <h2 class="font-serif text-2xl md:text-3xl font-extrabold text-ink mt-1">A view you are willing to defend</h2>
+      <h2 class="font-serif text-2xl md:text-3xl font-extrabold text-ink mt-1">A view the guest is willing to defend</h2>
       <ul class="mt-6 space-y-5">
         <li class="flex gap-4">
           <span class="font-mono text-sm font-bold text-goldink pt-1">01</span>
@@ -121,18 +129,19 @@
         </li>
         <li class="flex gap-4">
           <span class="font-mono text-sm font-bold text-goldink pt-1">03</span>
-          <div><div class="font-semibold text-ink">No product pitches</div><p class="text-ink/75 text-[15px] mt-1">Talking about your fund or company is fine when it helps make the point. It should not be the point.</p></div>
+          <div><div class="font-semibold text-ink">No product pitches</div><p class="text-ink/75 text-[15px] mt-1">Talking about a fund or company is fine when it helps make the point. It should not be the point. If you are pitching on someone's behalf, pitch the idea, not the brand.</p></div>
         </li>
       </ul>
     </div>
     <div class="bg-white rounded-2xl border border-navy/10 p-6 md:p-8">
       <div class="text-[11px] uppercase tracking-[0.3em] text-goldink font-bold">How it works</div>
       <ol class="mt-5 space-y-4 text-[15px] text-ink/80">
-        <li class="flex gap-3"><span class="font-mono font-bold text-ink">1.</span><span>Fill in the form below. It takes about five minutes.</span></li>
+        <li class="flex gap-3"><span class="font-mono font-bold text-ink">1.</span><span>Fill in the form below, for yourself or for the person you represent. It takes about five minutes.</span></li>
         <li class="flex gap-3"><span class="font-mono font-bold text-ink">2.</span><span>I read every request myself and go through them once a week.</span></li>
-        <li class="flex gap-3"><span class="font-mono font-bold text-ink">3.</span><span>You hear back either way. If it fits, we pick a date and I send you an outline before we record.</span></li>
+        <li class="flex gap-3"><span class="font-mono font-bold text-ink">3.</span><span>Whoever filled in the form hears back either way. If it fits, we pick a date and I send an outline before we record.</span></li>
       </ol>
-      <p class="mt-6 pt-5 border-t border-navy/10 text-[14px] text-ink/65">Every request gets a reply. Not every request becomes an episode, and when it does not, it is usually about timing or topic, not about you.</p>
+      <p class="mt-6 pt-5 border-t border-navy/10 text-[14px] text-ink/65">If you are pitching a guest, the topic and the reason matter more than the bio. Tell me what they would argue and why it would help someone watching.</p>
+      <p class="mt-3 text-[14px] text-ink/65">Every request gets a reply. Not every request becomes an episode, and when it does not, it is usually about timing or topic, not about the guest.</p>
     </div>
   </div>
 </section>
@@ -142,50 +151,109 @@
   <div class="max-w-3xl mx-auto px-6">
     <form id="guest-form" novalidate class="bg-white rounded-2xl border border-navy/10 p-6 md:p-8">
       <div class="text-[11px] uppercase tracking-[0.2em] text-goldink font-extrabold">Request to be a guest</div>
-      <h2 class="font-serif text-2xl md:text-3xl font-bold mt-1.5">Tell me about you and the idea</h2>
+      <h2 class="font-serif text-2xl md:text-3xl font-bold mt-1.5">Tell me about the guest and the idea</h2>
 
-      <div class="mt-6 space-y-5">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-          <div>
-            <label for="g-name">Your name</label>
-            <input id="g-name" class="fld" autocomplete="name" maxlength="120" />
+      <fieldset class="mt-6">
+        <legend>Who's filling this in?</legend>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+          <label class="choice"><input type="radio" name="mode" value="self" checked /> <span>I'm the guest</span></label>
+          <label class="choice"><input type="radio" name="mode" value="behalf" /> <span>I'm requesting for someone<br><span class="sub">PR agency, their team, a colleague</span></span></label>
+        </div>
+      </fieldset>
+
+      <div class="part">
+        <div class="part-title">About the guest</div>
+        <div class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="g-name" data-self="Your name" data-behalf="Guest's name">Your name</label>
+              <input id="g-name" class="fld" autocomplete="name" maxlength="120" />
+            </div>
+            <div>
+              <label for="g-role">Role</label>
+              <input id="g-role" class="fld" autocomplete="organization-title" maxlength="120" placeholder="e.g. Fund manager" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="g-company">Company</label>
+              <input id="g-company" class="fld" autocomplete="organization" maxlength="120" placeholder="or Independent" />
+            </div>
+            <div>
+              <label for="g-profile">LinkedIn or profile link <span class="opt">optional</span></label>
+              <input id="g-profile" type="url" class="fld" maxlength="500" placeholder="https://" />
+            </div>
           </div>
           <div>
-            <label for="g-role">Role and company</label>
-            <input id="g-role" class="fld" autocomplete="organization-title" maxlength="200" placeholder="e.g. Fund manager, XYZ Mutual Fund" />
+            <label for="g-link">A past talk, podcast or interview <span class="opt">optional, but it helps a lot</span></label>
+            <input id="g-link" type="url" class="fld" maxlength="500" placeholder="https://" />
           </div>
         </div>
-        <div>
-          <label for="g-topic">The topic, in one line</label>
-          <input id="g-topic" class="fld" maxlength="200" placeholder="e.g. Why most people should not own more than five funds" />
+      </div>
+
+      <div class="part">
+        <div class="part-title">The idea</div>
+        <div class="space-y-5">
+          <div>
+            <label for="g-topic">The topic, in one line</label>
+            <input id="g-topic" class="fld" maxlength="200" placeholder="e.g. Why most people should not own more than five funds" />
+          </div>
+          <div>
+            <label for="g-why">Why would this show's listeners care?</label>
+            <p class="hint">What would they understand or do differently after the episode? A few lines is plenty.</p>
+            <textarea id="g-why" class="fld" maxlength="3000"></textarea>
+          </div>
         </div>
-        <div>
-          <label for="g-why">Why would this show's listeners care?</label>
-          <p class="hint">What would they understand or do differently after the episode? A few lines is plenty.</p>
-          <textarea id="g-why" class="fld" maxlength="3000"></textarea>
+      </div>
+
+      <div id="about-you" class="part hidden">
+        <div class="part-title">About you</div>
+        <div class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="r-name">Your name</label>
+              <input id="r-name" class="fld" autocomplete="name" maxlength="120" />
+            </div>
+            <div>
+              <label for="r-org">Agency or company</label>
+              <input id="r-org" class="fld" autocomplete="organization" maxlength="120" />
+            </div>
+          </div>
+          <div>
+            <label for="r-relation">Your relation to the guest</label>
+            <input id="r-relation" class="fld" maxlength="120" placeholder="e.g. PR agency, their chief of staff, a colleague" />
+          </div>
+          <fieldset>
+            <legend>Has the guest agreed to this request?</legend>
+            <div class="flex flex-wrap gap-3 mt-2">
+              <label class="choice"><input type="radio" name="agreed" value="yes" /> <span>Yes</span></label>
+              <label class="choice"><input type="radio" name="agreed" value="not_yet" /> <span>Not yet</span></label>
+            </div>
+          </fieldset>
         </div>
-        <div>
-          <label for="g-link">A past talk, podcast or interview <span class="opt">optional, but it helps a lot</span></label>
-          <input id="g-link" type="url" class="fld" maxlength="500" placeholder="https://" />
-        </div>
+      </div>
+
+      <div class="part">
+        <div class="part-title">Where to reply</div>
+        <p class="hint" id="reply-hint">This goes to you.</p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label for="g-email">Email</label>
+            <label for="g-email">Your email</label>
             <input id="g-email" type="email" class="fld" autocomplete="email" maxlength="160" placeholder="so a reply can reach you" />
           </div>
           <div>
-            <label for="g-phone">Phone <span class="opt">optional</span></label>
+            <label for="g-phone">Your phone <span class="opt">optional</span></label>
             <input id="g-phone" type="tel" class="fld" autocomplete="tel" maxlength="30" />
           </div>
         </div>
-        <input type="text" id="g-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
       </div>
+      <input type="text" id="g-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
 
       <p id="guest-error" class="hidden mt-5 text-[14px] text-loss font-semibold" role="alert"></p>
 
       <div class="mt-7 flex flex-wrap items-center gap-4">
         <button type="submit" id="guest-send" class="bg-thisblue text-warmpaper px-6 py-3 rounded-full font-semibold hover:bg-navy-ink transition">Send request &rarr;</button>
-        <p class="text-[12px] text-ink/55 leading-snug flex-1 min-w-[200px]">Goes to Bhartendra and nowhere else. Your details are used only to reply to you.</p>
+        <p class="text-[12px] text-ink/55 leading-snug flex-1 min-w-[200px]">Goes to Bhartendra and nowhere else. These details are used only to reply about this request.</p>
       </div>
     </form>
 
@@ -232,19 +300,44 @@
 </footer>
 
 <script>
-/* Be a guest. Posts to /api/guest-request, which stores the request and emails Bhartendra. */
+/* Be a guest. Posts to /api/guest-request, which stores the request and emails Bhartendra.
+   Most requests come from a PR agency or the guest's team, so the form asks who is
+   filling it in and shows "About you" only when it is someone other than the guest. */
 (function () {
   const $ = (id) => document.getElementById(id);
   const form = $('guest-form');
   if (!form) return;
+  const isUrl = (s) => /^https?:\/\/\S+$/i.test(s);
+  const mode = () => (form.querySelector('input[name="mode"]:checked') || {}).value || 'self';
+  const agreed = () => (form.querySelector('input[name="agreed"]:checked') || {}).value || '';
+
+  function applyMode() {
+    const behalf = mode() === 'behalf';
+    $('about-you').classList.toggle('hidden', !behalf);
+    const nameLabel = form.querySelector('label[for="g-name"]');
+    nameLabel.textContent = behalf ? nameLabel.dataset.behalf : nameLabel.dataset.self;
+    $('reply-hint').textContent = behalf
+      ? 'This goes to you, not the guest. I will reply to whoever sent the request.'
+      : 'This goes to you.';
+  }
+  form.querySelectorAll('input[name="mode"]').forEach(r => r.addEventListener('change', applyMode));
+  applyMode();
 
   function payload() {
+    const behalf = mode() === 'behalf';
     return {
+      mode: mode(),
       name: $('g-name').value.trim(),
       role: $('g-role').value.trim(),
+      company: $('g-company').value.trim(),
+      profile: $('g-profile').value.trim(),
+      link: $('g-link').value.trim(),
       topic: $('g-topic').value.trim(),
       why: $('g-why').value.trim(),
-      link: $('g-link').value.trim(),
+      rep_name: behalf ? $('r-name').value.trim() : '',
+      rep_org: behalf ? $('r-org').value.trim() : '',
+      rep_relation: behalf ? $('r-relation').value.trim() : '',
+      guest_agreed: behalf ? agreed() : '',
       email: $('g-email').value.trim(),
       phone: $('g-phone').value.trim(),
       website: $('g-website').value, // honeypot, humans leave it empty
@@ -256,17 +349,26 @@
     const err = $('guest-error');
     err.textContent = msg;
     err.classList.remove('hidden');
-    if (id) $(id).focus();
+    if (id && $(id)) $(id).focus();
     return null;
   }
 
   function validate() {
     const d = payload();
-    if (!d.name) return fail('A name would help, even just your first.', 'g-name');
-    if (!d.role) return fail('Add your role and company, so I know where you are coming from.', 'g-role');
+    const behalf = d.mode === 'behalf';
+    if (!d.name) return fail(behalf ? 'Add the guest\'s name.' : 'A name would help, even just your first.', 'g-name');
+    if (!d.role) return fail(behalf ? 'Add the guest\'s role.' : 'Add your role, so I know where you are coming from.', 'g-role');
+    if (!d.company) return fail('Add the company, or write Independent.', 'g-company');
+    if (d.profile && !isUrl(d.profile)) return fail('The profile link should start with https://', 'g-profile');
+    if (d.link && !isUrl(d.link)) return fail('The talk or interview link should start with https://', 'g-link');
     if (!d.topic) return fail('Give the topic in one line. It does not need to be polished.', 'g-topic');
     if (d.why.length < 20) return fail('A few lines on why listeners would care, please. That is the part I read most closely.', 'g-why');
-    if (d.link && !/^https?:\/\/\S+$/i.test(d.link)) return fail('That link should start with https://', 'g-link');
+    if (behalf) {
+      if (!d.rep_name) return fail('Add your own name, so I know who to reply to.', 'r-name');
+      if (!d.rep_org) return fail('Add your agency or company.', 'r-org');
+      if (!d.rep_relation) return fail('Say how you are connected to the guest.', 'r-relation');
+      if (!d.guest_agreed) return fail('Let me know whether the guest has agreed to this request.');
+    }
     if (!d.email) return fail('Leave an email, or a reply has nowhere to go.', 'g-email');
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return fail('That email does not look quite right.', 'g-email');
     $('guest-error').classList.add('hidden');
@@ -290,7 +392,7 @@
       form.classList.add('hidden');
       $('guest-sent').classList.remove('hidden');
       $('guest-sent').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      if (typeof gtag === 'function') gtag('event', 'guest_request', { page_type: window.TOT_PAGE_TYPE });
+      if (typeof gtag === 'function') gtag('event', 'guest_request', { page_type: window.TOT_PAGE_TYPE, request_mode: d.mode });
     } catch (err2) {
       fail('Could not send just now. Give it a minute and try again, what you wrote is still here.');
     } finally {
