@@ -406,6 +406,11 @@
       "source": "/funds",
       "destination": "/funds.html",
       "permanent": false
+    },
+    {
+      "source": "/be-a-guest",
+      "destination": "/be-a-guest.html",
+      "permanent": false
     }
   ]
 }
