@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QDF1DKH66W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.TOT_PAGE_TYPE = (function (p) { return (
+    !p || p == 'index' ? 'home' :
+    /^ep-\d/.test(p) ? 'episode' :
+    /^calc-|^(asset-allocator|funds|category-compass|ipo-checker)$/.test(p) ? 'tool' :
+    p == 'calculators' ? 'tool_index' :
+    /^(episodes|episode-detail)$/.test(p) ? 'episode_index' :
+    p == 'guests' ? 'guest_index' :
+    p == 'guest-detail' ? 'guest' :
+    p == 'articles' ? 'article_index' :
+    p == 'article-detail' ? 'article' :
+    /-pulse$/.test(p) ? 'pulse' :
+    /^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)$/.test(p) ? 'guide' :
+    p == 'money-person' ? 'lead' :
+    p == 'ipo-tracker' ? 'data' :
+    /^(privacy|terms)$/.test(p) ? 'legal' :
+    p == '404' ? 'not_found' :
+    /-mock$|^brand$/.test(p) ? 'internal' : 'page'); })(
+    location.pathname.replace(/^\/+/, '').replace(/\.html$/, ''));
+  gtag('js', new Date());
+  gtag('config', 'G-QDF1DKH66W', {
+    page_type: window.TOT_PAGE_TYPE,
+    /* privacy.html says this is used to understand pages, not people.
+       These two keep that true: no Google Signals, no ad personalisation. */
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+</script>
+<script src="/analytics.js" defer></script>
+<title>Be a guest, ThisOrThat with Bhartendra</title>
+<link rel="canonical" href="https://thisorthatshow.in/be-a-guest.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
+<meta property="og:title" content="Be a guest, ThisOrThat with Bhartendra" />
+<meta property="og:description" content="Want to come on This or That with Bhartendra, or know someone who should? Money, career, leadership, communication: send a short request and get a reply." />
+<meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
+<meta property="og:url" content="https://thisorthatshow.in/be-a-guest.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Be a guest, ThisOrThat with Bhartendra" />
+<meta name="twitter:description" content="Want to come on This or That with Bhartendra, or know someone who should? Money, career, leadership, communication: send a short request and get a reply." />
+<meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
+<meta name="description" content="Want to come on This or That with Bhartendra, or know someone who should? Money, career, leadership, communication: send a short request and get a reply." />
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Caveat:wght@400;600;700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  body { font-family:'Hanken Grotesk',sans-serif; background:#FCFBF8; color:#1A1813; }
+  #guest-form .fld {
+    width: 100%; border: 1.5px solid #E1DDD1; border-radius: 10px; padding: 11px 13px;
+    font-size: 15px; font-family: inherit; background: #fff; color: #1A1813;
+  }
+  #guest-form .fld:focus { outline: 3px solid #8F6600; outline-offset: 1px; border-color: #1A1813; }
+  #guest-form label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 5px; }
+  #guest-form label .opt { font-weight: 500; color: rgba(26,24,19,0.55); margin-left: 4px; }
+  #guest-form .hint { font-size: 13px; color: rgba(26,24,19,0.6); margin: -2px 0 6px; }
+  #guest-form textarea.fld { resize: vertical; min-height: 130px; line-height: 1.55; }
+  #guest-form legend { font-size: 13px; font-weight: 700; }
+  #guest-form label.choice { display: flex; align-items: flex-start; gap: 10px; margin: 0; padding: 12px 14px; border: 1.5px solid #E1DDD1; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; background: #fff; }
+  #guest-form label.choice:has(input:checked) { border-color: #1A1813; background: #F6F4EE; }
+  #guest-form label.choice input { margin-top: 4px; accent-color: #0249B1; }
+  #guest-form label.choice .sub { font-size: 13px; font-weight: 500; color: rgba(26,24,19,0.6); }
+  #guest-form .part { margin-top: 32px; padding-top: 24px; border-top: 1px solid #E1DDD1; }
+  #guest-form .part.hidden { display: none; }
+  #guest-form label.pill { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 8px 14px; border: 1.5px solid #E1DDD1; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; background: #fff; }
+  #guest-form label.pill:has(input:checked) { border-color: #1A1813; background: #F6F4EE; }
+  #guest-form label.pill input { accent-color: #0249B1; }
+  .topic-chip { padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; background: #fff; border: 1px solid rgba(2,73,177,0.15); color: #1A1813; }
+  #guest-form .part-title { font-family: 'Bricolage Grotesque', serif; font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+</style>
+<link rel="stylesheet" href="/tw.css" />
+<script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Be a guest","item":"https://thisorthatshow.in/be-a-guest.html"}]}]}</script>
+</head>
+<body class="antialiased">
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 backdrop-blur bg-cream/90 border-b border-navy/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
+      <div class="leading-tight">
+        <div class="font-bold text-ink text-[15px]">ThisOrThat</div>
+        <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink/80"><a href="episodes.html" class="hover:text-ink">Episodes</a><a href="guests.html" class="hover:text-ink">Guests</a><a href="be-a-guest.html" class="hover:text-ink hidden xl:inline" aria-current="page">Be a guest</a><a href="market-pulse.html" class="hover:text-ink">Pulse</a><a href="calculators.html" class="hover:text-ink">Plan</a><a href="funds.html" class="hover:text-ink">Funds</a><a href="articles.html" class="hover:text-ink">Writing</a><a href="about.html" class="hover:text-ink">About</a></nav>
+    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:bg-mustard-soft transition">Talk to a human</a>
+    <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" target="_blank" class="hidden lg:inline-flex border border-thisblue/35 text-thisblue text-sm font-semibold px-4 py-2 rounded-full hover:bg-thisblue hover:text-warmpaper transition">Subscribe</a>
+    <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-ink p-2 -mr-2">
+      <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu" class="md:hidden hidden fixed inset-x-0 top-[73px] z-40 bg-cream border-b border-navy/10 shadow-lg">
+  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
+</div>
+
+<!-- HERO -->
+<section class="bg-marigold py-14 border-b border-ink/10">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-xs uppercase tracking-[0.3em] text-thisblue font-bold">Be a guest</div>
+    <h1 class="font-serif text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">Want to come on the show, or know someone who should?</h1>
+    <p class="mt-5 text-ink/80 text-base md:text-lg max-w-2xl">This or That is about the decisions that shape a life: money, career, leadership, communication and how we grow as people. If you have done real work on one of those, or you represent someone who has, I would like to hear from you.</p>
+    <a href="#request" class="mt-7 inline-flex bg-thisblue text-warmpaper px-6 py-3 rounded-full font-semibold hover:bg-navy-ink transition">Send a request &darr;</a>
+  </div>
+</section>
+
+<!-- ABOUT THE PODCAST + HOW IT WORKS -->
+<section class="py-12 bg-cream">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-10">
+    <div>
+      <div class="text-[11px] uppercase tracking-[0.3em] text-goldink font-bold">About the podcast</div>
+      <h2 class="font-serif text-2xl md:text-3xl font-extrabold text-ink mt-1">One decision, two sides, and we pick one</h2>
+      <div class="mt-5 space-y-4 text-ink/80 text-[15px] leading-relaxed">
+        <p>This or That with Bhartendra started in 2025 as a show about money: talking about it honestly, asking the questions that actually matter, and picking a side instead of hedging.</p>
+        <p>Money is never the whole story, so the same lens now turns to work and life. How you earn, how you decide, how you lead and how you speak are part of the same conversation as what you invest in.</p>
+        <p>Each episode is a long conversation, published on YouTube. The people who watch want to make better decisions about their money, work and life, and would rather hear an honest view than a sales pitch.</p>
+        <p><strong class="text-ink">Who fits:</strong> people who have done real work on their subject, whether that is running a business, leading teams, managing money, advising clients, doing research or living through the thing itself, and who can share what they learned in a way others can use.</p>
+      </div>
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="topic-chip">Money and investing</span>
+        <span class="topic-chip">Career</span>
+        <span class="topic-chip">Leadership</span>
+        <span class="topic-chip">Communication</span>
+        <span class="topic-chip">Health and personal growth</span>
+      </div>
+      <p class="mt-5 text-[14px] text-ink/65">See the kind of conversations we have in <a href="episodes.html" class="text-thisblue font-semibold underline underline-offset-2">past episodes</a>.</p>
+    </div>
+    <div class="bg-white rounded-2xl border border-navy/10 p-6 md:p-8 self-start">
+      <div class="text-[11px] uppercase tracking-[0.3em] text-goldink font-bold">How it works</div>
+      <ol class="mt-5 space-y-4 text-[15px] text-ink/80">
+        <li class="flex gap-3"><span class="font-mono font-bold text-ink">1.</span><span>Fill in the short form below, for yourself or for someone you represent. Five short answers are enough to start.</span></li>
+        <li class="flex gap-3"><span class="font-mono font-bold text-ink">2.</span><span>I read every request myself and go through them once a week.</span></li>
+        <li class="flex gap-3"><span class="font-mono font-bold text-ink">3.</span><span>Whoever sent the request hears back either way. If it fits, we pick a date and talk it through before we record.</span></li>
+      </ol>
+      <div class="mt-6 pt-5 border-t border-navy/10 space-y-3 text-[14px] text-ink/65">
+        <p><strong class="text-ink">No product pitches.</strong> Talking about a fund or a company is fine when it helps make a point. It should not be the point.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="request" class="pb-16 bg-cream scroll-mt-24">
+  <div class="max-w-3xl mx-auto px-6">
+    <form id="guest-form" novalidate class="bg-white rounded-2xl border border-navy/10 p-6 md:p-8">
+      <div class="text-[11px] uppercase tracking-[0.2em] text-goldink font-extrabold">Request to be a guest</div>
+      <h2 class="font-serif text-2xl md:text-3xl font-bold mt-1.5">Who should come on, and what about?</h2>
+
+      <fieldset class="mt-6">
+        <legend>Who's filling this in?</legend>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+          <label class="choice"><input type="radio" name="mode" value="self" checked /> <span>I'm the guest</span></label>
+          <label class="choice"><input type="radio" name="mode" value="behalf" /> <span>I'm requesting for someone<br><span class="sub">PR agency, their team, a colleague</span></span></label>
+        </div>
+      </fieldset>
+
+      <div class="mt-6 space-y-5">
+        <div>
+          <label for="g-name" data-self="Your name" data-behalf="Guest's name">Your name</label>
+          <input id="g-name" class="fld" autocomplete="name" maxlength="120" />
+        </div>
+        <div>
+          <label for="g-profile" data-self="Your LinkedIn or website" data-behalf="Guest's LinkedIn or website">Your LinkedIn or website</label>
+          <input id="g-profile" type="url" class="fld" maxlength="500" placeholder="https://" />
+          <p class="hint mt-1.5">So I can read about the work before I reply.</p>
+        </div>
+        <fieldset>
+          <legend>Topic area</legend>
+          <div class="flex flex-wrap gap-2 mt-2">
+            <label class="pill"><input type="radio" name="area" value="Money and investing" /> <span>Money and investing</span></label>
+            <label class="pill"><input type="radio" name="area" value="Career" /> <span>Career</span></label>
+            <label class="pill"><input type="radio" name="area" value="Leadership" /> <span>Leadership</span></label>
+            <label class="pill"><input type="radio" name="area" value="Communication" /> <span>Communication</span></label>
+            <label class="pill"><input type="radio" name="area" value="Health and personal growth" /> <span>Health and personal growth</span></label>
+            <label class="pill"><input type="radio" name="area" value="Something else" /> <span>Something else</span></label>
+          </div>
+        </fieldset>
+        <div>
+          <label for="g-topic">The topic, in one line</label>
+          <input id="g-topic" class="fld" maxlength="200" placeholder="e.g. How to decide when you do not have all the facts" />
+        </div>
+        <div>
+          <label for="g-email">Your email</label>
+          <input id="g-email" type="email" class="fld" autocomplete="email" maxlength="160" placeholder="so a reply can reach you" />
+          <p class="hint mt-1.5" id="reply-hint">I will reply here.</p>
+        </div>
+      </div>
+
+      <div class="part">
+        <div class="part-title">Optional, but it helps</div>
+        <div class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="g-role" data-self="Your role and company" data-behalf="Guest's role and company">Your role and company</label>
+              <input id="g-role" class="fld" maxlength="200" placeholder="e.g. Founder, XYZ" />
+            </div>
+            <div>
+              <label for="g-phone">Your phone</label>
+              <input id="g-phone" type="tel" class="fld" autocomplete="tel" maxlength="30" />
+            </div>
+          </div>
+          <div>
+            <label for="g-link">A past talk, podcast or interview</label>
+            <input id="g-link" type="url" class="fld" maxlength="500" placeholder="https://" />
+          </div>
+          <div>
+            <label for="g-why">Why would this show's audience care?</label>
+            <textarea id="g-why" class="fld" maxlength="3000" placeholder="What would people understand or do differently after the episode?"></textarea>
+          </div>
+          <div id="about-you" class="hidden space-y-5">
+            <div>
+              <label for="r-who">Your name and agency or company</label>
+              <input id="r-who" class="fld" maxlength="200" placeholder="e.g. Priya, ABC Communications" />
+            </div>
+            <fieldset>
+              <legend>Has the guest agreed to this request?</legend>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <label class="pill"><input type="radio" name="agreed" value="yes" /> <span>Yes</span></label>
+                <label class="pill"><input type="radio" name="agreed" value="not_yet" /> <span>Not yet</span></label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+      <input type="text" id="g-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
+
+      <p id="guest-error" class="hidden mt-5 text-[14px] text-loss font-semibold" role="alert"></p>
+
+      <div class="mt-7 flex flex-wrap items-center gap-4">
+        <button type="submit" id="guest-send" class="bg-thisblue text-warmpaper px-6 py-3 rounded-full font-semibold hover:bg-navy-ink transition">Send request &rarr;</button>
+        <p class="text-[12px] text-ink/55 leading-snug flex-1 min-w-[200px]">Goes to Bhartendra and nowhere else. These details are used only to reply about this request.</p>
+      </div>
+    </form>
+
+    <div id="guest-sent" class="hidden bg-white rounded-2xl border border-navy/10 p-8 md:p-10 text-center">
+      <h2 class="font-serif text-2xl md:text-3xl font-bold">Got it, thank you.</h2>
+      <p class="mt-3 text-ink/75 text-[15px] max-w-md mx-auto">I go through requests once a week, so you will hear from me after the next round. In the meantime, the <a href="episodes.html" class="text-thisblue font-semibold underline underline-offset-2">past episodes</a> are a good way to see how conversations here usually go.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-navy-ink text-cream/80 py-14">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-3">
+          <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
+          <div>
+            <div class="font-bold text-cream">ThisOrThat</div>
+            <div class="text-[11px] uppercase tracking-widest text-cream/50">beyond the noise</div>
+          </div>
+        </div>
+        <p class="mt-4 text-sm text-cream/60 max-w-sm">Personal finance, on your side.</p>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-widest text-cream/40 font-semibold mb-4">Explore</div>
+        <ul class="space-y-2 text-sm">
+          <li><a href="episodes.html" class="hover:text-cream">Episodes</a></li>
+          <li><a href="guests.html" class="hover:text-cream">Guests</a></li>
+          <li><a href="be-a-guest.html" class="hover:text-cream">Be a guest</a></li>
+          <li><a href="articles.html" class="hover:text-cream">Articles</a></li>
+          <li><a href="feed.html" class="hover:text-cream">Feed</a></li>
+          <li><a href="calculators.html" class="hover:text-cream">Plan</a></li>
+          <li><a href="money-person.html" class="hover:text-cream">Find your money person</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-widest text-cream/40 font-semibold mb-4">Listen / Watch</div>
+        <ul class="space-y-2 text-sm">
+          <li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" target="_blank" class="hover:text-cream">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 pt-6 border-t border-cream/10 text-xs text-cream/40">© 2026 ThisOrThat with Bhartendra.</div>
+  </div>
+</footer>
+
+<script>
+/* Be a guest. Posts to /api/guest-request, which stores the request and emails Bhartendra.
+   Five answers are required (name, profile link, topic area, topic, email); the rest is optional.
+   Many requests come from a PR agency or the guest's team, so the form asks who is filling
+   it in and shows two light extra fields when it is someone other than the guest. */
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const form = $('guest-form');
+  if (!form) return;
+  const picked = (name) => (form.querySelector('input[name="' + name + '"]:checked') || {}).value || '';
+  const mode = () => picked('mode') || 'self';
+
+  function applyMode() {
+    const behalf = mode() === 'behalf';
+    $('about-you').classList.toggle('hidden', !behalf);
+    form.querySelectorAll('label[data-self]').forEach(l => { l.textContent = behalf ? l.dataset.behalf : l.dataset.self; });
+    $('reply-hint').textContent = behalf ? 'I will reply to you here, not to the guest.' : 'I will reply here.';
+  }
+  form.querySelectorAll('input[name="mode"]').forEach(r => r.addEventListener('change', applyMode));
+  applyMode();
+
+  function payload() {
+    const behalf = mode() === 'behalf';
+    return {
+      mode: mode(),
+      name: $('g-name').value.trim(),
+      profile: $('g-profile').value.trim(),
+      area: picked('area'),
+      topic: $('g-topic').value.trim(),
+      email: $('g-email').value.trim(),
+      role: $('g-role').value.trim(),
+      phone: $('g-phone').value.trim(),
+      link: $('g-link').value.trim(),
+      why: $('g-why').value.trim(),
+      rep: behalf ? $('r-who').value.trim() : '',
+      guest_agreed: behalf ? picked('agreed') : '',
+      website: $('g-website').value, // honeypot, humans leave it empty
+      page: 'be-a-guest'
+    };
+  }
+
+  function fail(msg, id) {
+    const err = $('guest-error');
+    err.textContent = msg;
+    err.classList.remove('hidden');
+    if (id && $(id)) $(id).focus();
+    return null;
+  }
+
+  function validate() {
+    const d = payload();
+    if (!d.name) return fail(d.mode === 'behalf' ? 'Add the guest\'s name.' : 'A name would help, even just your first.', 'g-name');
+    if (!d.profile) return fail(d.mode === 'behalf' ? 'Add the guest\'s LinkedIn or website.' : 'Add your LinkedIn or website.', 'g-profile');
+    const fix = (k, id) => {
+      if (!d[k] || /^https?:\/\/\S+$/i.test(d[k])) return true;
+      if (/^[\w.-]+\.[a-z]{2,}(\/\S*)?$/i.test(d[k])) { d[k] = 'https://' + d[k]; $(id).value = d[k]; return true; }
+      return false;
+    };
+    if (!fix('profile', 'g-profile')) return fail('That link does not look quite right. Paste the full address.', 'g-profile');
+    if (!d.area) return fail('Pick the topic area that fits best. Something else is fine.');
+    if (!d.topic) return fail('Give the topic in one line. It does not need to be polished.', 'g-topic');
+    if (!d.email) return fail('Leave an email, or a reply has nowhere to go.', 'g-email');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return fail('That email does not look quite right.', 'g-email');
+    if (!fix('link', 'g-link')) return fail('The talk or interview link does not look quite right. Paste the full address.', 'g-link');
+    $('guest-error').classList.add('hidden');
+    return d;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = validate();
+    if (!d) return;
+    const btn = $('guest-send');
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    try {
+      const r = await fetch('/api/guest-request', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(d)
+      });
+      if (!r.ok) throw new Error('send failed');
+      form.classList.add('hidden');
+      $('guest-sent').classList.remove('hidden');
+      $('guest-sent').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (typeof gtag === 'function') gtag('event', 'guest_request', { page_type: window.TOT_PAGE_TYPE, request_mode: d.mode, topic_area: d.area });
+    } catch (err2) {
+      fail('Could not send just now. Give it a minute and try again, what you wrote is still here.');
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = 'Send request &rarr;';
+    }
+  });
+})();
+</script>
+
+<script>
+// Mobile menu toggle
+(function() {
+  var btn = document.getElementById('mobile-menu-toggle');
+  var menu = document.getElementById('mobile-menu');
+  var iconOpen = document.getElementById('icon-open');
+  var iconClose = document.getElementById('icon-close');
+  if (!btn || !menu) return;
+  btn.addEventListener('click', function() {
+    menu.classList.toggle('hidden');
+    iconOpen.classList.toggle('hidden');
+    iconClose.classList.toggle('hidden');
+  });
+  menu.querySelectorAll('a').forEach(function(a) {
+    a.addEventListener('click', function() {
+      menu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+    });
+  });
+})();
+</script>
+</body>
+</html>
