@@ -896,10 +896,16 @@ def label_episode_overrides():
 NAV_ITEMS = [
     ('episodes.html',     'Episodes'),
     ('guests.html',       'Guests'),
-    # Desktop shows this one from xl up only: at lg the bar already holds the
-    # logo, seven links and two buttons, and an eighth would push it past the
-    # edge. The phone menu always lists it.
-    ('be-a-guest.html',   'Be a guest', 'hidden xl:inline'),
+    # Be a guest is highlighted: a marigold-outlined pill on desktop, a bold row
+    # with a marigold edge in the phone menu. Outlined, not solid, so it does not
+    # compete with the solid Talk to a human button. Desktop shows it from xl up
+    # only: at lg the bar already holds the logo, seven links and two buttons,
+    # and the pill would push it past the edge. The phone menu always lists it.
+    # A third value replaces the page's desktop link class; a fourth is added to
+    # the page's phone-menu link class.
+    ('be-a-guest.html',   'Be a guest',
+     'hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition',
+     'font-bold text-ink border-l-4 border-l-marigold pl-3'),
     ('market-pulse.html', 'Pulse'),
     ('calculators.html',  'Plan'),
     ('funds.html',        'Funds'),
@@ -936,7 +942,7 @@ def sync_nav():
         for h, t, *extra in NAV_ITEMS:
             mine = NAV_ALIASES.get(path.name, path.name)
             here = ' aria-current="page"' if h == mine else ''
-            cls = (link_cls + ' ' + extra[0]).strip() if extra else link_cls
+            cls = extra[0] if extra else link_cls
             parts.append('<a href="%s" class="%s"%s>%s</a>' % (h, cls, here, t))
         links = ''.join(parts)
         new_block = block.replace(nav.group(0), nav.group(1) + links + nav.group(3))
@@ -947,7 +953,7 @@ def sync_nav():
         if mob:
             mcls = re.search(r'<a\b[^>]*class="([^"]*)"', mob.group(2))
             mcls = mcls.group(1) if mcls else ''
-            mlinks = ''.join(f'<a href="{h}" class="{mcls}">{t}</a>' for h, t, *_ in NAV_ITEMS)
+            mlinks = ''.join(f'<a href="{h}" class="{(mcls + " " + x[1]).strip() if len(x) > 1 else mcls}">{t}</a>' for h, t, *x in NAV_ITEMS)
             new_s = new_s.replace(mob.group(0), mob.group(1) + mlinks + mob.group(3))
 
         if new_s != s:
