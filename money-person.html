@@ -75,6 +75,38 @@
 <link rel="stylesheet" href="/tw.css" />
 <link rel="stylesheet" href="tools.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Plan","item":"https://thisorthatshow.in/calculators.html"},{"@type":"ListItem","position":3,"name":"Find Your Money Person","item":"https://thisorthatshow.in/money-person.html"}]},{"@type":"WebApplication","name":"Find Your Money Person","url":"https://thisorthatshow.in/money-person.html","description":"When you're ready for a human: tell us your goals and we'll connect you with a SEBI-registered investment adviser or AMFI-registered mutual fund distributor. No tips-sellers, no Telegram gurus.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<style>
+/* Meet them first: distributor profiles with their episodes */
+.kyd{background:#FCFBF8;padding:8px 0 40px}
+.kyd .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.kyd h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;line-height:1.1;color:#1A1813;margin:0}
+.kyd .lede{color:rgba(26,24,19,.72);margin:8px 0 20px;font-size:16px;max-width:640px}
+.kyd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.kyd-card{background:#fff;border:1px solid rgba(26,24,19,.1);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.kyd-card:hover,.kyd-card:focus-visible{box-shadow:0 8px 24px rgba(26,24,19,.12);transform:translateY(-2px);outline:none}
+.kyd-thumb{aspect-ratio:16/9;background:#F6F4EE center/cover no-repeat;position:relative;display:flex;align-items:center;justify-content:center}
+.kyd-thumb .ini{width:72px;height:72px;border-radius:50%;background:#FFC21F;color:#1A1813;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif}
+.kyd-thumb .ini img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.kyd-play{position:absolute;right:10px;bottom:10px;background:rgba(26,24,19,.78);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:4px 10px}
+.kyd-body{padding:14px 16px 16px}
+.kyd-name{font-weight:800;font-size:17px;color:#1A1813}
+.kyd-firm{font-size:13px;color:rgba(26,24,19,.65);margin-top:2px}
+.kyd-reg{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#1B7A50;margin-top:8px}
+.kyd-panel{margin-top:22px;background:#fff;border:1px solid rgba(26,24,19,.12);border-radius:18px;padding:22px}
+.kyd-panel[hidden]{display:none}
+.kyd-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.kyd-close{background:none;border:1px solid rgba(26,24,19,.2);border-radius:999px;padding:6px 14px;font-weight:600;cursor:pointer}
+.kyd-vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:16px}
+.kyd-vid{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#1A1813 center/cover no-repeat;border:0;padding:0;cursor:pointer;display:block;width:100%}
+.kyd-vid .pl{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(255,194,31,.95);display:flex;align-items:center;justify-content:center}
+.kyd-vid .pl:after{content:"";border-left:18px solid #1A1813;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.kyd-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.kyd-vt{font-size:13px;color:rgba(26,24,19,.75);margin-top:6px;line-height:1.35}
+.kyd-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.kyd-btn{background:#0249B1;color:#FCFBF8;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;font-size:15px;text-decoration:none}
+.kyd-btn.ghost{background:transparent;color:#0249B1;border:1px solid rgba(2,73,177,.35)}
+.kyd-note{font-size:12px;color:rgba(26,24,19,.6);margin-top:14px}
+</style>
 </head>
 <body class="antialiased">
 
@@ -106,6 +138,15 @@
     <div class="text-xs uppercase tracking-[0.3em] text-goldink font-bold">When you're ready for a human</div>
     <h1 class="font-display text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">Find your money person.</h1>
     <p class="mt-5 text-lg text-ink/75 leading-relaxed">The calculators take you far. A good human takes you the rest of the way. Tell us a little about yourself and what you're working towards, and we'll connect you with a <strong>SEBI-registered investment adviser</strong> or an <strong>AMFI-registered mutual fund distributor</strong>, someone whose registration you can verify, not a tips-seller with a Telegram channel.</p>
+  </div>
+</section>
+
+<section class="kyd" id="meet">
+  <div class="wrap">
+    <h2>Meet them first.</h2>
+    <p class="lede">These are distributors who have sat down with us on the show. Watch how they think before you ask for an introduction.</p>
+    <div class="kyd-grid" id="kyd-grid" aria-live="polite"></div>
+    <div class="kyd-panel" id="kyd-panel" hidden></div>
   </div>
 </section>
 
@@ -371,5 +412,52 @@ $('lead-form').addEventListener('submit', async e => {
 })();
 </script>
 <script src="tools.js"></script>
+<script src="/episodes.js"></script>
+<script>
+/* Meet them first. People come from content/advisors.json (active only).
+   Their episodes are matched by name from episodes.js (full podcast episodes only). */
+(function(){
+  const grid=document.getElementById('kyd-grid'), panel=document.getElementById('kyd-panel');
+  if(!grid) return;
+  const esc=t=>String(t||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const clean=n=>n.replace(/^CA\s+/i,'').trim().toLowerCase();
+  const eps=Array.isArray(window.EPISODES)?window.EPISODES:[];
+  const epsFor=a=>{const n=clean(a.name);const first=n.split(' ')[0],last=n.split(' ').slice(-1)[0];
+    return eps.filter(e=>{const g=(e.guest||'').toLowerCase(),t=(e.title||'').toLowerCase();return g.includes(n)||t.includes(n)||(g.includes(first)&&g.includes(last));});};
+  const hd=id=>'https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/maxresdefault.jpg';
+  const ini=n=>clean(n).split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+  let people=[];
+  function card(a,i){const e=a.eps[0];
+    const face=a.photo?'<span class="ini"><img src="'+esc(a.photo)+'" alt=""></span>':'<span class="ini">'+esc(ini(a.name))+'</span>';
+    return '<button type="button" class="kyd-card" data-i="'+i+'"><div class="kyd-thumb"'+(e?' style="background-image:url(\''+hd(e.id)+'\')"':'')+'>'+(e?'<span class="kyd-play">'+a.eps.length+(a.eps.length>1?' episodes':' episode')+'</span>':face)+'</div>'+
+      '<div class="kyd-body"><div class="kyd-name">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+(a.reg?'<div class="kyd-reg">'+esc(a.reg)+'</div>':'')+'</div></button>';}
+  function open(i){const a=people[i];
+    panel.innerHTML='<div class="kyd-head"><div><div class="kyd-name" style="font-size:22px">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+
+      '<div class="kyd-reg">AMFI registered mutual fund distributor'+(a.reg?' &middot; '+esc(a.reg):'')+'</div></div><button type="button" class="kyd-close" id="kyd-close">Close</button></div>'+
+      (a.eps.length?'<div class="kyd-vids">'+a.eps.map(e=>'<div><button type="button" class="kyd-vid" data-yt="'+esc(e.id)+'" style="background-image:url(\''+hd(e.id)+'\')" aria-label="Play: '+esc(e.title)+'"><span class="pl"></span></button><div class="kyd-vt">'+esc(e.title)+'</div></div>').join('')+'</div>':'<p class="kyd-note">No episode with '+esc(a.name.split(' ')[0])+' yet.</p>')+
+      '<div class="kyd-actions"><button type="button" class="kyd-btn" id="kyd-intro">Ask for an introduction to '+esc(clean(a.name).split(' ')[0].replace(/^./,c=>c.toUpperCase()))+'</button>'+
+      (a.reg?'<a class="kyd-btn ghost" href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener">Check the ARN on AMFI</a>':'')+'</div>'+
+      '<p class="kyd-note">An introduction is not a recommendation or an endorsement, and we are not paid for it. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p>';
+    panel.hidden=false; panel.dataset.name=a.name; panel.scrollIntoView({behavior:'smooth',block:'start'});}
+  panel.addEventListener('click',ev=>{
+    const v=ev.target.closest('.kyd-vid');
+    if(v&&!v.querySelector('iframe')){v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.dataset.yt)+'?autoplay=1&rel=0&playsinline=1&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Episode"></iframe>';return;}
+    if(ev.target.id==='kyd-close'){panel.hidden=true;panel.innerHTML='';return;}
+    if(ev.target.id==='kyd-intro'){const name=panel.dataset.name;
+      const r=[...document.querySelectorAll('input[name="advisor-pick"]')].find(x=>x.value===name);
+      if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));}
+      const f=document.getElementById('lead-form'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'});
+      const nm=document.getElementById('f-name'); if(nm) setTimeout(()=>nm.focus({preventScroll:true}),600);}
+  });
+  grid.addEventListener('click',ev=>{const c=ev.target.closest('.kyd-card'); if(c) open(+c.dataset.i);});
+  fetch('content/advisors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{
+    const list=(d&&(Array.isArray(d)?d:d.advisors))||[];
+    people=list.filter(a=>a.active!==false).map(a=>Object.assign({},a,{eps:epsFor(a)}));
+    people.sort((x,y)=>y.eps.length-x.eps.length);
+    if(!people.length){document.getElementById('meet').hidden=true;return;}
+    grid.innerHTML=people.map(card).join('');
+  });
+})();
+</script>
 </body>
 </html>
