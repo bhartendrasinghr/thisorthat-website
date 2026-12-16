@@ -556,6 +556,9 @@ collections:
               - { name: "guest_slug", label: "Link to guest profile (slug)", widget: "string", required: false, hint: "e.g. vijai-mantri. Reuses their photo and shows an 'On the show' badge." }
               - { name: "photo", label: "Photo", widget: "image", required: false, hint: "JPG or PNG only. iPhone HEIC files will not upload, so share the photo as JPEG first. Square is best, 800x800 is plenty, and keep it under 2MB. If blank and a guest is linked, the guest photo is used, else initials." }
               - { name: "blurb", label: "Good for (one line)", widget: "string", required: false }
+              - { name: "city", label: "City", widget: "string", required: false, hint: "Shown on the card and used by the City filter on Talk to a human." }
+              - { name: "aum_band", label: "Assets they look after (band)", widget: "select", required: false, options: ["Under ₹50 Cr", "₹50 to 250 Cr", "₹250 to 1,000 Cr", "Above ₹1,000 Cr"], hint: "Use a band, never an exact figure. Only what the distributor has confirmed." }
+              - { name: "clients_band", label: "Families they serve (band)", widget: "select", required: false, options: ["Under 250", "250 to 1,000", "1,000 to 5,000", "Above 5,000"], hint: "Only what the distributor has confirmed." }
               - { name: "specialties", label: "Specialties", widget: "list", required: false }
               - { name: "consent_confirmed", label: "Consent confirmed?", widget: "boolean", default: false, hint: "Tick only once this person has agreed to be listed and to receive introductions." }
               - { name: "featured", label: "Featured", widget: "boolean", default: false }

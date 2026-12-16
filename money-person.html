@@ -112,6 +112,12 @@
 .kyd-right .kyd-ft{font-weight:800;font-size:18px;color:#1A1813;margin:0 0 10px}
 .kyd-generic{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;background:#fff;border:1px dashed rgba(26,24,19,.25);border-radius:18px;padding:20px;text-align:center}
 @media(max-width:860px){.kyd-split{grid-template-columns:1fr}.kyd-right{position:static}}
+.kyd-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+.kyd-filters select{font:inherit;font-size:14px;border:1px solid rgba(26,24,19,.2);border-radius:999px;padding:8px 14px;background:#fff;color:#1A1813}
+.kyd-filters .reset{background:none;border:0;color:#0249B1;font-weight:600;cursor:pointer}
+.kyd-facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kyd-facts span{font-size:12px;background:#F6F4EE;border-radius:999px;padding:3px 9px;color:rgba(26,24,19,.8)}
+.kyd-empty{grid-column:1/-1;color:rgba(26,24,19,.65);padding:16px 0}
 .kyd-note{font-size:12px;color:rgba(26,24,19,.6);margin-top:14px}
 </style>
 </head>
@@ -152,6 +158,12 @@
   <div class="wrap">
     <h2>Meet them first.</h2>
     <p class="lede">These are distributors who have sat down with us on the show. Tap anyone to watch how they think and ask for an introduction, on the same screen.</p>
+    <div class="kyd-filters" id="kyd-filters">
+      <select id="kf-city" aria-label="City"><option value="">Any city</option></select>
+      <select id="kf-aum" aria-label="Assets they look after"><option value="">Any size of assets</option></select>
+      <select id="kf-cli" aria-label="Families they serve"><option value="">Any number of families</option></select>
+      <button type="button" class="reset" id="kf-reset">Clear</button>
+    </div>
     <div class="kyd-grid" id="kyd-grid" aria-live="polite"></div>
     <div class="kyd-panel" id="kyd-panel" hidden></div>
   </div>
@@ -434,10 +446,20 @@ $('lead-form').addEventListener('submit', async e => {
   const hd=id=>'https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/maxresdefault.jpg';
   const ini=n=>clean(n).split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
   let people=[];
+  const AUM=["Under ₹50 Cr","₹50 to 250 Cr","₹250 to 1,000 Cr","Above ₹1,000 Cr"], CLI=["Under 250","250 to 1,000","1,000 to 5,000","Above 5,000"];
+  const facts=a=>{const f=[a.city,a.aum_band&&('Assets: '+a.aum_band),a.clients_band&&('Families: '+a.clients_band)].filter(Boolean);return f.length?'<div class="kyd-facts">'+f.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>':'';};
+  const fv=id=>document.getElementById(id).value;
+  function render(){const c=fv('kf-city'),m=fv('kf-aum'),k=fv('kf-cli');
+    const shown=people.map((a,i)=>[a,i]).filter(([a])=>(!c||a.city===c)&&(!m||a.aum_band===m)&&(!k||a.clients_band===k));
+    grid.innerHTML=shown.length?shown.map(([a,i])=>card(a,i)).join(''):'<p class="kyd-empty">No one matches all of these yet. Try clearing a filter.</p>';}
+  function fillFilters(){const opt=(id,vals)=>{const el=document.getElementById(id);vals.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.appendChild(o);});};
+    opt('kf-city',[...new Set(people.map(a=>a.city).filter(Boolean))].sort()); opt('kf-aum',AUM); opt('kf-cli',CLI);
+    ['kf-city','kf-aum','kf-cli'].forEach(id=>document.getElementById(id).addEventListener('change',render));
+    document.getElementById('kf-reset').addEventListener('click',()=>{['kf-city','kf-aum','kf-cli'].forEach(id=>document.getElementById(id).value='');render();});}
   function card(a,i){const e=a.eps[0];
     const face=a.photo?'<span class="ini"><img src="'+esc(a.photo)+'" alt=""></span>':'<span class="ini">'+esc(ini(a.name))+'</span>';
     return '<button type="button" class="kyd-card" data-i="'+i+'"><div class="kyd-thumb"'+(e?' style="background-image:url(\''+hd(e.id)+'\')"':'')+'>'+(e?'<span class="kyd-play">'+a.eps.length+(a.eps.length>1?' episodes':' episode')+'</span>':face)+'</div>'+
-      '<div class="kyd-body"><div class="kyd-name">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+(a.reg?'<div class="kyd-reg">'+esc(a.reg)+'</div>':'')+'</div></button>';}
+      '<div class="kyd-body"><div class="kyd-name">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+(a.reg?'<div class="kyd-reg">'+esc(a.reg)+'</div>':'')+facts(a)+'</div></button>';}
   // The form waits until someone is picked: it sits in a box we move around.
   const form=document.getElementById('lead-form'), sent=document.getElementById('sent-note');
   const box=document.createElement('div'); box.id='kyd-formbox';
@@ -453,7 +475,7 @@ $('lead-form').addEventListener('submit', async e => {
   function open(i){const a=people[i]; const first=clean(a.name).split(' ')[0].replace(/^./,c=>c.toUpperCase());
     panel.innerHTML='<div class="kyd-head"><div></div><button type="button" class="kyd-close" id="kyd-close">Close</button></div>'+
       '<div class="kyd-split"><div class="kyd-left"><div class="kyd-name" style="font-size:24px">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+
-      '<div class="kyd-reg">AMFI registered mutual fund distributor'+(a.reg?' &middot; '+esc(a.reg):'')+'</div>'+
+      '<div class="kyd-reg">AMFI registered mutual fund distributor'+(a.reg?' &middot; '+esc(a.reg):'')+'</div>'+facts(a)+
       (a.reg?'<p class="kyd-note"><a href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener" style="color:#0249B1;font-weight:600">Check this ARN on AMFI</a></p>':'')+
       (a.eps.length?'<div class="kyd-vids">'+a.eps.map(e=>'<div><button type="button" class="kyd-vid" data-yt="'+esc(e.id)+'" style="background-image:url(\''+hd(e.id)+'\')" aria-label="Play: '+esc(e.title)+'"><span class="pl"></span></button><div class="kyd-vt">'+esc(e.title)+'</div></div>').join('')+'</div>':'<p class="kyd-note">No episode with '+esc(first)+' yet.</p>')+
       '<p class="kyd-note">An introduction is not a recommendation or an endorsement, and we are not paid for it. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p></div>'+
@@ -477,7 +499,7 @@ $('lead-form').addEventListener('submit', async e => {
     people=list.filter(a=>a.active!==false).map(a=>Object.assign({},a,{eps:epsFor(a)}));
     people.sort((x,y)=>y.eps.length-x.eps.length);
     if(!people.length){document.getElementById('meet').hidden=true;box.style.display='';home.remove();return;}
-    grid.innerHTML=people.map(card).join('');
+    fillFilters(); render();
   });
 })();
 </script>
