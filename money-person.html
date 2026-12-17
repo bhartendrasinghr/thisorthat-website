@@ -166,7 +166,7 @@
 
 <section class="kd-wrap kd-intro">
   <h1>Talk to a human</h1>
-  <p class="kd-lede">Pick a registered distributor you have heard on the show, watch them, and ask us for an introduction. Free, and we are not paid for it.</p>
+  <p class="kd-lede">Pick an AMFI-registered distributor you have heard on the show, watch them, and ask us for an introduction. Free, and we are not paid for it.</p>
 </section>
 
 <section class="kd-wrap kd-browse" id="kd-browse">
@@ -479,7 +479,7 @@ $('lead-form').addEventListener('submit', async e => {
   function showPerson(a){
     const facts=[['City',a.city],['Assets they look after',a.aum_band],['Families they serve',a.clients_band]].filter(f=>f[1]);
     profile.innerHTML='<h2>'+esc(a.name)+'</h2>'+(a.firm?'<p class="kd-sub">'+esc(a.firm)+'</p>':'')+
-      '<div class="kd-verify"><span>AMFI registered mutual fund distributor</span>'+(a.reg?'<span class="kd-arn">'+esc(a.reg)+'</span><a href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener">Check on AMFI</a>':'')+'</div>'+
+      '<div class="kd-verify"><span>AMFI registered mutual fund distributor</span>'+(true?'<span class="kd-arn">'+esc(a.reg)+'</span><a href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener">Check on AMFI</a>':'')+'</div>'+
       (facts.length?'<div class="kd-facts">'+facts.map(f=>'<div>'+esc(f[0])+'<b>'+esc(f[1])+'</b></div>').join('')+'</div>':'')+
       '<div class="kd-player" id="kd-player">'+(a.eps.length?player(a,0,false):'<p class="kd-note">No episode with '+esc(first(a.name))+' yet.</p>')+'</div>';
     profile.dataset.s=a.slug;
@@ -508,7 +508,7 @@ $('lead-form').addEventListener('submit', async e => {
   window.addEventListener('hashchange',()=>view(location.hash));
   fetch('content/advisors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{
     const list=(d&&(Array.isArray(d)?d:d.advisors))||[];
-    people=list.filter(a=>a.active!==false).map(a=>Object.assign({},a,{eps:epsFor(a),slug:slug(a.name)}));
+    people=list.filter(a=>a.active!==false&&/^ARN-\d+$/i.test((a.reg||'').trim())).map(a=>Object.assign({},a,{eps:epsFor(a),slug:slug(a.name)}));
     people.sort((x,y)=>y.eps.length-x.eps.length);
     fill();render();
     // the form's own list of people loads separately; wait a moment so a deep link can pick
