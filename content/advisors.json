@@ -11,7 +11,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Director, Sapient Wealth Advisors and Brokers Pvt Ltd"
+      "firm": "Director, Sapient Wealth Advisors and Brokers Pvt Ltd",
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -24,7 +25,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Founder, VMFS"
+      "firm": "Founder, VMFS",
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -37,7 +39,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": ""
+      "firm": "",
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -50,7 +53,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Certified Financial Planner"
+      "firm": "Certified Financial Planner",
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -63,7 +67,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "CEO, Wealth Trust"
+      "firm": "CEO, Wealth Trust",
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -76,7 +81,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Mutual Fund Distributor"
+      "firm": "Mutual Fund Distributor",
+      "city": "Mumbai"
     },
     {
       "name": "Viral Bhatt",
@@ -87,7 +93,8 @@
       "photo": "",
       "blurb": "",
       "specialties": [],
-      "active": true
+      "active": true,
+      "city": "Mumbai"
     },
     {
       "name": "Gajendra Kothari",
@@ -98,7 +105,8 @@
       "photo": "",
       "blurb": "",
       "specialties": [],
-      "active": true
+      "active": true,
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -111,7 +119,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Founder, Credence Wealth, Mutual Fund Distributor"
+      "firm": "Founder, Credence Wealth, Mutual Fund Distributor",
+      "city": "Mumbai"
     },
     {
       "active": false,
