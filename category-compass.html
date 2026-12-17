@@ -163,7 +163,7 @@
   <div class="card mt-5 overflow-x-auto">
     <table class="cmp w-full text-[14.5px] min-w-[720px]" id="facts"></table>
   </div>
-  <p class="mt-3 text-[13px] text-meta max-w-[75ch]">"Cheaper than usual in" is the share of weeks since the index's data began when its price to book was higher than on the date above. Returns are index price returns, before dividends, fund costs and taxes.</p>
+  <p class="mt-3 text-[13px] text-meta max-w-[75ch]">"Cheaper than in" is the share of weeks since the index's data began when its price to book was higher than on the date above. Returns are index price returns, before dividends, fund costs and taxes.</p>
 </section>
 
 <!-- ─── Detail ───────────────────────────────────────────────────────── -->
@@ -238,11 +238,11 @@ function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){ retu
 
 function renderFacts(){
   if(!selected) selected=D.categories[0].key;
-  $('facts').innerHTML='<thead><tr class="bg-warmpaper-2"><th class="text-left">Category</th><th class="text-left">Index</th><th class="n">Price to book</th><th class="n">Usual</th><th class="n">Cheaper than usual in</th><th class="n">Last 12 months</th><th class="n">Below 52 week high</th></tr></thead><tbody>'+
+  $('facts').innerHTML='<thead><tr class="bg-warmpaper-2"><th class="text-left">Category</th><th class="text-left">Index</th><th class="n">Price to book</th><th class="n">Usual</th><th class="n">Cheaper than in</th><th class="n">Last 12 months</th><th class="n">Below 52 week high</th></tr></thead><tbody>'+
     D.categories.map(function(c){
       return '<tr data-k="'+c.key+'" tabindex="0" role="button" aria-pressed="'+(c.key===selected)+'" class="cursor-pointer'+(c.key===selected?' bg-warmpaper-2':'')+'">'+
         '<td class="font-bold">'+esc(c.name)+'</td><td class="text-ink-3">'+esc(c.index)+'</td><td class="n">'+c.pb+'</td><td class="n">'+c.pb_median+'</td>'+
-        '<td class="n">'+Math.round(100-c.pb_pct)+'% of weeks</td><td class="n">'+spc(c.ret_12m)+'</td><td class="n">'+pc(-c.drawdown)+'</td></tr>';
+        '<td class="n">'+Math.round(100-c.pb_pct)+'% of past weeks</td><td class="n">'+spc(c.ret_12m)+'</td><td class="n">'+pc(-c.drawdown)+'</td></tr>';
     }).join('')+'</tbody>';
   $('facts').querySelectorAll('tr[data-k]').forEach(function(r){
     function go(){ selected=r.dataset.k; renderFacts(); renderDetail(); }
