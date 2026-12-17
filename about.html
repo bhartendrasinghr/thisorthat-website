@@ -36,7 +36,7 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>About, ThisOrThat with Bhartendra</title>
+<title>Who we are, ThisOrThat with Bhartendra</title>
 <link rel="canonical" href="https://thisorthatshow.in/about.html" />
 <meta name="description" content="Who is behind ThisOrThat: the host, the story, and what this brand stands for. Personal finance for India, on your side, nothing being sold." />
 <meta property="og:type" content="website" />
@@ -117,6 +117,7 @@
       <div id="host-kicker" class="text-xs uppercase tracking-[0.3em] text-navy/60 font-semibold">The host</div>
       <h1 id="host-name" class="font-serif text-5xl md:text-6xl font-bold text-navy-ink mt-2 leading-[1.05]">Bhartendra Singh</h1>
       <p id="host-tagline" class="mt-4 text-lg text-navy-ink/70">-</p>
+      <div id="host-bio" class="mt-4 space-y-3 leading-relaxed text-navy-ink/80" hidden></div>
       <div id="host-links" class="mt-6 flex flex-wrap gap-3"></div>
     </div>
   </div>
@@ -165,6 +166,43 @@
 </section>
 
 <!-- CONTACT -->
+<section id="how-we-work" class="py-16 bg-cream">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="font-serif text-3xl md:text-4xl font-bold">How we work</h2>
+    <p class="mt-3 text-ink-3 max-w-[65ch]">The questions a careful investor should ask any money website, answered in plain words.</p>
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-2xl border border-navy/10">
+        <h3 class="font-serif text-xl font-bold">What we are</h3>
+        <p class="mt-2 leading-relaxed">An investor education site and podcast. We explain how money works, show the numbers and hand you the next question to ask.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-navy/10">
+        <h3 class="font-serif text-xl font-bold">What we are not</h3>
+        <p class="mt-2 leading-relaxed">We are not registered with SEBI as an investment adviser or a research analyst. So we never tell you to buy, sell or hold anything, and we never rate or rank funds.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-navy/10">
+        <h3 class="font-serif text-xl font-bold">Where our numbers come from</h3>
+        <p class="mt-2 leading-relaxed">Fund data comes from AMFI and index data from NSE. Every figure shows its source and date, and prices are held back at least three months, as SEBI asks of education sites.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-navy/10">
+        <h3 class="font-serif text-xl font-bold">Your information</h3>
+        <p class="mt-2 leading-relaxed">Nothing you type into a calculator leaves your browser. We don't ask you to sign up. <a class="text-thisblue font-semibold" href="privacy.html">Read the privacy page</a>.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-navy/10">
+        <h3 class="font-serif text-xl font-bold">When you want a person</h3>
+        <p class="mt-2 leading-relaxed">Talk to a human lists only people with a current AMFI registration (ARN) on record. An introduction is not a recommendation, and you can check any ARN on <a class="text-thisblue font-semibold" href="https://www.amfiindia.com/locate-distributor" rel="noopener">AMFI's distributor search</a>.</p>
+      </div>
+      <div id="how-we-earn" class="bg-white p-6 rounded-2xl border border-navy/10" hidden>
+        <h3 class="font-serif text-xl font-bold">How we are paid</h3>
+        <p id="how-we-earn-body" class="mt-2 leading-relaxed"></p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-navy/10">
+        <h3 class="font-serif text-xl font-bold">If something is wrong</h3>
+        <p class="mt-2 leading-relaxed">Tell us and we will fix it, and say so on the page. Write to <a class="text-thisblue font-semibold" href="mailto:thisorthatpodcast2025@gmail.com">thisorthatpodcast2025@gmail.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="py-20 bg-mustard text-navy-ink">
   <div class="max-w-3xl mx-auto px-6 text-center">
     <div id="contact-kicker" class="text-xs uppercase tracking-[0.3em] font-semibold opacity-70">Get in touch</div>
@@ -190,10 +228,16 @@
         <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
       </ul></div>
       <div><h3>About</h3><ul>
-        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+        <li><a href="about.html">Who we are</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <div class="tc-legal">
+      <p><b>Investor education, not advice.</b> ThisOrThat is not registered with SEBI as an investment adviser or a research analyst. Nothing on this site is a recommendation to buy, sell or hold any fund, stock or other investment, and we do not rate or rank funds. For a decision about your own money, speak to a SEBI-registered investment adviser.</p>
+      <p><b>Data.</b> Fund and market prices on this site are held back at least three months, as SEBI asks of education sites. Calculators show illustrations from assumptions we state; they are not promises of returns. Past performance does not indicate future returns.</p>
+      <p><b>Talk to a human.</b> We list only people with a current AMFI registration (ARN) on record. An introduction is not a recommendation or an endorsement. <a href="https://www.amfiindia.com/locate-distributor" rel="noopener">Check any ARN on AMFI</a>.</p>
+      <p>Mutual fund investments are subject to market risks. Read all scheme-related documents carefully.</p>
+      <p>Questions or complaints: <a href="mailto:thisorthatpodcast2025@gmail.com">thisorthatpodcast2025@gmail.com</a>. <a href="about.html#how-we-work">How we work</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · &copy; 2026 ThisOrThat</p>
+    </div>
   </div>
 </footer>
 
@@ -269,7 +313,7 @@ fetch('content/about.json', { cache: 'no-cache' })
     if (host.kicker) document.getElementById('host-kicker').textContent = host.kicker;
     if (host.name)   document.getElementById('host-name').textContent   = host.name;
     if (host.tagline) document.getElementById('host-tagline').textContent = host.tagline;
-    document.title = `About, ${host.name || 'ThisOrThat'}`;
+    document.title = `Who we are, ${host.name || 'ThisOrThat'}`;
 
     if (host.photo) {
       const ph = document.getElementById('host-photo');
@@ -286,6 +330,17 @@ fetch('content/about.json', { cache: 'no-cache' })
       `<a href="${escapeHtml(l.href)}" target="_blank" rel="noopener" class="border border-navy/20 px-4 py-2 rounded-full text-sm font-semibold text-navy-ink hover:bg-navy hover:text-cream transition">${escapeHtml(l.label)}</a>`
     ).join('') +
       `<button type="button" data-write class="bg-navy text-cream px-4 py-2 rounded-full text-sm font-semibold hover:bg-navy-ink transition">${escapeHtml(writeLabel)}</button>`;
+
+    // BIO (career lines the host chooses to show) and how the site is paid
+    if (Array.isArray(host.bio) && host.bio.filter(Boolean).length) {
+      const hb = document.getElementById('host-bio');
+      hb.innerHTML = host.bio.filter(Boolean).map(p => `<p>${escapeHtml(p)}</p>`).join('');
+      hb.hidden = false;
+    }
+    if (d.how_we_earn) {
+      document.getElementById('how-we-earn-body').textContent = d.how_we_earn;
+      document.getElementById('how-we-earn').hidden = false;
+    }
 
     // STORY
     if (d.story_heading) document.getElementById('story-heading').textContent = d.story_heading;
