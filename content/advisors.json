@@ -85,7 +85,8 @@
       "blurb": "",
       "specialties": [],
       "firm": "Mutual Fund Distributor",
-      "city": "Mumbai"
+      "city": "Mumbai",
+      "aum_band": "₹50 to 250 Cr"
     },
     {
       "name": "Viral Bhatt",
@@ -110,7 +111,8 @@
       "blurb": "",
       "specialties": [],
       "active": true,
-      "city": "Mumbai"
+      "city": "Mumbai",
+      "aum_band": "Above ₹1,000 Cr"
     },
     {
       "active": true,
