@@ -49,3 +49,9 @@ section.bg-thisblue:not([data-tc-hero]),section.bg-navy:not([data-tc-hero]){back
 section.bg-thisblue:not([data-tc-hero]) .text-mustard,section.bg-navy:not([data-tc-hero]) .text-mustard{color:#FFC21F !important}
 [data-tc-hero] .uppercase,[data-tc-hero] [class*="tracking-"]:not(h1):not(h2){text-transform:none !important;letter-spacing:0 !important}
 .kicker{text-transform:none !important;letter-spacing:0 !important;font-size:14px !important}
+
+/* Line length: body text runs to about 65 characters (easy to read), never narrower; headlines get room to breathe */
+p.max-w-md,p.max-w-lg,p.max-w-xl,div.max-w-md>p,div.max-w-lg>p,
+p[class*="max-w-[2"],p[class*="max-w-[3"],p[class*="max-w-[4"],p[class*="max-w-[5"]{max-width:65ch !important}
+h1[class*="max-w-"],h2[class*="max-w-"],h3[class*="max-w-"]{max-width:28ch !important}
+h1,h2{text-wrap:balance}
