@@ -659,8 +659,8 @@ fetch('category-compass.json').then(function(r){return r.json();}).then(function
   var when=new Date(d.asof+'T00:00:00Z').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
   $('numsAs').textContent='Measured by the index each category follows, on '+when+'. Our data runs three months behind, as SEBI asks of education sites.';
   $('numsList').innerHTML=rows.map(function(c){
-    var dear=c.pb>c.pb_median;
-    return '<div class="row"><dt>'+esc(c.name)+' funds</dt><dd class="num">'+esc(c.pb)+'</dd><span class="sub">'+esc(c.index)+' price to book, '+(dear?'above':'below')+' its usual '+esc(c.pb_median)+'</span></div>';}).join('');
+    var gap=Math.round((c.pb/c.pb_median-1)*100);
+    return '<div class="row"><dt>'+esc(c.name)+' funds</dt><dd class="num">'+(gap>=0?'+':'−')+Math.abs(gap)+'%</dd><span class="sub">'+(gap>=0?'Pricier':'Cheaper')+' than their 10-year usual. '+esc(c.index)+' price to book '+esc(c.pb)+', usual '+esc(c.pb_median)+'.</span></div>';}).join('');
 }).catch(function(){});
 
 /* quick SIP */
