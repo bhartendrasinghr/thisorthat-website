@@ -75,28 +75,22 @@
 </style>
 <link rel="stylesheet" href="/tw.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Look up a fund","item":"https://thisorthatshow.in/funds.html"}]},{"@type":"WebApplication","name":"Look up a fund","url":"https://thisorthatshow.in/funds.html","description":"Look up any Indian mutual fund and see what it actually did: returns, its worst twelve months, its deepest fall and how long it took to recover. Facts only, no recommendations.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<link rel="stylesheet" href="site-chrome.css" />
+<link rel="stylesheet" href="site-body.css" />
 </head>
 <body class="antialiased tw-base-type">
 
-<header class="sticky top-0 z-50 backdrop-blur bg-cream/85 border-b border-navy/10">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-    <a href="index.html" class="flex items-center gap-3">
-      <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
-      <div class="leading-tight">
-        <div class="font-bold text-navy-ink text-[15px]">ThisOrThat</div>
-        <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
-      </div>
-    </a>
-    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="">Episodes</a><a href="guests.html" class="">Guests</a><a href="be-a-guest.html" class="hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition">Be a guest</a><a href="market-pulse.html" class="">Pulse</a><a href="calculators.html" class="">Plan</a><a href="funds.html" class="" aria-current="page">Funds</a><a href="articles.html" class="">Writing</a><a href="about.html" class="">About</a></nav>
-    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:brightness-95 transition">Talk to a human</a>
-    <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-navy-ink p-2 -mr-2">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-    </button>
+<header class="tc-top">
+  <div class="tc-wrap">
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html" aria-current="page">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
+    <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
+    <a class="tc-human" href="money-person.html">Talk to a human</a>
+    <a class="tc-find" href="index.html#search">Search</a>
+    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>
   </div>
-</header>
-<div id="mobile-menu" class="md:hidden hidden border-b border-navy/10 bg-cream">
-  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="">Episodes</a><a href="guests.html" class="">Guests</a><a href="be-a-guest.html" class="font-bold text-ink border-l-4 border-l-marigold pl-3">Be a guest</a><a href="market-pulse.html" class="">Pulse</a><a href="calculators.html" class="">Plan</a><a href="funds.html" class="">Funds</a><a href="articles.html" class="">Writing</a><a href="about.html" class="">About</a></nav>
-</div>
+</header><span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="button" tabindex="-1"></button><span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>
+
 
 <section class="max-w-7xl mx-auto px-6 pt-12 pb-6">
   <div class="kicker">Look it up</div>
@@ -166,7 +160,7 @@
       <span class="text-warmpaper-3">|</span>
       <a href="multicap-vs-flexicap.html" class="lnk text-[14px]">Multi cap or flexi cap? &rarr;</a>
       <span class="text-warmpaper-3">|</span>
-      <a href="category-compass.html" class="lnk text-[14px]">Which category, right now? &rarr;</a>
+      <a href="category-compass.html" class="lnk text-[14px]">How each category looks against its past &rarr;</a>
       <span class="text-warmpaper-3">|</span>
       <a href="ipo-tracker.html" class="lnk text-[14px]">Every IPO since 2021 &rarr;</a>
       <span class="text-warmpaper-3">|</span>
@@ -177,17 +171,25 @@
   </div>
 </section>
 
-<footer class="bg-navy-ink text-cream">
-  <div class="max-w-7xl mx-auto px-6 py-12">
-    <div class="font-display font-extrabold text-[16px]">ThisOrThat</div>
-    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-4 max-w-[70ch]">
-      Every figure on this page is arithmetic on NAVs published by AMFI and the fund houses. It is provided for
-      education only. It is not investment advice, not a recommendation, and not a ranking. Past returns tell you
-      what happened, not what will. Mutual fund investments are subject to market risk; read all scheme related
-      documents carefully. Before you act on any of it, speak to a SEBI registered investment adviser or an
-      AMFI registered mutual fund distributor.
-    </p>
-    <p class="text-[12px] text-cream/40 mt-5">&copy; 2026 ThisOrThat. NAV data from AMFI.</p>
+<section class="tc-disc"><div class="tc-wrap"><p>Every figure on this page is arithmetic on NAVs published by AMFI and the fund houses. It is provided for education only. It is not investment advice, not a recommendation, and not a ranking. Past returns tell you what happened, not what will. Mutual fund investments are subject to market risk; read all scheme related documents carefully. Before you act on any of it, speak to a SEBI registered investment adviser or an AMFI registered mutual fund distributor.</p></div></section>
+<footer class="tc-foot">
+  <div class="tc-wrap">
+    <div class="tc-fcols">
+      <div>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 <script>
@@ -208,11 +210,15 @@ if(mt) mt.addEventListener('click',function(){ $('mobile-menu').classList.toggle
    and that gaps for weekends and holidays do not break it.
    --------------------------------------------------------------- */
 var DAY=86400000;
+// SEBI (Jan 2025 clarification): education pages use market price data only with a
+// lag of at least three months. Every return on this page stops at LAG_CUT.
+var LAG_DAYS=92, LAG_CUT=Date.now()-LAG_DAYS*864e5;
+function lagDate(){ return new Date(LAG_CUT).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}); }
 function parseSeries(data){
   var out=data.map(function(x){
     var p=x.date.split('-');
     return [Date.UTC(+p[2],+p[1]-1,+p[0]), parseFloat(x.nav)];
-  }).filter(function(x){ return isFinite(x[1]) && x[1]>0; });
+  }).filter(function(x){ return isFinite(x[1]) && x[1]>0 && x[0]<=LAG_CUT; });
   out.sort(function(a,b){return a[0]-b[0];});
   return out;
 }
@@ -317,7 +323,7 @@ function mon(ts){ var d=new Date(ts);
 var IDX=null, PICKED=[], activeCat=null;
 fetch('fund-index.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
   IDX=d;
-  $('asof').textContent='NAVs published by AMFI, as of '+d.asOf+'. '+d.funds.length.toLocaleString('en-IN')+' open ended funds.';
+  $('asof').textContent=d.funds.length.toLocaleString('en-IN')+' open ended funds from AMFI. Returns run to '+lagDate()+': we hold NAV data back three months, because this page is for learning, not for timing.';
   var counts={};
   d.funds.forEach(function(f){ counts[f[2]]=(counts[f[2]]||0)+1; });
   var order=Object.keys(counts).map(Number).sort(function(a,b){return counts[b]-counts[a];});
@@ -340,6 +346,9 @@ fetch('fund-index.json',{cache:'no-cache'}).then(function(r){return r.json();}).
       $('q').value=''; showSuggestions('');
     });
   });
+  // arriving from the home page search with one fund picked
+  var wantFund=new URLSearchParams(location.search).get('fund');
+  if(wantFund){ var fi=d.funds.findIndex(function(f){return String(f[3])===wantFund;}); if(fi>-1) pick(fi); }
   // arriving from the planner with a category in the URL
   var want=decodeURIComponent((location.hash||'').slice(1));
   if(want){ var hit=d.cats.findIndex(function(c){return c.toLowerCase()===want.toLowerCase();});
@@ -369,7 +378,7 @@ function showSuggestions(q){
     var i=IDX.funds.indexOf(f);
     return '<button data-pick="'+i+'" class="w-full text-left px-4 py-2.5 hover:bg-warmpaper-2 border-b border-warmpaper-3 last:border-0">'+
       '<span class="block text-[14px] font-semibold">'+esc(f[0])+'</span>'+
-      '<span class="block text-[11.5px] text-meta">'+esc(IDX.cats[f[2]])+' &middot; NAV '+inr(f[5])+'</span></button>';
+      '<span class="block text-[11.5px] text-meta">'+esc(IDX.cats[f[2]])+'</span></button>';
   }).join('');
   [].forEach.call(box.querySelectorAll('[data-pick]'),function(b){
     b.addEventListener('click',function(){ pick(+b.getAttribute('data-pick')); });
@@ -452,7 +461,7 @@ function render(){
              '<div class="text-[11px] text-meta">a year</div></div>'+
           '</div>'+
           '<p class="text-[12.5px] text-ink-3 leading-relaxed mt-3">₹'+inr(sp.invested)+' paid in over '+
-          sp.months+' months would be worth <strong>₹'+inr(Math.round(sp.value))+'</strong> today. '+
+          sp.months+' months would be worth <strong>₹'+inr(Math.round(sp.value))+'</strong> on '+lagDate()+'. '+
           (Math.abs(gap)<0.3
             ? 'Investing monthly or all at once made almost no difference here.'
             : (gap>0
@@ -492,8 +501,8 @@ function render(){
           '<div><div class="kicker">'+esc(IDX.cats[f[2]])+'</div>'+
           '<h2 class="font-display font-extrabold text-[21px] leading-tight tracking-[-0.02em] mt-1.5">'+esc(f[0])+'</h2>'+
           '<div class="text-[12px] text-meta mt-1">'+esc(IDX.houses[f[1]])+' &middot; '+plans+'</div></div>'+
-          '<div class="text-right shrink-0"><div class="text-[11px] text-meta">NAV</div>'+
-          '<div class="tab-num text-[17px] font-bold">'+inr(f[5])+'</div></div>'+
+          '<div class="text-right shrink-0"><div class="text-[11px] text-meta">NAV on '+lagDate()+'</div>'+
+          '<div class="tab-num text-[17px] font-bold">'+(h.pts.length?inr(h.pts[h.pts.length-1][1]):'–')+'</div></div>'+
         '</div>'+
         '<div class="mt-5 pt-1 border-t border-warmpaper-3">'+rows+'</div>'+
         '<div class="bg-warmpaper-2 rounded-[12px] p-5 mt-5">'+
@@ -534,5 +543,6 @@ $('q').addEventListener('keyup',function(e){
 });
 })();
 </script>
+<script src="site-chrome.js" defer></script>
 </body>
 </html>

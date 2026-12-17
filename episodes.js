@@ -7,7 +7,7 @@ window.EPISODES = [
     "n": 68,
     "id": "x4Nide032XY",
     "title": "Can the Nifty Rally Last? What to Watch in Earnings and Valuations IAmit Nigam I Sundaram Alternates",
-    "guest": "Sundaram Alternates",
+    "guest": "Amit Nigam",
     "cat": "Alternates",
     "views": null,
     "published": "9h ago",

@@ -36,19 +36,19 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>Equity MF Portfolio Builder, ThisOrThat with Bhartendra</title>
+<title>Equity fund mix explorer, ThisOrThat with Bhartendra</title>
 <link rel="canonical" href="https://thisorthatshow.in/calc-mf-portfolio.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="ThisOrThat with Bhartendra" />
-<meta property="og:title" content="Equity MF Portfolio Builder, ThisOrThat with Bhartendra" />
-<meta property="og:description" content="Tell us your SIP or lumpsum, your horizon and how much of a fall you can sit through, and we'll build you a ready equity mutual fund portfolio: which fund categories, and how much money in each." />
+<meta property="og:title" content="Equity fund mix explorer, ThisOrThat with Bhartendra" />
+<meta property="og:description" content="See what a mix of equity fund categories holds underneath: how much sits in large, mid and small companies under SEBI's category rules. An education tool, not a recommendation." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/calc-mf-portfolio.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Equity MF Portfolio Builder, ThisOrThat with Bhartendra" />
-<meta name="twitter:description" content="Tell us your SIP or lumpsum, your horizon and how much of a fall you can sit through, and we'll build you a ready equity mutual fund portfolio: which fund categories, and how much money in each." />
+<meta name="twitter:title" content="Equity fund mix explorer, ThisOrThat with Bhartendra" />
+<meta name="twitter:description" content="See what a mix of equity fund categories holds underneath: how much sits in large, mid and small companies under SEBI's category rules. An education tool, not a recommendation." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
-<meta name="description" content="Tell us your SIP or lumpsum, your horizon and how much of a fall you can sit through, and we'll build you a ready equity mutual fund portfolio: which fund categories, and how much money in each." />
+<meta name="description" content="See what a mix of equity fund categories holds underneath: how much sits in large, mid and small companies under SEBI's category rules. An education tool, not a recommendation." />
 <link rel="icon" type="image/png" href="logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -69,213 +69,81 @@
 </style>
 <link rel="stylesheet" href="/tw.css" />
 <link rel="stylesheet" href="tools.css" />
-<script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Plan","item":"https://thisorthatshow.in/calculators.html"},{"@type":"ListItem","position":3,"name":"Equity MF Portfolio Builder","item":"https://thisorthatshow.in/calc-mf-portfolio.html"}]},{"@type":"WebApplication","name":"Equity MF Portfolio Builder","url":"https://thisorthatshow.in/calc-mf-portfolio.html","description":"Tell us your SIP or lumpsum, your horizon and how much of a fall you can sit through, and we'll build you a ready equity mutual fund portfolio: which fund categories, and how much money in each.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Plan","item":"https://thisorthatshow.in/calculators.html"},{"@type":"ListItem","position":3,"name":"Equity MF Portfolio Builder","item":"https://thisorthatshow.in/calc-mf-portfolio.html"}]},{"@type":"WebApplication","name":"Equity MF Portfolio Builder","url":"https://thisorthatshow.in/calc-mf-portfolio.html","description":"See what a mix of equity fund categories holds underneath: how much sits in large, mid and small companies under SEBI's category rules. An education tool, not a recommendation.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<link rel="stylesheet" href="site-chrome.css" />
+<link rel="stylesheet" href="site-body.css" />
 </head>
 <body class="antialiased">
 
-<header class="sticky top-0 z-50 backdrop-blur bg-cream/85 border-b border-navy/10">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-    <a href="index.html" class="flex items-center gap-3">
-      <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
-      <div class="leading-tight">
-        <div class="font-bold text-navy-ink text-[15px]">ThisOrThat</div>
-        <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
-      </div>
-    </a>
-    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="hover:text-navy-ink">Episodes</a><a href="guests.html" class="hover:text-navy-ink">Guests</a><a href="be-a-guest.html" class="hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition">Be a guest</a><a href="market-pulse.html" class="hover:text-navy-ink">Pulse</a><a href="calculators.html" class="hover:text-navy-ink">Plan</a><a href="funds.html" class="hover:text-navy-ink">Funds</a><a href="articles.html" class="hover:text-navy-ink">Writing</a><a href="about.html" class="hover:text-navy-ink">About</a></nav>
-    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:bg-mustard-soft transition">Talk to a human</a>
-    <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" target="_blank" class="hidden lg:inline-flex border border-thisblue/35 text-thisblue text-sm font-semibold px-4 py-2 rounded-full hover:bg-thisblue hover:text-warmpaper transition">Subscribe</a>
-    <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-navy-ink p-2 -mr-2">
-      <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-    </button>
+<header class="tc-top">
+  <div class="tc-wrap">
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html" aria-current="page">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
+    <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
+    <a class="tc-human" href="money-person.html">Talk to a human</a>
+    <a class="tc-find" href="index.html#search">Search</a>
+    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>
   </div>
-</header>
+</header><span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="button" tabindex="-1"></button><span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>
 
-<div id="mobile-menu" class="md:hidden hidden fixed inset-x-0 top-[73px] z-40 bg-cream border-b border-navy/10 shadow-lg">
-  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5 font-bold text-ink border-l-4 border-l-marigold pl-3">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
-</div>
+
 
 <div class="max-w-7xl mx-auto px-6 py-4 text-xs text-navy/60">
   <a href="index.html" class="hover:text-navy">Home</a> /
   <a href="calculators.html" class="hover:text-navy">Plan</a> /
-  <span class="text-navy-ink">Equity MF Portfolio</span>
+  <span class="text-navy-ink">Equity fund mix explorer</span>
 </div>
 
 <section class="bg-cream pb-8">
   <div class="max-w-6xl mx-auto px-6">
-    <div class="text-xs uppercase tracking-[0.3em] text-goldink font-bold">From money to a real portfolio</div>
-    <h1 class="font-display text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">Equity MF Portfolio Builder.</h1>
-    <p class="mt-4 text-lg text-ink/75 max-w-3xl">You've decided to invest in equity mutual funds. That's a good decision already made. The next question, which kinds and how much in each, is the one that trips most people up, so let's take it together. Tell us the money and a few honest answers, and we'll lay out a category split that fits your horizon and your nerves.</p>
+    <h1 class="font-display text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">What does a mix of equity funds hold underneath?</h1>
+    <p class="mt-4 text-lg text-ink/75 max-w-3xl">Fund names can hide a lot of overlap. SEBI's rules say how much of each category must sit in large, mid or small companies. Put in any mix of categories and see what it adds up to. This tool doesn't pick a mix for you, and it doesn't name any scheme.</p>
   </div>
 </section>
 
 <section class="bg-cream pb-4">
   <div class="max-w-6xl mx-auto px-6">
-    <div class="bg-thatred/8 border border-thatred/30 rounded-xl px-5 py-4 text-sm text-ink/80 leading-relaxed flex gap-3">
-      <span class="text-thatred text-lg leading-none">&#9888;</span>
-      <span>Think of this as an educational starting point, not personal advice or a recommendation of any scheme. Equity is volatile and can fall sharply; returns shown are illustrative long-run averages, not promises, and any year can be negative. Invest through equity only for money you will not need for at least 3, ideally 5, years. For a plan tailored to you, speak to a SEBI-registered investment adviser.</span>
-    </div>
+    <div class="border border-navy/15 rounded-xl px-5 py-4 text-sm text-ink/80 leading-relaxed">For education only, not investment advice or a recommendation of any category or scheme. The look-through uses SEBI's minimum rules for each category; real funds can hold more than the minimum. For a mix that fits you, speak to a SEBI-registered investment adviser.</div>
   </div>
 </section>
 
 <section class="pb-16 bg-cream pt-6">
-  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-5 gap-8">
-
-    <!-- INPUTS -->
-    <div class="lg:col-span-2 bg-white rounded-2xl border border-navy/10 p-6 space-y-8">
-
-      <div class="text-[11px] uppercase tracking-[0.3em] text-ink/50 font-bold">How much, and how</div>
-
-      <!-- SIP -->
-      <div>
-        <div class="flex justify-between items-baseline">
-          <label class="text-sm font-semibold text-ink" for="lbl-sip">Monthly SIP</label>
-          <div class="flex items-baseline gap-1">
-            <span class="text-ink/60 text-sm">&#8377;</span>
-            <input type="text" id="lbl-sip" value="25,000" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" />
-          </div>
-        </div>
-        <input id="in-sip" type="range" min="0" max="500000" step="1000" value="25000" class="w-full mt-2" />
-        <div class="text-[11px] text-navy/55 mt-1">What you will invest every month. Type "25k" or leave 0 if you are only doing a lumpsum.</div>
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
+    <div class="bg-white rounded-2xl border border-navy/10 p-6">
+      <h2 class="font-display text-2xl font-extrabold text-ink">Your mix of categories</h2>
+      <p class="text-sm text-ink/70 mt-1">Start from an example or type your own. Examples show how the look-through works, they are not suggestions.</p>
+      <div class="mt-4 flex flex-wrap gap-2" id="examples">
+        <button type="button" class="px-4 py-2 rounded-full border border-navy/20 text-sm font-semibold" data-mix="60,0,0,0,40,0,0">Example A</button>
+        <button type="button" class="px-4 py-2 rounded-full border border-navy/20 text-sm font-semibold" data-mix="30,0,30,0,40,0,0">Example B</button>
+        <button type="button" class="px-4 py-2 rounded-full border border-navy/20 text-sm font-semibold" data-mix="0,40,0,30,0,15,15">Example C</button>
       </div>
-
-      <!-- Lumpsum -->
-      <div>
-        <div class="flex justify-between items-baseline">
-          <label class="text-sm font-semibold text-ink" for="lbl-lump">One-time lumpsum</label>
-          <div class="flex items-baseline gap-1">
-            <span class="text-ink/60 text-sm">&#8377;</span>
-            <input type="text" id="lbl-lump" value="1 L" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" />
-          </div>
-        </div>
-        <input id="in-lump" type="range" min="0" max="20000000" step="50000" value="100000" class="w-full mt-2" />
-        <div class="text-[11px] text-navy/55 mt-1">A one-time amount to invest now. Large lumpsums are often staggered over a few months.</div>
-      </div>
-
-      <!-- Horizon -->
-      <div>
-        <div class="flex justify-between items-baseline">
-          <label class="text-sm font-semibold text-ink" for="lbl-horizon">Investment horizon</label>
-          <div class="flex items-baseline gap-1">
-            <input type="text" id="lbl-horizon" value="10" inputmode="numeric" class="editable-num tab-num text-lg font-bold text-thisblue w-10 text-right" />
-            <span class="text-ink/60 text-sm">yrs</span>
-          </div>
-        </div>
-        <input id="in-horizon" type="range" min="3" max="20" value="10" class="w-full mt-2" />
-        <div class="text-[11px] text-navy/55 mt-1">Minimum 3 years for equity. The longer you have, the more small and mid caps earn their place.</div>
-      </div>
-
-      <!-- Risk -->
-      <div>
-        <label class="text-sm font-semibold text-ink block mb-2">How much of a fall can you stomach?</label>
-        <div class="grid grid-cols-3 gap-2" data-group="risk">
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="conservative">Careful</button>
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="moderate">Balanced</button>
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="aggressive">Bold</button>
-        </div>
-        <div class="text-[11px] text-navy/55 mt-1.5">Bold means you can watch the portfolio drop 40% and not sell. Be honest, not aspirational.</div>
-      </div>
-
-      <!-- Tax -->
-      <div>
-        <label class="text-sm font-semibold text-ink block mb-2">Want to save tax under Section 80C?</label>
-        <div class="grid grid-cols-2 gap-2" data-group="tax">
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="yes">Yes, add ELSS</button>
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="no">No need</button>
-        </div>
-        <div class="text-[11px] text-navy/55 mt-1.5">ELSS funds give an 80C deduction up to &#8377;1.5L a year, with a 3-year lock-in.</div>
-      </div>
-
-      <!-- International -->
-      <div>
-        <label class="text-sm font-semibold text-ink block mb-2">Include international funds?</label>
-        <div class="grid grid-cols-2 gap-2" data-group="intl">
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="yes">Yes, some</button>
-          <button class="chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border" data-val="no">India only</button>
-        </div>
-        <div class="text-[11px] text-navy/55 mt-1.5">A small global slice (mostly US) spreads your bets beyond one country and currency.</div>
-      </div>
+      <div class="mt-6 grid grid-cols-2 gap-4" id="inputs"></div>
+      <label class="block mt-4 text-sm font-semibold text-ink">Amount (optional) ₹<input type="text" inputmode="numeric" id="amt" placeholder="5,00,000" class="mt-1 w-full border border-navy/20 rounded-lg px-3 py-2 font-mono"></label>
+      <p class="mt-3 text-sm font-semibold" id="total"></p>
     </div>
-
-    <!-- OUTPUT -->
-    <div class="lg:col-span-3 space-y-5">
-
-      <!-- Empty state -->
-      <div id="empty-state" class="hidden bg-white rounded-2xl border border-navy/10 p-8 text-center">
-        <div class="font-display text-xl font-extrabold text-ink">Pop in a SIP or a lumpsum, and we'll begin.</div>
-        <p class="text-sm text-ink/60 mt-2">Even a small amount is enough for us to build a portfolio around.</p>
-      </div>
-
-      <!-- Portfolio donut -->
-      <div id="portfolio-block">
-        <div class="bg-white rounded-2xl border-2 border-marigold p-6">
-          <div class="text-[11px] uppercase tracking-[0.3em] text-ink/60 font-bold mb-4">Your equity mutual fund portfolio</div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-            <div class="relative mx-auto" style="max-width:220px">
-              <svg id="mf-donut" viewBox="0 0 42 42" class="w-full" aria-label="Portfolio allocation donut"></svg>
-              <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-                <div class="font-display text-3xl font-extrabold text-ink tab-num"><span id="out-fundcount">4</span></div>
-                <div class="text-[11px] uppercase tracking-widest text-ink/55 font-bold">funds</div>
-              </div>
-            </div>
-            <div class="space-y-2.5" id="mf-legend"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Category cards -->
-      <div class="space-y-3" id="mf-cards"></div>
-
-      <!-- Fund count note -->
-      <div id="fundcount-note" class="bg-warmpaper-2 rounded-2xl p-5 text-sm text-ink/80 leading-relaxed"></div>
-
-      <!-- Projected corpus -->
-      <div class="bg-ink text-warmpaper rounded-2xl p-7">
-        <div class="text-xs uppercase tracking-[0.3em] font-bold text-marigold" data-tool-headline-label>In <span id="out-hz">10</span> years, this could grow to</div>
-        <div class="flex items-end gap-3 mt-3 flex-wrap">
-          <div class="font-display text-4xl md:text-5xl font-extrabold tab-num leading-none" data-tool-headline>&#8377;<span id="out-corpus">-</span></div>
-        </div>
-        <div class="mt-4 grid grid-cols-2 gap-4">
-          <div>
-            <div class="text-[11px] uppercase tracking-widest text-warmpaper/60 font-bold">You invest</div>
-            <div class="font-display text-xl font-extrabold tab-num">&#8377;<span id="out-invested">-</span></div>
-          </div>
-          <div>
-            <div class="text-[11px] uppercase tracking-widest text-warmpaper/60 font-bold">Potential growth</div>
-            <div class="font-display text-xl font-extrabold text-marigold tab-num">&#8377;<span id="out-gain">-</span></div>
-          </div>
-        </div>
-        <div class="mt-4 text-[13px] text-warmpaper/70 leading-relaxed">Illustrative, at a blended <span id="out-blended">-</span>% a year across your mix. Equity never moves in a straight line, so expect sharp falls along the way, and know that any single year can be negative. Treat this as a possibility to aim at, not a promise.</div>
-      </div>
-
-      <!-- Rationale -->
-      <div id="rationale" class="bg-thisblue text-warmpaper rounded-2xl p-6"></div>
+    <div class="bg-white rounded-2xl border border-navy/10 p-6">
+      <h2 class="font-display text-2xl font-extrabold text-ink">What it holds underneath</h2>
+      <p class="text-sm text-ink/70 mt-1">At least this much, by SEBI's rules. "Fund manager's choice" is the part each fund can put anywhere.</p>
+      <div class="mt-4 h-4 rounded-full overflow-hidden flex" id="bar" aria-hidden="true"></div>
+      <div class="mt-5 grid gap-4" id="parts"></div>
+      <p class="mt-5 text-sm text-ink/70 leading-relaxed" id="overlap"></p>
     </div>
   </div>
 </section>
 
-<!-- How it works -->
 <section class="py-16 bg-warmpaper-2">
   <div class="max-w-4xl mx-auto px-6">
-    <div class="text-xs uppercase tracking-[0.3em] text-goldink font-bold">How we build the mix</div>
-    <h2 class="font-display text-3xl md:text-4xl font-extrabold text-ink mt-3">Three dials, one portfolio.</h2>
-    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="bg-white rounded-2xl border border-navy/10 p-6">
-        <div class="w-10 h-10 rounded-xl bg-thisblue text-warmpaper flex items-center justify-center text-lg font-bold mb-3">1</div>
-        <h3 class="font-display text-lg font-extrabold text-ink">Horizon gates the risk</h3>
-        <p class="text-sm text-ink/70 mt-2 leading-relaxed">Small caps can stay underwater for years, so at 3 to 5 years we keep them tiny or leave them out, to protect you. The longer your horizon, the more room mid and small caps get to do their work.</p>
-      </div>
-      <div class="bg-white rounded-2xl border border-navy/10 p-6">
-        <div class="w-10 h-10 rounded-xl bg-marigold text-ink flex items-center justify-center text-lg font-bold mb-3">2</div>
-        <h3 class="font-display text-lg font-extrabold text-ink">Nerve sets the tilt</h3>
-        <p class="text-sm text-ink/70 mt-2 leading-relaxed">If you're careful, or this is shorter-horizon money, you get a cushion of low-volatility hybrid funds and lean on index and flexi-cap. If you're bold, we swap in a multi-cap core and a bigger mid and small-cap position. Both are valid, they just fit different people.</p>
-      </div>
-      <div class="bg-white rounded-2xl border border-navy/10 p-6">
-        <div class="w-10 h-10 rounded-xl bg-thisblue text-warmpaper flex items-center justify-center text-lg font-bold mb-3">3</div>
-        <h3 class="font-display text-lg font-extrabold text-ink">Fewer funds, not more</h3>
-        <p class="text-sm text-ink/70 mt-2 leading-relaxed">Past 5 or 6 funds, you're mostly buying the same stocks twice over. So we keep your list short, which means each fund actually earns its place, and your portfolio stays easy to hold.</p>
-      </div>
+    <h2 class="font-display text-3xl md:text-4xl font-extrabold text-ink">How SEBI defines each category</h2>
+    <p class="text-ink/70 mt-3">Large caps are the top 100 listed companies by size, mid caps the next 150, small caps everything after. These are the minimums from SEBI's 2017 categorisation rules.</p>
+    <div class="mt-6 bg-white rounded-2xl border border-navy/10 overflow-x-auto">
+      <table class="w-full text-sm"><thead><tr class="text-left border-b border-navy/10"><th class="p-4">Category</th><th class="p-4">What SEBI requires</th></tr></thead><tbody id="rules"></tbody></table>
+    </div>
+    <h2 class="font-display text-2xl font-extrabold text-ink mt-12">Questions worth asking</h2>
+    <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl border border-navy/10 p-6"><h3 class="font-display text-xl font-extrabold text-ink">Am I buying the same thing twice?</h3><p class="text-sm text-ink/70 mt-2 leading-relaxed">A large cap fund and a Nifty 50 index fund both sit mostly in the same 100 companies. Two names can mean one bet.</p></div>
+      <div class="bg-white rounded-2xl border border-navy/10 p-6"><h3 class="font-display text-xl font-extrabold text-ink">How much of this can fall hard?</h3><p class="text-sm text-ink/70 mt-2 leading-relaxed">Mid and small companies have fallen 50% or more in past bad years and taken years to recover. Check how big that part is.</p></div>
+      <div class="bg-white rounded-2xl border border-navy/10 p-6"><h3 class="font-display text-xl font-extrabold text-ink">When will I need this money?</h3><p class="text-sm text-ink/70 mt-2 leading-relaxed">Equity of any size can take years to come back. Money you need soon has less time to wait.</p></div>
+      <div class="bg-white rounded-2xl border border-navy/10 p-6"><h3 class="font-display text-xl font-extrabold text-ink">Who can check it with me?</h3><p class="text-sm text-ink/70 mt-2 leading-relaxed">A SEBI-registered investment adviser can look at your whole situation. <a href="money-person.html" class="text-thisblue font-semibold">Find someone registered</a>.</p></div>
     </div>
   </div>
 </section>
@@ -287,8 +155,8 @@
     <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-5">
       <a href="asset-allocator.html" class="lift block bg-white border border-navy/10 rounded-2xl p-6 hover:border-thisblue transition">
         <div class="w-10 h-10 rounded-xl bg-marigold text-ink flex items-center justify-center text-lg font-bold mb-3">&#9684;</div>
-        <h3 class="font-display text-xl font-extrabold text-ink">Asset Allocator</h3>
-        <p class="text-ink/70 text-sm mt-1">Not sure it should all be in equity? Let's split across equity, debt, gold and cash first.</p>
+        <h3 class="font-display text-xl font-extrabold text-ink">Asset mix explorer</h3>
+        <p class="text-ink/70 text-sm mt-1">See what a split across equity, debt, gold and cash holds.</p>
       </a>
       <a href="asset-classes.html" class="lift block bg-white border border-navy/10 rounded-2xl p-6 hover:border-thisblue transition">
         <div class="w-10 h-10 rounded-xl bg-thisblue text-warmpaper flex items-center justify-center text-lg font-bold mb-3">&#9635;</div>
@@ -304,321 +172,81 @@
   </div>
 </section>
 
-<footer class="bg-navy-ink text-cream/80 py-14">
-  <div class="max-w-3xl mx-auto px-6 text-center">
-    <p class="text-xs text-cream/50 leading-relaxed">For education only, not investment advice, a recommendation, or a solicitation to buy any mutual fund scheme. Category allocations are illustrative rules of thumb; fund categories are named for learning, not as endorsements. For cautious or shorter-horizon profiles the mix includes hybrid funds (Balanced Advantage, Equity Savings) that hold debt alongside equity. Returns are long-run illustrations that will not repeat in any given year and may be negative. Mutual funds are subject to market risks; read all scheme-related documents carefully. Consult a SEBI-registered investment adviser before investing.</p>
-    <p class="text-xs text-cream/40 mt-4">&copy; 2026 ThisOrThat with Bhartendra.</p>
+<section class="tc-disc"><div class="tc-wrap"><p>For education only, not investment advice, a recommendation, or a solicitation to buy any mutual fund scheme or category. ThisOrThat is not registered with SEBI as an investment adviser or research analyst. The look-through uses SEBI's minimum category rules (October 2017 circular); actual portfolios differ. Mutual fund investments are subject to market risks, read all scheme-related documents carefully. Consult a SEBI-registered investment adviser before investing.</p></div></section>
+<footer class="tc-foot">
+  <div class="tc-wrap">
+    <div class="tc-fcols">
+      <div>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
 <script>
-const STORE_KEY = 'ttot-mfportfolio-v1';
-
-const fmtINR = (n) => {
-  n = Math.round(n);
-  if (n >= 1e7) return (n / 1e7).toFixed(2).replace(/\.?0+$/, '') + ' Cr';
-  if (n >= 1e5) return (n / 1e5).toFixed(2).replace(/\.?0+$/, '') + ' L';
-  return n.toLocaleString('en-IN');
-};
-const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
-const gate = (h, lo, hi) => clamp((h - lo) / (hi - lo), 0, 1);
-
-function parseNumericInput(text) {
-  let s = String(text).replace(/[₹\s,%]/g, '').trim().toLowerCase();
-  if (!s) return 0;
-  let m = 1;
-  if (s.endsWith('cr') || s.endsWith('crore')) { m = 1e7; s = s.replace(/cr(?:ore)?$/, ''); }
-  else if (s.endsWith('l') || s.endsWith('lakh') || s.endsWith('lac')) { m = 1e5; s = s.replace(/l(?:akh|ac)?$/, ''); }
-  else if (s.endsWith('k')) { m = 1e3; s = s.replace(/k$/, ''); }
-  const n = parseFloat(s);
-  return isNaN(n) ? 0 : n * m;
-}
-
-// ---- categories ----
-const CATS = {
-  esaver: { label: 'Equity Savings', color: '#1F8A5B', tclass: 'text-gainink', ret: 8.5,
-    what: 'The gentlest option. A little equity with a lot of arbitrage and debt, so it barely wobbles, and it is still taxed like equity. For shorter-horizon or nervous money.' },
-  baf: { label: 'Balanced Advantage', color: '#3E9B72', tclass: 'text-gainink', ret: 10.0,
-    what: 'Equity that dials itself down when markets look expensive and up when they look cheap. Smaller falls than pure equity, a smoother ride, usually equity taxation.' },
-  index: { label: 'Index / Large Cap', color: '#013580', tclass: 'text-thisblue-700', ret: 11.0,
-    what: 'The stable core. India\'s biggest, most-tracked companies through a low-cost index or large-cap fund.' },
-  largemid: { label: 'Large & Mid Cap', color: '#0249B1', tclass: 'text-thisblue', ret: 12.5,
-    what: 'One fund that must hold at least 35% large and 35% mid caps. A built-in growth tilt, without going all the way to pure mid-cap.' },
-  core: { label: 'Flexi Cap', color: '#5B8BD4', tclass: 'text-thisblue', ret: 11.5,
-    what: 'One fund, all sizes, at the manager\'s discretion. Your flexible all-cap core.' },
-  mid: { label: 'Mid Cap', color: '#FFC21F', tclass: 'text-goldink', ret: 13.0,
-    what: 'Tomorrow\'s large caps. More growth than large caps, and deeper falls when markets turn.' },
-  small: { label: 'Small Cap', color: '#FF302D', tclass: 'text-thatred', ret: 14.0,
-    what: 'The high-risk, high-reward engine. Can double, can halve. Needs a long horizon and a strong stomach.' },
-  intl: { label: 'International', color: '#8A8275', tclass: 'text-ink-3', ret: 10.5,
-    what: 'A slice outside India, mostly US and global names, for spread across countries and currencies.' },
-  elss: { label: 'ELSS (tax-saver)', color: '#D99B00', tclass: 'text-goldink', ret: 11.5,
-    what: 'A flexi-cap that also gives an 80C deduction up to ₹1.5L a year. Locks in for 3 years.' }
-};
-const ORDER = ['esaver', 'baf', 'index', 'largemid', 'core', 'mid', 'small', 'intl', 'elss'];
-
-// ---- state ----
-const state = { sip: 25000, lump: 100000, horizon: 10, risk: 'moderate', tax: 'no', intl: 'no' };
-try { const s = JSON.parse(localStorage.getItem(STORE_KEY) || 'null'); if (s) Object.assign(state, s); } catch (e) {}
-
-function roundTo100(w) {
-  const out = {};
-  ORDER.forEach(k => out[k] = Math.round(w[k] || 0));
-  let sum = ORDER.reduce((s, k) => s + out[k], 0);
-  if (sum !== 100) {
-    const big = ORDER.reduce((a, b) => (out[b] > out[a] ? b : a), ORDER[0]);
-    out[big] += 100 - sum;
-  }
-  return out;
-}
-
-function buildPortfolio(s) {
-  const a = { conservative: 0.25, moderate: 0.55, aggressive: 0.9 }[s.risk];
-  const timid = { conservative: 1, moderate: 0.4, aggressive: 0 }[s.risk];
-  const shortness = 1 - gate(s.horizon, 3, 9);       // 1 at 3yr, fades to 0 by 9yr
-
-  // 1) Low-volatility hybrid cushion: Equity Savings (gentlest) + Balanced Advantage.
-  //    Grows as the investor gets more cautious and the horizon shorter.
-  const cushion = clamp(0.5 * timid + 0.5 * shortness, 0, 1) * 55;
-  const esFrac = clamp(0.35 * timid + 0.65 * shortness, 0, 1);   // shorter/timider leans to Equity Savings
-  let esaver = cushion * esFrac;
-  let baf = cushion * (1 - esFrac);
-  const pureEq = 100 - cushion;
-
-  // 2) The pure-equity mix, built to 100 then scaled into the equity budget.
-  const tilt = a * (0.4 + 0.6 * clamp((s.horizon - 3) / 12, 0, 1));
-  const midBand = 26 * tilt * gate(s.horizon, 2, 5);            // total mid-band exposure
-  const pureMidFrac = clamp((a - 0.35) / 0.55, 0, 1);           // careful: all Large&Mid; bold: all pure Mid
-  let w = { index: 0, largemid: 0, core: 0, mid: 0, small: 0, intl: 0, elss: 0 };
-  w.mid = midBand * pureMidFrac;
-  w.largemid = midBand * (1 - pureMidFrac);
-  w.small = 24 * tilt * gate(s.horizon, 3, 7);                  // 0 at 3yr, full by 7yr
-  w.intl = s.intl === 'yes' ? (8 + a * 4) : 0;
-  w.core = 30 - a * 4;                                          // flexi (careful/moderate) or multi (bold)
-  w.index = 100 - w.mid - w.largemid - w.small - w.intl - w.core;
-  if (w.index < 15) {
-    let d = 15 - w.index;
-    for (const k of ['small', 'mid', 'largemid']) { const c = Math.min(d, w[k]); w[k] -= c; d -= c; if (d <= 0) break; }
-    w.index = 100 - w.mid - w.largemid - w.small - w.intl - w.core;
-  }
-  ['index', 'largemid', 'core', 'mid', 'small', 'intl'].forEach(k => w[k] = w[k] * pureEq / 100);
-
-  // 3) ELSS: sized to the 80C limit, capped, carved from index + core (within the equity budget)
-  if (s.tax === 'yes') {
-    const annual = s.sip * 12 + s.lump;
-    const byLimit = annual > 0 ? Math.min(1, 150000 / annual) : 1;
-    const elssPct = clamp(byLimit * 100, 0, 35) * pureEq / 100;
-    const pool = w.index + w.core;
-    if (pool > elssPct) {
-      w.index -= elssPct * (w.index / pool);
-      w.core -= elssPct * (w.core / pool);
-      w.elss = elssPct;
-    }
-  }
-
-  const full = { esaver, baf, index: w.index, largemid: w.largemid, core: w.core, mid: w.mid, small: w.small, intl: w.intl, elss: w.elss };
-
-  // 4) Fold tiny slices away so the fund list stays short and each fund matters.
-  ['largemid', 'mid', 'small', 'intl'].forEach(k => { if (full[k] > 0 && full[k] < 6) { full.core += full[k]; full[k] = 0; } });
-  if (full.baf > 0 && full.baf < 6) { full.esaver += full.baf; full.baf = 0; }
-  if (full.esaver > 0 && full.esaver < 6) { full.baf += full.esaver; full.esaver = 0; }
-  ['esaver', 'baf'].forEach(k => { if (full[k] > 0 && full[k] < 6) { full.index += full[k]; full[k] = 0; } });
-
-  const rounded = roundTo100(full);
-  let elssCoverage = 0;
-  if (s.tax === 'yes' && rounded.elss > 0) {
-    const annual = s.sip * 12 + s.lump;
-    elssCoverage = Math.min(annual * rounded.elss / 100, 150000);
-  }
-  return { w: rounded, elssCoverage };
-}
-
-function sipFV(monthly, annualPct, years) {
-  const i = annualPct / 100 / 12, n = years * 12;
-  if (i === 0) return monthly * n;
-  return monthly * (Math.pow(1 + i, n) - 1) / i;
-}
-function lumpFV(P, annualPct, years) { return P * Math.pow(1 + annualPct / 100, years); }
-
-function drawDonut(w) {
-  let circles = '<circle cx="21" cy="21" r="15.915" fill="none" stroke="#F6F4EE" stroke-width="5"></circle>';
-  let cum = 0;
-  ORDER.forEach(k => {
-    const pct = w[k]; if (!pct) return;
-    circles += `<circle cx="21" cy="21" r="15.915" fill="none" stroke="${CATS[k].color}" stroke-width="5" stroke-dasharray="${pct} ${100 - pct}" stroke-dashoffset="${25 - cum}"></circle>`;
-    cum += pct;
-  });
-  document.getElementById('mf-donut').innerHTML = circles;
-}
-
-const setLbl = (id, val) => { const el = document.getElementById(id); if (el && document.activeElement !== el) el.value = val; };
-
-function calc() {
-  setLbl('lbl-sip', fmtINR(state.sip));
-  setLbl('lbl-lump', fmtINR(state.lump));
-  setLbl('lbl-horizon', state.horizon);
-
-  // chips
-  document.querySelectorAll('[data-group]').forEach(group => {
-    const g = group.getAttribute('data-group');
-    group.querySelectorAll('button').forEach(btn => {
-      const on = btn.getAttribute('data-val') === state[g];
-      btn.className = 'chip text-[13px] font-semibold py-2.5 px-2 rounded-xl border ' +
-        (on ? 'bg-thisblue text-warmpaper border-thisblue shadow-sm' : 'bg-white text-ink/70 border-navy/15 hover:border-thisblue/50');
-    });
-  });
-
-  const hasMoney = state.sip > 0 || state.lump > 0;
-  document.getElementById('empty-state').classList.toggle('hidden', hasMoney);
-  document.getElementById('portfolio-block').classList.toggle('hidden', !hasMoney);
-  ['mf-cards', 'fundcount-note', 'rationale'].forEach(id => document.getElementById(id).classList.toggle('hidden', !hasMoney));
-  document.querySelector('.bg-ink.text-warmpaper.rounded-2xl').classList.toggle('hidden', !hasMoney);
-  try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
-  if (!hasMoney) return;
-
-  // the all-cap core is a Flexi Cap for careful/moderate, a Multi Cap for bold
-  if (state.risk === 'aggressive') {
-    CATS.core.label = 'Multi Cap';
-    CATS.core.what = 'Like flexi-cap, but forced to hold at least 25% each in large, mid and small caps, so your mid and small exposure is guaranteed.';
-    CATS.core.ret = 12.5;
-  } else {
-    CATS.core.label = 'Flexi Cap';
-    CATS.core.what = 'One fund, all sizes, at the manager\'s discretion. Your flexible all-cap core.';
-    CATS.core.ret = 11.5;
-  }
-
-  const { w, elssCoverage } = buildPortfolio(state);
-  const active = ORDER.filter(k => w[k] > 0);
-
-  drawDonut(w);
-  document.getElementById('out-fundcount').textContent = active.length;
-
-  // legend
-  document.getElementById('mf-legend').innerHTML = active.map(k => {
-    const c = CATS[k];
-    return `<div class="flex items-center justify-between gap-2">
-      <div class="flex items-center gap-2 min-w-0">
-        <span class="w-3 h-3 rounded-sm shrink-0" style="background:${c.color}"></span>
-        <span class="text-sm font-semibold text-ink truncate">${c.label}</span>
-      </div>
-      <div class="font-display text-lg font-extrabold ${c.tclass} tab-num shrink-0">${w[k]}%</div>
-    </div>`;
+(function(){
+// SEBI categorisation (Oct 2017): minimum share in each size band; rest = fund manager's choice
+var CATS=[
+ {k:'index',name:'Nifty 50 index fund',L:100,M:0,S:0,rule:'Tracks the Nifty 50, so it holds the 50 largest companies.'},
+ {k:'large',name:'Large cap fund',L:80,M:0,S:0,rule:'At least 80% in large caps.'},
+ {k:'lm',name:'Large & mid cap fund',L:35,M:35,S:0,rule:'At least 35% in large caps and at least 35% in mid caps.'},
+ {k:'multi',name:'Multi cap fund',L:25,M:25,S:25,rule:'At least 25% each in large, mid and small caps.'},
+ {k:'flexi',name:'Flexi cap fund',L:0,M:0,S:0,rule:'At least 65% in equity, in any size of company.'},
+ {k:'mid',name:'Mid cap fund',L:0,M:65,S:0,rule:'At least 65% in mid caps.'},
+ {k:'small',name:'Small cap fund',L:0,M:0,S:65,rule:'At least 65% in small caps.'}
+];
+var BANDS=[
+ {k:'L',name:'Large companies',color:'#0249B1',does:'The 100 biggest listed companies. Usually the steadiest part of equity, though still able to fall a third in a bad year.'},
+ {k:'M',name:'Mid-sized companies',color:'#8F6600',does:'Companies ranked 101 to 250. More room to grow, and deeper falls in bad years.'},
+ {k:'S',name:'Small companies',color:'#FF302D',does:'Everything ranked after 250. The widest swings: past falls of more than half have taken years to recover.'},
+ {k:'F',name:"Fund manager's choice",color:'#5C564B',does:"The part each fund can place in any size of company, or partly outside equity. Check each fund's factsheet to see where it actually sits."}
+];
+function inr(n){ return Math.round(n).toLocaleString('en-IN'); }
+var box=document.getElementById('inputs');
+box.innerHTML=CATS.map(function(c){ return '<label class="text-sm font-semibold text-ink">'+c.name+' %<input type="number" min="0" max="100" step="5" value="0" data-k="'+c.k+'" class="mt-1 w-full border border-navy/20 rounded-lg px-3 py-2 font-mono"></label>'; }).join('');
+document.getElementById('rules').innerHTML=CATS.map(function(c){ return '<tr class="border-b border-navy/5"><td class="p-4 font-semibold text-ink">'+c.name+'</td><td class="p-4 text-ink/75">'+c.rule+'</td></tr>'; }).join('');
+function amount(){ var v=String(document.getElementById('amt').value||'').replace(/[^0-9.]/g,''); return +v||0; }
+function vals(){ var o={}; box.querySelectorAll('input').forEach(function(i){ o[i.dataset.k]=Math.max(0,+i.value||0); }); return o; }
+function render(){
+  var v=vals(), t=CATS.reduce(function(a,c){return a+v[c.k];},0), A=amount();
+  var tot=document.getElementById('total');
+  tot.textContent='Total: '+t+'%'+(t===100?'':' (make it add up to 100)');
+  tot.style.color=t===100?'#1B7A50':'#E0211E';
+  var r={L:0,M:0,S:0,F:0};
+  if(t) CATS.forEach(function(c){ var w=v[c.k]/t; r.L+=w*c.L; r.M+=w*c.M; r.S+=w*c.S; r.F+=w*(100-c.L-c.M-c.S); });
+  document.getElementById('bar').innerHTML=t?BANDS.map(function(b){ return '<span style="width:'+r[b.k]+'%;background:'+b.color+'"></span>'; }).join(''):'';
+  document.getElementById('parts').innerHTML=BANDS.map(function(b){
+    var pct=Math.round(r[b.k]);
+    return '<div><div class="flex items-baseline justify-between gap-3"><span class="font-bold text-ink"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:'+b.color+';margin-right:8px"></span>'+b.name+'</span>'+
+      '<span class="font-mono font-bold">'+(b.k==='F'?'':'at least ')+pct+'%'+(A&&t===100?' &middot; ₹'+inr(A*r[b.k]/100):'')+'</span></div>'+
+      '<p class="text-sm text-ink/70 mt-1 leading-relaxed">'+b.does+'</p></div>';
   }).join('');
-
-  // category cards with rupee split
-  document.getElementById('mf-cards').innerHTML = active.map(k => {
-    const c = CATS[k];
-    const sipAmt = state.sip * w[k] / 100;
-    const lumpAmt = state.lump * w[k] / 100;
-    const money = [];
-    if (state.sip > 0) money.push(`<div><span class="text-ink/45 font-bold uppercase text-[11px] tracking-wider">SIP</span> <span class="font-bold text-thisblue tab-num">&#8377;${fmtINR(sipAmt)}/mo</span></div>`);
-    if (state.lump > 0) money.push(`<div><span class="text-ink/45 font-bold uppercase text-[11px] tracking-wider">Lumpsum</span> <span class="font-bold text-thisblue tab-num">&#8377;${fmtINR(lumpAmt)}</span></div>`);
-    return `<div class="bg-white rounded-2xl border border-navy/10 p-5">
-      <div class="flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <span class="w-3.5 h-3.5 rounded-sm" style="background:${c.color}"></span>
-          <span class="font-display text-lg font-extrabold text-ink">${c.label}</span>
-        </div>
-        <div class="font-display text-2xl font-extrabold ${c.tclass} tab-num">${w[k]}%</div>
-      </div>
-      <p class="text-[13px] text-ink/70 leading-relaxed mt-2">${c.what}</p>
-      <div class="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-[13px]">${money.join('')}</div>
-    </div>`;
-  }).join('');
-
-  // fund-count note
-  const fc = active.length;
-  let note = `<div class="text-[11px] uppercase tracking-widest text-ink/60 font-bold mb-2">A ${fc}-fund portfolio</div>`;
-  note += `<p><strong>${fc} fund${fc > 1 ? 's' : ''} is genuinely enough.</strong> One good scheme per category, not three. Buying five large-cap funds does not diversify you, it just hides the same stocks behind different names, so you can relax about owning more.`;
-  if (state.tax === 'yes' && w.elss > 0) {
-    note += ` Your ELSS puts about &#8377;${fmtINR(elssCoverage)} a year toward the &#8377;1.5L 80C limit, and the rest of that slice still works as a normal equity fund.`;
-  }
-  note += `</p>`;
-  document.getElementById('fundcount-note').innerHTML = note;
-
-  // projected corpus
-  const blended = ORDER.reduce((s, k) => s + (w[k] / 100) * CATS[k].ret, 0);
-  const corpus = sipFV(state.sip, blended, state.horizon) + lumpFV(state.lump, blended, state.horizon);
-  const invested = state.sip * 12 * state.horizon + state.lump;
-  const gainv = Math.max(0, corpus - invested);
-  document.getElementById('out-hz').textContent = state.horizon;
-  document.getElementById('out-corpus').textContent = fmtINR(corpus);
-  document.getElementById('out-invested').textContent = fmtINR(invested);
-  document.getElementById('out-gain').textContent = fmtINR(gainv);
-  document.getElementById('out-blended').textContent = blended.toFixed(1);
-
-  // rationale
-  const riskWord = { conservative: 'careful', moderate: 'balanced', aggressive: 'bold' }[state.risk];
-  const growthShare = w.mid + w.small + w.largemid;
-  const cushionPct = w.esaver + w.baf;
-  let r = `<div class="text-xs uppercase tracking-[0.3em] text-marigold font-bold">Why this mix suits you</div>`;
-  r += `<p class="mt-3 text-sm text-warmpaper/90 leading-relaxed">`;
-  if (cushionPct >= 8) {
-    r += `Because you are ${riskWord}${state.horizon <= 5 ? ' and this is shorter-horizon money' : ''}, we put about ${Math.round(cushionPct)}% into lower-volatility hybrid funds that hold debt alongside equity, still taxed like equity, so the ride is a lot smoother for you. `;
-  }
-  if (state.horizon <= 4) {
-    r += `At ${state.horizon} years, this is on the shorter side for equity, so the pure-equity part leans on index and ${state.risk === 'aggressive' ? 'multi' : 'flexi'}-cap funds and keeps the volatile small caps out, to keep you steady. `;
-  } else if (state.horizon >= 12) {
-    r += `With ${state.horizon} years to run, you have real time to ride out crashes, so as a ${riskWord} investor you can comfortably hold a healthy ${Math.round(growthShare)}% across the mid and small-cap end for extra growth. `;
-  } else {
-    r += `Over ${state.horizon} years, a ${riskWord} investor like you gets a solid index and ${state.risk === 'aggressive' ? 'multi' : 'flexi'}-cap core, with ${Math.round(growthShare)}% working harder for growth. `;
-  }
-  r += `The blended long-run assumption of ${blended.toFixed(1)}% is an average, not a floor. The real trick is simple: stay invested through the ugly years, because that is where most of the return quietly hides.</p>`;
-  document.getElementById('rationale').innerHTML = r;
+  var ov=document.getElementById('overlap');
+  ov.textContent=(v.index>0&&v.large>0)?'Your mix has both a Nifty 50 index fund and a large cap fund. Both sit mostly in the same 100 companies, so check how much they overlap.':'';
 }
-
-// ---- wiring ----
-document.querySelectorAll('[data-group]').forEach(group => {
-  const g = group.getAttribute('data-group');
-  group.addEventListener('click', (e) => {
-    const btn = e.target.closest('button[data-val]');
-    if (!btn) return;
-    state[g] = btn.getAttribute('data-val');
-    calc();
-  });
-});
-
-const sliders = [['in-sip', 'sip'], ['in-lump', 'lump'], ['in-horizon', 'horizon']];
-sliders.forEach(([id, key]) => {
-  const el = document.getElementById(id);
-  el.value = state[key];
-  el.addEventListener('input', () => { state[key] = +el.value; calc(); });
-});
-[['lbl-sip', 'in-sip', 'sip'], ['lbl-lump', 'in-lump', 'lump'], ['lbl-horizon', 'in-horizon', 'horizon']].forEach(([textId, sliderId, key]) => {
-  const text = document.getElementById(textId);
-  const slider = document.getElementById(sliderId);
-  const min = +slider.min, max = +slider.max;
-  text.addEventListener('input', () => {
-    const v = clamp(parseNumericInput(text.value), min, max);
-    slider.value = v; state[key] = v; calc();
-  });
-  text.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); text.blur(); } });
-  text.addEventListener('focus', () => text.select());
-  text.addEventListener('blur', calc);
-});
-
-calc();
-
-(function () {
-  var btn = document.getElementById('mobile-menu-toggle');
-  var menu = document.getElementById('mobile-menu');
-  var iconOpen = document.getElementById('icon-open');
-  var iconClose = document.getElementById('icon-close');
-  if (!btn || !menu) return;
-  btn.addEventListener('click', function () {
-    menu.classList.toggle('hidden');
-    iconOpen.classList.toggle('hidden');
-    iconClose.classList.toggle('hidden');
-  });
-  menu.querySelectorAll('a').forEach(function (a) {
-    a.addEventListener('click', function () {
-      menu.classList.add('hidden');
-      iconOpen.classList.remove('hidden');
-      iconClose.classList.add('hidden');
-    });
-  });
+document.querySelectorAll('#examples button').forEach(function(b){ b.addEventListener('click',function(){
+  var m=b.dataset.mix.split(',');
+  box.querySelectorAll('input').forEach(function(i,ix){ i.value=m[ix]; }); render();
+}); });
+box.querySelectorAll('input').forEach(function(i){ i.addEventListener('input',render); });
+document.getElementById('amt').addEventListener('input',render);
+var mt=document.getElementById('mobile-menu-toggle'); if(mt) mt.addEventListener('click',function(){ document.getElementById('mobile-menu').classList.toggle('hidden'); });
+box.querySelectorAll('input').forEach(function(i,ix){ i.value=[60,0,0,0,40,0,0][ix]; });
+render();
 })();
 </script>
 <script src="tools.js"></script>
+<script src="site-chrome.js" defer></script>
 </body>
 </html>

@@ -94,31 +94,25 @@
 </style>
 <link rel="stylesheet" href="/tw.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Pulse","item":"https://thisorthatshow.in/market-pulse.html"},{"@type":"ListItem","position":3,"name":"MF Industry Pulse","item":"https://thisorthatshow.in/mf-pulse.html"}]}]}</script>
+<link rel="stylesheet" href="site-chrome.css" />
+<link rel="stylesheet" href="site-body.css" />
 </head>
 <body class="antialiased tw-base-type">
 
-<header class="sticky top-0 z-50 backdrop-blur bg-cream/85 border-b border-navy/10">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-    <a href="index.html" class="flex items-center gap-3">
-      <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
-      <div class="leading-tight">
-        <div class="font-bold text-navy-ink text-[15px]">ThisOrThat</div>
-        <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
-      </div>
-    </a>
-    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="">Episodes</a><a href="guests.html" class="">Guests</a><a href="be-a-guest.html" class="hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition">Be a guest</a><a href="market-pulse.html" class="" aria-current="page">Pulse</a><a href="calculators.html" class="">Plan</a><a href="funds.html" class="">Funds</a><a href="articles.html" class="">Writing</a><a href="about.html" class="">About</a></nav>
-    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:brightness-95 transition">Talk to a human</a>
-    <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-navy-ink p-2 -mr-2">
-      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-    </button>
+<header class="tc-top">
+  <div class="tc-wrap">
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research" aria-current="page">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
+    <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
+    <a class="tc-human" href="money-person.html">Talk to a human</a>
+    <a class="tc-find" href="index.html#search">Search</a>
+    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>
   </div>
-</header>
-<div id="mobile-menu" class="md:hidden hidden border-b border-navy/10 bg-cream">
-  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="">Episodes</a><a href="guests.html" class="">Guests</a><a href="be-a-guest.html" class="font-bold text-ink border-l-4 border-l-marigold pl-3">Be a guest</a><a href="market-pulse.html" class="">Pulse</a><a href="calculators.html" class="">Plan</a><a href="funds.html" class="">Funds</a><a href="articles.html" class="">Writing</a><a href="about.html" class="">About</a></nav>
-</div>
+</header><span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="button" tabindex="-1"></button><span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>
+
 
 <!-- hero -->
-<section class="bg-navy-ink text-cream">
+<section data-tc-hero class="bg-navy-ink text-cream">
   <div class="max-w-7xl mx-auto px-6 py-12 md:py-14">
     <div class="flex flex-wrap items-center justify-between gap-3 text-[11px] font-extrabold uppercase tracking-[0.18em]">
       <span class="text-marigold">ThisOrThat &middot; Pulse</span>
@@ -277,27 +271,25 @@
   <div id="defs" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 </section>
 
-<footer class="bg-navy-ink text-cream">
-  <div class="max-w-7xl mx-auto px-6 py-12">
-    <div class="font-display font-extrabold text-[16px]">ThisOrThat</div>
-    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-4 max-w-[76ch]" id="nextup">&nbsp;</p>
-    <p class="text-[12px] leading-relaxed text-cream/45 mt-3 max-w-[80ch]" id="sources">&nbsp;</p>
-    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-3 max-w-[76ch]">
-      Nothing here is investment advice, a recommendation, or a forecast. It describes what has
-      already happened. A category taking in money is not a category you should buy, and a
-      category losing money is not one you should sell. Before acting on any of it, speak to a
-      SEBI registered investment adviser.
-    </p>
-    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-3 max-w-[76ch]">
-      Looking for what the market did to your own portfolio instead?
-      <a href="market-pulse.html" class="underline font-semibold text-cream/85">Market Pulse</a> is the other half of this page.
-    </p>
-    <p class="text-[12.5px] leading-relaxed text-cream/60 mt-3 max-w-[76ch]">
-      And if you want to know who actually moves this money: 678 mutual fund distributors were surveyed
-      by Wealthy and Monitor Deloitte. We put the whole study on one page.
-      <a href="quiet-army.html" class="underline font-semibold text-cream/85">The quiet army</a>.
-    </p>
-    <p class="text-[12px] text-cream/40 mt-5">&copy; 2026 ThisOrThat.</p>
+<section class="tc-disc"><div class="tc-wrap"><p>Nothing here is investment advice, a recommendation, or a forecast. It describes what has already happened. A category taking in money is not a category you should buy, and a category losing money is not one you should sell. Before acting on any of it, speak to a SEBI registered investment adviser.</p><p>Looking for what the market did to your own portfolio instead? Market Pulse is the other half of this page.</p><p>And if you want to know who actually moves this money: 678 mutual fund distributors were surveyed by Wealthy and Monitor Deloitte. We put the whole study on one page. The quiet army .</p></div></section>
+<footer class="tc-foot">
+  <div class="tc-wrap">
+    <div class="tc-fcols">
+      <div>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
@@ -960,5 +952,6 @@ Promise.all([
 });
 })();
 </script>
+<script src="site-chrome.js" defer></script>
 </body>
 </html>

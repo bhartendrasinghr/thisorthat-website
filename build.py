@@ -926,6 +926,8 @@ def sync_nav():
         if path.name in skip or path.name.endswith('-mock.html'):
             continue
         s = path.read_text(encoding='utf-8')
+        if 'data-own-nav' in s:   # the new homepage carries its own menu
+            continue
         head = re.search(r'<header[^>]*>.*?</header>', s, re.S)
         if not head:
             continue
@@ -988,15 +990,8 @@ def main():
 
     # Market Pulse: only the computed tiles. Wrapped, because a page that is a
     # month stale is a smaller problem than a build that will not run.
-    print('\n→ Refreshing the computable half of Market Pulse...')
-    try:
-        import importlib.util as _ilu
-        _spec = _ilu.spec_from_file_location('mp', ROOT / 'build' / 'market_pulse_refresh.py')
-        _m = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_m); _m.main()
-    except SystemExit as _e:
-        print(f'  Market Pulse step stopped: {_e}')
-    except Exception as _e:
-        print(f'  Market Pulse step skipped: {_e}')
+    print('\n→ Market Pulse auto-refresh is off (SEBI: education uses price data at least three months old).')
+    print('  Each edition keeps the figures it was written with and publishes once they are three months old.')
 
     # Category Compass: same NSE archive, same rule. If NSE is down, the last
     # category-compass.json stays, carrying its own as-of date.
@@ -1037,7 +1032,9 @@ def main():
     label_episode_overrides()
 
     print('\n→ Syncing the menu across pages...')
-    sync_nav()
+    # every page wears the homepage's header and footer (build/chrome.py)
+    import importlib.util as _u
+    _spec=_u.spec_from_file_location('chrome', ROOT/'build'/'chrome.py'); _c=_u.module_from_spec(_spec); _spec.loader.exec_module(_c); _c.main()
 
     print('\n→ Checking canonical + analytics tags...')
     sync_head_tags()

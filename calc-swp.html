@@ -78,33 +78,25 @@
 <link rel="stylesheet" href="/tw.css" />
 <link rel="stylesheet" href="tools.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Plan","item":"https://thisorthatshow.in/calculators.html"},{"@type":"ListItem","position":3,"name":"SWP Calculator, Systematic Withdrawal Plan","item":"https://thisorthatshow.in/calc-swp.html"}]},{"@type":"WebApplication","name":"SWP Calculator, Systematic Withdrawal Plan","url":"https://thisorthatshow.in/calc-swp.html","description":"How much can you draw from your corpus each month and still feel safe? A warm, inflation-aware Systematic Withdrawal Plan calculator that helps you spend the life you built without worry.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<link rel="stylesheet" href="site-chrome.css" />
+<link rel="stylesheet" href="site-body.css" />
 </head>
 <body class="antialiased">
 
 <!-- NAV -->
-<header class="sticky top-0 z-50 backdrop-blur bg-cream/85 border-b border-navy/10">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-    <a href="index.html" class="flex items-center gap-3">
-      <img src="logo.png" alt="ThisOrThat" class="w-10 h-10 rounded-full object-cover" />
-      <div class="leading-tight">
-        <div class="font-bold text-navy-ink text-[15px]">ThisOrThat</div>
-        <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
-      </div>
-    </a>
-    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="hover:text-navy-ink">Episodes</a><a href="guests.html" class="hover:text-navy-ink">Guests</a><a href="be-a-guest.html" class="hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition">Be a guest</a><a href="market-pulse.html" class="hover:text-navy-ink">Pulse</a><a href="calculators.html" class="hover:text-navy-ink">Plan</a><a href="funds.html" class="hover:text-navy-ink">Funds</a><a href="articles.html" class="hover:text-navy-ink">Writing</a><a href="about.html" class="hover:text-navy-ink">About</a></nav>
-    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:bg-mustard-soft transition">Talk to a human</a>
-    <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" target="_blank" class="hidden lg:inline-flex border border-thisblue/35 text-thisblue text-sm font-semibold px-4 py-2 rounded-full hover:bg-thisblue hover:text-warmpaper transition">Subscribe</a>
-    <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-navy-ink p-2 -mr-2">
-      <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-      <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-    </button>
+<header class="tc-top">
+  <div class="tc-wrap">
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html" aria-current="page">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
+    <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
+    <a class="tc-human" href="money-person.html">Talk to a human</a>
+    <a class="tc-find" href="index.html#search">Search</a>
+    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>
   </div>
-</header>
+</header><span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="button" tabindex="-1"></button><span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>
 
 <!-- MOBILE MENU PANEL -->
-<div id="mobile-menu" class="md:hidden hidden fixed inset-x-0 top-[73px] z-40 bg-cream border-b border-navy/10 shadow-lg">
-  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5 font-bold text-ink border-l-4 border-l-marigold pl-3">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
-</div>
+
 
 <!-- BREADCRUMB -->
 <div class="max-w-7xl mx-auto px-6 py-4 text-xs text-navy/60">
@@ -170,7 +162,7 @@
           <input type="checkbox" id="in-stepup" class="mt-1 accent-thisblue w-4 h-4" checked />
           <div>
             <div class="text-sm font-semibold text-ink">Step up withdrawal with inflation</div>
-            <div class="text-[11px] text-ink/60 mt-0.5">Recommended. Without it, the same ₹50k means half the lifestyle in 12 years.</div>
+            <div class="text-[11px] text-ink/60 mt-0.5">Without it, the same ₹50k means half the lifestyle in 12 years.</div>
           </div>
         </label>
       </div>
@@ -315,8 +307,25 @@
   </div>
 </section>
 
-<footer class="bg-navy-ink text-cream/80 py-14">
-  <div class="max-w-7xl mx-auto px-6 text-center text-xs text-cream/40">© 2026 ThisOrThat with Bhartendra. · Numbers are estimates, not advice.</div>
+<footer class="tc-foot">
+  <div class="tc-wrap">
+    <div class="tc-fcols">
+      <div>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+  </div>
 </footer>
 
 <script>
@@ -553,5 +562,6 @@ calc();
 </script>
 
 <script src="tools.js"></script>
+<script src="site-chrome.js" defer></script>
 </body>
 </html>
