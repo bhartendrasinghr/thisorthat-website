@@ -105,6 +105,19 @@ def apply(path):
             band = ('<section class="tc-disc"><div class="tc-wrap">' +
                     ''.join(f'<p>{n}</p>' for n in notes) + '</div></section>\n') if notes else ''
         s = s[:f.start()] + band + FOOTER + s[f.end():]
+    # mark the opening panel so site-body.css can give it the homepage's marigold stage
+    s = s.replace(' data-tc-hero', '')
+    h = s.find('</header>')
+    win = s[h:h+4000]
+    for hm in re.finditer(r'<section(\s[^>]*class="([^"]*)")', win):
+        cls = hm.group(2).split()
+        if any(c in cls for c in ('bg-marigold', 'bg-mustard', 'bg-navy', 'bg-navy-ink', 'bg-thisblue', 'bg-ink')) \
+                and not any(c.startswith('rounded') for c in cls):
+            at = h + hm.start(1)
+            s = s[:at] + ' data-tc-hero' + s[at:]
+            break
+    if 'site-body.css' not in s:
+        s = s.replace('</head>', '<link rel="stylesheet" href="site-body.css" />\n</head>', 1)
     if 'site-chrome.css' not in s:
         s = s.replace('</head>', '<link rel="stylesheet" href="site-chrome.css" />\n</head>', 1)
     if 'site-chrome.js' not in s:

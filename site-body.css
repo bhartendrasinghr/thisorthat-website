@@ -1,0 +1,50 @@
+/* Page bodies matched to the homepage: one width, a marigold stage for the opening, ink headlines,
+   warm grey for small print, hairline cards, no drop shadows. Loaded after Tailwind and page styles. */
+
+/* One width everywhere, like the homepage */
+.max-w-7xl,.max-w-6xl{max-width:1200px !important}
+
+/* Opening panel: the homepage's marigold stage, a rounded card inside the page width */
+[data-tc-hero]{background:#FFC21F !important;background-image:none !important;color:#1A1813 !important;
+  max-width:1152px;margin:32px auto 48px !important;border-radius:36px;overflow:hidden;border:0 !important;position:relative}
+@media (max-width:1200px){[data-tc-hero]{margin:24px 24px 48px !important}}
+@media (max-width:900px){[data-tc-hero]{border-radius:18px;margin:16px 16px 32px !important}}
+[data-tc-hero] h1,[data-tc-hero] h2,[data-tc-hero] h3,[data-tc-hero] p,[data-tc-hero] span,[data-tc-hero] label,
+[data-tc-hero] li,[data-tc-hero] div,[data-tc-hero] a:not(.bg-thisblue):not(.bg-navy){color:#1A1813 !important}
+[data-tc-hero] h1{letter-spacing:-0.03em}
+[data-tc-hero] .bg-marigold,[data-tc-hero] .bg-mustard{background:#FFFEFA !important}
+[data-tc-hero] [aria-hidden="true"].absolute,[data-tc-hero] .absolute.inset-0.pointer-events-none{display:none !important}
+[data-tc-hero] input[type],[data-tc-hero] input:not([type]),[data-tc-hero] select[class],[data-tc-hero] select{background:#FFFEFA !important;color:#1A1813 !important;border:2px solid #1A1813 !important}
+[data-tc-hero] input::placeholder{color:#5C564B !important;opacity:1}
+[data-tc-hero] [class*="bg-white/"],[data-tc-hero] [class*="bg-cream/"],[data-tc-hero] [class*="bg-navy-ink/"]{background:rgba(255,254,250,.55) !important;border-color:rgba(26,24,19,.2) !important}
+[data-tc-hero] .text-gain,[data-tc-hero] .text-gainink{color:#1B7A50 !important}
+[data-tc-hero] .text-loss,[data-tc-hero] .text-alert,[data-tc-hero] .text-thatred{color:#A3160F !important}
+
+/* Headlines in ink, never blue */
+h1.text-navy,h2.text-navy,h3.text-navy,h1.text-thisblue,h2.text-thisblue,h3.text-thisblue,
+h1 .text-navy,h2 .text-navy,h1 .text-thisblue,h2 .text-thisblue{color:#1A1813 !important}
+
+/* Small print and breadcrumbs in warm grey, not faded blue */
+.text-navy\/40,.text-navy\/50,.text-navy\/60,.text-navy\/70,.text-navy\/80,.text-meta,.text-ink-3{color:#5C564B !important}
+.hover\:text-navy:hover{color:#1A1813 !important}
+
+/* Cards: hairline edges, the homepage's radii, flat */
+.rounded-2xl,.rounded-3xl{border-radius:18px !important}
+.rounded-xl{border-radius:12px !important}
+.border-navy\/5,.border-navy\/10,.border-navy\/15,.border-navy\/20,.border-warmpaper-3,.border-ink\/10,.border-line{border-color:#E1DDD1 !important}
+.shadow-sm,.shadow,.shadow-md,.shadow-xl,.shadow-2xl,[class*="shadow-["]{box-shadow:none !important}
+.lift{transition:box-shadow .2s ease !important}
+.lift:hover{transform:none !important;box-shadow:0 0 0 3px #D99B00 !important}
+
+/* Episode player: dark frame, no blue glow */
+.yt-frame{background:#1A1813 !important;box-shadow:none !important;border-radius:18px !important}
+
+/* Spaced-out capital labels become plain sentence-case labels, like the homepage */
+main [class*="tracking-[0."],body > section [class*="tracking-[0."],body > div [class*="tracking-[0."],
+main .tracking-widest,body > section .tracking-widest,main .tracking-wider,body > section .tracking-wider{text-transform:none !important;letter-spacing:0 !important;font-size:14px !important}
+[data-tc-hero] select{background-color:#FFFEFA !important}
+
+/* Full-width blue bands become the homepage's dark ink band: blue is kept for the one action per view */
+section.bg-thisblue:not([data-tc-hero]),section.bg-navy:not([data-tc-hero]){background:#1A1813 !important}
+section.bg-thisblue:not([data-tc-hero]) .text-mustard,section.bg-navy:not([data-tc-hero]) .text-mustard{color:#FFC21F !important}
+[data-tc-hero] .uppercase,[data-tc-hero] [class*="tracking-"]:not(h1):not(h2){text-transform:none !important;letter-spacing:0 !important}
