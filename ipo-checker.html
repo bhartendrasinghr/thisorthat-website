@@ -221,7 +221,7 @@ function show(row) {
   const gap = (ret - nr) * 100, y = yrs(listed);
   const mx = Math.max(Math.abs(ret), Math.abs(nr), 0.05);
   const bar = (lab, v, col) => `<div class="bar"><span>${lab}</span><span class="track"><i style="width:${Math.min(100, Math.abs(v) / mx * 100)}%;background:${col}"></i></span><b class="${cls(v)}">${mult(v)}</b></div>`;
-  $("result").innerHTML = `
+  document.getElementById("result").innerHTML = `
     <div class="rhead"><h2>${name}</h2><span class="meta">${sym} · listed ${fmtD(listed)} · issue ₹${issue.toLocaleString("en-IN")}</span></div>
     <div class="stats">
       <div class="stat"><div class="k">Listing day</div><div class="v ${cls(lg)}">${pct(lg)}</div><div class="n">close vs issue price</div></div>
@@ -295,9 +295,9 @@ function heldUntil(priced){ var t=new Date(priced+'T00:00:00Z').getTime()+92*864
 var HELD_MSG=function(when){ return 'These prices are less than three months old. We hold market prices back three months, because this page is for learning, not for timing, and SEBI asks education pages to do so. The study reopens on '+when+'.'; };
 fetch("ipo-checker.json?v=" + Date.now())
   .then(r => { if (!r.ok) throw new Error("no data"); return r.json(); })
-  .then(d => { var w=heldUntil(d.priced_at); if(w){ document.querySelectorAll(".search,.summary,.ledger").forEach(function(e){e.style.display="none";}); $("result").innerHTML='<p style="padding:18px;font-size:15px">'+HELD_MSG(w)+'</p>'; return; } D = d.rows; SUM = d.summary; boot(); })
+  .then(d => { var w=heldUntil(d.priced_at); if(w){ document.querySelectorAll(".search,.summary,.ledger").forEach(function(e){e.style.display="none";}); document.getElementById("result").innerHTML='<p style="padding:18px;font-size:15px">'+HELD_MSG(w)+'</p>'; return; } D = d.rows; SUM = d.summary; boot(); })
   .catch(() => {
-    $("result").innerHTML = '<p style="padding:18px;font-size:15px">The data could not be loaded just now. '
+    document.getElementById("result").innerHTML = '<p style="padding:18px;font-size:15px">The data could not be loaded just now. '
       + '<a href="ipo-tracker.html">See every IPO since 2021</a> instead.</p>';
   });
 </script>

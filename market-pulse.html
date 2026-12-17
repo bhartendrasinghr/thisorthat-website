@@ -112,10 +112,10 @@
     <h1 class="font-display font-extrabold mt-6 leading-[0.98] tracking-[-0.03em] text-[clamp(34px,5.4vw,56px)] max-w-[18ch]" id="title">&nbsp;</h1>
     <p class="mt-5 text-[17px] leading-[1.55] text-cream/75 max-w-[64ch]" id="intro">&nbsp;</p>
     <div id="short" class="mt-9"></div>
-    <div class="kicker mt-12" style="color:#FFC21F">The rupee scoreboard &middot; year to date</div>
+    <div class="kicker mt-12" id="sbhead" style="color:#FFC21F">The rupee scoreboard &middot; year to date</div>
     <p class="text-[12.5px] text-cream/50 mt-1" id="sbnote">&nbsp;</p>
     <div id="scoreboard" class="mt-5 grid grid-cols-2 md:grid-cols-4 gap-3"></div>
-    <p class="mt-4 text-[12px] text-cream/45 max-w-[70ch]">
+    <p class="mt-4 text-[12px] text-cream/45 max-w-[70ch]" id="sbdot">
       A green dot means the figure refreshes itself nightly from the exchange. Everything else is
       written by hand each month and carries the date it was written, so you can always tell which
       is which.
@@ -191,6 +191,7 @@
   <div id="ten" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
 </section>
 
+<section class="max-w-7xl mx-auto px-6 pb-10"><p class="text-[12.5px] leading-relaxed text-ink-3 max-w-[80ch]" id="sources">&nbsp;</p></section>
 <section class="tc-disc"><div class="tc-wrap"><p>Nothing here is investment advice, a recommendation, or a forecast. It describes what has already happened. Past returns tell you what happened, not what will. Before acting on any of it, speak to a SEBI registered investment adviser.</p><p>Want the industry's own numbers instead, what the whole country bought and sold this month? MF Industry Pulse is the other half of this page.</p></div></section>
 <footer class="tc-foot">
   <div class="tc-wrap">
@@ -283,7 +284,8 @@ fetch('content/market-pulse.json?v='+Date.now()).then(function(r){
       var el=$(id); var sec=el && el.closest('section'); if(sec && !sec.contains($('title'))) sec.style.display='none';
     });
     var sb=$('scoreboard'); if(sb) sb.style.display='none';
-    var sn=$('sbnote'); if(sn) sn.style.display='none';
+    ['sbnote','sbhead','sbdot'].forEach(function(id){ var e=$(id); if(e) e.style.display='none'; });
+    var sh=$('short'); if(sh) sh.innerHTML='<p class="text-[15px] leading-[1.55] max-w-[64ch]">Until then, <a class="underline font-semibold" href="mf-pulse.html">MF Industry Pulse</a> shows what Indian investors did with their money last month, straight from AMFI.</p>';
     return;
   }
   var nAuto = (d.scoreboard||[]).filter(function(x){return x.auto;}).length;
