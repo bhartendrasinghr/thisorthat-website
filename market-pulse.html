@@ -271,6 +271,22 @@ function barChart(rows, el, opt){
 fetch('content/market-pulse.json?v='+Date.now()).then(function(r){
   if(!r.ok) throw new Error('no data'); return r.json();
 }).then(function(d){
+  // SEBI (Jan 2025 clarification): investor education uses market price data only
+  // when it is at least three months old. An edition waits until its data is.
+  var dataDate = d.auto_refreshed || d.updated, LAG=92;
+  var opens = new Date(new Date(dataDate+'T00:00:00Z').getTime() + LAG*864e5);
+  if (Date.now() < opens.getTime()) {
+    var when = opens.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+    $('edition').textContent = d.edition + ' edition';
+    $('title').textContent = 'The ' + d.edition + ' Market Pulse opens on ' + when;
+    $('intro').textContent = 'We publish each month\'s numbers three months after the fact. This page is for understanding how markets touch your money, not for timing them, and SEBI asks education pages to use market prices that are at least three months old.';
+    ['scoreboard','chain','cards','assets','world','gap','watching','ten'].forEach(function(id){
+      var el=$(id); var sec=el && el.closest('section'); if(sec && !sec.contains($('title'))) sec.style.display='none';
+    });
+    var sb=$('scoreboard'); if(sb) sb.style.display='none';
+    var sn=$('sbnote'); if(sn) sn.style.display='none';
+    return;
+  }
   var nAuto = (d.scoreboard||[]).filter(function(x){return x.auto;}).length;
   $('edition').innerHTML = esc(d.edition) + '  &middot;  written ' + esc(shortDate(d.updated)) +
     (d.auto_refreshed ? '  &middot;  <span style="color:#9FD9BC">' + nAuto +

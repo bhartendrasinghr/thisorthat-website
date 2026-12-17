@@ -117,17 +117,17 @@
     Every mainboard company that listed on the NSE since October 2021, all
     <span class="tab-num font-semibold text-ink">600</span> of them. Each arrived with a queue, a grey
     market premium and somebody explaining why this one was different. Here is the boring part nobody
-    runs afterwards: what they are worth now, measured from the day you could first buy them.
+    runs afterwards: what they were worth later, measured from the day you could first buy them.
   </p>
   <div id="headline" class="mt-9"></div>
 </section>
 
 <section class="bg-warmpaper-2 border-y border-warmpaper-3 py-14">
 <div class="max-w-7xl mx-auto px-6">
-  <div class="kicker">Listing day to today</div>
+  <div class="kicker">Listing day to the pricing date</div>
   <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,34px)] mt-3 max-w-[24ch]">Pick a year</h2>
   <p class="mt-4 text-[15.5px] leading-[1.6] text-ink-3 max-w-[62ch]">
-    Each figure is what <strong class="text-ink tab-num">&#8377;1,00,000</strong> would be worth today,
+    Each figure is what <strong class="text-ink tab-num">&#8377;1,00,000</strong> would have been worth on the pricing date,
     had you put it in at the closing price on that company's first day of trading. That close is the
     first price an ordinary buyer could actually get. Not the IPO issue price, which only allottees paid.
   </p>
@@ -375,10 +375,15 @@ function drawBar(){
   }).join('');
 }
 
+function heldUntil(priced){ var t=new Date(priced+'T00:00:00Z').getTime()+92*864e5; return Date.now()<t ? new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}) : null; }
+var HELD_MSG=function(when){ return 'These prices are less than three months old. We hold market prices back three months, because this page is for learning, not for timing, and SEBI asks education pages to do so. The study reopens on '+when+'.'; };
 fetch('ipo-cohorts.json?v='+Date.now()).then(function(r){
   if(!r.ok) throw new Error('no data');
   return r.json();
 }).then(function(d){
+  var w=heldUntil(d.priced_at);
+  if(w){ var secs=document.querySelectorAll('section'); for(var i=1;i<secs.length;i++){ if(!secs[i].closest('footer')) secs[i].style.display='none'; }
+    $('headline').innerHTML='<p class="text-[16px] font-semibold max-w-[60ch]">'+HELD_MSG(w)+'</p>'; return; }
   DATA=d;
   var all=d.summary.all;
   $('m-asof').textContent = new Date(d.priced_at+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});

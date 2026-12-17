@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Hanken+Grotesk:wght@400;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet" />
 <style>
-/* Hallmark · v2.0.0 · theme: TOT brand system v1.0 from CLAUDE.md (by request) · genre: editorial · shape: Index-First with search as the signature · job: find a straight answer, the action in the hero · hero: split, headline and search left, this year in numbers right · nav: wordmark, five section links, a search button · footer: mast with the wordmark over three link columns and the legal line · posture: committed (marigold stage and band, per brand) · signature: one search box over every conversation, fund, tool and study */
+/* Hallmark · v2.0.0 · theme: TOT brand system v1.0 from CLAUDE.md (by request) · genre: editorial · shape: Index-First with search as the signature · job: find a straight answer, the action in the hero · hero: split, headline and search left, lagged market facts right · nav: wordmark, five section links, a search button · footer: mast with the wordmark over three link columns and the legal line · posture: committed (marigold stage and band, per brand) · signature: one search box over every conversation, fund, tool and study */
 /* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: P, the tools section leans on a list; a live figure from the owner's chosen library carries it */
 /* Hallmark · waive 58 · the owner pointed to Value Research's market box as the reference · the hero's right side is a data panel, not copy; the search is the hero's only action */
 /* Hallmark · waive 80 · the owner asked for Hairline figures by name · it is an interactive chart that answers the pointer, not decoration */
@@ -288,10 +288,10 @@ footer :focus-visible{outline-color:var(--marigold)}
         </div>
       </div>
       <aside class="nums" aria-labelledby="numsH">
-        <h2 id="numsH">This year in numbers</h2>
+        <h2 id="numsH">How the market looked three months ago</h2>
         <p class="as" id="numsAs">From Market Pulse</p>
         <dl id="numsList"></dl>
-        <a class="more" href="market-pulse.html">What these did to you</a>
+        <a class="more" href="category-compass.html">All seven categories</a>
     </aside>
     </div>
   </div>
@@ -316,7 +316,7 @@ footer :focus-visible{outline-color:var(--marigold)}
         <div class="fstat">
           <div><span class="num" id="fCount">1,819</span>open ended funds</div>
           <div><span class="num" id="hCount">55</span>fund houses</div>
-          <div><span class="num" id="fAsof">30 Oct 2026</span>NAVs as of</div>
+          <div><span class="num" id="fAsof">3 months</span>data held back</div>
         </div>
       </div>
       <ul class="flinks">
@@ -550,7 +550,7 @@ function loadFunds(){
   fundLoad=fetch('fund-index.json').then(function(r){return r.json();}).then(function(d){
     FUNDS=d;
     $('fCount').textContent=inr(d.funds.length); $('hCount').textContent=inr(d.houses.length);
-    var p=String(d.asOf||'').split('-'); if(p.length===3) $('fAsof').textContent=+p[0]+' '+p[1]+' '+p[2];
+
     return d;}).catch(function(){fundLoad=null;});
   return fundLoad;
 }
@@ -605,14 +605,18 @@ if(EPS.length) $('lede').textContent='Search '+inr(EPS.length)+' conversations, 
 
 /* dates on the research index */
 fetch('content/market-pulse.json').then(function(r){return r.json();}).then(function(d){
-  if(d.edition)$('mpWhen').textContent=d.edition;
-  var want=['Nifty 50','Gold in ₹','Rupee per dollar','10-yr G-sec'], rows=(d.scoreboard||[]).filter(function(x){return want.indexOf(x.k)>-1;});
+  var opens=new Date((d.auto_refreshed||d.updated)+'T00:00:00Z').getTime()+92*864e5;
+  if(d.edition) $('mpWhen').textContent=Date.now()<opens?d.edition+', opens '+new Date(opens).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):d.edition;
+}).catch(function(){});
+/* hero numbers: from Category Compass, which holds NSE data back three months (SEBI) */
+fetch('category-compass.json').then(function(r){return r.json();}).then(function(d){
+  var want=['large','mid','small'], rows=(d.categories||[]).filter(function(c){return want.indexOf(c.key)>-1;});
   if(!rows.length)return;
-  var last=rows.map(function(x){return x.asof||'';}).sort().pop();
-  $('numsAs').textContent='Since 1 January, from the '+(d.edition||'latest')+' Market Pulse'+(last?', to '+new Date(last).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):'')+'.';
-  $('numsList').innerHTML=rows.map(function(x){var c=x.tone==='up'?'up':x.tone==='down'?'down':'';
-    var L={'Nifty 50':'Nifty 50','Gold in ₹':'Gold, in rupees','Rupee per dollar':'Rupee against the dollar','10-yr G-sec':'10-year government bond yield'};
-    return '<div class="row"><dt>'+esc(L[x.k]||x.k)+'</dt><dd class="num '+c+'">'+esc(x.v)+'</dd></div>';}).join('');
+  var when=new Date(d.asof+'T00:00:00Z').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+  $('numsAs').textContent='Price to book against its usual level, on '+when+'. We hold market data back three months.';
+  $('numsList').innerHTML=rows.map(function(c){
+    var dear=c.pb>c.pb_median;
+    return '<div class="row"><dt>'+esc(c.name)+'</dt><dd class="num">'+esc(c.pb)+'</dd><span class="sub">'+esc(c.index)+', '+(dear?'dearer':'cheaper')+' than its usual '+esc(c.pb_median)+'</span></div>';}).join('');
 }).catch(function(){});
 
 /* quick SIP */

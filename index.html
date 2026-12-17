@@ -246,6 +246,8 @@
 /* Pull the four live figures so the homepage cannot drift from the page it links to. */
 fetch('content/market-pulse.json?v='+Date.now()).then(function(r){ return r.ok?r.json():null; }).then(function(d){
   if(!d) return;
+  // SEBI: education uses market prices at least three months old. Show nothing newer.
+  if(Date.now() < new Date((d.auto_refreshed||d.updated)+'T00:00:00Z').getTime()+92*864e5) return;
   var ed=document.getElementById('mp-ed'); if(ed) ed.textContent=d.edition||'monthly';
   var pick=['Nifty 50','Stocks up YTD','Rupee per dollar','Nifty 50 P/E'];
   var tiles=pick.map(function(k){
