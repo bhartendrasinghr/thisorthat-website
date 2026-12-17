@@ -495,7 +495,7 @@ $('lead-form').addEventListener('submit', async e => {
   function showPerson(a){
     const facts=[['City',a.city],['Assets they look after',a.aum_band],['Families they serve',a.clients_band]].filter(f=>f[1]);
     profile.innerHTML='<div class="kd-head">'+(a.photo?'<span class="kd-avatar"><img src="'+esc(a.photo)+'" alt=""></span>':'<span class="kd-avatar">'+esc(ini(a.name))+'</span>')+'<div><h2>'+esc(a.name)+'</h2>'+(a.firm?'<p class="kd-sub">'+esc(a.firm)+'</p>':'')+'</div></div>'+
-      '<div class="kd-verify"><span>AMFI registered mutual fund distributor</span>'+'<a class="kd-arn" href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" title="Check this ARN on AMFI">'+esc(a.reg)+'</a><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Check on AMFI</a>'+'</div>'+
+      '<div class="kd-verify"><span>AMFI registered mutual fund distributor</span>'+'<span class="kd-arn">'+esc(a.reg)+'</span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Check on AMFI</a>'+'</div>'+
       (facts.length?'<div class="kd-facts">'+facts.map(f=>'<div>'+esc(f[0])+'<b>'+esc(f[1])+'</b></div>').join('')+'</div>':'')+
       '<div class="kd-player" id="kd-player">'+(a.eps.length?player(a,0,false):'<p class="kd-note">No episode with '+esc(first(a.name))+' yet.</p>')+'</div>';
     profile.dataset.s=a.slug;
