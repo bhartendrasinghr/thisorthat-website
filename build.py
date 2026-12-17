@@ -1032,7 +1032,9 @@ def main():
     label_episode_overrides()
 
     print('\n→ Syncing the menu across pages...')
-    sync_nav()
+    # every page wears the homepage's header and footer (build/chrome.py)
+    import importlib.util as _u
+    _spec=_u.spec_from_file_location('chrome', ROOT/'build'/'chrome.py'); _c=_u.module_from_spec(_spec); _spec.loader.exec_module(_c); _c.main()
 
     print('\n→ Checking canonical + analytics tags...')
     sync_head_tags()

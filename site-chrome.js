@@ -1,0 +1,1 @@
+(function(){var b=document.getElementById('tc-burger'),m=document.getElementById('tc-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});})();

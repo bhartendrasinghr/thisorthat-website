@@ -42,6 +42,7 @@
 .money{font-family:var(--mono);font-weight:700;font-size:13px;opacity:.85;margin-top:3px}
 </style><link rel="stylesheet" href="/tw.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"How did your IPO really do? ThisOrThat with Bhartendra","item":"https://thisorthatshow.in/ipo-checker.html"}]},{"@type":"WebApplication","name":"How did your IPO really do? ThisOrThat with Bhartendra","url":"https://thisorthatshow.in/ipo-checker.html","description":"Look up any of the 541 NSE mainboard IPOs since 2016. See its listing day, its return since the issue price, what a lakh would be worth now, and how the same money would have done in the Nifty 50.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<link rel="stylesheet" href="site-chrome.css" />
 </head><body>
 <title>How did your IPO really do? ThisOrThat with Bhartendra</title>
 <meta name="description" content="Look up any of the 541 NSE mainboard IPOs since 2016. See its listing day, its return since the issue price, what a lakh would be worth now, and how the same money would have done in the Nifty 50." />
@@ -135,15 +136,14 @@ td button:focus-visible{outline:3px solid var(--mari)}
 @media (max-width:520px){.bar{grid-template-columns:90px 1fr 56px}.stat .v{font-size:30px}}
 @media (prefers-reduced-motion:no-preference){.track i{transition:width .5s ease}}
 </style>
-<header class="sticky top-0 z-50" style="backdrop-filter:blur(8px);background:color-mix(in srgb,var(--paper) 88%,transparent);border-bottom:1px solid var(--grid)">
-  <div style="max-width:1060px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px">
-    <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit">
-      <img src="logo.png" alt="ThisOrThat" style="width:36px;height:36px;border-radius:50%;object-fit:cover" />
-      <span style="font-weight:800;font-size:14px">ThisOrThat</span>
-    </a>
-    <nav class="sitenav" style="display:flex;gap:16px;font-size:13.5px;font-weight:600"><a href="episodes.html" class="">Episodes</a><a href="guests.html" class="">Guests</a><a href="be-a-guest.html" class="hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition">Be a guest</a><a href="market-pulse.html" class="">Pulse</a><a href="calculators.html" class="">Plan</a><a href="funds.html" class="">Funds</a><a href="articles.html" class="">Writing</a><a href="about.html" class="">About</a></nav>
+<header class="tc-top">
+  <div class="tc-wrap">
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research" aria-current="page">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a></nav>
+    <a class="tc-find" href="index.html#search">Search</a>
+    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>
   </div>
-</header>
+</header><span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="button" tabindex="-1"></button><span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>
 <div class="wrap">
   <header>
     <div class="eyebrow">This or That with Bhartendra · IPO data</div>
@@ -299,15 +299,26 @@ fetch("ipo-checker.json?v=" + Date.now())
   });
 </script>
 
-<footer style="background:var(--ink);color:var(--paper);margin-top:40px">
-  <div style="max-width:1060px;margin:0 auto;padding:40px 20px">
-    <div style="font-weight:800;font-size:15px">ThisOrThat</div>
-    <p style="font-size:12.5px;line-height:1.6;opacity:.68;margin:14px 0 0;max-width:72ch">
-      For education only. Not investment advice, not a recommendation, and not a ranking. It describes
-      companies that have already listed and says nothing about any IPO still to open. Past returns tell
-      you what happened, not what will. Before acting on any of it, speak to a SEBI registered investment adviser.
-    </p>
-    <p style="font-size:12px;opacity:.45;margin-top:16px">&copy; 2026 ThisOrThat. Data from the NSE.</p>
+<section class="tc-disc"><div class="tc-wrap"><p>For education only. Not investment advice, not a recommendation, and not a ranking. It describes companies that have already listed and says nothing about any IPO still to open. Past returns tell you what happened, not what will. Before acting on any of it, speak to a SEBI registered investment adviser.</p></div></section>
+<footer class="tc-foot">
+  <div class="tc-wrap">
+    <div class="tc-fcols">
+      <div>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
+<script src="site-chrome.js" defer></script>
 </body></html>

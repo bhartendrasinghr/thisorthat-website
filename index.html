@@ -512,7 +512,7 @@ footer :focus-visible{outline-color:var(--marigold)}
         <p class="muted" style="color:var(--on-dark-soft);max-width:34ch">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
-        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
       </ul></div>
       <div><h3>Research</h3><ul>
         <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
@@ -644,6 +644,7 @@ wire($('fq'),$('fResults'),true);
 [].forEach.call(document.querySelectorAll('.chip'),function(c){c.addEventListener('click',function(){var i=$('q');i.value=c.textContent;i.focus();i.dispatchEvent(new Event('input'));});});
 function focusSearch(){$('q').focus();$('q').scrollIntoView({block:'center'});}
 $('openSearch').addEventListener('click',focusSearch);
+if(location.hash==='#search')setTimeout(focusSearch,50);
 document.addEventListener('keydown',function(e){var t=e.target.tagName;if(e.key==='/'&&t!=='INPUT'&&t!=='TEXTAREA'){e.preventDefault();focusSearch();}});
 if(EPS.length) $('lede').textContent='Search '+inr(EPS.length)+' conversations, every mutual fund, 17 tools and our research in one place.';
 
