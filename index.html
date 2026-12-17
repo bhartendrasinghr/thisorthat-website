@@ -331,7 +331,7 @@ footer :focus-visible{outline-color:var(--marigold)}
         </div>
       </div>
       <aside class="nums" aria-labelledby="numsH">
-        <h2 id="numsH">Mutual fund categories, three months ago</h2>
+        <h2 id="numsH">Equity mutual fund categories, three months ago</h2>
         <p class="as" id="numsAs">From Market Pulse</p>
         <dl id="numsList"></dl>
         <a class="more" href="category-compass.html">All seven mutual fund categories</a>
@@ -656,7 +656,7 @@ fetch('category-compass.json').then(function(r){return r.json();}).then(function
   var want=['large','mid','small'], rows=(d.categories||[]).filter(function(c){return want.indexOf(c.key)>-1;});
   if(!rows.length)return;
   var when=new Date(d.asof+'T00:00:00Z').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
-  $('numsAs').textContent='Price to book against its usual level, on '+when+'. We hold market data back three months.';
+  $('numsAs').textContent='Price to book of the index each category is measured against, on '+when+'. We hold market data back three months.';
   $('numsList').innerHTML=rows.map(function(c){
     var dear=c.pb>c.pb_median;
     return '<div class="row"><dt>'+esc(c.name)+'</dt><dd class="num">'+esc(c.pb)+'</dd><span class="sub">'+esc(c.index)+', '+(dear?'dearer':'cheaper')+' than its usual '+esc(c.pb_median)+'</span></div>';}).join('');
