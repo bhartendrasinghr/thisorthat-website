@@ -55,3 +55,18 @@ p.max-w-md,p.max-w-lg,p.max-w-xl,div.max-w-md>p,div.max-w-lg>p,
 p[class*="max-w-[2"],p[class*="max-w-[3"],p[class*="max-w-[4"],p[class*="max-w-[5"]{max-width:65ch !important}
 h1[class*="max-w-"],h2[class*="max-w-"],h3[class*="max-w-"]{max-width:28ch !important}
 h1,h2{text-wrap:balance}
+
+/* Calmer look: colour is for numbers and the one action, not for whole cards */
+.bg-thatred.rounded-2xl,.bg-alert.rounded-2xl,.bg-gain.rounded-2xl,.bg-loss.rounded-2xl{background:#1A1813 !important;border-top:6px solid #FF302D}
+.bg-gain.rounded-2xl{border-top-color:#1F8A5B}
+/* Hovers settle to warm paper, not a flood of blue */
+.hover\:bg-navy:hover,.hover\:bg-thisblue:hover{background-color:#F6F4EE !important;color:#1A1813 !important}
+.hover\:bg-navy:hover *,.hover\:bg-thisblue:hover *{color:#1A1813 !important}
+.group:hover .group-hover\:text-cream,.group:hover .group-hover\:text-warmpaper{color:inherit !important}
+/* Small markers (numbered dots, icon tiles, initials) in quiet ink, keeping blue for buttons */
+.rounded-xl.bg-thisblue.w-10,.rounded-xl.bg-navy.w-10,.rounded-full.bg-navy.w-6,.avatar.bg-navy,.rounded-full.bg-navy.uppercase{background:#1A1813 !important;color:#FCFBF8 !important}
+.avatar.bg-navy{color:#FFC21F !important}
+/* Decorative motion off */
+.yt-frame-corner::before{animation:none !important}
+.border-2.border-navy.rounded-2xl,.border-2.border-thisblue.rounded-2xl{border-width:1px !important;border-color:#E1DDD1 !important}
+.text-thisblue\/40,.text-thisblue\/50,.text-thisblue\/60,.text-thisblue\/70,.text-navy\/30{color:#5C564B !important}
