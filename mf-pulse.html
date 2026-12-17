@@ -271,6 +271,7 @@
   <div id="defs" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 </section>
 
+<section class="max-w-7xl mx-auto px-6 pb-10"><p class="text-[13px] leading-relaxed text-ink-3 max-w-[76ch]" id="nextup">&nbsp;</p><p class="text-[12.5px] leading-relaxed text-ink-3 mt-2 max-w-[80ch]" id="sources">&nbsp;</p></section>
 <section class="tc-disc"><div class="tc-wrap"><p>Nothing here is investment advice, a recommendation, or a forecast. It describes what has already happened. A category taking in money is not a category you should buy, and a category losing money is not one you should sell. Before acting on any of it, speak to a SEBI registered investment adviser.</p><p>Looking for what the market did to your own portfolio instead? Market Pulse is the other half of this page.</p><p>And if you want to know who actually moves this money: 678 mutual fund distributors were surveyed by Wealthy and Monitor Deloitte. We put the whole study on one page. The quiet army .</p></div></section>
 <footer class="tc-foot">
   <div class="tc-wrap">
@@ -942,7 +943,7 @@ Promise.all([
   var srcs = (c.sources||[]).slice();
   if(d.note_pdf) srcs.push({k:'AMFI monthly note, '+d.month, url:d.note_pdf});
   $('sources').innerHTML = 'Source: ' + srcs.map(function(s){
-    return '<a class="underline hover:text-cream/75" href="'+esc(s.url)+
+    return '<a class="underline hover:text-ink" href="'+esc(s.url)+
       '" target="_blank" rel="noopener">'+esc(s.k)+'</a>';
   }).join(' &middot; ') + '.';
   $('nextup').textContent = c.next_update || footLine;
