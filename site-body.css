@@ -48,3 +48,4 @@ main .tracking-widest,body > section .tracking-widest,main .tracking-wider,body 
 section.bg-thisblue:not([data-tc-hero]),section.bg-navy:not([data-tc-hero]){background:#1A1813 !important}
 section.bg-thisblue:not([data-tc-hero]) .text-mustard,section.bg-navy:not([data-tc-hero]) .text-mustard{color:#FFC21F !important}
 [data-tc-hero] .uppercase,[data-tc-hero] [class*="tracking-"]:not(h1):not(h2){text-transform:none !important;letter-spacing:0 !important}
+.kicker{text-transform:none !important;letter-spacing:0 !important;font-size:14px !important}
