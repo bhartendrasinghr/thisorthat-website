@@ -14,9 +14,9 @@ SKIP = {'index.html', 'home-preview.html', 'brand.html'}
 
 SECTIONS = [
     ('Funds', 'funds.html', r'^(funds|category-compass)\.html$'),
-    ('Conversations', 'episodes.html', r'^(episodes|episode-detail|ep-.*|guests|guest-detail|be-a-guest|quiet-army)\.html$'),
+    ('Conversations', 'episodes.html', r'^(episodes|episode-detail|ep-.*|guests|guest-detail|quiet-army)\.html$'),
     ('Research', 'index.html#research', r'^(market-pulse|mf-pulse|ipo-checker|ipo-tracker|articles|article-detail|feed)\.html$'),
-    ('Tools', 'calculators.html', r'^(calculators|calc-.*|asset-allocator|money-person)\.html$'),
+    ('Tools', 'calculators.html', r'^(calculators|calc-.*|asset-allocator)\.html$'),
     ('Learn', 'index.html#learn', r'^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)\.html$'),
 ]
 
@@ -28,9 +28,13 @@ def header(name):
     for t, h, rx in SECTIONS:
         cur = ' aria-current="page"' if re.match(rx, name) else ''
         links.append(f'<a href="{h}"{cur}>{t}</a>')
+    cur_g = ' aria-current="page"' if name == 'be-a-guest.html' else ''
+    cur_h = ' aria-current="page"' if name == 'money-person.html' else ''
     return ('<header class="tc-top">\n  <div class="tc-wrap">\n'
             '    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>\n'
-            '    <nav class="tc-menu" id="tc-menu" aria-label="Main">' + ''.join(links) + '</nav>\n'
+            '    <nav class="tc-menu" id="tc-menu" aria-label="Main">' + ''.join(links) + f'<a class="tc-phone" href="be-a-guest.html"{cur_g}>Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>\n'
+            f'    <a class="tc-guest" href="be-a-guest.html"{cur_g}>Be a guest</a>\n'
+            f'    <a class="tc-human" href="money-person.html"{cur_h}>Talk to a human</a>\n'
             '    <a class="tc-find" href="index.html#search">Search</a>\n'
             '    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>\n'
             '  </div>\n</header>' + STUBS)

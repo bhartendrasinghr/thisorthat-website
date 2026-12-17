@@ -12,7 +12,7 @@
 .tc-find:hover{border-color:#1A1813}
 .tc-burger{display:none;margin-left:auto;background:none;border:1px solid #8E8574;border-radius:6px;padding:8px 12px;font:700 15px "Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;color:#1A1813;cursor:pointer}
 .tc-top :focus-visible,.tc-foot :focus-visible{outline:3px solid #0249B1;outline-offset:3px;border-radius:6px}
-@media (max-width:900px){
+@media (max-width:1100px){
   .tc-menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#FCFBF8;border-bottom:1px solid #E1DDD1;padding:8px 24px 16px}
   .tc-menu.open{display:flex}
   .tc-menu a{padding:12px 0;border-bottom:1px solid #E1DDD1;border-radius:0}
@@ -35,3 +35,13 @@
 /* Labels: the homepage uses plain sentence-case labels, not spaced-out capitals */
 main [class*="tracking-[0.3em]"],main [class*="tracking-[0.25em]"],main [class*="tracking-[0.2em]"],main [class*="tracking-widest"],
 body > section [class*="tracking-[0.3em]"],body > section [class*="tracking-[0.25em]"],body > section [class*="tracking-[0.2em]"],body > section [class*="tracking-widest"]{text-transform:none !important;letter-spacing:0 !important;font-size:14px !important}
+/* Be a guest (gold outline) and Talk to a human (the blue action) */
+.tc-guest,.tc-human{display:inline-flex;align-items:center;white-space:nowrap;text-decoration:none;font:700 15px "Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;padding:8px 14px;border-radius:999px;transition:background-color .15s ease}
+.tc-guest{border:2px solid #FFC21F;background:rgba(255,194,31,.15);color:#1A1813}
+.tc-guest:hover,.tc-guest[aria-current="page"]{background:#FFC21F}
+.tc-human{background:#0249B1;color:#FCFBF8;border:2px solid #0249B1}
+.tc-human:hover{background:#01367F;border-color:#01367F}
+.tc-menu .tc-phone{display:none}
+@media (max-width:1100px){.tc-top .tc-guest,.tc-top .tc-find{display:none}.tc-menu .tc-phone{display:block}}
+@media (max-width:1100px){.tc-top .tc-human{margin-left:auto}.tc-top .tc-burger{margin-left:0}}
+@media (max-width:440px){.tc-top .tc-wrap{gap:12px}.tc-top .tc-brand{font-size:0;gap:0}.tc-human{padding:6px 12px;font-size:14px}}

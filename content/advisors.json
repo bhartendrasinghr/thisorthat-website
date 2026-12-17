@@ -11,20 +11,24 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Director, Sapient Wealth Advisors and Brokers Pvt Ltd"
+      "firm": "Director, Sapient Wealth Advisors and Brokers Pvt Ltd",
+      "city": "Mumbai",
+      "aum_band": "Above ₹1,000 Cr"
     },
     {
       "active": true,
       "name": "Vijai Mantri",
       "featured": false,
       "guest_slug": "vijai-mantri",
-      "photo": "",
+      "photo": "/media/vijai-mantri-headshot.jpg",
       "reg": "ARN-346147",
       "consent_confirmed": false,
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Founder, VMFS"
+      "firm": "Founder, VMFS",
+      "city": "Mumbai",
+      "aum_band": "₹250 to 1,000 Cr"
     },
     {
       "active": true,
@@ -37,7 +41,8 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": ""
+      "firm": "",
+      "city": "Mumbai"
     },
     {
       "active": true,
@@ -50,33 +55,38 @@
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Certified Financial Planner"
+      "firm": "Certified Financial Planner",
+      "city": "Mumbai"
     },
     {
       "active": true,
       "name": "Sneha Jain",
       "featured": false,
       "guest_slug": "sneha-jain",
-      "photo": "",
+      "photo": "/media/sneha-jain-headshot.jpg",
       "reg": "ARN-109017",
       "consent_confirmed": false,
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "CEO, Wealth Trust"
+      "firm": "CEO, Wealth Trust",
+      "city": "Mumbai",
+      "aum_band": "₹50 to 250 Cr"
     },
     {
       "active": true,
       "name": "Vishesh Gandhi",
       "featured": false,
       "guest_slug": "vishesh-gandhi",
-      "photo": "",
+      "photo": "/media/vishesh-gandhi-headshot.jpg",
       "reg": "ARN-161706",
       "consent_confirmed": false,
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Mutual Fund Distributor"
+      "firm": "Mutual Fund Distributor",
+      "city": "Mumbai",
+      "aum_band": "₹50 to 250 Cr"
     },
     {
       "name": "Viral Bhatt",
@@ -84,10 +94,12 @@
       "reg": "ARN-95076",
       "firm": "",
       "guest_slug": "viral-bhatt",
-      "photo": "",
+      "photo": "/media/viral-bhatt.jpg",
       "blurb": "",
       "specialties": [],
-      "active": true
+      "active": true,
+      "city": "Mumbai",
+      "aum_band": "₹50 to 250 Cr"
     },
     {
       "name": "Gajendra Kothari",
@@ -95,23 +107,27 @@
       "reg": "ARN-79003",
       "firm": "",
       "guest_slug": "gajendra-kothari",
-      "photo": "",
+      "photo": "/media/gajendra-kothari.jpg",
       "blurb": "",
       "specialties": [],
-      "active": true
+      "active": true,
+      "city": "Mumbai",
+      "aum_band": "Above ₹1,000 Cr"
     },
     {
       "active": true,
       "name": "Kirtan Shah",
       "featured": false,
       "guest_slug": "kirtan-shah",
-      "photo": "",
+      "photo": "/media/kirtan-shah-headshot.jpg",
       "reg": "ARN-306070",
       "consent_confirmed": false,
       "type": "Mutual Fund Distributor",
       "blurb": "",
       "specialties": [],
-      "firm": "Founder, Credence Wealth, Mutual Fund Distributor"
+      "firm": "Founder, Credence Wealth, Mutual Fund Distributor",
+      "city": "Mumbai",
+      "aum_band": "Above ₹1,000 Cr"
     },
     {
       "active": false,
