@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>ThisOrThat with Bhartendra: straight answers about your money</title>
+<meta name="description" content="Deep conversations with the people who run India’s money, a lookup for every mutual fund, monthly research and honest calculators. Education, never advice." />
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Hanken+Grotesk:wght@400;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet" />
+<style>
+/* Hallmark · v2.0.0 · theme: TOT brand system v1.0 from CLAUDE.md (by request) · genre: editorial · shape: Index-First with search as the signature · job: find a straight answer, the action in the hero · hero: split, headline and search left, the latest episode right · nav: wordmark, five section links, a search button · footer: mast with the wordmark over three link columns and the legal line · posture: committed (marigold stage and band, per brand) · signature: one search box over every conversation, fund, tool and study */
+/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: P, the tools section leans on a list; a live figure from the owner's chosen library carries it */
+/* Hallmark · waive 80 · the owner asked for Hairline figures by name · it is an interactive chart that answers the pointer, not decoration */
+:root{
+  --paper:#FCFBF8; --paper-2:#F6F4EE; --ink:#1A1813; --ink-soft:#5C564B; --line:#E1DDD1; --line-strong:#8E8574;
+  --marigold:#FFC21F; --marigold-deep:#D99B00; --goldink:#8F6600;
+  --blue:#0249B1; --blue-press:#01367F; --red:#FF302D; --gain:#1B7A50; --white:#FFFEFA; --on-blue:#FCFBF8; --veil:rgba(252,251,248,.96); --rule-dark:rgba(252,251,248,.18); --chip-edge:rgba(26,24,19,.35); --gap:32px;
+  --dark:#1A1813; --on-dark:#FCFBF8; --on-dark-soft:#C9C3B5;
+  --shadow:0 12px 32px rgba(26,24,19,.10);
+  --f-display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --f-body:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --r-sm:6px; --r-md:12px; --r-lg:18px; --r-xl:36px;
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s6:48px; --s8:64px; --s12:96px;
+  --wrap:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:var(--r-sm);transition:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--s3)}
+h1,h2,h3{text-wrap:balance;font-family:var(--f-display);font-weight:800;letter-spacing:-0.03em;line-height:1.02;margin:0;overflow-wrap:break-word;min-width:0}
+.num{font-family:var(--f-mono);font-weight:700;font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-soft)}
+.label{font-size:14px;font-weight:700;color:var(--goldink)}
+.skip,.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip:focus{width:auto;height:auto;clip:auto;clip-path:none;left:var(--s2);top:var(--s2);z-index:99;background:var(--white);padding:var(--s1) var(--s2)}
+
+/* ---------- nav ---------- */
+.top{position:sticky;top:0;z-index:40;background:var(--veil);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:var(--s3);height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--f-display);font-weight:800;font-size:19px;letter-spacing:-0.02em}
+.brand img{width:40px;height:40px;border-radius:50%}
+.menu{display:flex;gap:4px;margin-left:auto}
+.menu a{text-decoration:none;font-weight:700;font-size:15.5px;padding:var(--s1) 12px;border-radius:var(--r-sm);transition:background-color .15s ease}
+.menu a:hover{background:var(--paper-2)}
+.menu a:active{background:var(--line)}
+.find{display:inline-flex;align-items:center;gap:var(--s1);border:1px solid var(--line-strong);background:var(--white);color:var(--ink);font:700 15px var(--f-body);padding:var(--s1) 12px;border-radius:999px;cursor:pointer;transition:border-color .15s ease}
+.find:hover{border-color:var(--ink)}
+.find:active{background:var(--paper-2)}
+.find kbd{font-family:var(--f-mono);font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 8px;color:var(--ink-soft)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line-strong);border-radius:var(--r-sm);padding:var(--s1) 12px;font:700 15px var(--f-body);color:var(--ink);cursor:pointer}
+.burger:active{background:var(--paper-2)}
+@media (max-width:900px){
+  .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:var(--s1) var(--s3) var(--s2)}
+  .menu.open{display:flex}
+  .menu a{padding:12px 0;border-bottom:1px solid var(--line);border-radius:0}
+  .burger{display:inline-block}
+  .find{margin-left:0}
+  .find kbd{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{padding:var(--s4) 0 var(--s6)}
+.stage{background:var(--marigold);border-radius:var(--r-xl);padding:var(--s6);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap);align-items:center}
+.stage h1{font-size:clamp(44px,6.4vw,84px);line-height:.96}
+.stage .lede{font-size:clamp(18px,1.6vw,21px);margin:var(--s3) 0 0;max-width:30ch}
+.searchbox{position:relative;margin-top:var(--s4)}
+.searchbox form{display:flex;background:var(--white);border:2px solid var(--ink);border-radius:var(--r-lg);overflow:hidden}
+.searchbox input{flex:1;min-width:0;border:0;background:transparent;font:400 18px/1 var(--f-body);color:var(--ink);height:48px;margin:8px 0;padding:0 var(--s3)}
+.searchbox input::placeholder{color:var(--ink-soft)}
+.searchbox input:focus{outline:none}
+.searchbox form:focus-within{box-shadow:0 0 0 3px var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);background:var(--blue);color:var(--on-blue);font:700 16px var(--f-body);border:0;border-radius:var(--r-md);padding:16px var(--s3);text-decoration:none;cursor:pointer;transition:background-color .15s ease,transform .15s ease}
+.btn:hover{background:var(--blue-press)}
+.btn:active{transform:translateY(1px)}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+.searchbox .btn{padding:12px var(--s3);margin:8px;border-radius:var(--r-md)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1);margin-top:var(--s2)}
+.chip{font:700 14.5px var(--f-body);background:transparent;border:1px solid var(--chip-edge);color:var(--ink);border-radius:999px;padding:12px 16px;cursor:pointer;transition:background-color .15s ease}
+.chip:hover{border-color:var(--ink)}
+.chip:active{background:var(--paper-2)}
+.results{position:absolute;left:0;right:0;top:calc(100% + var(--s1));background:var(--white);border-radius:var(--r-lg);box-shadow:var(--shadow);max-height:min(70vh,560px);overflow:auto;z-index:30;padding:var(--s1)}
+.results[hidden]{display:none}
+.rgroup{padding:var(--s1) 12px 0;font-size:13.5px;font-weight:700;color:var(--goldink)}
+.ritem{display:flex;gap:12px;align-items:baseline;padding:12px;border-radius:var(--r-md);text-decoration:none}
+.ritem[aria-selected="true"],.ritem:hover{background:var(--paper-2)}
+.ritem b{font-weight:700}
+.ritem small{color:var(--ink-soft);font-size:14px;margin-left:auto;white-space:nowrap}
+.rempty{padding:var(--s2) 12px;color:var(--ink-soft)}
+.nowfig{margin:0}
+.now{background:var(--dark);color:var(--on-dark);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;display:block;transition:transform .2s ease}
+.now:hover{transform:translateY(-3px)}
+.now .pic{aspect-ratio:16/9;background:var(--ink)}
+.now .pic img{width:100%;height:100%;object-fit:cover}
+.now .txt{padding:var(--s3)}
+.now .txt span{font-size:14px;color:var(--marigold)}
+.now .txt h2{font-size:22px;line-height:1.15;letter-spacing:-0.015em;margin-top:var(--s1)}
+.now .txt p{margin:var(--s1) 0 0;color:var(--on-dark-soft);font-size:15px}
+@media (max-width:900px){
+  .stage{grid-template-columns:minmax(0,1fr);padding:var(--s4) var(--s3);border-radius:var(--r-lg)}
+}
+
+/* ---------- sections ---------- */
+section.band{padding:var(--s12) 0;border-top:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s6)}
+.head h2{font-size:clamp(32px,4.2vw,52px);max-width:18ch}
+.head p{margin:var(--s2) 0 0;max-width:46ch;color:var(--ink-soft)}
+.more{font-weight:700;text-decoration:none;border-bottom:2px solid var(--marigold-deep);padding-bottom:2px;white-space:nowrap;transition:border-color .15s ease}
+.more:hover{border-color:var(--ink)}
+.more:active{color:var(--ink-soft)}
+
+/* conversations */
+.eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.ep{text-decoration:none;display:block}
+.ep .pic{aspect-ratio:16/9;border-radius:var(--r-md);overflow:hidden;background:var(--paper-2)}
+.ep .pic img{width:100%;height:100%;object-fit:cover}
+.ep .pic{transition:box-shadow .2s ease}
+.ep:hover .pic{box-shadow:0 0 0 3px var(--marigold-deep)}
+.ep:active .pic{box-shadow:0 0 0 3px var(--ink)}
+.ep h3{font:700 17px/1.35 var(--f-body);letter-spacing:-0.005em;margin-top:var(--s2)}
+.ep p{margin:8px 0 0;font-size:14.5px;color:var(--ink-soft)}
+.guests{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--line);font-size:15.5px}
+.guests a{text-decoration:none;color:var(--ink-soft)}
+.guests a:hover{color:var(--ink);text-decoration:underline}
+@media (max-width:900px){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.eps{grid-template-columns:minmax(0,1fr)}}
+
+/* funds */
+.funds{background:var(--dark);color:var(--on-dark);border-top:0}
+.funds .head p{color:var(--on-dark-soft)}
+.fgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap);align-items:start}
+.flook{position:relative}
+.flook input{width:100%;font:400 18px/1 var(--f-body);height:52px;padding:0 var(--s3);border-radius:var(--r-lg);border:2px solid var(--on-dark);background:var(--paper);color:var(--ink)}
+.flook input:focus{outline:none;box-shadow:0 0 0 3px var(--marigold)}
+.flook .results{color:var(--ink)}
+.fstat{display:flex;gap:var(--s6);margin-top:var(--s4);flex-wrap:wrap}
+.fstat div{font-size:15px;color:var(--on-dark-soft)}
+.fstat .num{font-variant-numeric:tabular-nums;display:block;font-size:34px;color:var(--on-dark);letter-spacing:-0.02em}
+.flinks{list-style:none;margin:0;padding:0}
+.flinks li{border-top:1px solid var(--rule-dark)}
+.flinks a{display:block;padding:var(--s2) 0;text-decoration:none}
+.flinks b{display:block;font:800 20px var(--f-display);letter-spacing:-0.01em}
+.flinks span{color:var(--on-dark-soft);font-size:15.5px}
+.flinks a:hover b{color:var(--marigold)}
+.funds .more{border-color:var(--marigold)}
+.funds :focus-visible{outline-color:var(--marigold)}
+@media (max-width:900px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* research: an index, newest first */
+.index{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.index li{border-bottom:1px solid var(--line)}
+.index a{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) minmax(0,auto);gap:var(--s3);align-items:baseline;padding:var(--s3) 0;text-decoration:none}
+.index .when{font-size:15px;color:var(--ink-soft)}
+.index h3{font-size:clamp(22px,2.4vw,30px);letter-spacing:-0.02em;line-height:1.1}
+.index p{margin:8px 0 0;color:var(--ink-soft);font-size:16px;max-width:60ch}
+.index .go{font-weight:700;font-size:15px}
+.index a:hover h3{color:var(--blue)}
+@media (max-width:760px){.index a{grid-template-columns:minmax(0,1fr);gap:4px}.index .go{display:none}}
+
+/* tools */
+.tgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gap);align-items:start}
+.figure{background:var(--paper-2);border-radius:var(--r-lg);padding:var(--s3);
+  --hairline-plate:var(--paper-2); --hairline-hi:var(--ink); --hairline-edge:var(--ink); --hairline-mid:var(--line-strong); --hairline-lo:var(--line); --hairline-stroke:1}
+.figure p{margin:var(--s2) 0 0;font-size:15px;color:var(--ink-soft)}
+.tcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--gap)}
+.tcols h3{font:700 15px var(--f-body);letter-spacing:0;color:var(--goldink);margin-bottom:var(--s1)}
+.tcols ul{list-style:none;margin:0;padding:0}
+.tcols li a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+.tcols li a span{display:block;font-weight:400;font-size:14.5px;color:var(--ink-soft)}
+.tcols li a:hover{color:var(--blue)}
+@media (max-width:900px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.tcols{grid-template-columns:minmax(0,1fr)}}
+
+/* learn */
+.guides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.guide{display:block;text-decoration:none;background:var(--paper-2);border-radius:var(--r-lg);padding:var(--s4) var(--s3);transition:background-color .15s ease}
+.guide:hover{background:var(--line)}
+.guide h3{font-size:24px;letter-spacing:-0.02em;line-height:1.1}
+.guide p{margin:var(--s1) 0 0;color:var(--ink-soft);font-size:15.5px}
+.guide.wide{grid-column:span 2}
+@media (max-width:900px){.guides{grid-template-columns:minmax(0,1fr)}.guide.wide{grid-column:auto}}
+
+/* weekly band */
+.weekly{background:var(--marigold);border-top:0}
+.weekly .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);flex-wrap:wrap}
+.weekly h2{font-size:clamp(32px,4.4vw,56px);max-width:14ch}
+.weekly p{margin:var(--s2) 0 0;max-width:40ch}
+
+/* footer */
+footer{background:var(--dark);color:var(--on-dark);padding:var(--s8) 0 var(--s4)}
+.fcols{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:var(--gap)}
+footer .brand{color:var(--on-dark)}
+footer h3{font:700 15px var(--f-body);letter-spacing:0;color:var(--marigold);margin-bottom:var(--s1)}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:block;padding:4px 0;text-decoration:none;color:var(--on-dark-soft)}
+footer li a:hover{color:var(--on-dark)}
+footer :focus-visible{outline-color:var(--marigold)}
+.legal{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--rule-dark);font-size:14.5px;color:var(--on-dark-soft);max-width:80ch}
+@media (max-width:760px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:0s !important;animation-duration:0s !important}
+  .now:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="funds.html">Funds</a>
+      <a href="episodes.html">Conversations</a>
+      <a href="#research">Research</a>
+      <a href="calculators.html">Tools</a>
+      <a href="#learn">Learn</a>
+    </nav>
+    <button class="find" type="button" id="openSearch" aria-label="Search the site">Search <kbd>/</kbd></button>
+    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. Hero: the question a visitor came with -->
+<section class="hero">
+  <div class="wrap">
+    <div class="stage">
+      <div>
+        <h1>Straight answers about your money.</h1>
+        <p class="lede" id="lede">Search every conversation, fund, tool and study in one place.</p>
+        <div class="searchbox" id="heroSearch">
+          <form action="episodes.html" method="get" role="search">
+            <label for="q" class="sr">Search conversations, funds, tools and research</label>
+            <input id="q" name="q" type="search" autocomplete="off" placeholder="Try SIP, retirement, gold or a fund name" aria-autocomplete="list" aria-controls="qResults" aria-expanded="false" />
+            <button class="btn" type="submit">Search</button>
+          </form>
+          <div class="results" id="qResults" role="listbox" hidden></div>
+          <div class="chips" aria-label="Popular topics">
+            <button class="chip" type="button">SIP</button>
+            <button class="chip" type="button">Retirement</button>
+            <button class="chip" type="button">Gold</button>
+            <button class="chip" type="button">Home loan</button>
+            <button class="chip" type="button">Global investing</button>
+          </div>
+        </div>
+      </div>
+      <figure class="nowfig">
+      <a class="now" id="now" href="episodes.html">
+        <div class="pic"></div>
+        <div class="txt"><span>Latest conversation</span><h2>Watch the newest episode</h2><p>New most weeks</p></div>
+      </a>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Conversations -->
+<section class="band" id="conversations">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Conversations with the people who run India’s money</h2>
+        <p id="convoLine">Fund house CEOs, fund managers and planners, asking the questions you would ask.</p>
+      </div>
+      <a class="more" href="episodes.html">See all conversations</a>
+    </div>
+    <div class="eps" id="eps"><noscript><p><a href="episodes.html">Browse every conversation</a></p></noscript></div>
+    <div class="guests" id="guests" aria-label="Guests"></div>
+  </div>
+</section>
+
+<!-- 3. Funds -->
+<section class="band funds" id="funds">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Look up any mutual fund</h2>
+        <p>Returns, the worst year and the deepest fall, from AMFI’s own data.</p>
+      </div>
+    </div>
+    <div class="fgrid">
+      <div>
+        <div class="flook" id="fundSearch">
+          <label for="fq" class="sr">Fund name</label>
+          <input id="fq" type="search" autocomplete="off" placeholder="Type a fund or fund house, for example Parag Parikh" aria-autocomplete="list" aria-controls="fResults" aria-expanded="false" />
+          <div class="results" id="fResults" role="listbox" hidden></div>
+        </div>
+        <div class="fstat">
+          <div><span class="num" id="fCount">1,819</span>open ended funds</div>
+          <div><span class="num" id="hCount">55</span>fund houses</div>
+          <div><span class="num" id="fAsof">30 Oct 2026</span>NAVs as of</div>
+        </div>
+      </div>
+      <ul class="flinks">
+        <li><a href="category-compass.html"><b>Which category, right now?</b><span>Seven equity categories, scored monthly.</span></a></li>
+        <li><a href="understanding-mutual-funds.html"><b>All 42 categories, explained</b><span>The rule each one must follow.</span></a></li>
+        <li><a href="multicap-vs-flexicap.html"><b>Multi cap or flexi cap?</b><span>What the rulebook actually says.</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Research -->
+<section class="band" id="research">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Research you can check</h2>
+        <p>Every number shows its source and date.</p>
+      </div>
+    </div>
+    <ul class="index">
+      <li><a href="market-pulse.html"><span class="when" id="mpWhen">Monthly</span><div><h3>Market Pulse</h3><p>Oil, the rupee and rates, and what they did to you.</p></div><span class="go">Read</span></a></li>
+      <li><a href="mf-pulse.html"><span class="when" id="mfWhen">Monthly</span><div><h3>Mutual Fund Industry Pulse</h3><p>Where India’s fund money went this month.</p></div><span class="go">Read</span></a></li>
+      <li><a href="ipo-checker.html"><span class="when">Study</span><div><h3>Did your IPO make money?</h3><p>All 541 NSE mainboard listings since 2016, checked.</p></div><span class="go">Check yours</span></a></li>
+          </ul>
+  </div>
+</section>
+
+<!-- 5. Tools -->
+<section class="band" id="tools">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Tools that do the maths with you</h2>
+        <p>Nothing you type leaves your browser.</p>
+      </div>
+      <a class="more" href="calculators.html">See all tools</a>
+    </div>
+    <div class="tgrid">
+      <div class="figure">
+        <div id="plot" style="width:100%"></div>
+        <p>Move across the chart. Every tool here starts from your own numbers, not an average.</p>
+      </div>
+      <div class="tcols">
+        <div><h3>Grow</h3><ul>
+          <li><a href="calc-sip-reality.html">SIP reality check</a></li>
+          <li><a href="calc-crore-ladder.html">The crore ladder</a></li>
+          <li><a href="asset-allocator.html">Asset allocator</a></li>
+        </ul></div>
+        <div><h3>Retire</h3><ul>
+          <li><a href="calc-retirement.html">Real retirement calculator</a></li>
+          <li><a href="calc-buckets.html">Three buckets planner</a></li>
+          <li><a href="calc-swp.html">SWP calculator</a></li>
+        </ul></div>
+        <div><h3>Home</h3><ul>
+          <li><a href="calc-rentbuy.html">Rent or buy</a></li>
+          <li><a href="calc-prepay.html">Home loan prepayment</a></li>
+        </ul></div>
+        <div><h3>Plan</h3><ul>
+          <li><a href="calc-goal.html">Goal planner</a></li>
+          <li><a href="calc-plan.html">Full financial plan</a></li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Learn -->
+<section class="band" id="learn">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Start here if money feels confusing</h2>
+        <p>That’s the system’s fault, not yours. These guides untangle it.</p>
+      </div>
+    </div>
+    <div class="guides">
+      <a class="guide" href="asset-classes.html"><h3>Every place your money can live</h3><p>Equity, fixed income, gold, real estate and more, mapped by risk and return.</p></a>
+      <a class="guide" href="wealth-levers.html"><h3>The three levers of wealth</h3><p>Saving, return and time. Try all three.</p></a>
+      <a class="guide" href="ways-to-invest-in-equity.html"><h3>Ways to invest in equity</h3><p>From a single share to PMS and AIFs.</p></a>
+      <a class="guide" href="understanding-mutual-funds.html"><h3>Understanding your mutual funds</h3><p>All 42 SEBI categories, family by family.</p></a>
+          </div>
+  </div>
+</section>
+
+<!-- 7. Weekly -->
+<section class="band weekly">
+  <div class="wrap">
+    <div>
+      <h2>A new conversation most weeks</h2>
+      <p>Subscribe on YouTube and the next one finds you.</p>
+    </div>
+    <a class="btn" href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="brand" href="/"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="muted" style="color:var(--on-dark-soft);max-width:34ch">Deep conversations about money, for Indian investors. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+  </div>
+</footer>
+
+<script src="episodes.js"></script>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id);};
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c];});}
+function inr(n){return Number(n).toLocaleString('en-IN');}
+var EPS=window.EPISODES||[], GUESTS=window.GUESTS||[];
+function clean(t){t=String(t||'').split(' | ')[0];var m=t.match(/^(.{20,}?)\s+I\s*(?=[A-Z][a-z]+ [A-Z])([^0-9]*)$/);return (m?m[1]:t).trim();}
+function epUrl(id){return window.epHref?window.epHref(id):'episode-detail.html?v='+encodeURIComponent(id);}
+
+/* menu */
+$('burger').addEventListener('click',function(){var m=$('menu'),o=m.classList.toggle('open');this.setAttribute('aria-expanded',String(o));});
+
+/* ---------- conversations ---------- */
+if(EPS.length){
+  var h=EPS[0];
+  $('now').href=epUrl(h.id);
+  $('now').innerHTML='<div class="pic"><img src="'+esc(h.thumb)+'" alt="" width="480" height="270" /></div>'+
+    '<div class="txt"><span>Latest conversation</span><h2>'+esc(clean(h.title))+'</h2><p>'+esc(h.guest)+'</p></div>';
+  $('eps').innerHTML=EPS.slice(1,4).map(function(e){
+    return '<a class="ep" href="'+epUrl(e.id)+'"><div class="pic"><img src="'+esc(e.thumb)+'" alt="" loading="lazy" width="480" height="270" /></div>'+
+      '<h3>'+esc(clean(e.title))+'</h3><p>'+esc(e.guest)+'</p></a>';}).join('');
+  $('convoLine').textContent=inr(EPS.length)+' conversations with '+inr(GUESTS.length)+' guests, asking the questions you would ask.';
+}
+if(GUESTS.length){
+  $('guests').innerHTML=GUESTS.slice().sort(function(a,b){return (b.eps||0)-(a.eps||0);}).slice(0,5).map(function(g){
+    return '<a href="guest-detail.html?g='+encodeURIComponent(g.name)+'">'+esc(g.name)+'</a>';}).join('')+
+    '<a href="guests.html"><b>All guests</b></a>';
+}
+
+/* ---------- the search index ---------- */
+var STATIC=[
+ ['Tools','SIP reality check','calc-sip-reality.html','sip returns sensex range'],
+ ['Tools','Honest SIP calculator','calc-sip.html','sip corpus start early'],
+ ['Tools','The crore ladder','calc-crore-ladder.html','crore sip target fd'],
+ ['Tools','Become a crorepati','calc-crorepati.html','crore invest save'],
+ ['Tools','Asset allocator','asset-allocator.html','allocation equity debt gold cash'],
+ ['Tools','Equity fund portfolio builder','calc-mf-portfolio.html','mutual fund portfolio sip lumpsum'],
+ ['Tools','Real retirement calculator','calc-retirement.html','retirement corpus inflation'],
+ ['Tools','Three buckets retirement planner','calc-buckets.html','retirement buckets income'],
+ ['Tools','SWP calculator','calc-swp.html','swp withdrawal retirement income'],
+ ['Tools','Rent or buy','calc-rentbuy.html','home house rent buy property'],
+ ['Tools','Home loan prepayment','calc-prepay.html','home loan emi prepay interest'],
+ ['Tools','Dream home plan','calc-dreamhome.html','home house afford emi down payment'],
+ ['Tools','Goal planner','calc-goal.html','goal child education wedding'],
+ ['Tools','Full financial plan','calc-plan.html','plan goals sip'],
+ ['Tools','Lifestyle inflation tracker','calc-lifestyle.html','lifestyle inflation savings rate'],
+ ['Tools','Rule of 72','calc-rule72.html','double money rate'],
+ ['Tools','Three levers of wealth','wealth-levers.html','save return time compounding'],
+ ['Research','Market Pulse','market-pulse.html','oil rupee rates inflation repo market'],
+ ['Research','Mutual Fund Industry Pulse','mf-pulse.html','amfi aum sip flows industry'],
+ ['Research','Did your IPO make money?','ipo-checker.html','ipo listing nse study'],
+ ['Research','Every mainboard IPO since 2021','ipo-tracker.html','ipo tracker listing'],
+ ['Research','Category compass','category-compass.html','category valuation momentum flexi mid small large cap'],
+ ['Learn','Every place your money can live','asset-classes.html','asset classes gold real estate crypto debt equity'],
+ ['Learn','Understanding your mutual funds','understanding-mutual-funds.html','sebi categories benchmark mutual fund'],
+ ['Learn','Ways to invest in equity','ways-to-invest-in-equity.html','shares ipo pms aif esop unlisted'],
+ ['Learn','Multi cap or flexi cap?','multicap-vs-flexicap.html','multicap flexicap mutual fund'],
+ ['Learn','Writing','articles.html','articles essays notes']
+];
+var FUNDS=null, fundLoad=null;
+function loadFunds(){
+  if(fundLoad) return fundLoad;
+  fundLoad=fetch('fund-index.json').then(function(r){return r.json();}).then(function(d){
+    FUNDS=d;
+    $('fCount').textContent=inr(d.funds.length); $('hCount').textContent=inr(d.houses.length);
+    var p=String(d.asOf||'').split('-'); if(p.length===3) $('fAsof').textContent=+p[0]+' '+p[1]+' '+p[2];
+    return d;}).catch(function(){fundLoad=null;});
+  return fundLoad;
+}
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function hit(q,text){var t=norm(text),ws=q.split(/\s+/).filter(Boolean);if(!ws.length)return 0;var s=0;
+  for(var i=0;i<ws.length;i++){var k=t.indexOf(ws[i]);if(k<0)return 0;s+=(k===0||t[k-1]===' ')?3:1;}return s;}
+function search(q,onlyFunds){
+  q=norm(q).trim(); if(q.length<2) return [];
+  var out=[];
+  if(!onlyFunds){
+    var eps=EPS.map(function(e){return {g:'Conversations',t:e.title,u:epUrl(e.id),m:e.guest,s:hit(q,e.title+' '+e.guest+' '+e.cat)};}).filter(function(x){return x.s;});
+    eps.sort(function(a,b){return b.s-a.s;}); out=out.concat(eps.slice(0,5));
+    var st=STATIC.map(function(r){return {g:r[0],t:r[1],u:r[2],m:'',s:hit(q,r[1]+' '+r[3])};}).filter(function(x){return x.s;});
+    ['Tools','Research','Learn'].forEach(function(g){out=out.concat(st.filter(function(x){return x.g===g;}).slice(0,3));});
+  }
+  if(FUNDS){
+    var f=[];for(var i=0;i<FUNDS.funds.length&&f.length<200;i++){var r=FUNDS.funds[i],s=hit(q,r[0]);if(s)f.push({g:'Funds',t:r[0],u:'funds.html?fund='+encodeURIComponent(r[3]),m:FUNDS.cats[r[2]]||'',s:s});}
+    f.sort(function(a,b){return b.s-a.s||a.t.length-b.t.length;}); out=out.concat(f.slice(0,onlyFunds?8:4));
+  }
+  return out;
+}
+function wire(input,panel,onlyFunds){
+  var sel=-1,items=[];
+  function draw(){
+    var res=search(input.value,onlyFunds); items=res; sel=-1;
+    if(input.value.trim().length<2){panel.hidden=true;input.setAttribute('aria-expanded','false');return;}
+    var html='',last='';
+    if(!res.length) html='<div class="rempty">'+(onlyFunds&&!FUNDS?'Loading the fund list':'Nothing matches yet. Try a shorter word.')+'</div>';
+    res.forEach(function(r,i){
+      if(r.g!==last&&!onlyFunds){html+='<div class="rgroup">'+r.g+'</div>';last=r.g;}
+      html+='<a class="ritem" role="option" id="'+panel.id+'-'+i+'" aria-selected="false" href="'+esc(r.u)+'"><b>'+esc(r.t)+'</b>'+(r.m?'<small>'+esc(r.m)+'</small>':'')+'</a>';});
+    panel.innerHTML=html; panel.hidden=false; input.setAttribute('aria-expanded','true');
+  }
+  input.addEventListener('focus',function(){loadFunds()&&loadFunds().then(function(){if(input.value)draw();});});
+  input.addEventListener('input',draw);
+  input.addEventListener('keydown',function(e){
+    var opts=panel.querySelectorAll('.ritem'); if(panel.hidden||!opts.length){return;}
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+opts.length)%opts.length;
+      opts.forEach(function(o,i){o.setAttribute('aria-selected',String(i===sel));});input.setAttribute('aria-activedescendant',opts[sel].id);opts[sel].scrollIntoView({block:'nearest'});}
+    else if(e.key==='Enter'&&sel>-1){e.preventDefault();location.href=opts[sel].getAttribute('href');}
+    else if(e.key==='Escape'){panel.hidden=true;input.setAttribute('aria-expanded','false');}
+  });
+  document.addEventListener('click',function(e){if(!panel.contains(e.target)&&e.target!==input){panel.hidden=true;input.setAttribute('aria-expanded','false');}});
+}
+wire($('q'),$('qResults'),false);
+wire($('fq'),$('fResults'),true);
+[].forEach.call(document.querySelectorAll('.chip'),function(c){c.addEventListener('click',function(){var i=$('q');i.value=c.textContent;i.focus();i.dispatchEvent(new Event('input'));});});
+function focusSearch(){$('q').focus();$('q').scrollIntoView({block:'center'});}
+$('openSearch').addEventListener('click',focusSearch);
+document.addEventListener('keydown',function(e){var t=e.target.tagName;if(e.key==='/'&&t!=='INPUT'&&t!=='TEXTAREA'){e.preventDefault();focusSearch();}});
+if(EPS.length) $('lede').textContent='Search '+inr(EPS.length)+' conversations, every mutual fund, 17 tools and our research in one place.';
+
+/* dates on the research index */
+fetch('content/market-pulse.json').then(function(r){return r.json();}).then(function(d){if(d.edition)$('mpWhen').textContent=d.edition;}).catch(function(){});
+fetch('mf-pulse-data.json').then(function(r){return r.json();}).then(function(d){if(d.month)$('mfWhen').textContent=d.month;}).catch(function(){});
+})();
+</script>
+<script type="module">
+import { plot } from "/vendor/hairline.js";
+const el = document.getElementById("plot");
+if (el) plot(el, { intensity: 0.6, theme: "light", play: true, label: "A bar chart whose bars lift as the pointer passes over them." });
+</script>
+</body>
+</html>

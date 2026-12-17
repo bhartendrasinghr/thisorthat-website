@@ -340,6 +340,9 @@ fetch('fund-index.json',{cache:'no-cache'}).then(function(r){return r.json();}).
       $('q').value=''; showSuggestions('');
     });
   });
+  // arriving from the home page search with one fund picked
+  var wantFund=new URLSearchParams(location.search).get('fund');
+  if(wantFund){ var fi=d.funds.findIndex(function(f){return String(f[3])===wantFund;}); if(fi>-1) pick(fi); }
   // arriving from the planner with a category in the URL
   var want=decodeURIComponent((location.hash||'').slice(1));
   if(want){ var hit=d.cats.findIndex(function(c){return c.toLowerCase()===want.toLowerCase();});
