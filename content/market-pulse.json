@@ -47,11 +47,11 @@
     },
     {
       "k": "10-yr G-sec",
-      "v": "7.27%",
-      "sub": "+66 bps this year",
+      "v": "7.24%",
+      "sub": "+63 bps this year",
       "tone": "flat",
       "auto": false,
-      "asof": "2026-11-27",
+      "asof": "2026-12-17",
       "plain": "What the government pays to borrow",
       "means": "This sets the floor under everything else: your FD rate, your home loan, what a safe investment should return."
     },
@@ -115,9 +115,9 @@
     {
       "n": "03",
       "k": "Inflation",
-      "v": "6.09%",
+      "v": "6.17%",
       "dir": "up",
-      "why": "October, above the RBI's 6% limit. Food at 8.94%"
+      "why": "November, above the RBI's 6% limit. Food at 9.04%"
     },
     {
       "n": "04",
@@ -189,14 +189,14 @@
         },
         {
           "k": "India 10-year G-sec",
-          "v": "7.27%",
-          "sub": "+66 bps YTD",
+          "v": "7.24%",
+          "sub": "+63 bps YTD",
           "tag": "headwind",
           "why": "The risk-free benchmark. Rising yields hurt long-duration debt funds and make stocks less attractive.",
           "freq": "Daily",
           "src": "Market data",
           "auto": false,
-          "asof": "2026-11-27",
+          "asof": "2026-12-17",
           "plain": "What the Indian government pays to borrow",
           "means": "The safest return available in India. When it rises, shares have to work harder to look worth the risk."
         },
@@ -241,27 +241,27 @@
         },
         {
           "k": "CPI inflation",
-          "v": "6.09%",
-          "sub": "October 2026, food 8.94%. Above the RBI's 6% upper limit. November figure due 12 December.",
+          "v": "6.17%",
+          "sub": "November 2026, food 9.04%. Above the RBI's 6% upper limit. December figure due 12 January.",
           "tag": "watch",
           "why": "Drives RBI decisions. Core shows whether price rises are spreading or temporary.",
           "freq": "Monthly",
           "src": "MoSPI",
           "auto": false,
-          "asof": "2026-11-12",
+          "asof": "2026-12-12",
           "plain": "How fast prices are rising",
           "means": "If this is higher than what your savings earn, your money is quietly shrinking even while the number in the account grows."
         },
         {
           "k": "Real interest rate",
-          "v": "−0.59%",
+          "v": "−0.17%",
           "sub": "Repo minus CPI",
           "tag": "watch",
           "why": "Negative real rates push money into stocks, gold and property.",
           "freq": "Monthly",
           "src": "Derived",
           "auto": true,
-          "asof": "2026-11-12",
+          "asof": "2026-12-12",
           "plain": "Your return after inflation",
           "means": "Interest earned minus prices rising. If this is near zero, a fixed deposit is barely keeping you level."
         }
