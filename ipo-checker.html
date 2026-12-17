@@ -194,10 +194,10 @@ td button:focus-visible{outline:3px solid var(--mari)}
     </table></div>
   </section>
 
-  <p class="foot">Source: NSE issue prices, listing-day closes and prices as of 29 Oct 2026 close; returns adjusted for bonus issues and splits. Nifty 50 measured from the listing date using the UTI Nifty 50 Index Fund NAV. Two IPOs lack listing-day data. Delisted or demerged companies are left out. Educational only, not investment advice. Made for the This or That video "Do IPOs actually make money?"</p>
+  <p class="foot">Source: NSE issue prices, listing-day closes and prices as of <span id="pricedOn">29 Oct 2026</span> close; returns adjusted for bonus issues and splits. Nifty 50 measured from the listing date using the UTI Nifty 50 Index Fund NAV. Two IPOs lack listing-day data. Delisted or demerged companies are left out. Educational only, not investment advice. Made for the This or That video "Do IPOs actually make money?"</p>
 </div>
 <script>
-let D = [], SUM = null;
+let D = [], SUM = null, PRICED = "2026-10-29";
 
 function boot() {
 
@@ -205,7 +205,7 @@ const pct = (x, d = 0) => x == null ? "–" : (x >= 0 ? "+" : "") + (x * 100).to
 const mult = x => x >= 9 ? (x + 1).toFixed(0) + "x" : pct(x);
 const cls = x => x == null ? "" : x >= 0 ? "pos" : "neg";
 const fmtD = s => new Date(s + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-const yrs = s => (new Date("2026-10-29") - new Date(s + "T00:00:00")) / 3.156e10;
+const yrs = s => (new Date(PRICED + "T00:00:00") - new Date(s + "T00:00:00")) / 3.156e10;
 const $ = id => document.getElementById(id);
 let AMT = 10000, LAST = null;
 /* A percentage is a fact about the company. A rupee figure is a fact about the
@@ -295,7 +295,7 @@ function heldUntil(priced){ return null; } /* owner's call, 17 Dec 2026: latest 
 var HELD_MSG=function(when){ return 'These prices are less than three months old. We hold market prices back three months, because this page is for learning, not for timing, and SEBI asks education pages to do so. The study reopens on '+when+'.'; };
 fetch("ipo-checker.json?v=" + Date.now())
   .then(r => { if (!r.ok) throw new Error("no data"); return r.json(); })
-  .then(d => { var w=heldUntil(d.priced_at); if(w){ document.querySelectorAll(".search,.summary,.ledger").forEach(function(e){e.style.display="none";}); document.getElementById("result").innerHTML='<p style="padding:18px;font-size:15px">'+HELD_MSG(w)+'</p>'; return; } D = d.rows; SUM = d.summary; boot(); })
+  .then(d => { var w=heldUntil(d.priced_at); if(w){ document.querySelectorAll(".search,.summary,.ledger").forEach(function(e){e.style.display="none";}); document.getElementById("result").innerHTML='<p style="padding:18px;font-size:15px">'+HELD_MSG(w)+'</p>'; return; } D = d.rows; SUM = d.summary; PRICED = d.priced_at; var pe=document.getElementById("pricedOn"); if(pe) pe.textContent=new Date(PRICED+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"}); boot(); })
   .catch(() => {
     document.getElementById("result").innerHTML = '<p style="padding:18px;font-size:15px">The data could not be loaded just now. '
       + '<a href="ipo-tracker.html">See every IPO since 2021</a> instead.</p>';

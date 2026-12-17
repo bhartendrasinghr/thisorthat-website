@@ -999,6 +999,12 @@ def main():
         print(f'  Market Pulse step stopped: {_e}')
     except Exception as _e:
         print(f'  Market Pulse step skipped: {_e}')
+    print('\n→ Repricing the IPO study to the latest NSE close...')
+    try:
+        _spec2 = _ilu.spec_from_file_location('ipo', ROOT / 'build' / 'ipo_reprice.py')
+        _m2 = _ilu.module_from_spec(_spec2); _spec2.loader.exec_module(_m2); _m2.main()
+    except Exception as _e:
+        print(f'  IPO reprice skipped, serving the base: {_e}')
 
     # Category Compass: same NSE archive, same rule. If NSE is down, the last
     # category-compass.json stays, carrying its own as-of date.
