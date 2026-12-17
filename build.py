@@ -926,6 +926,8 @@ def sync_nav():
         if path.name in skip or path.name.endswith('-mock.html'):
             continue
         s = path.read_text(encoding='utf-8')
+        if 'data-own-nav' in s:   # the new homepage carries its own menu
+            continue
         head = re.search(r'<header[^>]*>.*?</header>', s, re.S)
         if not head:
             continue
