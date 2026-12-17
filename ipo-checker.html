@@ -291,7 +291,7 @@ $("q").value = "";
 }
 
 
-function heldUntil(priced){ var t=new Date(priced+'T00:00:00Z').getTime()+92*864e5; return Date.now()<t ? new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}) : null; }
+function heldUntil(priced){ return null; } /* owner's call, 17 Dec 2026: latest public data, no hold */
 var HELD_MSG=function(when){ return 'These prices are less than three months old. We hold market prices back three months, because this page is for learning, not for timing, and SEBI asks education pages to do so. The study reopens on '+when+'.'; };
 fetch("ipo-checker.json?v=" + Date.now())
   .then(r => { if (!r.ok) throw new Error("no data"); return r.json(); })

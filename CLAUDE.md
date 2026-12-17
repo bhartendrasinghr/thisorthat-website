@@ -63,6 +63,7 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - No ratings, stars, rankings or composite scores of funds, schemes, stocks or categories.
 - No claims of returns or performance for a strategy or signal (no backtests of "follow our score", no "what ₹1 became" for a method).
 - Market price data on education pages is held back at least three months (SEBI's January 2025 clarification). Category Compass does this in build/category_compass.py (LAG_DAYS).
+  - Owner's exception (17 Dec 2026): Market Pulse and the IPO study (ipo-checker, ipo-tracker) show the latest public data, with no hold. Keep their education framing and disclaimers.
 - Calculators show illustrations with the assumption stated ("at 10% a year, an assumption, not a promise").
 - Every money page carries the education disclaimer and points to a SEBI-registered investment adviser for personal decisions.
 - When unsure, leave it out and ask the owner.

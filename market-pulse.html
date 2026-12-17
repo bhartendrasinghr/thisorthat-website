@@ -273,7 +273,7 @@ fetch('content/market-pulse.json?v='+Date.now()).then(function(r){
 }).then(function(d){
   // SEBI (Jan 2025 clarification): investor education uses market price data only
   // when it is at least three months old. An edition waits until its data is.
-  var dataDate = d.auto_refreshed || d.updated, LAG=92;
+  var dataDate = d.auto_refreshed || d.updated, LAG=0; /* owner's call, 17 Dec 2026: latest public data, no hold */
   var opens = new Date(new Date(dataDate+'T00:00:00Z').getTime() + LAG*864e5);
   if (Date.now() < opens.getTime()) {
     var when = opens.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
