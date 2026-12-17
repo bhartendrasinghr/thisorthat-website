@@ -80,36 +80,12 @@
 .kd{--ink:#1A1813;--ink2:rgba(26,24,19,.7);--ink3:rgba(26,24,19,.52);--line:rgba(26,24,19,.1);--paper:#FCFBF8;--accent:#0249B1;background:var(--paper);color:var(--ink)}
 .kd-wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 .kd h1,.kd h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
-.kd-intro{padding-top:56px;padding-bottom:40px;border-bottom:1px solid var(--line)}
-.kd-intro h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;max-width:16ch;margin:0}
-.kd-lede{font-size:18px;line-height:1.55;color:var(--ink2);max-width:60ch;margin:16px 0 0;text-wrap:pretty}
-.kd-steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.kd-steps li{padding:16px 24px 0 0;display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--ink2);line-height:1.5}
-.kd-steps li+li{padding-left:24px;border-left:1px solid var(--line)}
-.kd-steps b{color:var(--ink);font-size:15px}
-.kd-browse{display:grid;grid-template-columns:220px 1fr;gap:48px;padding-top:40px;padding-bottom:64px}
-.kd-rail{position:sticky;top:96px;align-self:start;display:flex;flex-direction:column;gap:20px}
-.kd-field{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--ink3)}
-.kd-field select{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(26,24,19,.2);border-radius:0;padding:4px 0 8px;cursor:pointer}
-.kd-field select:focus{outline:none;border-bottom-color:var(--accent)}
 .kd-link{background:none;border:0;padding:0;color:var(--accent);font-weight:600;font-size:14px;cursor:pointer;text-align:left}
-.kd-count{font-size:13px;color:var(--ink3);margin:0 0 8px}
-.kd-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.kd-row{display:grid;grid-template-columns:128px 1fr;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-top:0;text-align:left;font:inherit;color:inherit}
 .kd-row:hover .kd-name,.kd-row:focus-visible .kd-name{color:var(--accent)}
 .kd-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.kd-th{width:128px;aspect-ratio:16/9;border-radius:6px;background:#EFECE4 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:'Bricolage Grotesque',sans-serif;color:var(--ink3)}
-.kd-name{font-weight:700;font-size:17px;line-height:1.3;transition:color .15s}
-.kd-sub{font-size:14px;color:var(--ink2);margin-top:2px}
-.kd-meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--ink3)}
 .kd-arn{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#1B7A50}
-.kd-eps{font-size:13px;color:var(--ink3);white-space:nowrap}
 .kd-empty{padding:24px 0;color:var(--ink2);border-bottom:1px solid var(--line)}
-.kd-unsure{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:20px 0;font-size:15px;color:var(--ink2)}
-.kd-btn{font:inherit;font-weight:600;font-size:15px;border-radius:999px;padding:10px 20px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--paper)}
 .kd-btn-quiet{background:transparent;color:var(--accent);border-color:rgba(2,73,177,.35)}
-.kd-detail{padding-top:24px;padding-bottom:64px;scroll-margin-top:80px}
-.kd-back{margin-bottom:24px}
 .kd-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
 .kd-profile h2{font-size:32px;line-height:1.1;margin:0}
 .kd-verify{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-top:12px;padding-bottom:16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink3)}
@@ -134,18 +110,31 @@
 .kd-formcol input[type=text],.kd-formcol input[type=email],.kd-formcol input[type=tel],.kd-formcol textarea{border-radius:6px!important}
 .kd-sent{padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px;color:var(--ink2);line-height:1.6}
 .kd-sent-t{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:#1B7A50;margin:0 0 8px}
-.kd-why{padding-top:40px;padding-bottom:64px;border-top:1px solid var(--line);display:grid;grid-template-columns:220px 1fr;column-gap:48px;row-gap:12px}
-.kd-why h2{font-size:20px;line-height:1.2;margin:0}
-.kd-why p{font-size:15px;line-height:1.65;color:var(--ink2);margin:0;max-width:64ch;grid-column:2}
 
-.kd-why .kd-fine{font-size:13px;color:var(--ink3)}
-@media(max-width:900px){
- .kd-browse,.kd-why{grid-template-columns:1fr;gap:24px}.kd-why{gap:12px}.kd-why p{grid-column:1}
- .kd-rail{position:static;flex-direction:row;flex-wrap:wrap;gap:16px}.kd-field{flex:1 1 160px}
- .kd-split{grid-template-columns:1fr}.kd-formcol{position:static;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:32px}
- .kd-steps{grid-template-columns:1fr}.kd-steps li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}.kd-steps li{padding:12px 0}
-}
-@media(max-width:560px){.kd-row{grid-template-columns:96px 1fr}.kd-row .kd-th{width:96px}}
+
+.kd-intro{padding-top:32px;padding-bottom:20px}
+.kd-intro h1{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:0}
+.kd-lede{font-size:16px;line-height:1.5;color:var(--ink2);max-width:70ch;margin:8px 0 0}
+.kd-browse{padding-top:0;padding-bottom:32px}
+.kd-bar{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 24px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kd-bar .kd-count{margin:0 auto 0 0;align-self:center}
+.kd-field{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink3)}
+.kd-field select{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(26,24,19,.2);border-radius:0;padding:2px 0 4px;cursor:pointer;max-width:160px}
+.kd-field select:focus{outline:none;border-bottom-color:var(--accent)}
+.kd-rows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+.kd-row{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-top:0;text-align:left;font:inherit;color:inherit}
+.kd-th{width:112px;aspect-ratio:16/9;border-radius:6px;background:#EFECE4 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:'Bricolage Grotesque',sans-serif;color:var(--ink3)}
+.kd-name{font-weight:700;font-size:16px;line-height:1.3;transition:color .15s}
+.kd-sub{font-size:13px;color:var(--ink2);margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.kd-meta{display:flex;flex-wrap:wrap;gap:4px 8px;margin-top:4px;font-size:12px;color:var(--ink3)}
+.kd-unsure{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:16px 0 0;font-size:14px;color:var(--ink2)}
+.kd-btn{font:inherit;font-weight:600;font-size:14px;border-radius:999px;padding:8px 16px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--paper)}
+.kd-why{padding-top:16px;padding-bottom:32px;border-top:1px solid var(--line)}
+.kd-why p{font-size:13px;line-height:1.6;color:var(--ink3);margin:0;max-width:110ch}
+.kd-why b{color:var(--ink2)}
+.kd-detail{padding-top:16px;padding-bottom:40px;scroll-margin-top:80px}
+.kd-back{margin-bottom:16px}
+@media(max-width:900px){.kd-rows{grid-template-columns:1fr}.kd-split{grid-template-columns:1fr}.kd-formcol{position:static;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:24px}.kd-bar .kd-count{width:100%}}
 </style>
 </head>
 <body class="antialiased">
@@ -159,8 +148,8 @@
         <div class="text-[11px] text-navy/60 uppercase tracking-widest">beyond the noise</div>
       </div>
     </a>
-    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="hover:text-navy-ink">Episodes</a><a href="guests.html" class="hover:text-navy-ink">Guests</a><a href="be-a-guest.html" class="hidden xl:inline-flex items-center px-3 py-1 rounded-full border-2 border-marigold bg-marigold/15 text-ink font-semibold hover:bg-marigold transition">Be a guest</a><a href="market-pulse.html" class="hover:text-navy-ink">Pulse</a><a href="calculators.html" class="hover:text-navy-ink">Plan</a><a href="funds.html" class="hover:text-navy-ink">Funds</a><a href="articles.html" class="hover:text-navy-ink">Writing</a><a href="about.html" class="hover:text-navy-ink">About</a></nav>
-    <a href="money-person.html" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full hover:bg-mustard-soft transition">Talk to a human</a>
+    <nav class="hidden md:flex items-center gap-4 lg:gap-7 text-sm font-medium text-navy-ink/80"><a href="episodes.html" class="hover:text-navy-ink">Episodes</a><a href="guests.html" class="hover:text-navy-ink">Guests</a><a href="be-a-guest.html" class="hover:text-navy-ink">Be a guest</a><a href="market-pulse.html" class="hover:text-navy-ink">Pulse</a><a href="calculators.html" class="hover:text-navy-ink">Plan</a><a href="funds.html" class="hover:text-navy-ink">Funds</a><a href="articles.html" class="hover:text-navy-ink">Writing</a><a href="about.html" class="hover:text-navy-ink">About</a></nav>
+    <a href="money-person.html" aria-current="page" class="hidden md:inline-flex bg-marigold text-ink text-sm font-bold px-4 py-2 rounded-full" style="box-shadow:0 0 0 2px #FCFBF8,0 0 0 4px #1A1813">Talk to a human</a>
     <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" target="_blank" class="hidden lg:inline-flex border border-thisblue/35 text-thisblue text-sm font-semibold px-4 py-2 rounded-full hover:bg-thisblue hover:text-warmpaper transition">Subscribe</a>
     <button id="mobile-menu-toggle" aria-label="Open menu" class="md:hidden text-navy-ink p-2 -mr-2">
       <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -170,30 +159,25 @@
 </header>
 
 <div id="mobile-menu" class="md:hidden hidden fixed inset-x-0 top-[73px] z-40 bg-cream border-b border-navy/10 shadow-lg">
-  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5 font-bold text-ink border-l-4 border-l-marigold pl-3">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
+  <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a><a href="money-person.html" aria-current="page" class="py-3 font-bold text-ink border-l-4 border-l-marigold pl-3">Talk to a human</a></nav>
 </div>
 
 <main class="kd">
 
 <section class="kd-wrap kd-intro">
-  <h1>Talk to someone who has been on the show</h1>
-  <p class="kd-lede">Every distributor here has sat down with Bhartendra on This or That. Watch how they think, then ask for an introduction. It costs you nothing, and we are not paid for it.</p>
-  <ol class="kd-steps">
-    <li><b>Watch</b><span>Pick someone and see their episodes right here.</span></li>
-    <li><b>Ask</b><span>Tell us your goals. We pass them on once, to that one person.</span></li>
-    <li><b>Decide</b><span>Meet them, check their ARN, and only go ahead if it feels right.</span></li>
-  </ol>
+  <h1>Talk to a human</h1>
+  <p class="kd-lede">Pick a registered distributor you have heard on the show, watch them, and ask us for an introduction. Free, and we are not paid for it.</p>
 </section>
 
 <section class="kd-wrap kd-browse" id="kd-browse">
-  <aside class="kd-rail" aria-label="Filter distributors">
-    <label class="kd-field"><span>City</span><select id="kf-city"><option value="">Any city</option></select></label>
-    <label class="kd-field"><span>Assets they look after</span><select id="kf-aum"><option value="">Any size</option></select></label>
-    <label class="kd-field"><span>Families they serve</span><select id="kf-cli"><option value="">Any number</option></select></label>
-    <button type="button" class="kd-link" id="kf-reset" hidden>Clear filters</button>
-  </aside>
-  <div class="kd-list">
+  <div class="kd-bar" aria-label="Filter distributors">
     <p class="kd-count" id="kd-count" aria-live="polite"></p>
+    <label class="kd-field"><span>City</span><select id="kf-city"><option value="">Any</option></select></label>
+    <label class="kd-field"><span>Assets</span><select id="kf-aum"><option value="">Any</option></select></label>
+    <label class="kd-field"><span>Families</span><select id="kf-cli"><option value="">Any</option></select></label>
+    <button type="button" class="kd-link" id="kf-reset" hidden>Clear</button>
+  </div>
+  <div class="kd-list">
     <ul class="kd-rows" id="kd-rows"></ul>
     <div class="kd-unsure">
       <span>Not sure who to pick? Tell us your goals and we suggest someone.</span>
@@ -285,9 +269,7 @@
 </section>
 
 <section class="kd-wrap kd-why">
-  <h2>Why we only list registered people</h2>
-  <p>India has two kinds of money help worth having. <b>SEBI-registered investment advisers</b> are paid by you and owe their advice to you. <b>AMFI-registered mutual fund distributors</b> help you invest and earn a commission from the fund house, disclosed upfront. Both are regulated, accountable and checkable. Everyone else with a hot tip is entertainment, at best.</p>
-  <p class="kd-fine">An introduction is not a recommendation or an endorsement. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p>
+  <p><b>Only registered people are listed.</b> SEBI-registered advisers are paid by you; AMFI-registered distributors earn a commission from the fund house, disclosed upfront. Check any ARN on AMFI before you go ahead. An introduction is not a recommendation or an endorsement. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p>
 </section>
 
 </main>
