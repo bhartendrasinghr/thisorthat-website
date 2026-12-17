@@ -76,49 +76,76 @@
 <link rel="stylesheet" href="tools.css" />
 <script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Plan","item":"https://thisorthatshow.in/calculators.html"},{"@type":"ListItem","position":3,"name":"Find Your Money Person","item":"https://thisorthatshow.in/money-person.html"}]},{"@type":"WebApplication","name":"Find Your Money Person","url":"https://thisorthatshow.in/money-person.html","description":"When you're ready for a human: tell us your goals and we'll connect you with a SEBI-registered investment adviser or AMFI-registered mutual fund distributor. No tips-sellers, no Telegram gurus.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
 <style>
-/* Meet them first: distributor profiles with their episodes */
-.kyd{background:#FCFBF8;padding:8px 0 40px}
-.kyd .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.kyd h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;line-height:1.1;color:#1A1813;margin:0}
-.kyd .lede{color:rgba(26,24,19,.72);margin:8px 0 20px;font-size:16px;max-width:640px}
-.kyd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.kyd-card{background:#fff;border:1px solid rgba(26,24,19,.1);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
-.kyd-card:hover,.kyd-card:focus-visible{box-shadow:0 8px 24px rgba(26,24,19,.12);transform:translateY(-2px);outline:none}
-.kyd-thumb{aspect-ratio:16/9;background:#F6F4EE center/cover no-repeat;position:relative;display:flex;align-items:center;justify-content:center}
-.kyd-thumb .ini{width:72px;height:72px;border-radius:50%;background:#FFC21F;color:#1A1813;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif}
-.kyd-thumb .ini img{width:100%;height:100%;border-radius:50%;object-fit:cover}
-.kyd-play{position:absolute;right:10px;bottom:10px;background:rgba(26,24,19,.78);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:4px 10px}
-.kyd-body{padding:14px 16px 16px}
-.kyd-name{font-weight:800;font-size:17px;color:#1A1813}
-.kyd-firm{font-size:13px;color:rgba(26,24,19,.65);margin-top:2px}
-.kyd-reg{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#1B7A50;margin-top:8px}
-.kyd-panel{scroll-margin-top:90px;margin-top:22px;background:#fff;border:1px solid rgba(26,24,19,.12);border-radius:18px;padding:22px}
-.kyd-panel[hidden]{display:none}
-.kyd-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
-.kyd-close{background:none;border:1px solid rgba(26,24,19,.2);border-radius:999px;padding:6px 14px;font-weight:600;cursor:pointer}
-.kyd-vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:16px}
-.kyd-vid{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#1A1813 center/cover no-repeat;border:0;padding:0;cursor:pointer;display:block;width:100%}
-.kyd-vid .pl{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(255,194,31,.95);display:flex;align-items:center;justify-content:center}
-.kyd-vid .pl:after{content:"";border-left:18px solid #1A1813;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
-.kyd-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.kyd-vt{font-size:13px;color:rgba(26,24,19,.75);margin-top:6px;line-height:1.35}
-.kyd-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.kyd-btn{background:#0249B1;color:#FCFBF8;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;font-size:15px;text-decoration:none}
-.kyd-btn.ghost{background:transparent;color:#0249B1;border:1px solid rgba(2,73,177,.35)}
-.kyd-split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-.kyd-left .kyd-vids{grid-template-columns:1fr}
-.kyd-right{position:sticky;top:90px}
-.kyd-right #lead-form{border-radius:18px}
-.kyd-right .kyd-ft{font-weight:800;font-size:18px;color:#1A1813;margin:0 0 10px}
-.kyd-generic{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;background:#fff;border:1px dashed rgba(26,24,19,.25);border-radius:18px;padding:20px;text-align:center}
-@media(max-width:860px){.kyd-split{grid-template-columns:1fr}.kyd-right{position:static}}
-.kyd-filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
-.kyd-filters select{font:inherit;font-size:14px;border:1px solid rgba(26,24,19,.2);border-radius:999px;padding:8px 14px;background:#fff;color:#1A1813}
-.kyd-filters .reset{background:none;border:0;color:#0249B1;font-weight:600;cursor:pointer}
-.kyd-facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.kyd-facts span{font-size:12px;background:#F6F4EE;border-radius:999px;padding:3px 9px;color:rgba(26,24,19,.8)}
-.kyd-empty{grid-column:1/-1;color:rgba(26,24,19,.65);padding:16px 0}
-.kyd-note{font-size:12px;color:rgba(26,24,19,.6);margin-top:14px}
+/* Talk to a human. Hairline layout: quiet chrome, the episode is the one bright thing. */
+.kd{--ink:#1A1813;--ink2:rgba(26,24,19,.7);--ink3:rgba(26,24,19,.52);--line:rgba(26,24,19,.1);--paper:#FCFBF8;--accent:#0249B1;background:var(--paper);color:var(--ink)}
+.kd-wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.kd h1,.kd h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.kd-intro{padding-top:56px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.kd-intro h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;max-width:16ch;margin:0}
+.kd-lede{font-size:18px;line-height:1.55;color:var(--ink2);max-width:60ch;margin:16px 0 0;text-wrap:pretty}
+.kd-steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.kd-steps li{padding:16px 24px 0 0;display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--ink2);line-height:1.5}
+.kd-steps li+li{padding-left:24px;border-left:1px solid var(--line)}
+.kd-steps b{color:var(--ink);font-size:15px}
+.kd-browse{display:grid;grid-template-columns:220px 1fr;gap:48px;padding-top:40px;padding-bottom:64px}
+.kd-rail{position:sticky;top:96px;align-self:start;display:flex;flex-direction:column;gap:20px}
+.kd-field{display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--ink3)}
+.kd-field select{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(26,24,19,.2);border-radius:0;padding:4px 0 8px;cursor:pointer}
+.kd-field select:focus{outline:none;border-bottom-color:var(--accent)}
+.kd-link{background:none;border:0;padding:0;color:var(--accent);font-weight:600;font-size:14px;cursor:pointer;text-align:left}
+.kd-count{font-size:13px;color:var(--ink3);margin:0 0 8px}
+.kd-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.kd-row{display:grid;grid-template-columns:128px 1fr;gap:20px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-top:0;text-align:left;font:inherit;color:inherit}
+.kd-row:hover .kd-name,.kd-row:focus-visible .kd-name{color:var(--accent)}
+.kd-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.kd-th{width:128px;aspect-ratio:16/9;border-radius:6px;background:#EFECE4 center/cover no-repeat;display:flex;align-items:center;justify-content:center;font-weight:800;font-family:'Bricolage Grotesque',sans-serif;color:var(--ink3)}
+.kd-name{font-weight:700;font-size:17px;line-height:1.3;transition:color .15s}
+.kd-sub{font-size:14px;color:var(--ink2);margin-top:2px}
+.kd-meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--ink3)}
+.kd-arn{font-family:'IBM Plex Mono',monospace;font-size:12px;color:#1B7A50}
+.kd-eps{font-size:13px;color:var(--ink3);white-space:nowrap}
+.kd-empty{padding:24px 0;color:var(--ink2);border-bottom:1px solid var(--line)}
+.kd-unsure{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:20px 0;font-size:15px;color:var(--ink2)}
+.kd-btn{font:inherit;font-weight:600;font-size:15px;border-radius:999px;padding:10px 20px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--paper)}
+.kd-btn-quiet{background:transparent;color:var(--accent);border-color:rgba(2,73,177,.35)}
+.kd-detail{padding-top:24px;padding-bottom:64px;scroll-margin-top:80px}
+.kd-back{margin-bottom:24px}
+.kd-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.kd-profile h2{font-size:32px;line-height:1.1;margin:0}
+.kd-verify{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-top:12px;padding-bottom:16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink3)}
+.kd-verify a{color:var(--accent);font-weight:600}
+.kd-facts{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.kd-facts div{padding:12px 12px 12px 0;font-size:13px;color:var(--ink3)}
+.kd-facts div+div{padding-left:12px;border-left:1px solid var(--line)}
+.kd-facts b{display:block;color:var(--ink);font-size:15px;font-weight:600;margin-top:2px}
+.kd-player{margin-top:24px}
+.kd-stage{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#1A1813 center/cover no-repeat;border:0;padding:0;width:100%;display:block;cursor:pointer}
+.kd-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.kd-play{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;background:#FFC21F;color:#1A1813;font-weight:700;font-size:14px;border-radius:999px;padding:8px 16px 8px 12px}
+.kd-play:before{content:"";border-left:10px solid #1A1813;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.kd-nowt{font-size:15px;font-weight:600;margin-top:12px;line-height:1.4}
+.kd-more{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--line)}
+.kd-more button{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font:inherit;font-size:14px;color:var(--ink2);cursor:pointer}
+.kd-more button:hover{color:var(--accent)}
+.kd-more .kd-th{width:96px}
+.kd-note{font-size:14px;color:var(--ink2);line-height:1.6;margin-top:16px}
+.kd-formcol{position:sticky;top:96px;border-left:1px solid var(--line);padding-left:48px}
+.kd-formtitle{font-size:24px;line-height:1.15;margin:0 0 24px}
+.kd-formcol input[type=text],.kd-formcol input[type=email],.kd-formcol input[type=tel],.kd-formcol textarea{border-radius:6px!important}
+.kd-sent{padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px;color:var(--ink2);line-height:1.6}
+.kd-sent-t{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:#1B7A50;margin:0 0 8px}
+.kd-why{padding-top:40px;padding-bottom:64px;border-top:1px solid var(--line);display:grid;grid-template-columns:220px 1fr;column-gap:48px;row-gap:12px}
+.kd-why h2{font-size:20px;line-height:1.2;margin:0}
+.kd-why p{font-size:15px;line-height:1.65;color:var(--ink2);margin:0;max-width:64ch;grid-column:2}
+
+.kd-why .kd-fine{font-size:13px;color:var(--ink3)}
+@media(max-width:900px){
+ .kd-browse,.kd-why{grid-template-columns:1fr;gap:24px}.kd-why{gap:12px}.kd-why p{grid-column:1}
+ .kd-rail{position:static;flex-direction:row;flex-wrap:wrap;gap:16px}.kd-field{flex:1 1 160px}
+ .kd-split{grid-template-columns:1fr}.kd-formcol{position:static;border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:32px}
+ .kd-steps{grid-template-columns:1fr}.kd-steps li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}.kd-steps li{padding:12px 0}
+}
+@media(max-width:560px){.kd-row{grid-template-columns:96px 1fr}.kd-row .kd-th{width:96px}}
 </style>
 </head>
 <body class="antialiased">
@@ -146,33 +173,42 @@
   <nav class="flex flex-col px-6 py-4 gap-1 text-base font-medium text-navy-ink"><a href="episodes.html" class="py-3 border-b border-navy/5">Episodes</a><a href="guests.html" class="py-3 border-b border-navy/5">Guests</a><a href="be-a-guest.html" class="py-3 border-b border-navy/5 font-bold text-ink border-l-4 border-l-marigold pl-3">Be a guest</a><a href="market-pulse.html" class="py-3 border-b border-navy/5">Pulse</a><a href="calculators.html" class="py-3 border-b border-navy/5">Plan</a><a href="funds.html" class="py-3 border-b border-navy/5">Funds</a><a href="articles.html" class="py-3 border-b border-navy/5">Writing</a><a href="about.html" class="py-3 border-b border-navy/5">About</a></nav>
 </div>
 
-<section class="bg-cream pb-8 pt-10">
-  <div class="max-w-3xl mx-auto px-6 text-center">
-    <div class="text-xs uppercase tracking-[0.3em] text-goldink font-bold">When you're ready for a human</div>
-    <h1 class="font-display text-4xl md:text-6xl font-extrabold text-ink mt-3 leading-[1.02]">Find your money person.</h1>
-    <p class="mt-5 text-lg text-ink/75 leading-relaxed">The calculators take you far. A good human takes you the rest of the way. Tell us a little about yourself and what you're working towards, and we'll connect you with a <strong>SEBI-registered investment adviser</strong> or an <strong>AMFI-registered mutual fund distributor</strong>, someone whose registration you can verify, not a tips-seller with a Telegram channel.</p>
-  </div>
+<main class="kd">
+
+<section class="kd-wrap kd-intro">
+  <h1>Talk to someone who has been on the show</h1>
+  <p class="kd-lede">Every distributor here has sat down with Bhartendra on This or That. Watch how they think, then ask for an introduction. It costs you nothing, and we are not paid for it.</p>
+  <ol class="kd-steps">
+    <li><b>Watch</b><span>Pick someone and see their episodes right here.</span></li>
+    <li><b>Ask</b><span>Tell us your goals. We pass them on once, to that one person.</span></li>
+    <li><b>Decide</b><span>Meet them, check their ARN, and only go ahead if it feels right.</span></li>
+  </ol>
 </section>
 
-<section class="kyd" id="meet">
-  <div class="wrap">
-    <h2>Meet them first.</h2>
-    <p class="lede">These are distributors who have sat down with us on the show. Tap anyone to watch how they think and ask for an introduction, on the same screen.</p>
-    <div class="kyd-filters" id="kyd-filters">
-      <select id="kf-city" aria-label="City"><option value="">Any city</option></select>
-      <select id="kf-aum" aria-label="Assets they look after"><option value="">Any size of assets</option></select>
-      <select id="kf-cli" aria-label="Families they serve"><option value="">Any number of families</option></select>
-      <button type="button" class="reset" id="kf-reset">Clear</button>
+<section class="kd-wrap kd-browse" id="kd-browse">
+  <aside class="kd-rail" aria-label="Filter distributors">
+    <label class="kd-field"><span>City</span><select id="kf-city"><option value="">Any city</option></select></label>
+    <label class="kd-field"><span>Assets they look after</span><select id="kf-aum"><option value="">Any size</option></select></label>
+    <label class="kd-field"><span>Families they serve</span><select id="kf-cli"><option value="">Any number</option></select></label>
+    <button type="button" class="kd-link" id="kf-reset" hidden>Clear filters</button>
+  </aside>
+  <div class="kd-list">
+    <p class="kd-count" id="kd-count" aria-live="polite"></p>
+    <ul class="kd-rows" id="kd-rows"></ul>
+    <div class="kd-unsure">
+      <span>Not sure who to pick? Tell us your goals and we suggest someone.</span>
+      <button type="button" class="kd-btn kd-btn-quiet" id="kd-generic">Tell us your goals</button>
     </div>
-    <div class="kyd-grid" id="kyd-grid" aria-live="polite"></div>
-    <div class="kyd-panel" id="kyd-panel" hidden></div>
   </div>
 </section>
 
-<section class="pb-16 bg-cream pt-2">
-  <div class="max-w-2xl mx-auto px-6">
-
-    <form id="lead-form" class="bg-white rounded-2xl border border-navy/10 p-6 md:p-8 space-y-7">
+<section class="kd-wrap kd-detail" id="kd-detail" hidden>
+  <button type="button" class="kd-link kd-back" id="kd-back">&larr; All distributors</button>
+  <div class="kd-split">
+    <article class="kd-profile" id="kd-profile"></article>
+    <div class="kd-formcol">
+      <h2 class="kd-formtitle" id="kd-formtitle">Ask for an introduction</h2>
+    <form id="lead-form" class="space-y-6">
 
       <div id="advisor-section" class="hidden">
         <label class="text-sm font-semibold text-ink block mb-2">Anyone in particular you'd like to be introduced to? <span class="text-ink/45 font-normal">(optional)</span></label>
@@ -237,39 +273,24 @@
 
       <div id="form-error" class="hidden text-sm text-loss font-semibold"></div>
 
-      <button type="submit" id="submit-btn" class="lift w-full bg-thisblue text-warmpaper font-semibold py-3.5 rounded-full">Send my details &rarr;</button>
+      <button type="submit" id="submit-btn" class="lift w-full bg-thisblue text-warmpaper font-semibold py-3.5 rounded-full">Send my details</button>
       <p class="text-[11px] text-ink/45 text-center leading-relaxed">Your details go straight to us over a secure connection, and nowhere else. We reply from thisorthatpodcast2025@gmail.com.</p>
     </form>
-
-    <!-- SUCCESS STATE -->
-    <div id="sent-note" class="hidden bg-gain text-warmpaper rounded-2xl p-7 text-center">
-      <div class="text-4xl">&#129309;</div>
-      <div class="font-display text-2xl font-extrabold mt-3">Got it. Your details are with us.</div>
-      <p class="text-sm text-warmpaper/85 mt-2 leading-relaxed">Expect a reply within a couple of days with the introduction, and nothing else. No lists, no spam, no selling your data.</p>
-    </div>
-
-    <!-- WHAT HAPPENS NEXT -->
-    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
-      <div class="bg-white rounded-2xl border border-navy/10 p-5">
-        <div class="w-9 h-9 rounded-xl bg-thisblue text-warmpaper flex items-center justify-center font-bold">1</div>
-        <div class="text-sm text-ink/75 mt-3 leading-relaxed"><strong class="text-ink">You write, we read.</strong> Your goals tell us whether you need an adviser (plans, fees, fiduciary duty) or a distributor (execution and hand-holding).</div>
+      <div id="sent-note" class="hidden kd-sent">
+        <p class="kd-sent-t">Got it. Your details are with us</p>
+        <p>Expect a reply within a couple of days with the introduction, and nothing else. No lists, no spam, no selling your data.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-navy/10 p-5">
-        <div class="w-9 h-9 rounded-xl bg-marigold text-ink flex items-center justify-center font-bold">2</div>
-        <div class="text-sm text-ink/75 mt-3 leading-relaxed"><strong class="text-ink">We introduce, once.</strong> One registered professional whose registration number you can check on SEBI or AMFI's own site. Please do check it, always, for anyone.</div>
-      </div>
-      <div class="bg-white rounded-2xl border border-navy/10 p-5">
-        <div class="w-9 h-9 rounded-xl bg-thisblue text-warmpaper flex items-center justify-center font-bold">3</div>
-        <div class="text-sm text-ink/75 mt-3 leading-relaxed"><strong class="text-ink">You decide.</strong> Meet them, question them, and only continue if it feels right. No pressure from them, and none from us.</div>
-      </div>
-    </div>
-
-    <div class="mt-6 bg-ink text-warmpaper rounded-2xl p-6">
-      <div class="text-xs uppercase tracking-[0.3em] text-marigold font-bold">Why we're fussy about registration</div>
-      <p class="text-sm text-warmpaper/85 mt-2 leading-relaxed">India has two kinds of money help worth having: <strong class="text-warmpaper">SEBI-registered investment advisers</strong>, who are paid by you and owe their advice to you, and <strong class="text-warmpaper">AMFI-registered mutual fund distributors</strong>, who help you invest and earn a commission from the fund house, disclosed upfront. Both are regulated, accountable and checkable. Everyone else with a hot tip is entertainment, at best.</p>
     </div>
   </div>
 </section>
+
+<section class="kd-wrap kd-why">
+  <h2>Why we only list registered people</h2>
+  <p>India has two kinds of money help worth having. <b>SEBI-registered investment advisers</b> are paid by you and owe their advice to you. <b>AMFI-registered mutual fund distributors</b> help you invest and earn a commission from the fund house, disclosed upfront. Both are regulated, accountable and checkable. Everyone else with a hot tip is entertainment, at best.</p>
+  <p class="kd-fine">An introduction is not a recommendation or an endorsement. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p>
+</section>
+
+</main>
 
 <footer class="bg-navy-ink text-cream/80 py-14">
   <div class="max-w-3xl mx-auto px-6 text-center">
@@ -433,73 +454,83 @@ $('lead-form').addEventListener('submit', async e => {
 <script src="tools.js"></script>
 <script src="/episodes.js"></script>
 <script>
-/* Meet them first. People come from content/advisors.json (active only).
-   Their episodes are matched by name from episodes.js (full podcast episodes only). */
+/* Talk to a human: distributor list, profile + form side by side.
+   People: content/advisors.json (active only). Episodes: episodes.js, matched by name. */
 (function(){
-  const grid=document.getElementById('kyd-grid'), panel=document.getElementById('kyd-panel');
-  if(!grid) return;
+  const $=id=>document.getElementById(id);
+  const rows=$('kd-rows'),browse=$('kd-browse'),detail=$('kd-detail'),profile=$('kd-profile');
+  if(!rows) return;
   const esc=t=>String(t||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const clean=n=>n.replace(/^CA\s+/i,'').trim().toLowerCase();
+  const first=n=>{const f=clean(n).split(' ')[0];return f.charAt(0).toUpperCase()+f.slice(1);};
+  const slug=n=>clean(n).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const eps=Array.isArray(window.EPISODES)?window.EPISODES:[];
-  const epsFor=a=>{const n=clean(a.name);const first=n.split(' ')[0],last=n.split(' ').slice(-1)[0];
-    return eps.filter(e=>{const g=(e.guest||'').toLowerCase(),t=(e.title||'').toLowerCase();return g.includes(n)||t.includes(n)||(g.includes(first)&&g.includes(last));});};
+  const epsFor=a=>{const n=clean(a.name),w=n.split(' '),f=w[0],l=w[w.length-1];
+    return eps.filter(e=>{const g=(e.guest||'').toLowerCase(),t=(e.title||'').toLowerCase();return g.includes(n)||t.includes(n)||(g.includes(f)&&g.includes(l));});};
   const hd=id=>'https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/maxresdefault.jpg';
   const ini=n=>clean(n).split(/\s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+  const AUM=["Under ₹50 Cr","₹50 to 250 Cr","₹250 to 1,000 Cr","Above ₹1,000 Cr"],CLI=["Under 250","250 to 1,000","1,000 to 5,000","Above 5,000"];
   let people=[];
-  const AUM=["Under ₹50 Cr","₹50 to 250 Cr","₹250 to 1,000 Cr","Above ₹1,000 Cr"], CLI=["Under 250","250 to 1,000","1,000 to 5,000","Above 5,000"];
-  const facts=a=>{const f=[a.city,a.aum_band&&('Assets: '+a.aum_band),a.clients_band&&('Families: '+a.clients_band)].filter(Boolean);return f.length?'<div class="kyd-facts">'+f.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>':'';};
-  const fv=id=>document.getElementById(id).value;
+  const thumb=(a,cls)=>{const e=a.eps[0];return e?'<span class="kd-th '+(cls||'')+'" style="background-image:url(\''+hd(e.id)+'\')"></span>':'<span class="kd-th '+(cls||'')+'">'+esc(ini(a.name))+'</span>';};
+  const epCount=n=>n?n+(n>1?' episodes':' episode'):'';
+  function row(a){const m=[a.city,a.reg&&'<span class="kd-arn">'+esc(a.reg)+'</span>',epCount(a.eps.length)].filter(Boolean);
+    return '<li><button type="button" class="kd-row" data-s="'+esc(a.slug)+'">'+thumb(a)+
+      '<span><span class="kd-name">'+esc(a.name)+'</span>'+(a.firm?'<span class="kd-sub" style="display:block">'+esc(a.firm)+'</span>':'')+
+      (m.length?'<span class="kd-meta">'+m.map(x=>x.startsWith('<')?x:esc(x)).join('<span aria-hidden="true">·</span>')+'</span>':'')+'</span></button></li>';}
+  const fv=id=>$(id).value;
   function render(){const c=fv('kf-city'),m=fv('kf-aum'),k=fv('kf-cli');
-    const shown=people.map((a,i)=>[a,i]).filter(([a])=>(!c||a.city===c)&&(!m||a.aum_band===m)&&(!k||a.clients_band===k));
-    grid.innerHTML=shown.length?shown.map(([a,i])=>card(a,i)).join(''):'<p class="kyd-empty">No one matches all of these yet. Try clearing a filter.</p>';}
-  function fillFilters(){const opt=(id,vals)=>{const el=document.getElementById(id);vals.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.appendChild(o);});};
-    opt('kf-city',[...new Set(people.map(a=>a.city).filter(Boolean))].sort()); opt('kf-aum',AUM); opt('kf-cli',CLI);
-    ['kf-city','kf-aum','kf-cli'].forEach(id=>document.getElementById(id).addEventListener('change',render));
-    document.getElementById('kf-reset').addEventListener('click',()=>{['kf-city','kf-aum','kf-cli'].forEach(id=>document.getElementById(id).value='');render();});}
-  function card(a,i){const e=a.eps[0];
-    const face=a.photo?'<span class="ini"><img src="'+esc(a.photo)+'" alt=""></span>':'<span class="ini">'+esc(ini(a.name))+'</span>';
-    return '<button type="button" class="kyd-card" data-i="'+i+'"><div class="kyd-thumb"'+(e?' style="background-image:url(\''+hd(e.id)+'\')"':'')+'>'+(e?'<span class="kyd-play">'+a.eps.length+(a.eps.length>1?' episodes':' episode')+'</span>':face)+'</div>'+
-      '<div class="kyd-body"><div class="kyd-name">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+(a.reg?'<div class="kyd-reg">'+esc(a.reg)+'</div>':'')+facts(a)+'</div></button>';}
-  // The form waits until someone is picked: it sits in a box we move around.
-  const form=document.getElementById('lead-form'), sent=document.getElementById('sent-note');
-  const box=document.createElement('div'); box.id='kyd-formbox';
-  if(form){form.parentNode.insertBefore(box,form); box.appendChild(form); if(sent) box.appendChild(sent);}
-  const home=document.createElement('div'); home.className='kyd-generic'; home.id='kyd-generic';
-  home.innerHTML='<span style="color:rgba(26,24,19,.75)">Not sure who to pick? Tell us your goals and we suggest someone.</span><button type="button" class="kyd-btn" id="kyd-open-generic">Tell us your goals</button>';
-  if(form) box.parentNode.insertBefore(home,box);
-  const hideForm=()=>{box.style.display='none';};
-  const advSec=()=>document.getElementById('advisor-section');
+    const shown=people.filter(a=>(!c||a.city===c)&&(!m||a.aum_band===m)&&(!k||a.clients_band===k));
+    $('kf-reset').hidden=!(c||m||k);
+    $('kd-count').textContent=shown.length+(shown.length===1?' distributor':' distributors');
+    rows.innerHTML=shown.length?shown.map(row).join(''):'<li class="kd-empty">No one matches all of these yet. Try clearing a filter.</li>';}
+  function fill(){const opt=(id,v)=>{const el=$(id);v.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;el.appendChild(o);});};
+    opt('kf-city',[...new Set(people.map(a=>a.city).filter(Boolean))].sort());opt('kf-aum',AUM);opt('kf-cli',CLI);
+    ['kf-city','kf-aum','kf-cli'].forEach(id=>$(id).addEventListener('change',render));
+    $('kf-reset').addEventListener('click',()=>{['kf-city','kf-aum','kf-cli'].forEach(id=>$(id).value='');render();});}
   function pick(name){const r=[...document.querySelectorAll('input[name="advisor-pick"]')].find(x=>x.value===name);
     if(r){r.checked=true;r.dispatchEvent(new Event('change',{bubbles:true}));}}
-  function putBack(){if(box.parentNode!==home.parentNode) home.parentNode.insertBefore(box,home.nextSibling);}
-  function open(i){const a=people[i]; const first=clean(a.name).split(' ')[0].replace(/^./,c=>c.toUpperCase());
-    panel.innerHTML='<div class="kyd-head"><div></div><button type="button" class="kyd-close" id="kyd-close">Close</button></div>'+
-      '<div class="kyd-split"><div class="kyd-left"><div class="kyd-name" style="font-size:24px">'+esc(a.name)+'</div>'+(a.firm?'<div class="kyd-firm">'+esc(a.firm)+'</div>':'')+
-      '<div class="kyd-reg">AMFI registered mutual fund distributor'+(a.reg?' &middot; '+esc(a.reg):'')+'</div>'+facts(a)+
-      (a.reg?'<p class="kyd-note"><a href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener" style="color:#0249B1;font-weight:600">Check this ARN on AMFI</a></p>':'')+
-      (a.eps.length?'<div class="kyd-vids">'+a.eps.map(e=>'<div><button type="button" class="kyd-vid" data-yt="'+esc(e.id)+'" style="background-image:url(\''+hd(e.id)+'\')" aria-label="Play: '+esc(e.title)+'"><span class="pl"></span></button><div class="kyd-vt">'+esc(e.title)+'</div></div>').join('')+'</div>':'<p class="kyd-note">No episode with '+esc(first)+' yet.</p>')+
-      '<p class="kyd-note">An introduction is not a recommendation or an endorsement, and we are not paid for it. Mutual fund investments are subject to market risks; read all scheme-related documents carefully.</p></div>'+
-      '<div class="kyd-right"><p class="kyd-ft">Ask for an introduction to '+esc(first)+'</p><div id="kyd-slot"></div></div></div>';
-    panel.hidden=false;
-    document.getElementById('kyd-slot').appendChild(box); box.style.display='';
-    pick(a.name); const s=advSec(); if(s) s.style.display='none';
-    panel.scrollIntoView({behavior:'smooth',block:'start'});}
-  function openGeneric(){panel.hidden=true;panel.innerHTML='';putBack();box.style.display='';pick('');const s=advSec(); if(s) s.style.display='';
-    box.scrollIntoView({behavior:'smooth',block:'start'});}
-  hideForm();
-  home.addEventListener('click',ev=>{if(ev.target.id==='kyd-open-generic') openGeneric();});
-  panel.addEventListener('click',ev=>{
-    const v=ev.target.closest('.kyd-vid');
-    if(v&&!v.querySelector('iframe')){v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.dataset.yt)+'?autoplay=1&rel=0&playsinline=1&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Episode"></iframe>';return;}
-    if(ev.target.id==='kyd-close'){putBack();hideForm();panel.hidden=true;panel.innerHTML='';document.getElementById('meet').scrollIntoView({behavior:'smooth'});return;}
+  function stage(e,play){return play?'<div class="kd-stage"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(e.id)+'?autoplay=1&rel=0&playsinline=1&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="'+esc(e.title)+'"></iframe></div>'
+    :'<button type="button" class="kd-stage" data-yt="'+esc(e.id)+'" style="background-image:url(\''+hd(e.id)+'\')" aria-label="Play: '+esc(e.title)+'"><span class="kd-play">Play episode</span></button>';}
+  function player(a,idx,play){const e=a.eps[idx];
+    return stage(e,play)+'<p class="kd-nowt">'+esc(e.title)+'</p>'+
+      (a.eps.length>1?'<ul class="kd-more">'+a.eps.map((x,i)=>i===idx?'':'<li><button type="button" data-i="'+i+'">'+'<span class="kd-th" style="background-image:url(\''+hd(x.id)+'\')"></span><span>'+esc(x.title)+'</span></button></li>').join('')+'</ul>':'');}
+  function showPerson(a){
+    const facts=[['City',a.city],['Assets they look after',a.aum_band],['Families they serve',a.clients_band]].filter(f=>f[1]);
+    profile.innerHTML='<h2>'+esc(a.name)+'</h2>'+(a.firm?'<p class="kd-sub">'+esc(a.firm)+'</p>':'')+
+      '<div class="kd-verify"><span>AMFI registered mutual fund distributor</span>'+(a.reg?'<span class="kd-arn">'+esc(a.reg)+'</span><a href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener">Check on AMFI</a>':'')+'</div>'+
+      (facts.length?'<div class="kd-facts">'+facts.map(f=>'<div>'+esc(f[0])+'<b>'+esc(f[1])+'</b></div>').join('')+'</div>':'')+
+      '<div class="kd-player" id="kd-player">'+(a.eps.length?player(a,0,false):'<p class="kd-note">No episode with '+esc(first(a.name))+' yet.</p>')+'</div>';
+    profile.dataset.s=a.slug;
+    $('kd-formtitle').textContent='Ask for an introduction to '+first(a.name);
+    pick(a.name);}
+  function showGeneric(){profile.dataset.s='';
+    profile.innerHTML='<h2>We suggest someone for you</h2><p class="kd-note">Tell us what you are working towards. We read every request and match you with one registered person who fits: an adviser if you need a full plan and want to pay a fee, a distributor if you want help investing and someone to hold your hand through it.</p><p class="kd-note">Want to choose yourself? <button type="button" class="kd-link" id="kd-back2">See all distributors</button></p>';
+    $('kd-formtitle').textContent='Tell us your goals';pick('');}
+  function view(h){const s=(h||'').replace(/^#/,'');
+    if(!s){detail.hidden=true;browse.hidden=false;return;}
+    if(s==='goals') showGeneric(); else {const a=people.find(p=>p.slug===s); if(!a){detail.hidden=true;browse.hidden=false;return;} showPerson(a);}
+    browse.hidden=true;detail.hidden=false;
+    const adv=$('advisor-section'); if(adv) adv.style.display='none';
+    detail.scrollIntoView({block:'start'});}
+  const go=s=>{if(location.hash==='#'+s) view(location.hash); else location.hash=s;};
+  rows.addEventListener('click',ev=>{const b=ev.target.closest('.kd-row'); if(b) go(b.dataset.s);});
+  $('kd-generic').addEventListener('click',()=>go('goals'));
+  const back=()=>{history.pushState('',document.title,location.pathname+location.search);view('');browse.scrollIntoView({block:'start'});};
+  $('kd-back').addEventListener('click',back);
+  profile.addEventListener('click',ev=>{
+    if(ev.target.id==='kd-back2'){back();return;}
+    const a=people.find(p=>p.slug===profile.dataset.s); if(!a) return;
+    const st=ev.target.closest('.kd-stage[data-yt]'); if(st){$('kd-player').innerHTML=player(a,a.eps.findIndex(e=>e.id===st.dataset.yt),true);return;}
+    const m=ev.target.closest('.kd-more button'); if(m){$('kd-player').innerHTML=player(a,+m.dataset.i,true);}
   });
-  grid.addEventListener('click',ev=>{const c=ev.target.closest('.kyd-card'); if(c) open(+c.dataset.i);});
+  window.addEventListener('hashchange',()=>view(location.hash));
   fetch('content/advisors.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{
     const list=(d&&(Array.isArray(d)?d:d.advisors))||[];
-    people=list.filter(a=>a.active!==false).map(a=>Object.assign({},a,{eps:epsFor(a)}));
+    people=list.filter(a=>a.active!==false).map(a=>Object.assign({},a,{eps:epsFor(a),slug:slug(a.name)}));
     people.sort((x,y)=>y.eps.length-x.eps.length);
-    if(!people.length){document.getElementById('meet').hidden=true;box.style.display='';home.remove();return;}
-    fillFilters(); render();
+    fill();render();
+    // the form's own list of people loads separately; wait a moment so a deep link can pick
+    setTimeout(()=>view(location.hash),300);
   });
 })();
 </script>
