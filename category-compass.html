@@ -36,16 +36,16 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>Category Compass: which equity fund category, right now? ThisOrThat with Bhartendra</title>
-<meta name="description" content="A simple, open model that scores seven equity mutual fund categories on valuation, momentum and risk using NSE index data since 2016, and shows whether the score worked in the past." />
+<title>Category Compass: how each equity category looks against its own past ThisOrThat with Bhartendra</title>
+<meta name="description" content="How expensive seven equity categories look against their own history, from NSE index data since 2016. Investor education, not advice." />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="ThisOrThat with Bhartendra" />
-<meta property="og:title" content="Which equity fund category, right now?" />
-<meta property="og:description" content="Seven categories, three tests, ten years of NSE data. What the numbers lean towards today, and how often they were right before." />
+<meta property="og:title" content="How each equity category looks against its own past" />
+<meta property="og:description" content="Seven equity categories, ten years of NSE data: how expensive each looks against its own history. Investor education, not advice." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/category-compass.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Which equity fund category, right now?" />
+<meta name="twitter:title" content="How each equity category looks against its own past" />
 <meta name="twitter:description" content="Seven categories, three tests, ten years of NSE data." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
 <link rel="canonical" href="https://thisorthatshow.in/category-compass.html" />
@@ -98,7 +98,7 @@
   .key i { display:inline-block; width:14px; height:3px; border-radius:2px; vertical-align:middle; margin-right:6px; }
 </style>
 <link rel="stylesheet" href="/tw.css" />
-<script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Category Compass: which equity fund category, right now? ThisOrThat with Bhartendra","item":"https://thisorthatshow.in/category-compass.html"}]},{"@type":"WebApplication","name":"Category Compass: which equity fund category, right now? ThisOrThat with Bhartendra","url":"https://thisorthatshow.in/category-compass.html","description":"A simple, open model that scores seven equity mutual fund categories on valuation, momentum and risk using NSE index data since 2016, and shows whether the score worked in the past.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
+<script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://thisorthatshow.in/#org","name":"This or That with Bhartendra","url":"https://thisorthatshow.in","logo":{"@type":"ImageObject","url":"https://thisorthatshow.in/logo.png"},"sameAs":["https://www.youtube.com/@ThisOrThatPodcastIndia","https://instagram.com/officialthisorthat"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://thisorthatshow.in"},{"@type":"ListItem","position":2,"name":"Category Compass: how each equity category looks against its own past ThisOrThat with Bhartendra","item":"https://thisorthatshow.in/category-compass.html"}]},{"@type":"WebApplication","name":"Category Compass: how each equity category looks against its own past ThisOrThat with Bhartendra","url":"https://thisorthatshow.in/category-compass.html","description":"How expensive seven equity categories look against their own history, from NSE index data since 2016. Investor education, not advice.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":"en-IN","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@id":"https://thisorthatshow.in/#org"}}]}</script>
 </head>
 <body class="antialiased tw-base-type">
 
@@ -124,93 +124,53 @@
 
 <!-- ─── Hero ─────────────────────────────────────────────────────────── -->
 <section class="max-w-7xl mx-auto px-6 pt-12 pb-6">
-  <div class="kicker">Category Compass &middot; a model, not a tip</div>
+  <div class="kicker">Category Compass &middot; investor education, not advice</div>
   <h1 class="font-display font-extrabold mt-4 leading-[0.98] tracking-[-0.035em] text-[clamp(36px,6vw,60px)] max-w-[17ch]">
-    Which equity fund category, right now?
+    How each equity category looks against its own past
   </h1>
   <p class="mt-5 text-[19px] leading-[1.55] text-ink-3 max-w-[62ch]">
-    Nobody can tell you which category will win next year. What the numbers can tell you is
-    which ones look cheap or expensive against their own past, which are rising or falling, and
-    which are calm or jumpy. Put together, that tells you which way to lean.
+    Seven market indices, one for each equity fund category, and three plain facts about each: how expensive it is
+    compared with its own history, which way its price has moved, and how much it has swung. This page does not tell you
+    what to buy, sell or switch, and it does not predict anything.
   </p>
-  <p id="verdict" class="mt-6 text-[17.5px] leading-[1.6] max-w-[62ch] font-semibold"></p>
-  <p class="mt-4 text-[13px] text-meta"><span class="live" aria-hidden="true"></span>Live from NSE. Data as of <span id="asof" class="tab-num font-semibold text-ink"></span>, updated with every site build.</p>
+  <p class="mt-4 text-[13px] text-meta">Data to <span id="asof" class="tab-num font-semibold text-ink"></span>. We hold the numbers back three months, because this page is for learning, not for timing the market.</p>
 
-  <!-- The method, before the numbers. A reader should know what was done to a
-       figure before being asked to trust it, not three sections later. -->
   <div class="card mt-8 p-6 md:p-7">
-    <div class="kicker">What we actually did</div>
-    <div class="mt-4 grid md:grid-cols-2 gap-x-10 gap-y-5 text-[15px] leading-[1.6] text-ink-3">
+    <div class="kicker">Where the numbers come from</div>
+    <div class="mt-4 grid md:grid-cols-3 gap-x-10 gap-y-5 text-[15px] leading-[1.6] text-ink-3">
       <div>
-        <div class="font-bold text-ink text-[15.5px]">1. Took ten years of real index data</div>
-        <p class="mt-1">Weekly closing price, price to book and price to earnings for seven equity categories, from the NSE's own archive. Roughly <span class="tab-num">550</span> weeks per category, back to 2016 where it exists.</p>
+        <div class="font-bold text-ink text-[15.5px]">Ten years of index data</div>
+        <p class="mt-1">Weekly closing price, price to book and price to earnings for seven indices, from NSE's own archive, back to 2016 where it exists.</p>
       </div>
       <div>
-        <div class="font-bold text-ink text-[15.5px]">2. Asked three questions of each</div>
-        <p class="mt-1">Is it cheap against its own past? Is it rising? Is it calm? Each answer becomes a number out of 100, by ranking today against every week that came before.</p>
+        <div class="font-bold text-ink text-[15.5px]">Indices, not funds</div>
+        <p class="mt-1">An index has clean price and valuation data going back years. A fund's NAV mixes in one manager's choices and costs, so your fund can do better or worse than its category's index.</p>
       </div>
       <div>
-        <div class="font-bold text-ink text-[15.5px]">3. Mixed them into one score</div>
-        <p class="mt-1">Cheap counts <span class="tab-num">40%</span>, rising <span class="tab-num">35%</span>, calm <span class="tab-num">25%</span>. Those are a starting point, not a truth. Change them below and every number on this page moves.</p>
-      </div>
-      <div>
-        <div class="font-bold text-ink text-[15.5px]">4. Then checked whether it ever worked</div>
-        <p class="mt-1">We replayed the score every week since 2018 using only what was knowable at the time. It helped over the following year. Over three years it made no difference at all. Both results are below, unedited.</p>
+        <div class="font-bold text-ink text-[15.5px]">Facts, not a score</div>
+        <p class="mt-1">We don't add these facts into a ranking or a rating. Expensive is not the same as bad, and cheap is not the same as good.</p>
       </div>
     </div>
-    <p class="mt-5 pt-5 border-t border-warmpaper-3 text-[15px] leading-[1.6]">
-      <strong>What the score is not:</strong> it is not a forecast, and it is not about any particular fund.
-      It ranks seven market indices against their own history. A high score means a category looks cheap,
-      or strong, or calm compared with how it has usually looked, and nothing more than that.
-    </p>
   </div>
 </section>
 
-<!-- ─── Weights ──────────────────────────────────────────────────────── -->
-<section class="max-w-7xl mx-auto px-6 pb-6">
-  <div class="card p-5 md:p-6 min-w-0">
-    <div class="flex flex-wrap items-center gap-3">
-      <span class="text-[14px] font-bold mr-1">What matters most to you?</span>
-      <button type="button" class="preset" data-p="40,35,25">A bit of everything</button>
-      <button type="button" class="preset" data-p="60,15,25">Buying cheap</button>
-      <button type="button" class="preset" data-p="20,60,20">Riding the trend</button>
-      <button type="button" class="preset" data-p="30,20,50">Sleeping well</button>
-    </div>
-    <details class="mt-4">
-      <summary class="text-[13.5px] font-semibold text-ink-3 cursor-pointer">Set your own weights</summary>
-      <div class="grid md:grid-cols-3 gap-5 mt-4">
-        <label for="wv" class="text-[13.5px]"><span class="flex justify-between"><span>Valuation: is it cheap?</span><b id="wv-o" class="tab-num"></b></span><input id="wv" type="range" min="0" max="100" step="5" /></label>
-        <label for="wm" class="text-[13.5px]"><span class="flex justify-between"><span>Momentum: is it rising?</span><b id="wm-o" class="tab-num"></b></span><input id="wm" type="range" min="0" max="100" step="5" /></label>
-        <label for="wr" class="text-[13.5px]"><span class="flex justify-between"><span>Risk: is it calm?</span><b id="wr-o" class="tab-num"></b></span><input id="wr" type="range" min="0" max="100" step="5" /></label>
-      </div>
-    </details>
-  </div>
-</section>
-
-<!-- ─── Ranking ──────────────────────────────────────────────────────── -->
+<!-- ─── Side by side ─────────────────────────────────────────────────── -->
 <section class="max-w-7xl mx-auto px-6 pb-14">
   <div class="flex flex-wrap items-end justify-between gap-3">
-    <h2 class="font-display font-extrabold text-[clamp(24px,3vw,32px)]">Today's ranking</h2>
-    <p class="text-[13px] text-meta max-w-[60ch]">Score out of 100. <b class="text-gainink">60 and above: tilt towards.</b> <b class="text-goldink">40 to 60: stay neutral.</b> <b style="color:#C41A17">Under 40: tilt away.</b> Tap a category to see why.</p>
+    <h2 class="font-display font-extrabold text-[clamp(24px,3vw,32px)]">Seven categories, side by side</h2>
+    <p class="text-[13px] text-meta max-w-[60ch]">Listed from largest companies to smallest. Tap a category to see its history.</p>
   </div>
-  <div id="rank" class="grid gap-3 mt-5"></div>
-  <p class="mt-4 text-[13.5px] text-ink-3 max-w-[70ch]">
-    Tilting means a little more or a little less than your usual share. It never means putting everything in the top
-    category or selling everything in the bottom one.
-  </p>
+  <div class="card mt-5 overflow-x-auto">
+    <table class="cmp w-full text-[14.5px] min-w-[720px]" id="facts"></table>
+  </div>
+  <p class="mt-3 text-[13px] text-meta max-w-[75ch]">"Cheaper than usual in" is the share of weeks since the index's data began when its price to book was higher than on the date above. Returns are index price returns, before dividends, fund costs and taxes.</p>
 </section>
 
 <!-- ─── Detail ───────────────────────────────────────────────────────── -->
 <section class="bg-warmpaper-2 border-y border-warmpaper-3 py-14">
 <div class="max-w-7xl mx-auto px-6">
-  <div class="flex flex-wrap items-start justify-between gap-3">
-    <div>
-      <div class="kicker" id="d-index"></div>
-      <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,36px)] mt-2" id="d-name"></h2>
-    </div>
-    <span id="d-sig" class="sig text-[13px]"></span>
-  </div>
-  <div id="d-facts" class="grid grid-cols-2 md:grid-cols-5 gap-3 mt-6"></div>
+  <div class="kicker" id="d-index"></div>
+  <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,36px)] mt-2" id="d-name"></h2>
   <div class="grid md:grid-cols-5 gap-6 mt-6">
     <ul id="d-why" class="md:col-span-2 grid gap-3 text-[15px] leading-[1.55] list-disc pl-5"></ul>
     <div class="md:col-span-3 card p-5 min-w-0">
@@ -222,97 +182,29 @@
 </div>
 </section>
 
-<!-- ─── Backtest ─────────────────────────────────────────────────────── -->
+<!-- ─── Read it well ─────────────────────────────────────────────────── -->
 <section class="max-w-7xl mx-auto px-6 py-14">
-  <div class="kicker">The receipts</div>
-  <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,36px)] mt-3 max-w-[24ch]">Did this score work before?</h2>
-  <p class="mt-3 text-[16px] text-ink-3 max-w-[64ch]">We replayed the model every week since 2018, using only the data that existed that week. So it never got to peek at the future.</p>
-
-  <div class="grid lg:grid-cols-2 gap-5 mt-7">
-    <div class="card p-5 md:p-6 min-w-0">
-      <h3 class="font-display font-extrabold text-[19px]">What happened after each signal</h3>
-      <div class="overflow-x-auto mt-4">
-        <table class="cmp w-full text-[14px] min-w-[460px]" id="bt-buckets"></table>
-      </div>
-      <p class="text-[12.5px] text-meta mt-3">Median price return of the category's index after the signal, all seven categories together, default weights. "Year was positive" is the share of cases where the next 12 months ended above zero.</p>
-    </div>
-    <div class="card p-5 md:p-6 min-w-0">
-      <h3 class="font-display font-extrabold text-[19px]">Switching between large, mid and small</h3>
-      <p class="text-[13px] text-meta mt-1">What ₹1 became. Each week, hold whichever of the three scored highest the week before.</p>
-      <svg id="bt-chart" class="chart mt-3" viewBox="0 0 560 240" role="img" aria-label="Growth of one rupee"></svg>
-      <div id="bt-key" class="key flex flex-wrap gap-x-4 gap-y-1 text-[12.5px] text-ink-3 mt-2"></div>
-      <div class="overflow-x-auto mt-4">
-        <table class="cmp w-full text-[14px] min-w-[380px]" id="bt-rot"></table>
-      </div>
-    </div>
-  </div>
-  <div id="bt-verdict" class="mt-7 grid gap-4 max-w-[70ch] text-[16px] leading-[1.6] border-l-4 border-marigold pl-5"></div>
-</section>
-
-<!-- ─── Method ───────────────────────────────────────────────────────── -->
-<section class="bg-warmpaper-2 border-y border-warmpaper-3 py-14">
-<div class="max-w-7xl mx-auto px-6">
-  <div class="kicker">Open book</div>
-  <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,36px)] mt-3">How the score is built</h2>
-  <div class="grid md:grid-cols-3 gap-5 mt-7">
-    <div class="card p-6">
-      <div class="tab-num text-[12px] text-thisblue font-semibold" id="mw-v"></div>
-      <h3 class="font-display font-extrabold text-[20px] mt-1">Valuation: is it cheap?</h3>
-      <p class="text-[15px] leading-[1.6] text-ink-3 mt-3">Compares today's price to book and price to earnings with every week since 2016. Lower than usual scores higher.
-      It also checks how much more mid and small caps cost than large caps. When that gap is wider than usual, the smaller
-      categories lose points and large caps gain them.</p>
-    </div>
-    <div class="card p-6">
-      <div class="tab-num text-[12px] text-thisblue font-semibold" id="mw-m"></div>
-      <h3 class="font-display font-extrabold text-[20px] mt-1">Momentum: is it rising?</h3>
-      <p class="text-[15px] leading-[1.6] text-ink-3 mt-3">Half the points come from one question: is the index above its average price of the last 40 weeks, roughly
-      200 trading days? The other half come from how its 6 and 12 month returns compare with the whole market, the Nifty 500.</p>
-    </div>
-    <div class="card p-6">
-      <div class="tab-num text-[12px] text-thisblue font-semibold" id="mw-r"></div>
-      <h3 class="font-display font-extrabold text-[20px] mt-1">Risk: is it calm?</h3>
-      <p class="text-[15px] leading-[1.6] text-ink-3 mt-3">How much the index has swung up and down over the last 6 months, against its own past. Plus India VIX,
-      the market's fear gauge, which is at <b class="tab-num text-ink" id="vix"></b> today. Calmer than usual scores higher.</p>
-    </div>
-  </div>
-
-  <div class="card mt-5 overflow-x-auto">
-    <table class="cmp w-full text-[14.5px] min-w-[620px]" id="map"></table>
-  </div>
-  <p class="text-[13px] text-meta mt-3 max-w-[75ch]">We score indices, not funds. An index has clean daily price, P/E and P/B data going back years. A fund's NAV mixes in one
-  manager's skill and costs. Your fund can do better or worse than its category's index.</p>
-</div>
-</section>
-
-<!-- ─── Use it well ──────────────────────────────────────────────────── -->
-<section class="max-w-7xl mx-auto px-6 py-14">
-  <div class="kicker">Before you act</div>
-  <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,36px)] mt-3 max-w-[24ch]">How to use this without hurting yourself</h2>
+  <h2 class="font-display font-extrabold text-[clamp(26px,3.4vw,36px)] max-w-[24ch]">How to read this page</h2>
   <div class="grid md:grid-cols-3 gap-5 mt-7">
     <div>
-      <h3 class="text-[17px] font-extrabold">Start from your mix, not from this page</h3>
-      <p class="text-[15px] text-ink-3 leading-relaxed mt-2">Your split between large, mid and small caps should come from your goals and how long you can wait.
-      This page only nudges that split a little.</p>
+      <h3 class="text-[17px] font-extrabold">Your mix comes from your goals</h3>
+      <p class="text-[15px] text-ink-3 leading-relaxed mt-2">How much you hold in large, mid and small caps should come from what the money is for and how long it can wait. These facts explain the market. They don't set your mix.</p>
     </div>
     <div>
-      <h3 class="text-[17px] font-extrabold">Steer new money first</h3>
-      <p class="text-[15px] text-ink-3 leading-relaxed mt-2">The cheapest way to tilt is to point fresh SIPs or lump sums towards the favoured category.
-      Selling to switch costs you tax and sometimes an exit load, which eats most of the small edge shown above.</p>
+      <h3 class="text-[17px] font-extrabold">Cheap can stay cheap</h3>
+      <p class="text-[15px] text-ink-3 leading-relaxed mt-2">A category can look cheap or expensive against its past for years. Nothing on this page says when that changes.</p>
     </div>
     <div>
-      <h3 class="text-[17px] font-extrabold">Check it every few months</h3>
-      <p class="text-[15px] text-ink-3 leading-relaxed mt-2">The ranking moves slowly. Looking at it every week will tempt you to act on noise.
-      Once a quarter is plenty.</p>
+      <h3 class="text-[17px] font-extrabold">Ask someone registered</h3>
+      <p class="text-[15px] text-ink-3 leading-relaxed mt-2">For a decision about your own money, speak to a SEBI-registered investment adviser.</p>
     </div>
   </div>
   <div class="border-t border-warmpaper-3 mt-9 pt-6 flex flex-wrap gap-3 items-center">
-    <a href="asset-allocator.html" class="lnk text-[14px]">Work out your own mix &rarr;</a>
-    <span class="text-warmpaper-3">|</span>
     <a href="understanding-mutual-funds.html" class="lnk text-[14px]">What each category actually is &rarr;</a>
     <span class="text-warmpaper-3">|</span>
     <a href="multicap-vs-flexicap.html" class="lnk text-[14px]">Multi cap or flexi cap? &rarr;</a>
     <span class="text-warmpaper-3">|</span>
-    <a href="money-person.html" class="lnk text-[14px]">Ask someone registered &rarr;</a>
+    <a href="money-person.html" class="lnk text-[14px]">Find someone registered &rarr;</a>
   </div>
 </section>
 
@@ -320,11 +212,12 @@
   <div class="max-w-7xl mx-auto px-6 py-12">
     <div class="font-display font-extrabold text-[16px]">ThisOrThat</div>
     <p class="text-[12.5px] leading-relaxed text-cream/60 mt-4 max-w-[70ch]">
-      Category Compass is an educational model. It is not investment advice, not a recommendation to buy, sell or switch any
-      scheme or category, and not a forecast. It scores market indices, not mutual funds, and the returns shown are index price
-      returns before dividends, fund expenses, taxes and exit loads. Ten years of data covers only a few market cycles, and past
-      patterns may not repeat. Mutual fund investments are subject to market risk; read all scheme related documents carefully.
-      Before you act on any of it, speak to a SEBI registered investment adviser or an AMFI registered mutual fund distributor.
+      Category Compass is investor education. It is not investment advice, not a research report, not a rating and not a
+      recommendation to buy, sell or switch any scheme or category, and it does not forecast anything. It describes market
+      indices, not mutual funds, using NSE data held back by three months. Index returns shown are price returns before
+      dividends, fund costs and taxes. Past performance may or may not be sustained in future. Mutual fund investments are
+      subject to market risks; read all scheme related documents carefully. For advice on your own money, speak to a SEBI
+      registered investment adviser.
     </p>
     <p class="text-[12px] text-cream/40 mt-5">&copy; 2026 ThisOrThat. Index prices, P/E, P/B and India VIX from NSE's daily index archive. Index P/E before April 2021 is left out because NSE changed how it calculates index earnings that month.</p>
   </div>
@@ -336,83 +229,40 @@ var $=function(i){return document.getElementById(i);};
 var mt=$('mobile-menu-toggle');
 if(mt) mt.addEventListener('click',function(){ $('mobile-menu').classList.toggle('hidden'); });
 
-var D=null, W={valuation:40,momentum:35,risk:25}, selected=null;
-try { var s=JSON.parse(localStorage.getItem('cc-weights')); if(s && s.valuation!=null) W=s; } catch(e){}
-
+var D=null, selected=null;
 var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function dt(s){ var p=s.split('-'); return (+p[2])+' '+MONTHS[+p[1]-1]+' '+p[0]; }
 function pc(x,d){ if(x==null) return '–'; d=d==null?1:d; return (x*100).toFixed(d)+'%'; }
 function spc(x,d){ if(x==null) return '–'; return (x>0?'+':x<0?'−':'')+pc(Math.abs(x),d); }
 function esc(t){ return String(t==null?'':t).replace(/[&<>"]/g,function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
-function sig(s){ return s>=60?['Tilt towards','towards']:s<40?['Tilt away','away']:['Stay neutral','neutral']; }
-function scoreOf(c){ var t=W.valuation+W.momentum+W.risk; return t? (W.valuation*c.valuation+W.momentum*c.momentum+W.risk*c.risk)/t : 0; }
-function ranked(){ return D.categories.map(function(c){ var o=Object.assign({},c); o.live=scoreOf(c); return o; }).sort(function(a,b){ return b.live-a.live; }); }
 
-function renderWeights(){
-  $('wv').value=W.valuation; $('wm').value=W.momentum; $('wr').value=W.risk;
-  var t=W.valuation+W.momentum+W.risk||1;
-  [['wv','valuation','mw-v'],['wm','momentum','mw-m'],['wr','risk','mw-r']].forEach(function(a){
-    var p=Math.round(100*W[a[1]]/t)+'%'; $(a[0]+'-o').textContent=p; $(a[2]).textContent='Counts for '+p+' of the score';
+function renderFacts(){
+  if(!selected) selected=D.categories[0].key;
+  $('facts').innerHTML='<thead><tr class="bg-warmpaper-2"><th class="text-left">Category</th><th class="text-left">Index</th><th class="n">Price to book</th><th class="n">Usual</th><th class="n">Cheaper than usual in</th><th class="n">Last 12 months</th><th class="n">Below 52 week high</th></tr></thead><tbody>'+
+    D.categories.map(function(c){
+      return '<tr data-k="'+c.key+'" tabindex="0" role="button" aria-pressed="'+(c.key===selected)+'" class="cursor-pointer'+(c.key===selected?' bg-warmpaper-2':'')+'">'+
+        '<td class="font-bold">'+esc(c.name)+'</td><td class="text-ink-3">'+esc(c.index)+'</td><td class="n">'+c.pb+'</td><td class="n">'+c.pb_median+'</td>'+
+        '<td class="n">'+Math.round(100-c.pb_pct)+'% of weeks</td><td class="n">'+spc(c.ret_12m)+'</td><td class="n">'+pc(-c.drawdown)+'</td></tr>';
+    }).join('')+'</tbody>';
+  $('facts').querySelectorAll('tr[data-k]').forEach(function(r){
+    function go(){ selected=r.dataset.k; renderFacts(); renderDetail(); }
+    r.addEventListener('click',go); r.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } });
   });
-  document.querySelectorAll('.preset').forEach(function(b){
-    var v=b.dataset.p.split(',').map(Number);
-    b.setAttribute('aria-pressed', String(v[0]===W.valuation && v[1]===W.momentum && v[2]===W.risk));
-  });
-  try { localStorage.setItem('cc-weights', JSON.stringify(W)); } catch(e){}
-}
-
-function mini(label,v){ return '<span class="mini"><span>'+label+'</span><span class="bar"><i style="width:'+v+'%"></i></span><span class="tab-num text-right">'+Math.round(v)+'</span></span>'; }
-
-function renderRank(){
-  var list=ranked();
-  if(!selected) selected=list[0].key;
-  $('rank').innerHTML=list.map(function(c,i){
-    var g=sig(c.live);
-    return '<button type="button" class="row card" data-k="'+c.key+'" aria-current="'+(c.key===selected)+'">'+
-      '<span class="tab-num text-[13px] text-meta">'+(i+1)+'</span>'+
-      '<span class="min-w-0"><span class="block font-display font-extrabold text-[19px] leading-tight">'+esc(c.name)+'</span>'+
-      '<span class="block text-[13px] text-meta mt-0.5">'+esc(c.what)+'</span></span>'+
-      '<span class="grid gap-2"><span class="flex items-center gap-3"><span class="tab-num text-[24px] font-semibold">'+Math.round(c.live)+'</span><span class="sig '+g[1]+'">'+g[0]+'</span></span>'+
-      '<span class="bar"><i style="width:'+c.live+'%"></i></span></span>'+
-      '<span class="minis grid gap-1.5">'+mini('Valuation',c.valuation)+mini('Momentum',c.momentum)+mini('Risk',c.risk)+'</span>'+
-    '</button>';
-  }).join('');
-  $('rank').querySelectorAll('.row').forEach(function(b){ b.addEventListener('click',function(){ selected=b.dataset.k; renderRank(); renderDetail(); }); });
-
-  var top=list[0], low=list[list.length-1];
-  $('verdict').innerHTML='Today the numbers lean towards <span class="text-thisblue">'+esc(top.name)+'</span> (score '+Math.round(top.live)+
-    ') and away from <span class="text-thisblue">'+esc(low.name)+'</span> ('+Math.round(low.live)+'). '+esc(why(top));
-}
-
-function why(c){
-  var cheap=c.valuation>=70, dear=c.valuation<35, up=c.momentum>=60, down=c.momentum<35;
-  var n=c.name.toLowerCase();
-  if(cheap && down) return 'The catch: '+n+' is cheap partly because it has been falling, and it has not turned yet.';
-  if(cheap && up) return n.charAt(0).toUpperCase()+n.slice(1)+' is both cheaper than usual and rising, which is the rare good combination.';
-  if(dear && up) return n.charAt(0).toUpperCase()+n.slice(1)+' is rising but already expensive, so the lean is a trend call, not a bargain.';
-  if(cheap) return n.charAt(0).toUpperCase()+n.slice(1)+' is cheaper than usual against its own past.';
-  if(up) return n.charAt(0).toUpperCase()+n.slice(1)+' is rising faster than the market.';
-  return '';
 }
 
 function reasons(c){
   var out=[], yr=c.history_from.slice(0,4);
-  out.push('Price to book is <b class="tab-num">'+c.pb+'</b>, against a usual '+c.pb_median+' since '+yr+'. It has been lower in only <b class="tab-num">'+c.pb_pct+'%</b> of weeks.');
-  if(c.pe_pct!=null) out.push('P/E is <b class="tab-num">'+c.pe+'</b>. Since April 2021 it has been lower in '+c.pe_pct+'% of weeks.');
-  if(c.key==='large') out.push('Mid and small caps cost more than usual compared with large caps right now. That gap counts in large caps\' favour.');
-  else if(c.rel_pct!=null) out.push('Compared with large caps, it costs more than it did in <b class="tab-num">'+c.rel_pct+'%</b> of past weeks.');
-  out.push('Price is <b>'+(c.above_ma?'above':'below')+'</b> its 40 week average. It has moved <b class="tab-num">'+spc(c.ret_6m)+'</b> in 6 months and <b class="tab-num">'+spc(c.ret_12m)+'</b> in 12 months.');
-  out.push('It sits <b class="tab-num">'+pc(-c.drawdown)+'</b> below its 52 week high, and has been swinging about '+pc(c.vol,0)+' a year.');
+  out.push('Price to book was <b class="tab-num">'+c.pb+'</b>, against a usual '+c.pb_median+' since '+yr+'. It has been lower in <b class="tab-num">'+c.pb_pct+'%</b> of weeks.');
+  if(c.pe_pct!=null) out.push('P/E was <b class="tab-num">'+c.pe+'</b>. Since April 2021 it has been lower in '+c.pe_pct+'% of weeks.');
+  out.push('Price was <b>'+(c.above_ma?'above':'below')+'</b> its 40 week average. It had moved <b class="tab-num">'+spc(c.ret_6m)+'</b> in 6 months and <b class="tab-num">'+spc(c.ret_12m)+'</b> in 12 months.');
+  out.push('It was <b class="tab-num">'+pc(-c.drawdown)+'</b> below its 52 week high, and had been swinging about '+pc(c.vol,0)+' a year.');
   return out;
 }
 
 function renderDetail(){
-  var c=D.categories.filter(function(x){ return x.key===selected; })[0], s=scoreOf(c), g=sig(s);
+  var c=D.categories.filter(function(x){ return x.key===selected; })[0];
   $('d-index').textContent='Tracked through the '+c.index;
   $('d-name').textContent=c.name;
-  $('d-sig').className='sig '+g[1]+' text-[13px]'; $('d-sig').textContent=g[0]+' · '+Math.round(s);
-  $('d-facts').innerHTML=[['Valuation',Math.round(c.valuation)+'/100'],['Momentum',Math.round(c.momentum)+'/100'],['Risk',Math.round(c.risk)+'/100'],['Price to book',c.pb],['Last 12 months',spc(c.ret_12m)]]
-    .map(function(f){ return '<div class="fact"><div class="tab-num text-[19px] font-semibold">'+f[1]+'</div><div class="text-[12px] text-meta mt-0.5">'+f[0]+'</div></div>'; }).join('');
   $('d-why').innerHTML=reasons(c).map(function(r){ return '<li>'+r+'</li>'; }).join('');
   $('d-from').textContent=MONTHS[+c.history_from.slice(5,7)-1]+' '+c.history_from.slice(0,4);
   chart($('d-chart'),[{pts:c.series.map(function(p){ return [p.d,p.pb]; }),color:'#0249B1',w:2.25}],{w:640,h:240,ref:c.pb_median,fmt:function(v){ return v.toFixed(1); },end:true});
@@ -448,50 +298,12 @@ function chart(svg,series,o){
   svg.innerHTML=g;
 }
 
-function renderBacktest(){
-  var bt=D.backtest, r=bt.rotation;
-  var LBL={towards:['Tilt towards','60 and above','#1B7A50'],neutral:['Stay neutral','40 to 60','#8F6600'],away:['Tilt away','under 40','#C41A17']};
-  var order=['towards','neutral','away'];
-  var B={}; bt.buckets.forEach(function(b){ B[b.bucket]=b; });
-  $('bt-buckets').innerHTML='<thead><tr class="bg-warmpaper-2"><th class="text-left">Signal</th><th class="n">Weeks</th><th class="n">Next 1 year</th><th class="n">Year was positive</th><th class="n">Next 3 years, a year</th></tr></thead><tbody>'+
-    order.map(function(k){ var b=B[k], l=LBL[k]; return '<tr><td><b style="color:'+l[2]+'">'+l[0]+'</b><div class="text-[12px] text-meta">'+l[1]+'</div></td><td class="n">'+b.weeks.toLocaleString('en-IN')+'</td><td class="n">'+spc(b.fwd_1y_median)+'</td><td class="n">'+pc(b.fwd_1y_hit,0)+'</td><td class="n">'+spc(b.fwd_3y_median)+'</td></tr>'; }).join('')+'</tbody>';
-
-  var S=[['rotation','Follow the top score','#0249B1',2.5],['equal','One third in each','#57534A',2],['mid','Only mid cap','#D99B00',1.5],['small','Only small cap','#FF302D',1.5]];
-  chart($('bt-chart'),S.map(function(s){ return {pts:r.growth.map(function(p){ return [p.d,p[s[0]]]; }),color:s[2],w:s[3]}; }),{w:560,h:240,fmt:function(v){ return '₹'+v.toFixed(1); }});
-  $('bt-key').innerHTML=S.map(function(s){ return '<span><i style="background:'+s[2]+'"></i>'+s[1]+'</span>'; }).join('');
-  var rows=[['Follow the top score',r.cagr_rotation,r.mdd_rotation],['One third in each',r.cagr_equal,r.mdd_equal],['Only large cap',r.cagr_large,r.mdd_large],['Only mid cap',r.cagr_mid,r.mdd_mid],['Only small cap',r.cagr_small,r.mdd_small]];
-  $('bt-rot').innerHTML='<thead><tr class="bg-warmpaper-2"><th class="text-left">'+dt(r.from)+' to '+dt(r.to)+'</th><th class="n">A year</th><th class="n">Worst fall</th></tr></thead><tbody>'+
-    rows.map(function(x,i){ return '<tr'+(i===0?' class="font-bold"':'')+'><td>'+x[0]+'</td><td class="n">'+pc(x[1])+'</td><td class="n">'+spc(x[2])+'</td></tr>'; }).join('')+'</tbody>';
-
-  var yrs=((+new Date(r.to))-(+new Date(r.from)))/3.156e10;
-  $('bt-verdict').innerHTML=
-    '<p><b>Over the next year, the signal helped.</b> When a category scored 60 or more, its index went on to a median '+spc(B.towards.fwd_1y_median)+
-    ' over the next 12 months. Under 40, the median was '+spc(B.away.fwd_1y_median)+'. Most of that edge came from momentum: things that were rising tended to keep rising for a while.</p>'+
-    '<p><b>Over three years, it did not.</b> All three groups ended up close together, between '+spc(Math.min(B.towards.fwd_3y_median,B.away.fwd_3y_median,B.neutral.fwd_3y_median))+' and '+
-    spc(Math.max(B.towards.fwd_3y_median,B.away.fwd_3y_median,B.neutral.fwd_3y_median))+' a year. Ten years of data is too short to prove that buying cheap pays off over the long run, so we will not claim it does.</p>'+
-    '<p><b>Switching added a little, not a lot.</b> Following the top score earned '+pc(r.cagr_rotation)+' a year against '+pc(r.cagr_equal)+' for a fixed one third in each, with a smaller worst fall. It switched '+
-    r.switches+' times in '+yrs.toFixed(1)+' years, and those numbers leave out tax and exit loads. That is why this page is for tilting, not for jumping in and out.</p>';
-}
-
-function renderMap(){
-  $('map').innerHTML='<thead><tr class="bg-warmpaper-2"><th class="text-left">Fund category</th><th class="text-left">Index we use</th><th class="text-left">What it holds</th><th class="n">Data from</th></tr></thead><tbody>'+
-    D.categories.map(function(c){ return '<tr><td class="font-bold">'+esc(c.name)+'</td><td>'+esc(c.index)+'</td><td class="text-ink-3">'+esc(c.what)+'</td><td class="n">'+MONTHS[+c.history_from.slice(5,7)-1]+' '+c.history_from.slice(0,4)+'</td></tr>'; }).join('')+'</tbody>';
-}
-
-function update(){ renderWeights(); renderRank(); renderDetail(); }
-
-document.querySelectorAll('.preset').forEach(function(b){ b.addEventListener('click',function(){
-  var v=b.dataset.p.split(',').map(Number); W={valuation:v[0],momentum:v[1],risk:v[2]}; update();
-}); });
-[['wv','valuation'],['wm','momentum'],['wr','risk']].forEach(function(a){ $(a[0]).addEventListener('input',function(e){ W[a[1]]=+e.target.value; update(); }); });
-
 fetch('category-compass.json',{cache:'no-cache'}).then(function(r){ return r.json(); }).then(function(d){
   D=d;
   $('asof').textContent=dt(d.asof);
-  $('vix').textContent=d.vix;
-  update(); renderBacktest(); renderMap();
+  renderFacts(); renderDetail();
 }).catch(function(){
-  $('verdict').textContent='The latest numbers did not load. Refresh the page, and if it still fails, the data will be back after the next site update.';
+  $('facts').innerHTML='<tbody><tr><td>The numbers did not load. Refresh the page to try again.</td></tr></tbody>';
 });
 })();
 </script>

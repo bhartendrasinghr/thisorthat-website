@@ -9,7 +9,7 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 ## Brand (per Brand Guidelines v1.0 · June 2026)
 
 **Tagline:** beyond the noise
-**Big idea:** Every episode is a fork. One money decision, two sides, we pick one.
+**Big idea:** Deep, honest conversations about money with the people who run India's money. Never frame the show as either/or (owner's rule, Dec 2026).
 
 **Colors** (use brand names; legacy `navy`/`mustard`/`alert` are aliases mapped to these):
 - **Marigold** #FFC21F — the stage; brand moments only (headers, hero cards). Class: `bg-marigold` or legacy `bg-mustard`
@@ -49,13 +49,23 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - No emoji spam, no cutesy tone. Disclaimers stay precise and serious.
 - Gold-standard reference: calc-goal.html verdict strings.
 - Naming: it's "Honest SIP" (renamed from "Brutal SIP" in the warm pass).
-- Pose a fork → guide → pick one. We don't promise returns, hedge endlessly, or shout in caps.
+- Explain, show the working, hand the reader the next question. We don't pick for them, promise returns, hedge endlessly, or shout in caps.
 
 **Logo:**
 - `logo.png` — square mark for cover art / avatars / app icon
 - Always circular crop in nav (40px) and footer (40px)
 - Clear space: 1× the cap-height of "T" on every side
 - Never on blue or red — strokes disappear
+
+## SEBI compliance (owner's standing rule, Dec 2026: be compliant ALL the time)
+ThisOrThat is not registered with SEBI as an investment adviser or research analyst. Every page and every change must follow this:
+- No recommendations: never tell a reader to buy, sell, switch, hold, tilt towards or away from any fund, scheme, category, stock or asset. No "we pick", "lean", "favoured", "best fund".
+- No ratings, stars, rankings or composite scores of funds, schemes, stocks or categories.
+- No claims of returns or performance for a strategy or signal (no backtests of "follow our score", no "what ₹1 became" for a method).
+- Market price data on education pages is held back at least three months (SEBI's January 2025 clarification). Category Compass does this in build/category_compass.py (LAG_DAYS).
+- Calculators show illustrations with the assumption stated ("at 10% a year, an assumption, not a promise").
+- Every money page carries the education disclaimer and points to a SEBI-registered investment adviser for personal decisions.
+- When unsure, leave it out and ask the owner.
 
 ## What Claude should help with here
 1. Adding/updating episode pages

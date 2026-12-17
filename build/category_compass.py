@@ -58,6 +58,8 @@ MA_WEEKS = 40                # about 200 trading days
 
 
 # ─── Data ─────────────────────────────────────────────────────────────────
+LAG_DAYS = 92  # three months, see build()
+
 def _num(x):
     try:
         return float(x)
@@ -328,7 +330,10 @@ def _f(x, nd=4):
 def build():
     dates, data = load()
     parts = score(dates, data)
-    last = max(i for i, v in enumerate(data[BENCH]['close']) if ok(v))
+    # SEBI (Jan 2025 clarification on its finfluencer rules): investor education may
+    # use market price data only with a lag of at least three months. Never publish newer.
+    cutoff = date.today() - timedelta(days=LAG_DAYS)
+    last = max(i for i, v in enumerate(data[BENCH]['close']) if ok(v) and dates[i] <= cutoff)
     asof = dates[last]
     cats = []
     for c in CATEGORIES:
@@ -338,28 +343,24 @@ def build():
         cats.append({
             **c,
             'history_from': dates[first].isoformat(),
-            'score': _f(p['score'][i], 1),
-            **{k: _f(p[k][i], 1) for k in ('valuation', 'momentum', 'risk')},
             'pb': _f(p['pb'][i], 2), 'pe': _f(p['pe'][i], 2), 'pb_median': _f(median(p['pb']), 2),
             **{k: _f(p[k][i], 0) for k in ('pb_pct', 'pe_pct', 'rel_pct')},
             'above_ma': p['above_ma'][i] == 1,
             **{k: _f(p[k][i]) for k in ('ret_6m', 'ret_12m', 'vol', 'drawdown')},
             'series': [{'d': dates[j].isoformat(), 'pb': _f(p['pb'][j], 2)}
-                       for j in [j for j in range(len(dates)) if ok(p['pb'][j])][::2]],
+                       for j in [j for j in range(last + 1) if ok(p['pb'][j])][::2]],
         })
     vix = data[VIX]['close']
     vix_pct = expanding_pct(vix)
     out = {
         'asof': asof.isoformat(),
-        'weights': WEIGHTS,
+        'lag_days': LAG_DAYS,
         'vix': _f(vix[last], 2),
         'vix_pct': _f(vix_pct[last], 0),
         'categories': cats,
-        'backtest': backtest(dates, parts),
     }
     OUT.write_text(json.dumps(out, separators=(',', ':')), encoding='utf-8')
-    top = max(cats, key=lambda c: c['score'])
-    print(f'  Category Compass as of {out["asof"]}: leans to {top["name"]} ({top["score"]})')
+    print(f'  Category Compass facts as of {out["asof"]} (held back {LAG_DAYS} days)')
 
 
 def main():
