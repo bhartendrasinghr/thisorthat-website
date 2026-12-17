@@ -11,13 +11,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Hanken+Grotesk:wght@400;700&family=IBM+Plex+Mono:wght@700&display=swap" rel="stylesheet" />
 <style>
-/* Hallmark · v2.0.0 · theme: TOT brand system v1.0 from CLAUDE.md (by request) · genre: editorial · shape: Index-First with search as the signature · job: find a straight answer, the action in the hero · hero: split, headline and search left, the latest episode right · nav: wordmark, five section links, a search button · footer: mast with the wordmark over three link columns and the legal line · posture: committed (marigold stage and band, per brand) · signature: one search box over every conversation, fund, tool and study */
+/* Hallmark · v2.0.0 · theme: TOT brand system v1.0 from CLAUDE.md (by request) · genre: editorial · shape: Index-First with search as the signature · job: find a straight answer, the action in the hero · hero: split, headline and search left, this year in numbers right · nav: wordmark, five section links, a search button · footer: mast with the wordmark over three link columns and the legal line · posture: committed (marigold stage and band, per brand) · signature: one search box over every conversation, fund, tool and study */
 /* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: P, the tools section leans on a list; a live figure from the owner's chosen library carries it */
+/* Hallmark · waive 58 · the owner pointed to Value Research's market box as the reference · the hero's right side is a data panel, not copy; the search is the hero's only action */
 /* Hallmark · waive 80 · the owner asked for Hairline figures by name · it is an interactive chart that answers the pointer, not decoration */
 :root{
   --paper:#FCFBF8; --paper-2:#F6F4EE; --ink:#1A1813; --ink-soft:#5C564B; --line:#E1DDD1; --line-strong:#8E8574;
   --marigold:#FFC21F; --marigold-deep:#D99B00; --goldink:#8F6600;
-  --blue:#0249B1; --blue-press:#01367F; --red:#FF302D; --gain:#1B7A50; --white:#FFFEFA; --on-blue:#FCFBF8; --veil:rgba(252,251,248,.96); --rule-dark:rgba(252,251,248,.18); --chip-edge:rgba(26,24,19,.35); --gap:32px;
+  --blue:#0249B1; --blue-press:#01367F; --red:#FF302D; --gain:#1B7A50; --loss:#E0211E; --white:#FFFEFA; --on-blue:#FCFBF8; --veil:rgba(252,251,248,.96); --rule-dark:rgba(252,251,248,.18); --chip-edge:rgba(26,24,19,.35); --gap:32px;
   --dark:#1A1813; --on-dark:#FCFBF8; --on-dark-soft:#C9C3B5;
   --shadow:0 12px 32px rgba(26,24,19,.10);
   --f-display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
@@ -131,6 +132,13 @@ section.band{padding:var(--s12) 0;border-top:1px solid var(--line)}
 @media (max-width:900px){.eps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.eps{grid-template-columns:minmax(0,1fr)}}
 
+.tabs{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s3)}
+.tab{font:700 15px var(--f-body);color:var(--ink);background:none;border:1px solid var(--line-strong);border-radius:999px;height:44px;padding:0 var(--s2);cursor:pointer;transition:border-color .15s ease,background-color .15s ease}
+.tab:hover{border-color:var(--ink)}
+.tab:active{background:var(--paper-2)}
+.tab[aria-selected="true"],.tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--on-dark)}
+.ep .meta{font-size:14px;color:var(--ink-soft)}
+
 /* funds */
 .funds{background:var(--dark);color:var(--on-dark);border-top:0}
 .funds .head p{color:var(--on-dark-soft)}
@@ -163,13 +171,39 @@ section.band{padding:var(--s12) 0;border-top:1px solid var(--line)}
 .index a:hover h3{color:var(--blue)}
 @media (max-width:760px){.index a{grid-template-columns:minmax(0,1fr);gap:4px}.index .go{display:none}}
 
+.rgrid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap);align-items:start}
+.nums{background:var(--paper);border-radius:var(--r-lg);padding:var(--s3)}
+.nums h2{font-size:24px;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+.nums .as{margin:4px 0 var(--s2);font-size:14.5px;color:var(--ink-soft)}
+.nums dl{margin:0}
+.nums .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px var(--s2);padding:12px 0;border-top:1px solid var(--line)}
+.nums dt{font-weight:700}
+.nums dd{margin:0;text-align:right}
+.nums dd.num{font-size:20px}
+.nums .sub{grid-column:1 / -1;font-size:14px;color:var(--ink-soft)}
+.up{color:var(--gain)} .down{color:var(--loss)}
+@media (max-width:900px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* quick SIP */
+.quick{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap);align-items:center;border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s4);margin-bottom:var(--s6)}
+.quick h3{font-size:28px;letter-spacing:-0.02em}
+.quick fieldset{border:0;margin:var(--s3) 0 0;padding:0}
+.quick legend{font-weight:700;margin-bottom:var(--s1);padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.out{background:var(--paper-2);border-radius:var(--r-md);padding:var(--s3)}
+.out .big{display:block;font-size:clamp(32px,4vw,44px);letter-spacing:-0.02em}
+.out p{margin:var(--s1) 0 0;font-size:15px;color:var(--ink-soft)}
+.out a{font-weight:700;color:var(--blue)}
+@media (max-width:900px){.quick{grid-template-columns:minmax(0,1fr);padding:var(--s3)}}
+
 /* tools */
 .tgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gap);align-items:start}
 .figure{background:var(--paper-2);border-radius:var(--r-lg);padding:var(--s3);
   --hairline-plate:var(--paper-2); --hairline-hi:var(--ink); --hairline-edge:var(--ink); --hairline-mid:var(--line-strong); --hairline-lo:var(--line); --hairline-stroke:1}
 .figure p{margin:var(--s2) 0 0;font-size:15px;color:var(--ink-soft)}
 .tcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--gap)}
-.tcols h3{font:700 15px var(--f-body);letter-spacing:0;color:var(--goldink);margin-bottom:var(--s1)}
+.tcols h3{display:flex;align-items:center;gap:var(--s1);font:700 15px var(--f-body);letter-spacing:0;color:var(--goldink);margin-bottom:var(--s1)}
+.tcols h3 svg{width:32px;height:32px;flex:none;stroke:var(--ink);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .tcols ul{list-style:none;margin:0;padding:0}
 .tcols li a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
 .tcols li a span{display:block;font-weight:400;font-size:14.5px;color:var(--ink-soft)}
@@ -236,10 +270,10 @@ footer :focus-visible{outline-color:var(--marigold)}
     <div class="stage">
       <div>
         <h1>Straight answers about your money.</h1>
-        <p class="lede" id="lede">Search every conversation, fund, tool and study in one place.</p>
+        <p class="lede" id="lede">Search every fund, tool, study and conversation in one place.</p>
         <div class="searchbox" id="heroSearch">
           <form action="episodes.html" method="get" role="search">
-            <label for="q" class="sr">Search conversations, funds, tools and research</label>
+            <label for="q" class="sr">Search funds, tools, research and conversations</label>
             <input id="q" name="q" type="search" autocomplete="off" placeholder="Try SIP, retirement, gold or a fund name" aria-autocomplete="list" aria-controls="qResults" aria-expanded="false" />
             <button class="btn" type="submit">Search</button>
           </form>
@@ -253,32 +287,17 @@ footer :focus-visible{outline-color:var(--marigold)}
           </div>
         </div>
       </div>
-      <figure class="nowfig">
-      <a class="now" id="now" href="episodes.html">
-        <div class="pic"></div>
-        <div class="txt"><span>Latest conversation</span><h2>Watch the newest episode</h2><p>New most weeks</p></div>
-      </a>
-      </figure>
+      <aside class="nums" aria-labelledby="numsH">
+        <h2 id="numsH">This year in numbers</h2>
+        <p class="as" id="numsAs">From Market Pulse</p>
+        <dl id="numsList"></dl>
+        <a class="more" href="market-pulse.html">What these did to you</a>
+    </aside>
     </div>
   </div>
 </section>
 
-<!-- 2. Conversations -->
-<section class="band" id="conversations">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <h2>Conversations with the people who run India’s money</h2>
-        <p id="convoLine">Fund house CEOs, fund managers and planners, asking the questions you would ask.</p>
-      </div>
-      <a class="more" href="episodes.html">See all conversations</a>
-    </div>
-    <div class="eps" id="eps"><noscript><p><a href="episodes.html">Browse every conversation</a></p></noscript></div>
-    <div class="guests" id="guests" aria-label="Guests"></div>
-  </div>
-</section>
-
-<!-- 3. Funds -->
+<!-- 2. Funds -->
 <section class="band funds" id="funds">
   <div class="wrap">
     <div class="head">
@@ -309,6 +328,67 @@ footer :focus-visible{outline-color:var(--marigold)}
   </div>
 </section>
 
+<!-- 3. Tools -->
+<section class="band" id="tools">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Tools that do the maths with you</h2>
+        <p>Nothing you type leaves your browser.</p>
+      </div>
+      <a class="more" href="calculators.html">See all tools</a>
+    </div>
+    <div class="quick" id="quick">
+      <div>
+        <h3>What could a monthly SIP grow to?</h3>
+        <fieldset><legend>Every month</legend><div class="chips" data-k="amt">
+          <button class="tab" type="button" aria-pressed="false" data-v="1000">₹1,000</button>
+          <button class="tab" type="button" aria-pressed="true" data-v="5000">₹5,000</button>
+          <button class="tab" type="button" aria-pressed="false" data-v="10000">₹10,000</button>
+          <button class="tab" type="button" aria-pressed="false" data-v="25000">₹25,000</button>
+        </div></fieldset>
+        <fieldset><legend>For</legend><div class="chips" data-k="yrs">
+          <button class="tab" type="button" aria-pressed="false" data-v="5">5 years</button>
+          <button class="tab" type="button" aria-pressed="true" data-v="10">10 years</button>
+          <button class="tab" type="button" aria-pressed="false" data-v="20">20 years</button>
+          <button class="tab" type="button" aria-pressed="false" data-v="30">30 years</button>
+        </div></fieldset>
+      </div>
+      <div class="out" aria-live="polite">
+        <span class="num big" id="qVal">₹10,07,000</span>
+        <p id="qLine">You put in ₹6,00,000 over 10 years.</p>
+        <p>At 10% a year. That is an assumption, not a promise: real returns go up and down. <a href="calc-sip-reality.html">See the real range</a></p>
+      </div>
+    </div>
+    <div class="tgrid">
+      <div class="figure">
+        <div id="plot" style="width:100%"></div>
+        <p>Move across the chart. Every tool here starts from your own numbers, not an average.</p>
+      </div>
+      <div class="tcols">
+        <div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26h24"/><path d="M8 22v4M14 17v9M20 12v14M26 6v20"/></svg>Grow</h3><ul>
+          <li><a href="calc-sip-reality.html">SIP reality check</a></li>
+          <li><a href="calc-crore-ladder.html">The crore ladder</a></li>
+          <li><a href="asset-allocator.html">Asset allocator</a></li>
+        </ul></div>
+        <div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 9v7l5 3"/></svg>Retire</h3><ul>
+          <li><a href="calc-retirement.html">Real retirement calculator</a></li>
+          <li><a href="calc-buckets.html">Three buckets planner</a></li>
+          <li><a href="calc-swp.html">SWP calculator</a></li>
+        </ul></div>
+        <div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 15 16 6l11 9"/><path d="M8 13v13h16V13"/><path d="M14 26v-7h4v7"/></svg>Home</h3><ul>
+          <li><a href="calc-rentbuy.html">Rent or buy</a></li>
+          <li><a href="calc-prepay.html">Home loan prepayment</a></li>
+        </ul></div>
+        <div><h3><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h14l4 4v18H7z"/><path d="M11 14h10M11 19h10M11 24h6"/></svg>Plan</h3><ul>
+          <li><a href="calc-goal.html">Goal planner</a></li>
+          <li><a href="calc-plan.html">Full financial plan</a></li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 4. Research -->
 <section class="band" id="research">
   <div class="wrap">
@@ -326,42 +406,26 @@ footer :focus-visible{outline-color:var(--marigold)}
   </div>
 </section>
 
-<!-- 5. Tools -->
-<section class="band" id="tools">
+<!-- 5. Conversations -->
+<section class="band" id="conversations">
   <div class="wrap">
     <div class="head">
       <div>
-        <h2>Tools that do the maths with you</h2>
-        <p>Nothing you type leaves your browser.</p>
+        <h2>Conversations with the people who run India’s money</h2>
+        <p id="convoLine">Fund house CEOs, fund managers and planners, asking the questions you would ask.</p>
       </div>
-      <a class="more" href="calculators.html">See all tools</a>
+      <a class="more" href="episodes.html">See all conversations</a>
     </div>
-    <div class="tgrid">
-      <div class="figure">
-        <div id="plot" style="width:100%"></div>
-        <p>Move across the chart. Every tool here starts from your own numbers, not an average.</p>
-      </div>
-      <div class="tcols">
-        <div><h3>Grow</h3><ul>
-          <li><a href="calc-sip-reality.html">SIP reality check</a></li>
-          <li><a href="calc-crore-ladder.html">The crore ladder</a></li>
-          <li><a href="asset-allocator.html">Asset allocator</a></li>
-        </ul></div>
-        <div><h3>Retire</h3><ul>
-          <li><a href="calc-retirement.html">Real retirement calculator</a></li>
-          <li><a href="calc-buckets.html">Three buckets planner</a></li>
-          <li><a href="calc-swp.html">SWP calculator</a></li>
-        </ul></div>
-        <div><h3>Home</h3><ul>
-          <li><a href="calc-rentbuy.html">Rent or buy</a></li>
-          <li><a href="calc-prepay.html">Home loan prepayment</a></li>
-        </ul></div>
-        <div><h3>Plan</h3><ul>
-          <li><a href="calc-goal.html">Goal planner</a></li>
-          <li><a href="calc-plan.html">Full financial plan</a></li>
-        </ul></div>
-      </div>
+    <div class="tabs" role="tablist" aria-label="Topics" id="tabs">
+      <button class="tab" role="tab" aria-selected="true" data-t="all">Latest</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="Investing Wealth">Investing</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="SIP Mutual Fund">SIPs and funds</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="Retirement Insurance Tax Health">Retirement and safety</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="Markets Global Commodities Alternates Crypto">Markets</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="Behaviour">Behaviour</button>
     </div>
+    <div class="eps" id="eps" role="tabpanel"><noscript><p><a href="episodes.html">Browse every conversation</a></p></noscript></div>
+    <div class="guests" id="guests" aria-label="Guests"></div>
   </div>
 </section>
 
@@ -401,7 +465,7 @@ footer :focus-visible{outline-color:var(--marigold)}
     <div class="fcols">
       <div>
         <a class="brand" href="/"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
-        <p class="muted" style="color:var(--on-dark-soft);max-width:34ch">Deep conversations about money, for Indian investors. Beyond the noise.</p>
+        <p class="muted" style="color:var(--on-dark-soft);max-width:34ch">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
         <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li>
@@ -432,13 +496,16 @@ $('burger').addEventListener('click',function(){var m=$('menu'),o=m.classList.to
 
 /* ---------- conversations ---------- */
 if(EPS.length){
-  var h=EPS[0];
-  $('now').href=epUrl(h.id);
-  $('now').innerHTML='<div class="pic"><img src="'+esc(h.thumb)+'" alt="" width="480" height="270" /></div>'+
-    '<div class="txt"><span>Latest conversation</span><h2>'+esc(clean(h.title))+'</h2><p>'+esc(h.guest)+'</p></div>';
-  $('eps').innerHTML=EPS.slice(1,4).map(function(e){
-    return '<a class="ep" href="'+epUrl(e.id)+'"><div class="pic"><img src="'+esc(e.thumb)+'" alt="" loading="lazy" width="480" height="270" /></div>'+
-      '<h3>'+esc(clean(e.title))+'</h3><p>'+esc(e.guest)+'</p></a>';}).join('');
+  var showEps=function(t){
+    var list=t==='all'?EPS:EPS.filter(function(e){return t.split(' ').indexOf(e.cat)>-1||(t.indexOf('Mutual')>-1&&e.cat==='Mutual Fund');});
+    $('eps').innerHTML=list.slice(0,3).map(function(e){
+      return '<a class="ep" href="'+epUrl(e.id)+'"><div class="pic"><img src="'+esc(e.thumb)+'" alt="" loading="lazy" width="480" height="270" /></div>'+
+        '<h3>'+esc(clean(e.title))+'</h3><p>'+esc(e.guest)+'</p><p class="meta">Episode '+esc(e.n)+' · '+esc(e.cat)+'</p></a>';}).join('');
+  };
+  showEps('all');
+  [].forEach.call(document.querySelectorAll('#tabs .tab'),function(b){b.addEventListener('click',function(){
+    [].forEach.call(document.querySelectorAll('#tabs .tab'),function(x){x.setAttribute('aria-selected',String(x===b));});
+    showEps(b.getAttribute('data-t'));});});
   $('convoLine').textContent=inr(EPS.length)+' conversations with '+inr(GUESTS.length)+' guests, asking the questions you would ask.';
 }
 if(GUESTS.length){
@@ -537,7 +604,29 @@ document.addEventListener('keydown',function(e){var t=e.target.tagName;if(e.key=
 if(EPS.length) $('lede').textContent='Search '+inr(EPS.length)+' conversations, every mutual fund, 17 tools and our research in one place.';
 
 /* dates on the research index */
-fetch('content/market-pulse.json').then(function(r){return r.json();}).then(function(d){if(d.edition)$('mpWhen').textContent=d.edition;}).catch(function(){});
+fetch('content/market-pulse.json').then(function(r){return r.json();}).then(function(d){
+  if(d.edition)$('mpWhen').textContent=d.edition;
+  var want=['Nifty 50','Gold in ₹','Rupee per dollar','10-yr G-sec'], rows=(d.scoreboard||[]).filter(function(x){return want.indexOf(x.k)>-1;});
+  if(!rows.length)return;
+  var last=rows.map(function(x){return x.asof||'';}).sort().pop();
+  $('numsAs').textContent='Since 1 January, from the '+(d.edition||'latest')+' Market Pulse'+(last?', to '+new Date(last).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):'')+'.';
+  $('numsList').innerHTML=rows.map(function(x){var c=x.tone==='up'?'up':x.tone==='down'?'down':'';
+    var L={'Nifty 50':'Nifty 50','Gold in ₹':'Gold, in rupees','Rupee per dollar':'Rupee against the dollar','10-yr G-sec':'10-year government bond yield'};
+    return '<div class="row"><dt>'+esc(L[x.k]||x.k)+'</dt><dd class="num '+c+'">'+esc(x.v)+'</dd></div>';}).join('');
+}).catch(function(){});
+
+/* quick SIP */
+(function(){
+  var st={amt:5000,yrs:10};
+  function calc(){var i=Math.pow(1.10,1/12)-1,n=st.yrs*12,fv=st.amt*((Math.pow(1+i,n)-1)/i)*(1+i);
+    $('qVal').textContent='₹'+inr(Math.round(fv/1000)*1000);
+    $('qLine').textContent='You put in ₹'+inr(st.amt*n)+' over '+st.yrs+' years.';}
+  [].forEach.call(document.querySelectorAll('#quick .chips'),function(g){var k=g.getAttribute('data-k');
+    [].forEach.call(g.querySelectorAll('button'),function(b){b.addEventListener('click',function(){
+      [].forEach.call(g.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(x===b));});
+      st[k]=+b.getAttribute('data-v');calc();});});});
+  calc();
+})();
 fetch('mf-pulse-data.json').then(function(r){return r.json();}).then(function(d){if(d.month)$('mfWhen').textContent=d.month;}).catch(function(){});
 })();
 </script>
