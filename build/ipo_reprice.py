@@ -15,7 +15,7 @@ If NSE is down, nothing is written and the base is served with its own date.
 A symbol missing today (renamed, delisted) keeps its base price, and the
 build log names it.
 """
-import importlib.util, io, csv, json, os, re, zipfile
+import urllib.request, importlib.util, io, csv, json, os, re, zipfile
 from datetime import date, datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -56,17 +56,41 @@ def bhav_sym(d):
     return out or None
 
 
+_OPENER = None
+
+
+def _nse_json(url, tries=3):
+    """NSE's API often answers a cold request with an empty page. Visit the home
+    page first for its cookies, keep them, and retry with a growing pause. If it
+    still will not answer, raise: repricing without splits and bonuses would
+    show a bonus as a crash, so the caller serves the base instead."""
+    global _OPENER
+    import http.cookiejar, time
+    last = None
+    for i in range(tries):
+        try:
+            if _OPENER is None or i:
+                _OPENER = urllib.request.build_opener(
+                    urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+                _OPENER.addheaders = list(mp.UA.items()) + [('Accept', 'application/json, text/plain, */*'),
+                                                            ('Accept-Language', 'en-US,en;q=0.9')]
+                _OPENER.open('https://www.nseindia.com/', timeout=30).read()
+                time.sleep(1.5)
+            raw = _OPENER.open(url, timeout=45).read()
+            return json.loads(raw)
+        except Exception as e:
+            last = e
+            time.sleep(3 * (i + 1))
+    raise RuntimeError(f'corporate actions unavailable after {tries} tries ({last})')
+
+
 def actions(after, upto):
     """isin -> price factor for splits and bonuses with ex-date in (after, upto]."""
     fac, d = {}, after
     while d <= upto:
         end = min(d + timedelta(days=30), upto)
-        try:
-            raw = mp.get('https://www.nseindia.com/api/corporates-corporateActions?index=equities'
-                         f'&from_date={d:%d-%m-%Y}&to_date={end:%d-%m-%Y}', timeout=45)
-            data = json.loads(raw)
-        except Exception as e:
-            raise RuntimeError(f'corporate actions unavailable ({e})')
+        data = _nse_json('https://www.nseindia.com/api/corporates-corporateActions?index=equities'
+                         f'&from_date={d:%d-%m-%Y}&to_date={end:%d-%m-%Y}')
         for r in (data if isinstance(data, list) else data.get('data', [])):
             isin, subj, ex = (r.get('isin') or '').strip(), r.get('subject') or '', (r.get('exDate') or '').strip()
             try: exd = datetime.strptime(ex, '%d-%b-%Y').date()
@@ -113,13 +137,29 @@ def main():
         bi_d, bidx = mp.walk_back(bd, mp.indices)
         if not base or not bidx:
             raise RuntimeError(f'base-day data for {base_iso} unavailable')
-        fac = actions(b_d, now_d)
-        out = {}
+        try:
+            fac, src = actions(b_d, now_d), 'NSE corporate actions'
+        except RuntimeError as e:
+            # NSE often refuses build machines. Fall back to the Market Pulse
+            # reader (month by month, skips what it cannot get), and guard below.
+            print(f'  {e}; using the month-by-month reader instead')
+            try:
+                fac, src = mp.splits_since(b_d + timedelta(days=1)), 'month-by-month reader'
+            except Exception:
+                fac, src = {}, 'none'
+        out, held = {}, 0
         for sym, (isin, c) in now.items():
             if sym in base:
                 f = fac.get(isin, 1.0)
                 r = c / (base[sym][1] * f)
+                # A fall of 38% or more with no known split or bonus looks like a
+                # missed corporate action, not a real move. Keep that row's base
+                # value rather than show a crash that may not be real.
+                if isin not in fac and r < 0.62:
+                    held += 1; continue
                 out[sym] = (r, c, f)
+        print(f'  base {b_d}: {len(fac)} split/bonus factor(s) from {src}; '
+              f'{held} unexplained big fall(s) kept at the base price')
         return out, n_now / bidx['Nifty 50']['close']
 
     asof = now_d.isoformat()
