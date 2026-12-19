@@ -59,7 +59,7 @@ def bhav_sym(d):
 _OPENER = None
 
 
-def _nse_json(url, tries=5):
+def _nse_json(url, tries=3):
     """NSE's API often answers a cold request with an empty page. Visit the home
     page first for its cookies, keep them, and retry with a growing pause. If it
     still will not answer, raise: repricing without splits and bonuses would
@@ -137,13 +137,29 @@ def main():
         bi_d, bidx = mp.walk_back(bd, mp.indices)
         if not base or not bidx:
             raise RuntimeError(f'base-day data for {base_iso} unavailable')
-        fac = actions(b_d, now_d)
-        out = {}
+        try:
+            fac, src = actions(b_d, now_d), 'NSE corporate actions'
+        except RuntimeError as e:
+            # NSE often refuses build machines. Fall back to the Market Pulse
+            # reader (month by month, skips what it cannot get), and guard below.
+            print(f'  {e}; using the month-by-month reader instead')
+            try:
+                fac, src = mp.splits_since(b_d + timedelta(days=1)), 'month-by-month reader'
+            except Exception:
+                fac, src = {}, 'none'
+        out, held = {}, 0
         for sym, (isin, c) in now.items():
             if sym in base:
                 f = fac.get(isin, 1.0)
                 r = c / (base[sym][1] * f)
+                # A fall of 38% or more with no known split or bonus looks like a
+                # missed corporate action, not a real move. Keep that row's base
+                # value rather than show a crash that may not be real.
+                if isin not in fac and r < 0.62:
+                    held += 1; continue
                 out[sym] = (r, c, f)
+        print(f'  base {b_d}: {len(fac)} split/bonus factor(s) from {src}; '
+              f'{held} unexplained big fall(s) kept at the base price')
         return out, n_now / bidx['Nifty 50']['close']
 
     asof = now_d.isoformat()
