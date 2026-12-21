@@ -45,3 +45,9 @@ body > section [class*="tracking-[0.3em]"],body > section [class*="tracking-[0.2
 @media (max-width:1100px){.tc-top .tc-guest,.tc-top .tc-find{display:none}.tc-menu .tc-phone{display:block}}
 @media (max-width:1100px){.tc-top .tc-human{margin-left:auto}.tc-top .tc-burger{margin-left:0}}
 @media (max-width:440px){.tc-top .tc-wrap{gap:12px}.tc-top .tc-brand{font-size:0;gap:0}.tc-human{padding:6px 12px;font-size:14px}}
+/* Regulatory footer */
+.tc-legal{max-width:90ch}
+.tc-legal p{margin:0 0 12px}
+.tc-legal b{color:#FCFBF8;font-weight:700}
+.tc-legal a{color:#FCFBF8;text-decoration:underline;text-underline-offset:3px}
+.tc-legal a:hover{color:#FFC21F}
