@@ -459,8 +459,9 @@
   // asked; the API shim is fetched only on a page that has a player, and
   // only once the page has finished loading, so it never competes with the
   // first paint.
-  (function episodeVideo() {
-    var frame = document.getElementById('yt-iframe');
+  // A page whose player starts on a tap hands it over with
+  // window.totWatchPlayer(iframe) and reports the play itself.
+  function watchPlayer(frame, playReported) {
     if (!frame) return;
 
     var src = frame.getAttribute('src') || '';
@@ -470,7 +471,7 @@
     var marks = [25, 50, 75, 95], hit = {}, timer = null, player = null;
 
     function began() {
-      track('episode_play', { episode: EP_NUM, video_id: vid }, true);
+      if (!playReported) track('episode_play', { episode: EP_NUM, video_id: vid }, true);
       poll();
     }
 
@@ -528,7 +529,9 @@
     function later() { setTimeout(load, 1500); }
     if (document.readyState === 'complete') later();
     else window.addEventListener('load', later);
-  })();
+  }
+  watchPlayer(document.getElementById('yt-iframe'), false);
+  window.totWatchPlayer = function (frame) { watchPlayer(frame, true); };
 
   // ── the page nobody meant to land on ────────────────────────────────────
   // A 404 with the path and where it came from is the difference between

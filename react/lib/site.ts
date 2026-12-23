@@ -20,7 +20,7 @@ export function sitePage(file: string) {
   return {
     header: rooted(grab("header", /(<header class="tc-top"[^>]*>[\s\S]*?<\/header>)/)),
     footer: rooted(grab("footer", /(<footer class="tc-foot"[^>]*>[\s\S]*?<\/footer>)/)),
-    schema: file === "404.html" ? null : grab("schema", /<script type="application\/ld\+json" id="site-schema">([\s\S]*?)<\/script>/),
+    schema: file === "404.html" ? null : grab("schema", /<script type="application\/ld\+json" id="(?:site-schema|ld-json)">([\s\S]*?)<\/script>/),
     analytics: grab("analytics snippet", /<script>\s*(window\.dataLayer[\s\S]*?)<\/script>/),
     fonts: grab("fonts link", /<link href="(https:\/\/fonts\.googleapis\.com\/css2[^"]+)"/),
   };
@@ -58,7 +58,7 @@ export type Show = ReturnType<typeof shows>["episodes"][number];
 /** YouTube titles carry "| Guest name" or "I Guest Name" at the end. The page shows the guest separately. */
 export function cleanTitle(t: string) {
   const first = t.split(" | ")[0];
-  return (first.match(/^(.{20,}?)\s+I\s*(?=[A-Z][a-z]+ [A-Z])([^0-9]*)$/)?.[1] ?? first).trim();
+  return (first.match(/^(.{20,}?)\s+I\s*(?=[A-Z][a-z]+ [A-Z])([^0-9]*)$/)?.[1] ?? first).replace(/\s*—\s*/g, ": ").trim();
 }
 
 /** Headings and paragraphs of a legal page, word for word from its plain-HTML version, without its classes. */

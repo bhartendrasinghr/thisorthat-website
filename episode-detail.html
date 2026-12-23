@@ -431,7 +431,6 @@ function applyExtras(c) {
   if (c && c.tool) {
     setAttr('plan-nudge','href', c.tool.slug);
     if (c.tool.label) document.getElementById('plan-nudge-cta').innerHTML = `Open the ${escHtml(c.tool.label)} &rarr;`;
-    if (c.tool.reason) { const r = document.getElementById('plan-nudge-reason'); r.textContent = c.tool.reason; r.classList.remove('hidden'); }
   }
 }
 

@@ -11,7 +11,7 @@ featured: false
 quote: "Chasing returns is the wrong start: wealth is psychology, discipline and a plan you keep raising."
 ---
 
-Financial planner who turned a step-up SIP into a ₹10 crore corpus. Strong views on money psychology.
+Financial planner with strong views on money psychology and on raising a SIP as income grows.
 
 ## In their own words
 

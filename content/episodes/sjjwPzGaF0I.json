@@ -3,7 +3,7 @@
   "duration": "32 min",
   "durationISO": "PT32M24S",
   "uploadDate": "2026-06-13",
-  "summary": "A Taiwan fund returned 400% in a year. The same fund turned ₹1 lakh into ₹88,000 over its life. Both are true. Bhartendra and Vijai Mantri take apart the international investing story everyone is suddenly telling, Brazil, Taiwan, Korea, AI semiconductors, and ask the only question that matters: what should an Indian investor actually do about it?",
+  "summary": "A Taiwan fund returned 400% in a year. The same fund turned ₹1 lakh into ₹88,000 over its life. Both are true. Bhartendra and Vijai Mantri take apart the international investing story everyone is suddenly telling, Brazil, Taiwan, Korea, AI semiconductors, and ask what an Indian investor should check before believing it.",
   "fork": {
     "decision": "Should you chase international funds out of India, Brazil, Taiwan, Korea, the AI-semiconductor names?",
     "this": {
@@ -47,7 +47,7 @@
       "text": "The global-fund rush is a narrative. The returns get advertised, the volatility rarely does."
     },
     {
-      "text": "The rule of the episode: buy the most hated asset. Right now, Vijai argues, that is India itself."
+      "text": "Vijai shares a contrarian view: he would rather look at what has fallen out of favour than at what everyone is talking about."
     },
     {
       "text": "Before you buy a country because it is up, ask what it looked like in the years the pitch quietly skips."
@@ -140,6 +140,6 @@
   "disclaimer": "For education only. Nothing here is financial, investment, or legal advice. Past performance is not indicative of future results. Please consult a SEBI-registered investment adviser before making any decision.",
   "seo": {
     "title": "Brazil, Taiwan, Korea: The International Investing Trap | Vijai Mantri",
-    "description": "A Taiwan fund did 400% in a year and still lost money over its life. Bhartendra and Vijai Mantri unpack the international investing trap, and what Indian investors should actually do."
+    "description": "A Taiwan fund did 400% in a year and still lost money over its life. Bhartendra and Vijai Mantri unpack the international investing trap, and what to check before believing the story."
   }
 }
