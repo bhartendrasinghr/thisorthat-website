@@ -27,6 +27,8 @@ export type FieldSpec = {
   wide?: boolean;
   /** A typed value may go past the end of the slider, up to this. */
   typedMax?: number;
+  /** Typed only, no slider. For pages with many amounts. */
+  plain?: boolean;
 };
 export type Specs<K extends string> = Record<K, FieldSpec>;
 
@@ -130,10 +132,10 @@ export function Field({ spec: f, value, onChange }: { spec: FieldSpec; value: nu
           {f.unit && <span className="text-[15px] whitespace-nowrap text-muted-foreground">{f.unit}</span>}
         </span>
       </div>
-      <Slider value={[f.wide ? toTravel(f, value) : clamp(value, f.min, f.max)]} min={f.wide ? 0 : f.min} max={f.wide ? TRAVEL : f.max} step={f.wide ? 1 : f.step}
+      {!f.plain && <Slider value={[f.wide ? toTravel(f, value) : clamp(value, f.min, f.max)]} min={f.wide ? 0 : f.min} max={f.wide ? TRAVEL : f.max} step={f.wide ? 1 : f.step}
         onValueChange={([t]) => slide(t)} aria-label={f.label} valueText={said}
-        className="mt-2 h-11 [&_[data-slot=slider-range]]:bg-primary [&_[data-slot=slider-thumb]]:size-6 [&_[data-slot=slider-thumb]]:border-[6px] [&_[data-slot=slider-thumb]]:border-primary [&_[data-slot=slider-thumb]]:bg-white [&_[data-slot=slider-track]]:bg-[#d9d7d1]" />
-      {f.help && <p id={`${id}-help`} className="text-[14px] text-muted-foreground">{f.help}</p>}
+        className="mt-2 h-11 [&_[data-slot=slider-range]]:bg-primary [&_[data-slot=slider-thumb]]:size-6 [&_[data-slot=slider-thumb]]:border-[6px] [&_[data-slot=slider-thumb]]:border-primary [&_[data-slot=slider-thumb]]:bg-white [&_[data-slot=slider-track]]:bg-[#d9d7d1]" />}
+      {f.help && <p id={`${id}-help`} className="mt-1 text-[14px] text-muted-foreground">{f.help}</p>}
     </div>
   );
 }
@@ -209,8 +211,8 @@ export function Workbench({ calc, formLabel, fields, label, answer, short, child
   return (
     <>
       <div className="shell grid gap-6 pb-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
-        <form onSubmit={(e) => e.preventDefault()} aria-label={formLabel} className="order-2 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8 lg:order-1">{fields}</form>
-        <div ref={panel} className="on-ink order-1 flex flex-col rounded-xl bg-foreground p-6 text-white sm:p-8 lg:sticky lg:top-24 lg:order-2">
+        <form onSubmit={(e) => e.preventDefault()} aria-label={formLabel} className="order-2 min-w-0 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8 lg:order-1">{fields}</form>
+        <div ref={panel} className="on-ink order-1 flex min-w-0 flex-col rounded-xl bg-foreground p-6 text-white sm:p-8 lg:sticky lg:top-24 lg:order-2">
           <div className="flex items-start justify-between gap-4">
             <p className="pt-1.5 text-lg leading-snug text-[#c9c3b5]">{label}</p>
             <ShareButton link={calc.link} tool={calc.tool} />

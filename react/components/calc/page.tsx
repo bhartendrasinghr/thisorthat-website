@@ -12,7 +12,8 @@ export function calcMetadata(file: string, title: string, description: string): 
   };
 }
 
-const TOOLS = {
+export const TOOLS = {
+  "calc-plan.html": ["Your full financial plan", "Every goal together, and whether it fits what you have left each month"],
   "calc-sip.html": ["Honest SIP", "What a monthly amount could grow to, and what more years add"],
   "calc-retirement.html": ["Real Retirement", "What you would need, after inflation"],
   "calc-goal.html": ["Goal Planner", "What a goal asks of you every month"],
@@ -32,7 +33,7 @@ const TOOLS = {
 } as const;
 export type Tool = keyof typeof TOOLS;
 
-const EDUCATION = "It is not investment advice or a recommendation. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.";
+export const EDUCATION = "It is not investment advice or a recommendation. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.";
 
 /** The frame every calculator shares: headline, the tool, where to go next, and the disclaimer. */
 export function CalcPage({ file, title, intro, limits, next, children }: {
