@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QDF1DKH66W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.TOT_PAGE_TYPE = (function (p) { return (
+    !p || p == 'index' ? 'home' :
+    /^ep-\d/.test(p) ? 'episode' :
+    /^calc-|^(asset-allocator|funds|category-compass|ipo-checker)$/.test(p) ? 'tool' :
+    p == 'calculators' ? 'tool_index' :
+    /^(episodes|episode-detail)$/.test(p) ? 'episode_index' :
+    p == 'guests' ? 'guest_index' :
+    p == 'guest-detail' ? 'guest' :
+    p == 'articles' ? 'article_index' :
+    p == 'article-detail' ? 'article' :
+    /-pulse$/.test(p) ? 'pulse' :
+    /^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)$/.test(p) ? 'guide' :
+    p == 'money-person' ? 'lead' :
+    p == 'ipo-tracker' ? 'data' :
+    /^(privacy|terms)$/.test(p) ? 'legal' :
+    p == '404' ? 'not_found' :
+    /-mock$|^brand$/.test(p) ? 'internal' : 'page'); })(
+    location.pathname.replace(/^\/+/, '').replace(/\.html$/, ''));
+  gtag('js', new Date());
+  gtag('config', 'G-QDF1DKH66W', {
+    page_type: window.TOT_PAGE_TYPE,
+    /* privacy.html says this is used to understand pages, not people.
+       These two keep that true: no Google Signals, no ad personalisation. */
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
+</script>
+<script src="/analytics.js" defer></script>
+<title>Ask the show, ThisOrThat with Bhartendra</title>
+<link rel="canonical" href="https://thisorthatshow.in/ask.html" />
+<meta name="description" content="Type a money question and see what guests of This or That said about it, in their own words, with a link that opens the episode at that minute." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
+<meta property="og:title" content="Ask the show, ThisOrThat with Bhartendra" />
+<meta property="og:description" content="Type a money question and see what guests of This or That said about it, in their own words, with a link that opens the episode at that minute." />
+<meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
+<meta property="og:url" content="https://thisorthatshow.in/ask.html" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Ask the show, ThisOrThat with Bhartendra" />
+<meta name="twitter:description" content="Type a money question and see what guests of This or That said about it, in their own words, with a link that opens the episode at that minute." />
+<meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Caveat:wght@400;600;700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+.ask-page{--ink:#1A1813;--quiet:#5C5A54;--line:#E5E4E0;--field:#85827A;--surface:#F7F7F5;--blue:#0249B1}
+.ask-page .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.ask-page .ask{padding:56px 0 24px}
+.ask-page h1{font-weight:700;font-size:clamp(32px,6vw,48px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance}
+.ask-page .lead{margin:0 0 28px;color:#45433d;max-width:56ch}
+.ask-page label{display:block;font-weight:600;font-size:15px;margin:0 0 8px}
+.ask-page form .row{display:flex;gap:8px}
+.ask-page input{flex:1;min-width:0;height:56px;padding:0 16px;font:inherit;font-size:18px;color:var(--ink);background:#fff;border:1px solid var(--field);border-radius:10px}
+.ask-page input::placeholder{color:#6b6962}
+.ask-page button{font:inherit;cursor:pointer}
+.ask-page .go{height:56px;padding:0 24px;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:600}
+.ask-page .go:hover{background:#013a8e}
+.ask-page :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ask-page .try{padding:8px 0 48px}
+.ask-page .try h2,.ask-page .out h2{font-size:20px;line-height:1.3;font-weight:700;margin:0 0 4px;letter-spacing:-.01em}
+.ask-page .try ul{list-style:none;margin:8px 0 0;padding:0}
+.ask-page .try li{border-bottom:1px solid var(--line)}
+.ask-page .try button{width:100%;text-align:left;background:none;border:0;padding:13px 0;color:var(--blue);font-weight:500}
+.ask-page .try button:hover{text-decoration:underline;text-underline-offset:3px}
+.ask-page .out{padding:8px 0 40px;scroll-margin-top:80px}
+.ask-page .out h2:focus{outline:none}
+.ask-page .sub{margin:0;white-space:pre-line;color:var(--quiet);font-size:15px}
+.ask-page .hits{list-style:none;margin:20px 0 0;padding:0}
+.ask-page .hits>li{padding:24px 0;border-top:1px solid var(--line)}
+.ask-page .who{margin:0 0 8px;font-size:15px;color:var(--quiet)}
+.ask-page .who b{color:var(--ink);font-weight:600;font-size:16px}
+.ask-page blockquote{margin:0 0 12px;font-size:19px;line-height:1.5;overflow-wrap:anywhere;text-wrap:pretty}
+.ask-page .ep{margin:0;font-size:15px;color:var(--quiet)}
+.ask-page .play{display:inline-flex;align-items:center;min-height:44px;gap:8px;color:var(--blue);font-weight:600;text-decoration:none;font-size:16px}
+.ask-page .play:hover{text-decoration:underline;text-underline-offset:3px}
+.ask-page .play svg{width:14px;height:14px;fill:currentColor;flex:none}
+.ask-page .plain{height:44px;padding:0 16px;border:1px solid var(--field);border-radius:10px;background:#fff;font-weight:600;color:var(--ink)}
+.ask-page .plain:hover{background:var(--surface);border-color:var(--ink)}
+.ask-page .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.ask-page [hidden]{display:none!important}
+@media (max-width:560px){.ask-page .wrap{padding:0 24px}.ask-page .ask{padding:36px 0 20px}.ask-page form .row{flex-direction:column}.ask-page .go{width:100%}.ask-page input{flex:none;width:100%;font-size:17px}.ask-page blockquote{font-size:18px}}
+.ask-page{font-size:17px;line-height:1.55;color:var(--ink)}
+.ask-page *{box-sizing:border-box}
+.ask-page form,.ask-page .out,.ask-page .try,.ask-page .fine{max-width:820px}
+.ask-page h2{font-size:20px !important}
+.ask-page .ep a{color:var(--quiet);text-underline-offset:3px}
+.ask-page .ep a:hover{color:var(--blue)}
+.ask-page .fine{border-top:1px solid var(--line);padding:20px 0 40px}
+.ask-page .fine p{margin:0 0 10px;font-size:14px;color:var(--quiet);max-width:78ch}
+</style>
+<link rel="stylesheet" href="site-body.css" />
+<link rel="stylesheet" href="site-chrome.css" />
+</head>
+<body>
+<header class="tc-top" data-area="conversations">
+  <div class="tc-wrap">
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="calculators.html">Tools</a><a href="index.html#research">Research</a><a href="episodes.html" aria-current="page">Conversations</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
+    <a class="tc-find" href="index.html#search" aria-label="Search the site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg></a>
+    <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
+    <a class="tc-human" href="money-person.html">Talk to a human</a>
+    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>
+  </div>
+</header><span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="button" tabindex="-1"></button><span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>
+<main id="main" class="ask-page">
+<section class="ask"><div class="wrap">
+  <h1>Ask the show</h1>
+  <p class="lead">Type a money question. See what our guests said about it, in their own words, and open the episode at that minute.</p>
+  <form id="f" role="search" novalidate>
+    <label for="ask-q">Your question, in English or Hinglish</label>
+    <div class="row"><input id="ask-q" name="q" type="search" autocomplete="off" enterkeyhint="search" maxlength="200" placeholder="Should I stop my SIP in a crash?"><button class="go" type="submit">Ask</button></div>
+  </form>
+</div></section>
+<div class="wrap">
+  <section class="out" id="out" hidden><h2 id="oh" tabindex="-1"></h2><p class="sub" id="os"></p><ul class="hits" id="hits"></ul><div class="acts"><button class="plain" id="more" type="button" hidden>Show more moments</button><button class="plain" id="clear" type="button">Ask something else</button></div></section>
+  <section class="try" id="try"><h2 id="th">Questions you can try</h2><p class="sub" id="count"></p><ul id="ex"></ul></section>
+  <section class="fine" aria-label="About these answers">
+  <p>This page is for education. It shows what guests said on the podcast. It is not advice, and it does not recommend any fund, stock or product. Some episodes are months old, so numbers and tax rules may have changed. For a decision about your own money, speak to a SEBI-registered investment adviser.</p>
+  <p>Quotes come from YouTube's automatic captions, so a word may be wrong. Hindi is written in Roman script. Play the moment to hear exactly what was said.</p>
+  <p>The search runs in your browser. Your question is not sent to us or saved.</p>
+  </section>
+</div>
+</main>
+<footer class="tc-foot">
+  <div class="tc-wrap">
+    <div class="tc-fcols">
+      <div>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="ask.html">Ask the show</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+      </ul></div>
+      <div><h3>Research</h3><ul>
+        <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
+      </ul></div>
+      <div><h3>About</h3><ul>
+        <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul></div>
+    </div>
+    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+  </div>
+</footer>
+<script src="episodes.js"></script>
+<script src="ask-search.js"></script>
+<script>
+(function(){
+"use strict";
+var $=function(i){return document.getElementById(i)},ix=null,roles={},hits=[],shown=0,pending=null,PAGE=5;
+var EX=["Should I stop my SIP in a crash?","Should I buy a house or keep renting?","How much health insurance do I need?","How many mutual funds should I have?","Is F&O trading profitable?","Mandi mein kya karein?"];
+function clock(t){var h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60,p=function(n){return(n<10?"0":"")+n};return h?h+":"+p(m)+":"+p(s):m+":"+p(s)}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function card(m){
+  var li=el("li"),w=el("p","who"),b=el("b",null,m.g);w.appendChild(b);
+  if(roles[m.g]){w.appendChild(document.createElement("br"));w.appendChild(document.createTextNode(roles[m.g]))}
+  li.appendChild(w);li.appendChild(el("blockquote",null,"\u201C"+m.q+"\u201D"));
+  var ep=el("p","ep"),l=el("a",null,"Episode "+m.n+": "+m.e);l.href=m.s;ep.appendChild(l);li.appendChild(ep);
+  var a=el("a","play");a.href="https://www.youtube.com/watch?v="+encodeURIComponent(m.v)+"&t="+m.t+"s";a.target="_blank";a.rel="noopener";
+  a.innerHTML='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z"/></svg>';
+  a.appendChild(document.createTextNode("Play from "+clock(m.t)));
+  a.setAttribute("aria-label","Play "+m.g+" from "+clock(m.t)+" on YouTube");li.appendChild(a);return li}
+function more(){hits.slice(shown,shown+PAGE).forEach(function(h){$("hits").appendChild(card(h.m))});shown=Math.min(hits.length,shown+PAGE);$("more").hidden=shown>=hits.length}
+function save(q){try{q?sessionStorage.setItem("ask-q",q):sessionStorage.removeItem("ask-q")}catch(e){}}
+function run(q,quiet){
+  q=q.trim();if(!q){$("ask-q").focus();return}
+  if(!ix){pending=q;return}
+  var r=AskSearch.search(ix,q);hits=r.hits;shown=0;$("hits").textContent="";$("out").hidden=false;save(q);
+  var guests=new Set(hits.map(function(h){return h.m.g})).size;
+  var nm=hits.length===1?"1 moment":hits.length+" moments",ng=guests===1?"1 guest":guests+" guests";
+  if(r.kind==="match"){$("oh").textContent=nm+" from "+ng;$("os").textContent="You asked: "+q;$("try").hidden=true}
+  else if(r.kind==="near"){$("oh").textContent="We could not find a guest answering exactly this";$("os").textContent="You asked: "+q+"\nThese are the nearest moments we found.";$("try").hidden=true}
+  else if(r.kind==="vague"){$("oh").textContent="Please add a little more";$("os").textContent="Name the topic you have in mind, such as SIP, home loan, gold or retirement.";$("try").hidden=false}
+  else{$("oh").textContent="We could not find a guest speaking about this";$("os").textContent="You asked: "+q+"\nWe would rather say so than show you something unrelated. Try other words, or one of the questions below.";$("try").hidden=false}
+  if(hits.length)more();else $("more").hidden=true;
+  $("clear").hidden=!hits.length;
+  if(!quiet){$("oh").focus({preventScroll:true});$("out").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}
+$("f").addEventListener("submit",function(e){e.preventDefault();run($("ask-q").value)});
+$("more").addEventListener("click",function(){var n=$("hits").children.length;more();var a=$("hits").children[n];if(a)a.querySelector("a").focus({preventScroll:true})});
+$("clear").addEventListener("click",function(){$("out").hidden=true;$("try").hidden=false;$("ask-q").value="";save("");$("ask-q").focus();window.scrollTo(0,0)});
+EX.forEach(function(t){var li=el("li"),b=el("button",null,t);b.type="button";b.addEventListener("click",function(){$("ask-q").value=t;run(t)});li.appendChild(b);$("ex").appendChild(li)});
+Promise.all(["ask-data.json","ask-guests.json"].map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json()})})).then(function(d){
+  var E={};(window.EPISODES||[]).forEach(function(e){E[e.id]=e});
+  // Episode number and title come from the synced list, so they never go stale here
+  d[0]=d[0].filter(function(m){return E[m.v]});d[0].forEach(function(m){m.n=E[m.v].n;m.e=E[m.v].title.split("|")[0].trim()});
+  ix=AskSearch.build(d[0]);roles=d[1];
+  $("count").textContent=d[0].length+" moments from "+new Set(d[0].map(function(m){return m.v})).size+" episodes and "+new Set(d[0].map(function(m){return m.g})).size+" guests.";
+  var s=null;try{s=sessionStorage.getItem("ask-q")}catch(e){}
+  if(pending)run(pending);else if(s){$("ask-q").value=s;run(s,true)}
+}).catch(function(){$("out").hidden=false;$("clear").hidden=true;$("oh").textContent="The episode library did not load";$("os").textContent="Please refresh the page to try again."});
+})();
+</script>
+<script src="site-chrome.js" defer></script>
+</body>
+</html>
