@@ -227,6 +227,23 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 .out .key i.a{background:#8FB2EE}
 .out .tip{background:#fff;color:var(--ink)}
 
+.toask{display:block;margin-top:28px;padding:16px 20px;border-radius:10px;background:#FFF0C2;text-decoration:none;max-width:544px}
+.toask b{display:block;font-size:20px;letter-spacing:-.012em}
+.toask:hover b{color:var(--blue)}
+
+/* the question page: people arrive with a worry, so it comes right after the opening */
+.worry{background:#FFF0C2}
+.worry h2{font-size:clamp(38px,5vw,64px);letter-spacing:-.035em;line-height:1.02}
+.worry .lede{color:#3D3A32;margin-top:16px;max-width:52ch}
+.worry form{display:flex;gap:8px;margin-top:28px;max-width:820px}
+.worry input{flex:1;min-width:0;height:60px;padding:0 20px;border:1px solid var(--ink);border-radius:10px;background:var(--bg);font-size:18px}
+.worry input:focus{outline:3px solid var(--blue);outline-offset:2px}
+.worry .btn{min-height:60px;padding:0 32px;font-size:18px}
+.slips{list-style:none;display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 0;padding:0}
+.slips a{display:block;padding:12px 18px;border:1px solid #E3CF8D;border-radius:3px;background:var(--bg);font-weight:500;text-decoration:none;transform:rotate(var(--r));transition:transform .2s cubic-bezier(.16,1,.3,1),border-color .15s ease}
+.slips a:hover{transform:translateY(-4px);border-color:var(--blue);color:var(--blue)}
+.worry .fine{margin-top:28px;font-size:15px;color:var(--soft)}
+
 @media (max-width:1000px){
   .hgrid,.fgrid,.split{grid-template-columns:minmax(0,1fr);gap:40px}
   .quick{grid-template-columns:minmax(0,1fr)}
@@ -248,6 +265,9 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
   .rows.dated a>span.when{grid-column:1;grid-row:auto}
   .rows.dated a{grid-template-columns:minmax(0,1fr) 20px}
   .rows.dated svg{grid-column:2}
+  .worry form{flex-direction:column}
+  .worry input{flex:none;width:100%}
+  .slips{gap:10px}
   .tcols{gap:28px 20px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s !important}}
@@ -296,6 +316,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
           <button class="chip" type="button">Global investing</button>
         </div>
       </div>
+      <a class="toask" href="#ask"><b>What’s your money worry?</b> <span>Hear what our guests said about it</span></a>
     </div>
     <div class="panel" role="group" aria-labelledby="numsH">
       <h2 id="numsH">What investors pay for each ₹1 a company owns</h2>
@@ -306,6 +327,27 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
       <p class="note" id="numsAs">From Category Compass</p>
       <p class="note">This is the price to book ratio, net of debts. It is not a signal to buy or sell. <a href="category-compass.html">See all seven categories</a></p>
     </div>
+  </div>
+</section>
+
+<section class="worry" id="ask" aria-labelledby="askH">
+  <div class="wrap">
+    <h2 id="askH">What’s your money worry?</h2>
+    <p class="lede">You’re not the only one with it. Type it here and hear what guests on our show said about it, from that exact minute.</p>
+    <form id="askForm" action="ask.html" role="search">
+      <label for="askQ" class="sr">Your money question, in English or Hinglish</label>
+      <input id="askQ" type="search" maxlength="200" autocomplete="off" enterkeyhint="search" placeholder="Should I stop my SIP in a crash?" />
+      <button class="btn" type="submit">Ask</button>
+    </form>
+    <ul class="slips" aria-label="Questions people ask">
+      <li><a href="ask.html" data-ask data-ga-event="ask_slip" style="--r:-2deg">Should I stop my SIP in a crash?</a></li>
+      <li><a href="ask.html" data-ask data-ga-event="ask_slip" style="--r:1.3deg">Should I buy a house or keep renting?</a></li>
+      <li><a href="ask.html" data-ask data-ga-event="ask_slip" style="--r:-.8deg">When can I retire?</a></li>
+      <li><a href="ask.html" data-ask data-ga-event="ask_slip" style="--r:1.9deg">How do I talk to my partner about money?</a></li>
+      <li><a href="ask.html" data-ask data-ga-event="ask_slip" style="--r:-1.5deg">Mandi mein kya karein?</a></li>
+      <li><a href="ask.html" data-ask data-ga-event="ask_slip" style="--r:1deg">How much health insurance do I need?</a></li>
+    </ul>
+    <p class="fine">For education, not advice. Your question stays on your device.</p>
   </div>
 </section>
 
@@ -392,7 +434,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
     <div class="head">
       <div><h2>Conversations with the people who run India’s money</h2>
       <p id="convoLine">Fund house CEOs, fund managers and planners, asking the questions you would ask.</p>
-      <p>Have a question of your own? <a class="more" href="ask.html">Ask the show</a></p></div>
+      </div>
       <a class="more" href="episodes.html">See all conversations</a>
     </div>
     <div class="seg" role="group" aria-label="Topics" id="tabs">
@@ -437,7 +479,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
-        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="ask.html">Ask the show</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="ask.html">What’s your money worry?</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
       </ul></div>
       <div><h3>Research</h3><ul>
         <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
@@ -462,6 +504,11 @@ function epUrl(id){return window.epHref?window.epHref(id):'episode-detail.html?v
 
 /* menu */
 $('burger').addEventListener('click',function(){var m=$('menu'),o=m.classList.toggle('open');this.setAttribute('aria-expanded',String(o));});
+
+/* ---------- the question page: hand the question over in this tab only, never in the address ---------- */
+function askShow(q){try{if(q)sessionStorage.setItem('ask-q',q);else sessionStorage.removeItem('ask-q');}catch(e){}}
+$('askForm').addEventListener('submit',function(e){e.preventDefault();askShow($('askQ').value.trim());location.href='ask.html';});
+[].forEach.call(document.querySelectorAll('[data-ask]'),function(a){a.addEventListener('click',function(){askShow(a.textContent);});});
 
 /* ---------- conversations ---------- */
 if(EPS.length){
@@ -511,6 +558,7 @@ var STATIC=[
  ['Learn','Understanding your mutual funds','understanding-mutual-funds.html','sebi categories benchmark mutual fund'],
  ['Learn','Ways to invest in equity','ways-to-invest-in-equity.html','shares ipo pms aif esop unlisted'],
  ['Learn','Multi cap or flexi cap?','multicap-vs-flexicap.html','multicap flexicap mutual fund'],
+ ['Conversations','What’s your money worry?','ask.html','ask question worry guests said answer'],
  ['Learn','Writing','articles.html','articles essays notes']
 ];
 var FUNDS=null, fundLoad=null;
@@ -533,7 +581,7 @@ function search(q,onlyFunds){
     var eps=EPS.map(function(e){return {g:'Conversations',t:e.title,u:epUrl(e.id),m:e.guest,s:hit(q,e.title+' '+e.guest+' '+e.cat)};}).filter(function(x){return x.s;});
     eps.sort(function(a,b){return b.s-a.s;}); out=out.concat(eps.slice(0,5));
     var st=STATIC.map(function(r){return {g:r[0],t:r[1],u:r[2],m:'',s:hit(q,r[1]+' '+r[3])};}).filter(function(x){return x.s;});
-    ['Tools','Research','Learn'].forEach(function(g){out=out.concat(st.filter(function(x){return x.g===g;}).slice(0,3));});
+    ['Conversations','Tools','Research','Learn'].forEach(function(g){out=out.concat(st.filter(function(x){return x.g===g;}).slice(0,3));});
   }
   if(FUNDS){
     var f=[];for(var i=0;i<FUNDS.funds.length&&f.length<200;i++){var r=FUNDS.funds[i],s=hit(q,r[0]);if(s)f.push({g:'Funds',t:r[0],u:'funds.html?fund='+encodeURIComponent(r[3]),m:FUNDS.cats[r[2]]||'',s:s});}
