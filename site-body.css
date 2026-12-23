@@ -114,3 +114,13 @@ main .text-gainink,main .text-gain{color:#17633F !important}
 main [data-tc-hero] .kicker[style]{color:#5C5A54 !important}
 main [style*="var(--ink-4)"]{color:#5C5A54 !important}
 main .bg-marigold [class*="text-ink/"]{color:#1A1813 !important}
+/* one typeface on every page body; the wordmark sits outside main */
+main,main :not(svg):not(svg *){font-family:'Hanken Grotesk',system-ui,sans-serif !important}
+main{font-variant-numeric:lining-nums tabular-nums}
+main .qa-mono,main .qa-eyebrow{letter-spacing:0 !important;text-transform:none !important;font-size:14px !important}
+main .qa-num{letter-spacing:-.02em}
+/* articles without a picture are plain text cards, not gradient blocks */
+main .thumb{background:#1A1813 !important}
+main .thumb::before,main .thumb::after{display:none !important}
+main .thumb:empty{display:none}
+main .qa-mono[style*="color:#8A8275"]{color:#C9C3B5 !important}
