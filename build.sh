@@ -53,7 +53,7 @@ python3 build.py || true
 # replace that page. The build happens in a temporary folder so its 600 MB of
 # packages never sit in the folder Vercel serves. If anything fails, the
 # plain-HTML pages stay. To add a page, add its name here.
-PAGES="funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome"
+PAGES="ask funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome"
 if [ -d react ]; then
   ROOT_DIR=$(pwd)
   REACT_TMP=$(mktemp -d)
