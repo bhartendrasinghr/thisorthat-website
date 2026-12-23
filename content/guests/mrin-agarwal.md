@@ -21,4 +21,4 @@ quote: "Financial freedom is control over your time and meeting your goals, not 
 
 Mrin Agarwal, founder of Finsafe, has educated over 300,000 investors, and she reframes financial freedom as control over your time and enough to meet your goals rather than a number chased for its own sake. Her guidance is practical and unhyped: start early so compounding has years to work, know your own risk profile, and diversify instead of chasing last year's returns.
 
-A listener leaves seeing equity funds and NPS as the long-term growth engine and debt funds as the safety net for emergency money, with a step-up SIP as a realistic path for those who started late.
+She also talks through what equity funds, NPS and debt funds each do, and what someone who started late can look at.

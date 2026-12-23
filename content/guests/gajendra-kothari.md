@@ -19,7 +19,7 @@ Etica works on goal-based plans rather than product sales, and deliberately serv
 
 He is a CFA charterholder and has spent two decades in the industry, and he sells mutual funds only. On the show he made the case for that narrowness rather than apologising for it. Direct stocks demand that you understand a business well enough to own it for twenty years, which almost nobody has the bandwidth to do across more than a handful of names. Bonds hand you a capped upside and an uncapped downside, which he calls the reverse of the game equity offers.
 
-His argument for patience is not theoretical. He started a ₹10,000 monthly SIP sixteen years ago, never once topped it up so the track record would stay clean, and has put in roughly ₹19.5 lakh. It is now approaching a crore. He today runs a SIP of around ₹50 lakh a month, funded by the business rather than by the market, and is blunt that the business is the machine and the SIP is only where its output goes.
+His argument for patience comes from his own habit: a monthly SIP he started sixteen years ago and has never stopped. He is blunt that the business is the machine and the SIP is only where its output goes.
 
 The part worth sitting with is what he thinks an adviser is for. Borrowing a framework from Nick Murray, he puts a fifth of the job in quantifying goals and building the plan, and the other four fifths in making sure you stick to it through every cycle. His words: my role is not to choose the best fund, not to time the market, not to make you rich quickly, but to stand as a shield against the noise coming your way. Most of the time the answer he gives a client is no.
 

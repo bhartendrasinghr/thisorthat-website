@@ -102,8 +102,25 @@ def markdown_to_html(md):
         text = re.sub(r'\[(.+?)\]\((.+?)\)', r'<a href="\2">\1</a>', text)
         return text
 
+    table = []
+
+    def flush_table():
+        if not table:
+            return
+        rows = [[inline(c.strip()) for c in r.strip('|').split('|')] for r in table
+                if not re.fullmatch(r'[|\s:-]+', r)]
+        table.clear()
+        cells = lambda r, first: ''.join(f'<{first if i == 0 else "td"}>{c}</{first if i == 0 else "td"}>' for i, c in enumerate(r))
+        html_parts.append('<div class="wide-table"><table><thead><tr>' + ''.join(f'<th>{c}</th>' for c in rows[0])
+                          + '</tr></thead><tbody>' + ''.join(f'<tr>{cells(r, "th")}</tr>' for r in rows[1:]) + '</tbody></table></div>')
+
     for line in lines:
         stripped = line.strip()
+        if stripped.startswith('|'):
+            flush_para(); flush_bq()
+            table.append(stripped)
+            continue
+        flush_table()
         if stripped.startswith('## '):
             flush_para(); flush_bq()
             html_parts.append(f'<h2>{inline(stripped[3:].strip())}</h2>')
@@ -129,7 +146,7 @@ def markdown_to_html(md):
                 bq_lines.append(stripped)
             else:
                 para.append(stripped)
-    flush_para(); flush_bq()
+    flush_para(); flush_bq(); flush_table()
 
     # Wrap consecutive <li> in <ul>
     out = []
@@ -163,7 +180,11 @@ def build_articles():
             stem = path.stem
             slug = re.sub(r'^\d{4}-\d{2}-\d{2}-', '', stem)
             meta['slug'] = slug
+        # Everything after a --- on its own line is the sources and working.
+        body, _, notes = body.partition('\n---\n')
         meta['body_html'] = markdown_to_html(body)
+        meta['notes_html'] = markdown_to_html(notes) if notes.strip() else ''
+        meta.setdefault('read_minutes', max(1, round(len(body.split()) / 220)))
         # Excerpt = first paragraph plain text, truncated
         first_p = re.search(r'<p>(.+?)</p>', meta['body_html'])
         if first_p:
@@ -309,7 +330,7 @@ def check_redirects():
     have = {r['source'].lstrip('/') for r in cfg.get('redirects', [])}
     # mocks are noindex drafts and are deliberately not given a pretty URL
     # Episode pages are covered by the single /ep-:slug wildcard rule.
-    skip = ({'404'} | {p.stem for p in ROOT.glob('*-mock.html')}
+    skip = ({'404', 'article-detail'} | {p.stem for p in ROOT.glob('*-mock.html')}
             | {p.stem for p in ROOT.glob('ep-[0-9][0-9][0-9]-*.html')})
     missing = sorted(p.stem for p in ROOT.glob('*.html') if p.stem not in skip and p.stem not in have)
     if missing:
@@ -351,7 +372,7 @@ ANALYTICS_TAG = """<!-- Google tag (gtag.js) -->
     p == 'guests' ? 'guest_index' :
     p == 'guest-detail' ? 'guest' :
     p == 'articles' ? 'article_index' :
-    p == 'article-detail' ? 'article' :
+    /^article-/.test(p) ? 'article' :
     /-pulse$/.test(p) ? 'pulse' :
     /^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)$/.test(p) ? 'guide' :
     p == 'money-person' ? 'lead' :
@@ -916,7 +937,7 @@ NAV_ITEMS = [
     ('market-pulse.html', 'Pulse'),
     ('calculators.html',  'Plan'),
     ('funds.html',        'Funds'),
-    ('articles.html',     'Writing'),
+    ('articles.html',     'Articles'),
     ('about.html',        'About'),
 ]
 

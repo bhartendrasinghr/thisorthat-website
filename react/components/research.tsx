@@ -5,11 +5,15 @@ import { SitePage } from "@/components/site-page";
 const TINT = { research: "#e2f3e9", learn: "#fdeae3", conversations: "#fff0c2", general: "#e6effd" };
 type Frame = { file: string; title: ReactNode; intro: ReactNode; disclaimer: string; children: ReactNode };
 
+/** The site's frame in an area's tint, for a page that lays out its own top. */
+export function TintPage({ area, ...page }: { area: keyof typeof TINT; file: string; disclaimer: string; children: ReactNode }) {
+  return <div className="contents" style={{ "--tint": TINT[area] } as CSSProperties}><SitePage {...page} /></div>;
+}
+
 /** The frame every reading page shares: the area's tint, one heading, one sentence of purpose. */
 export function AreaPage({ area, file, title, intro, disclaimer, children }: Frame & { area: keyof typeof TINT }) {
   return (
-    <div className="contents" style={{ "--tint": TINT[area] } as CSSProperties}>
-      <SitePage file={file} disclaimer={disclaimer}>
+    <TintPage area={area} file={file} disclaimer={disclaimer}>
         <section className="bg-linear-to-b from-tint to-background">
           <div className="shell pt-12 pb-10 sm:pt-16">
             <h1 className="max-w-[20ch] text-[clamp(40px,6vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">{title}</h1>
@@ -17,8 +21,7 @@ export function AreaPage({ area, file, title, intro, disclaimer, children }: Fra
           </div>
         </section>
         {children}
-      </SitePage>
-    </div>
+    </TintPage>
   );
 }
 

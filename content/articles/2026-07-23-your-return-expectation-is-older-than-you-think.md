@@ -3,6 +3,7 @@ title: Your Return Expectation Is Older Than You Think
 slug: "your-return-expectation-is-older-than-you-think"
 category: Behaviour
 date: 2026-07-24
+topic: mind
 author: Bhartendra Singh
 read_minutes: 5
 featured: true
@@ -10,9 +11,9 @@ hero_color: thumb-1
 ---
 Every time the market goes sideways for long enough, the same sentence starts circulating. The India story is finished, and whatever worked for the last twenty years has quietly stopped working.
 
-Count how often this has happened. Sanctions after Pokhran and an Asian currency crisis arrived in the same year. Russia defaulted the year after that, then the internet bubble collapsed. In 2008, oil at $145, a rupee down a quarter, attacks in Mumbai, and a governance fraud at Satyam three months later. The Fragile Five in 2013. IL&FS and a frozen credit market in 2018, with COVID waiting behind it. A war, American rates at six percent, and $129 oil in 2022. Six separate occasions in under thirty years when informed opinion held that the country had run out of road.
+Count how often this has happened. An Asian currency crisis in 1997, then sanctions after Pokhran and a Russian default in 1998. The internet bubble collapsed after that. In 2008, oil at $145, a rupee down a quarter, attacks in Mumbai, and a governance fraud at Satyam within weeks. The Fragile Five in 2013. IL&FS and a frozen credit market in 2018, with COVID waiting behind it. A war, American rates rising at their fastest pace in decades, and oil well above $100 in 2022. Six separate occasions in under thirty years when informed opinion held that the country had run out of road.
 
-All six now read as buying opportunities, though not one of them felt that way to anybody living inside it.
+The Indian market recovered from all six, though not one of them felt temporary to anybody living inside it. That is history, and it promises nothing about the next one.
 
 ## The unfinished one is the only one that frightens you
 
@@ -34,11 +35,11 @@ The gap between how loud a period sounds and how much it actually moved is where
 
 Most investors have never audited the number itself.
 
-The Indian equity investor carries a return expectation of fifteen to twenty percent, and that number is real. Investors earned every point of it. It was also produced by a macro regime that no longer exists.
+Many Indian equity investors carry a return expectation of fifteen to twenty percent. That number did not come from nowhere. It came from a macro regime that no longer exists.
 
-Work backwards from the risk free rate. When equity was delivering fifteen to twenty, the government borrowed at nine percent. Inflation sat near seven and nominal GDP was growing at thirteen to fourteen. Stack an equity risk premium on a nine percent base and fifteen falls out as arithmetic, with no magic anywhere in it.
+Work backwards from the risk free rate. When that expectation was formed, the government borrowed at nine percent. Inflation sat near seven and nominal GDP was growing at thirteen to fourteen. Stack an equity risk premium on a nine percent base and fifteen falls out as arithmetic, with no magic anywhere in it.
 
-The government now borrows at six to seven and inflation has come down alongside it. India's equity risk premium has compressed, on Damodaran's own published series, because the country is measurably less risky than it used to be. A lower base carries a smaller premium on top of it, and what arrives at the end is a smaller nominal return. Twelve to thirteen percent today sits on that new foundation the way sixteen to seventeen sat on the old one, which makes the achievement underneath identical even though the printed number has shrunk.
+The government now borrows at six to seven and inflation has come down alongside it. India's equity risk premium has compressed, on Damodaran's own published series, because the country is measurably less risky than it used to be. A lower base carries a smaller premium on top of it, and what arrives at the end is a smaller nominal return. As an illustration and not a forecast, twelve to thirteen percent on today's base would be a similar kind of reward to sixteen to seventeen on the old one, even though the printed number is smaller. Equity can also deliver far less than either, or lose money.
 
 India got safer, and a maturing market pays less for the same work. That is the entire explanation for the smaller number.
 
@@ -48,6 +49,6 @@ An outdated number would be harmless if it only produced disappointment. It does
 
 If you believe you are owed seventeen percent and your portfolio delivers twelve, you go looking for the missing five. There is always somebody selling it. When the bank pays six and an instrument promises sixteen, that ten point gap is a description of risk that nobody has read out loud to you. The biggest blunders in investing get made by people reaching for high yield in a low yield world, and the reach usually starts with a sense of entitlement to a number that expired years ago.
 
-So take the correction to your yardstick before you take it to your portfolio. Recalibrate the expectation and twelve percent stops registering as underperformance. The hunt for the missing five loses its reason to exist, and a flat stretch goes back to being ordinary.
+So take the correction to your yardstick before you take it to your portfolio. Once the expectation is honest, a smaller number stops registering as failure. The hunt for the missing five loses its reason to exist, and a flat stretch goes back to being ordinary.
 
 Do that once and most of the noise loses its grip on you. The market will keep producing sixth crises for as long as you are invested in it. Your job is only to notice, while it is happening, that you are describing your mood and calling it analysis.

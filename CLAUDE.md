@@ -4,6 +4,7 @@
 Static website for the "This or That with Bhartendra" Indian personal-finance podcast.
 - Stack: Static HTML + Decap CMS + deployed on Vercel, moving to React in parts
 - React pages live in `react/` (Next.js static export, shadcn, Bklit charts, Motion, NumberFlow): the pages listed in PAGES in `build.sh`. Build new tools there. A calculator is one file in `react/components/calc/` made from the parts in `kit.tsx` (fields, answer panel, chart, bars, year table) plus its sums in `react/lib/plans.ts` with a test; use the kit, not new styles. UI libraries are fixed: shadcn on Radix, cmdk, Bklit, Motion, NumberFlow, lucide. Don't mix in others. `build.sh` builds them after `build.py`; they lift the header, footer and schema from the plain-HTML page of the same name, so keep that page: it is also the fallback if the React build fails. To add a page, add its route in `react/app/` and its name to PAGES in `build.sh`. Check with `npm test` and `npx tsc --noEmit` inside `react/`.
+- Episode pages (`ep-*.html`) are React too, from one file, `react/app/[slug]/page.tsx`. It makes a page for every episode in `episodes.js`, so a new episode needs no code. Episodes, guests and articles get their data from `react/lib/library.ts`.
 - Repo: bhartendrasinghr/thisorthat-website (PUBLIC)
 - Live: https://thisorthat-website.vercel.app
 
@@ -29,7 +30,7 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 
 **Typography (since the Dec 2026 fintech redesign):**
 - One family for everything: **Hanken Grotesk**. Headings 700, buttons and links 600, body 400. `font-serif`, `font-display`, `font-mono` and `font-script` all map to it, so older class names keep working.
-- **Bricolage Grotesque** is for the ThisOrThat wordmark only.
+- **Bricolage Grotesque** is for the "This or That" wordmark only. Beside the logo the name is always the full "This or That with Bhartendra", on two lines (`.tc-name`).
 
 **Design rules:**
 - White page, `#F7F7F5` for a second surface, `#E5E4E0` hairlines, `#5C5A54` for quiet text. No cream.
@@ -55,6 +56,8 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Gold-standard reference: calc-goal.html verdict strings.
 - Naming: it's "Honest SIP" (renamed from "Brutal SIP" in the warm pass).
 - Explain, show the working, hand the reader the next question. We don't pick for them, promise returns, hedge endlessly, or shout in caps.
+
+**Articles:** `content/articles/*.md`, one page each (`article-SLUG.html`). `topic` is one of the seven in `react/lib/topics.ts`; `episode` links the article, its episode and its guest to each other. Everything after a `---` line is shown as "Sources and working". `build/import_articles.py FOLDER` brings in finished drafts. Previews also list the episodes whose article is still being written; the live site never does.
 
 **Logo:**
 - `logo.png` — square mark for cover art / avatars / app icon

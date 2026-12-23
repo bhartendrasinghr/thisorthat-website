@@ -142,3 +142,19 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Long reading: articles and guest biographies, whose HTML comes from the CMS */
+@layer components {
+  .reading { max-width: 66ch; font-size: 19px; line-height: 1.7; }
+  .reading > * + * { margin-top: 1.25em; }
+  .reading h2 { margin-top: 2em; font-size: 28px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; scroll-margin-top: 112px; }
+  .reading > h2:first-child { margin-top: 0; }
+  .reading h2 + * { margin-top: 0.6em; }
+  .reading blockquote { background: var(--tint); border-radius: 16px; padding: 20px 24px; font-size: 22px; line-height: 1.4; font-weight: 600; }
+  .reading ul { list-style: disc; padding-left: 1.25em; }
+  .reading ol { list-style: decimal; padding-left: 1.25em; }
+  .reading .wide-table { overflow-x: auto; }
+  .reading table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 17px; line-height: 1.5; }
+  .reading th, .reading td { padding: 14px 16px 14px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+  .reading a { color: var(--primary); text-decoration: underline; text-underline-offset: 4px; }
+}

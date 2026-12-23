@@ -1,6 +1,6 @@
 import type { Fund } from "./fund-index";
 
-export type Entry = { group: "Conversations" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string };
+export type Entry = { group: "Conversations" | "Articles" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string };
 
 export const PAGES: Entry[] = ([
   ["Conversations", "What’s your money worry?", "ask.html", "ask the show question worry guests said answer"],
@@ -31,7 +31,7 @@ export const PAGES: Entry[] = ([
   ["Learn", "Understanding your mutual funds", "understanding-mutual-funds.html", "sebi categories benchmark mutual fund"],
   ["Learn", "Ways to invest in equity", "ways-to-invest-in-equity.html", "shares ipo pms aif esop unlisted global investing"],
   ["Learn", "Multi cap or flexi cap?", "multicap-vs-flexicap.html", "multicap flexicap mutual fund"],
-  ["Learn", "Articles", "articles.html", "articles essays writing notes"],
+  ["Articles", "All articles", "articles.html", "articles essays writing notes"],
 ] as const).map(([group, title, href, words]) => ({ group, title, href, words }));
 
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -48,7 +48,7 @@ export function score(query: string, text: string) {
   return total;
 }
 
-const LIMIT = { Conversations: 5, Tools: 3, Research: 3, Learn: 3, Funds: 4 };
+const LIMIT = { Conversations: 5, Articles: 3, Tools: 3, Research: 3, Learn: 3, Funds: 4 };
 
 /** Results in groups, the best group first being conversations, as the show has the most to say. */
 export function searchSite(query: string, entries: Entry[], funds: Fund[]) {

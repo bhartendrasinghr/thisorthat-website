@@ -53,18 +53,24 @@ python3 build.py || true
 # replace that page. The build happens in a temporary folder so its 600 MB of
 # packages never sit in the folder Vercel serves. If anything fails, the
 # plain-HTML pages stay. To add a page, add its name here.
-PAGES="index 404 ask money-person quiet-army about be-a-guest terms privacy funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome calc-rentbuy calc-prepay calc-buckets calc-rule72 calc-sip-reality calc-crore-ladder asset-allocator calc-mf-portfolio calc-plan calculators category-compass ipo-checker ipo-tracker market-pulse mf-pulse understanding-mutual-funds asset-classes ways-to-invest-in-equity wealth-levers multicap-vs-flexicap"
+PAGES="index 404 ask money-person quiet-army about be-a-guest terms privacy funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome calc-rentbuy calc-prepay calc-buckets calc-rule72 calc-sip-reality calc-crore-ladder asset-allocator calc-mf-portfolio calc-plan calculators category-compass ipo-checker ipo-tracker market-pulse mf-pulse understanding-mutual-funds asset-classes ways-to-invest-in-equity wealth-levers multicap-vs-flexicap episodes guests guest-detail articles article-detail"
 if [ -d react ]; then
   ROOT_DIR=$(pwd)
   REACT_TMP=$(mktemp -d)
   cp -R react/. "$REACT_TMP"
   if (cd "$REACT_TMP" && npm ci --no-audit --no-fund --loglevel=error \
       && TOT_ROOT="$ROOT_DIR" npx --no-install next build \
-      && for p in $PAGES; do [ -s "out/$p.html" ] || exit 1; done); then
+      && for p in $PAGES; do [ -s "out/$p.html" ] || exit 1; done \
+      && ls out/ep-*.html >/dev/null); then
     rm -rf _next
     cp -R "$REACT_TMP/out/_next" _next
     for p in $PAGES; do cp "$REACT_TMP/out/$p.html" .; done
-    echo "React pages built: $PAGES"
+    # One page per episode. The list comes from episodes.js, so a new one needs no change here.
+    cp "$REACT_TMP"/out/ep-*.html .
+    # And one per article, from content/articles. They exist only now, so the sitemap is written again.
+    cp "$REACT_TMP"/out/article-*.html .
+    python3 -c "import build; build.build_sitemap()" || true
+    echo "React pages built: $PAGES and $(ls "$REACT_TMP"/out/ep-*.html | wc -l) episodes"
   else
     echo "REACT BUILD FAILED: serving the plain-HTML versions of $PAGES"
   fi
