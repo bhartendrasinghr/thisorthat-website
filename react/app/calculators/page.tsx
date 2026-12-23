@@ -1,0 +1,63 @@
+import { ArrowRight } from "lucide-react";
+import { Finder } from "@/components/calc/finder";
+import { calcMetadata, EDUCATION, type Tool, TOOLS } from "@/components/calc/page";
+import { Newsletter } from "@/components/newsletter";
+import { SitePage } from "@/components/site-page";
+
+export const metadata = calcMetadata("calculators.html", "Calculators, ThisOrThat with Bhartendra", "A full financial plan and honest calculators for SIPs, retirement, home loans and goals. See the real number and the working behind it. No signup, nothing to buy.");
+
+const GROUPS: { title: string; what: string; tools: Tool[] }[] = [
+  { title: "Plan", what: "Start from what you want the money to do.", tools: ["calc-plan.html", "calc-goal.html", "calc-lifestyle.html"] },
+  { title: "Invest", what: "What time and a monthly amount can do, and what they have done.", tools: ["calc-sip.html", "calc-sip-reality.html", "calc-crorepati.html", "calc-crore-ladder.html", "calc-rule72.html"] },
+  { title: "Home", what: "The biggest cheque most families write.", tools: ["calc-dreamhome.html", "calc-rentbuy.html", "calc-prepay.html"] },
+  { title: "Retire", what: "How much, and how to make it last.", tools: ["calc-retirement.html", "calc-buckets.html", "calc-swp.html"] },
+  { title: "Look inside", what: "What a mix really holds.", tools: ["asset-allocator.html", "calc-mf-portfolio.html"] },
+];
+const READ: [href: string, name: string, what: string][] = [
+  ["market-pulse.html", "Market Pulse", "What moved Indian money this month"],
+  ["ipo-checker.html", "IPO check", "One IPO next to the same money in the Nifty"],
+  ["ipo-tracker.html", "IPO tracker", "Every mainboard listing, year by year"],
+  ["category-compass.html", "Category Compass", "Equity categories against their own past"],
+  ["multicap-vs-flexicap.html", "Multi cap or flexi cap", "What SEBI asks of each, and what they hold"],
+  ["ways-to-invest-in-equity.html", "Ways to invest in equity", "Every route in India, and the catch on each"],
+];
+
+export default function Page() {
+  return (
+    <SitePage file="calculators.html" disclaimer={`These tools are illustrations for education only. Their growth rates are assumptions, not promises. ${EDUCATION}`}>
+      <section className="bg-linear-to-b from-tint to-background">
+        <div className="shell pt-12 pb-10 sm:pt-16">
+          <h1 className="max-w-[18ch] text-[clamp(40px,6vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">Calculators that stay on your side</h1>
+          <p className="mt-4 max-w-[56ch] text-lg text-[#3d3a32] sm:text-xl">The real number, and the working behind it. No signup, and nothing to buy at the end.</p>
+        </div>
+      </section>
+      <div className="shell"><Finder /></div>
+      <div className="shell pt-20 pb-8">
+        {GROUPS.map((g) => (
+          <section key={g.title} className="grid gap-x-16 gap-y-4 border-t border-border py-10 lg:grid-cols-[4fr_8fr]">
+            <div><h2 className="text-3xl font-bold tracking-tight">{g.title}</h2><p className="mt-2 max-w-[32ch] text-muted-foreground">{g.what}</p></div>
+            <ul className="divide-y divide-border">
+              {g.tools.map((href) => (
+                <li key={href}>
+                  <a href={href} className="group flex min-h-20 items-center justify-between gap-6 py-4 hover:text-primary">
+                    <span><strong className="block text-xl">{TOOLS[href][0]}</strong><span className="text-muted-foreground">{TOOLS[href][1]}</span></span>
+                    <ArrowRight aria-hidden className="size-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+      <section className="shell pb-20">
+        <h2 className="text-3xl font-bold tracking-tight">Prefer to look things up?</h2>
+        <ul className="mt-6 grid gap-x-16 border-t border-border sm:grid-cols-2">
+          {READ.map(([href, name, what]) => (
+            <li key={href} className="border-b border-border"><a href={href} className="block py-5 hover:text-primary"><strong className="text-lg">{name}</strong><span className="block text-muted-foreground">{what}</span></a></li>
+          ))}
+        </ul>
+      </section>
+      <Newsletter page="calculators" />
+    </SitePage>
+  );
+}

@@ -14,6 +14,7 @@ import { YAxis } from "@/components/charts/y-axis";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Slider } from "@/components/ui/slider";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { inr, shortINR, track } from "@/lib/format";
 import { parseAmount } from "@/lib/sip";
 import { cn } from "@/lib/utils";
@@ -26,6 +27,8 @@ export type FieldSpec = {
   wide?: boolean;
   /** A typed value may go past the end of the slider, up to this. */
   typedMax?: number;
+  /** Typed only, no slider. For pages with many amounts. */
+  plain?: boolean;
 };
 export type Specs<K extends string> = Record<K, FieldSpec>;
 
@@ -129,10 +132,28 @@ export function Field({ spec: f, value, onChange }: { spec: FieldSpec; value: nu
           {f.unit && <span className="text-[15px] whitespace-nowrap text-muted-foreground">{f.unit}</span>}
         </span>
       </div>
-      <Slider value={[f.wide ? toTravel(f, value) : clamp(value, f.min, f.max)]} min={f.wide ? 0 : f.min} max={f.wide ? TRAVEL : f.max} step={f.wide ? 1 : f.step}
+      {!f.plain && <Slider value={[f.wide ? toTravel(f, value) : clamp(value, f.min, f.max)]} min={f.wide ? 0 : f.min} max={f.wide ? TRAVEL : f.max} step={f.wide ? 1 : f.step}
         onValueChange={([t]) => slide(t)} aria-label={f.label} valueText={said}
-        className="mt-2 h-11 [&_[data-slot=slider-range]]:bg-primary [&_[data-slot=slider-thumb]]:size-6 [&_[data-slot=slider-thumb]]:border-[6px] [&_[data-slot=slider-thumb]]:border-primary [&_[data-slot=slider-thumb]]:bg-white [&_[data-slot=slider-track]]:bg-[#d9d7d1]" />
-      {f.help && <p id={`${id}-help`} className="text-[14px] text-muted-foreground">{f.help}</p>}
+        className="mt-2 h-11 [&_[data-slot=slider-range]]:bg-primary [&_[data-slot=slider-thumb]]:size-6 [&_[data-slot=slider-thumb]]:border-[6px] [&_[data-slot=slider-thumb]]:border-primary [&_[data-slot=slider-thumb]]:bg-white [&_[data-slot=slider-track]]:bg-[#d9d7d1]" />}
+      {f.help && <p id={`${id}-help`} className="mt-1 text-[14px] text-muted-foreground">{f.help}</p>}
+    </div>
+  );
+}
+
+/** Pick one of a few. Keeps a number, so it travels in the link like every other field. */
+export function Choice({ label, value, options, onChange, columns }: {
+  label: string; value: number; options: { value: number; label: string }[]; onChange: (v: number) => void; columns?: number;
+}) {
+  const id = useId();
+  return (
+    <div>
+      <p id={id} className="font-semibold">{label}</p>
+      <ToggleGroup type="single" value={String(value)} onValueChange={(t) => t && onChange(Number(t))} aria-labelledby={id}
+        className="mt-3 grid w-full gap-1 rounded-lg bg-muted p-1" style={{ gridTemplateColumns: `repeat(${columns ?? options.length}, minmax(0, 1fr))` }}>
+        {options.map((o) => (
+          <ToggleGroupItem key={o.value} value={String(o.value)} className="num h-auto min-h-11 min-w-0 rounded-md px-1 py-2 text-[16px] leading-tight font-semibold whitespace-normal text-muted-foreground data-[state=on]:bg-foreground data-[state=on]:text-white">{o.label}</ToggleGroupItem>
+        ))}
+      </ToggleGroup>
     </div>
   );
 }
@@ -190,8 +211,8 @@ export function Workbench({ calc, formLabel, fields, label, answer, short, child
   return (
     <>
       <div className="shell grid gap-6 pb-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
-        <form onSubmit={(e) => e.preventDefault()} aria-label={formLabel} className="order-2 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8 lg:order-1">{fields}</form>
-        <div ref={panel} className="on-ink order-1 flex flex-col rounded-xl bg-foreground p-6 text-white sm:p-8 lg:sticky lg:top-24 lg:order-2">
+        <form onSubmit={(e) => e.preventDefault()} aria-label={formLabel} className="order-2 min-w-0 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8 lg:order-1">{fields}</form>
+        <div ref={panel} className="on-ink order-1 flex min-w-0 flex-col rounded-xl bg-foreground p-6 text-white sm:p-8 lg:sticky lg:top-24 lg:order-2">
           <div className="flex items-start justify-between gap-4">
             <p className="pt-1.5 text-lg leading-snug text-[#c9c3b5]">{label}</p>
             <ShareButton link={calc.link} tool={calc.tool} />
@@ -251,7 +272,11 @@ export function Figures({ items }: { items: { label: string; value: ReactNode; l
 
 export const GOLD = "var(--marigold)";
 export const WHITE = "#ffffff";
-export type Line = { key: string; name: string; color: string; fill?: number };
+export type Line = {
+  key: string; name: string; color: string; fill?: number;
+  /** For stacked areas: the row key that holds this layer's own amount, shown in the tooltip. */
+  own?: string;
+};
 
 /** Money over time, on the ink panel. Rows carry `x`, a whole number of years or an age. */
 export function MoneyChart({ rows, lines, tick, summary }: {
@@ -263,7 +288,7 @@ export function MoneyChart({ rows, lines, tick, summary }: {
       <AreaChart data={data} aspectRatio="auto" style={{ height: "100%" }} animationDuration={700} margin={{ top: 12, right: 12, bottom: 34, left: 60 }}>
         <Grid strokeDasharray="" fadeHorizontal={false} numTicksRows={4} />
         {lines.map((l) => (
-          <Area key={l.key} dataKey={l.key} stroke={l.color} fill={l.color} fillOpacity={l.fill ?? 0} gradientToOpacity={(l.fill ?? 0) / 5} strokeWidth={2.5} curve={curveLinear} showHighlight={false} />
+          <Area key={l.key} dataKey={l.key} stroke={l.color} fill={l.color} fillOpacity={l.fill ?? 0} gradientToOpacity={l.own ? l.fill : (l.fill ?? 0) / 5} strokeWidth={2.5} curve={curveLinear} showHighlight={false} />
         ))}
         <XAxis numTicks={4} labels={rows.map((r) => tick(r.x))} />
         <YAxis numTicks={4} formatValue={(n) => (n === 0 ? "0" : `₹${shortINR(n)}`)} />
@@ -272,7 +297,7 @@ export function MoneyChart({ rows, lines, tick, summary }: {
             <div className="px-3.5 py-3 text-[14px] text-foreground">
               <p className="mb-1 text-muted-foreground">{tick(point.x as number)}</p>
               {lines.filter((l) => point[l.key] != null).map((l) => (
-                <p key={l.key} className="flex justify-between gap-6">{l.name} <strong className="num">₹{shortINR(point[l.key] as number)}</strong></p>
+                <p key={l.key} className="flex justify-between gap-6">{l.name} <strong className="num">₹{shortINR(point[l.own ?? l.key] as number)}</strong></p>
               ))}
             </div>
           )} />
