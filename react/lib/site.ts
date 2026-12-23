@@ -15,10 +15,12 @@ export function sitePage(file: string) {
     if (!m) throw new Error(`${file}: could not find the ${label}`);
     return m[1];
   };
+  // The not-found page is served at any depth, so links in the chrome must start at the root.
+  const rooted = (h: string) => h.replace(/ (href|src)="(?![/#]|https?:|mailto:|tel:)/g, ' $1="/');
   return {
-    header: grab("header", /(<header class="tc-top"[^>]*>[\s\S]*?<\/header>)/),
-    footer: grab("footer", /(<footer class="tc-foot"[^>]*>[\s\S]*?<\/footer>)/),
-    schema: grab("schema", /<script type="application\/ld\+json" id="site-schema">([\s\S]*?)<\/script>/),
+    header: rooted(grab("header", /(<header class="tc-top"[^>]*>[\s\S]*?<\/header>)/)),
+    footer: rooted(grab("footer", /(<footer class="tc-foot"[^>]*>[\s\S]*?<\/footer>)/)),
+    schema: file === "404.html" ? null : grab("schema", /<script type="application\/ld\+json" id="site-schema">([\s\S]*?)<\/script>/),
     analytics: grab("analytics snippet", /<script>\s*(window\.dataLayer[\s\S]*?)<\/script>/),
     fonts: grab("fonts link", /<link href="(https:\/\/fonts\.googleapis\.com\/css2[^"]+)"/),
   };
@@ -33,3 +35,37 @@ export function faqSchema(file: string) {
 
 /** A data file as it stands after the Python build, so a page's figures are in its HTML and not fetched later. */
 export const siteData = <T>(file: string): T => JSON.parse(readFileSync(path.join(ROOT, file), "utf8"));
+
+export type Episode = { n: number; id: string; title: string; guest: string; cat: string; thumb: string };
+export type Guest = { name: string; role: string; eps: number };
+
+/** The episode and guest lists the YouTube sync writes into episodes.js. */
+export function shows() {
+  const js = readFileSync(path.join(ROOT, "episodes.js"), "utf8");
+  const list = <T>(name: string): T[] => {
+    const m = js.match(new RegExp(`window\\.${name} = (\\[[\\s\\S]*?\\n\\]);`));
+    if (!m) throw new Error(`episodes.js: could not find ${name}`);
+    return JSON.parse(m[1]);
+  };
+  const slugs = siteData<Record<string, string>>("content/episode-slugs.json");
+  return {
+    episodes: list<Episode>("EPISODES").map((e) => ({ n: e.n, id: e.id, title: cleanTitle(e.title), guest: e.guest, cat: e.cat, thumb: e.thumb, href: slugs[e.id] ? `${slugs[e.id]}.html` : `episode-detail.html?v=${e.id}` })),
+    guests: list<Guest>("GUESTS"),
+  };
+}
+export type Show = ReturnType<typeof shows>["episodes"][number];
+
+/** YouTube titles carry "| Guest name" or "I Guest Name" at the end. The page shows the guest separately. */
+export function cleanTitle(t: string) {
+  const first = t.split(" | ")[0];
+  return (first.match(/^(.{20,}?)\s+I\s*(?=[A-Z][a-z]+ [A-Z])([^0-9]*)$/)?.[1] ?? first).trim();
+}
+
+/** Headings and paragraphs of a legal page, word for word from its plain-HTML version, without its classes. */
+export function legalText(file: string) {
+  const html = readFileSync(path.join(ROOT, file), "utf8").split("</header>")[1].split('class="tc-disc"')[0];
+  const plain = (h: string) => h.replace(/ (class|style)="[^"]*"/g, "").trim();
+  const title = plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)![1]);
+  const [intro, ...rest] = [...html.split("</h1>")[1].matchAll(/<(h2|p)\b[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => ({ tag: m[1], html: plain(m[2]) }));
+  return { title, intro: intro.html, blocks: rest };
+}

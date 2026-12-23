@@ -1,0 +1,127 @@
+import { ArrowRight } from "lucide-react";
+import type { CSSProperties, ReactNode } from "react";
+import { PricePanel } from "@/components/home/price-panel";
+import { QuickSip } from "@/components/home/quick-sip";
+import { HomeFundSearch, SiteSearch } from "@/components/home/search";
+import { Talks } from "@/components/home/talks";
+import { calcMetadata, TOOLS } from "@/components/calc/page";
+import { SitePage } from "@/components/site-page";
+import { Button } from "@/components/ui/button";
+import { inr } from "@/lib/format";
+import { shows, siteData } from "@/lib/site";
+
+const base = calcMetadata("", "ThisOrThat with Bhartendra: straight answers about your money", "Deep conversations with the people who run India’s money, a lookup for every mutual fund, research and honest calculators. Investor education, never advice.");
+export const metadata = base;
+
+type Compass = { asof: string; categories: { key: string; name: string; pb: number; pb_median: number; history_from: string; series: { d: string; pb: number }[] }[] };
+const TOOL_GROUPS: [string, (keyof typeof TOOLS)[]][] = [
+  ["Grow", ["calc-sip.html", "calc-sip-reality.html", "calc-crore-ladder.html"]],
+  ["Retire", ["calc-retirement.html", "calc-buckets.html", "calc-swp.html"]],
+  ["Home", ["calc-rentbuy.html", "calc-prepay.html", "calc-dreamhome.html"]],
+  ["Plan", ["calc-goal.html", "calc-plan.html", "calc-lifestyle.html"]],
+];
+const area = (tint: string) => ({ "--tint": tint }) as CSSProperties;
+
+function Heading({ title, text, link }: { title: string; text: string; link?: [string, string] }) {
+  return (
+    <div className="mb-8 flex flex-wrap items-end justify-between gap-x-10 gap-y-3">
+      <div><h2 className="max-w-[24ch] text-3xl leading-[1.08] font-bold tracking-[-0.025em] sm:text-[42px]">{title}</h2><p className="mt-3 max-w-[58ch] text-lg text-[#4d4b45]">{text}</p></div>
+      {link && <a href={link[0]} className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary underline-offset-4 hover:underline">{link[1]}<ArrowRight aria-hidden className="size-4" /></a>}
+    </div>
+  );
+}
+function Rows({ rows }: { rows: [string, string, string, ReactNode?][] }) {
+  return (
+    <ul className="border-t border-foreground/20">
+      {rows.map(([href, title, text, when]) => (
+        <li key={href} className="border-b border-foreground/20">
+          <a href={href} className="group grid min-h-20 grid-cols-[1fr_auto] items-center gap-x-6 py-4 hover:text-primary">
+            <span><strong className="block text-xl leading-snug">{title}</strong><span className="text-[#4d4b45]">{text}</span>{when && <span className="num block text-[15px] text-[#4d4b45]">{when}</span>}</span>
+            <ArrowRight aria-hidden className="size-5 text-primary transition-transform group-hover:translate-x-1" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export default function Page() {
+  const { episodes, guests } = shows();
+  const compass = siteData<Compass>("category-compass.json");
+  const funds = siteData<{ funds: unknown[]; houses: unknown[] }>("fund-index.json");
+  const market = siteData<{ edition: string }>("content/market-pulse.json"), industry = siteData<{ month: string }>("mf-pulse-data.json");
+  // Every third week is enough for a chart this size, and always the last one.
+  const prices = ["large", "mid", "small", "flexi"].map((k) => compass.categories.find((c) => c.key === k)!).map((c) => ({
+    key: c.key, name: c.name, pb: c.pb, usual: c.pb_median, since: c.history_from,
+    points: c.series.filter((_, i) => (c.series.length - 1 - i) % 3 === 0).map((p) => [p.d, p.pb] as [string, number]),
+  }));
+  const calculators = Object.keys(TOOLS).length - 1;
+  return (
+    <SitePage file="index.html" disclaimer="ThisOrThat is a media brand. It is not registered with SEBI as an investment adviser or a research analyst. Everything here is for education and is not a recommendation to buy or sell anything. Mutual fund investments are subject to market risks; read all scheme related documents carefully. Before you act, speak to a SEBI registered investment adviser.">
+      <section className="bg-linear-to-b from-tint to-background">
+        <div className="shell grid gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-16 lg:pt-16 lg:pb-20">
+          <div className="min-w-0">
+            <h1 className="max-w-[12ch] text-[clamp(44px,6.4vw,80px)] leading-[0.98] font-bold tracking-[-0.04em]">Straight answers about your money</h1>
+            <p className="num mt-5 mb-7 max-w-[44ch] text-lg text-[#3d3a32] sm:text-xl">{inr(episodes.length)} conversations, every mutual fund, {calculators} tools and our research, in one search.</p>
+            <SiteSearch talks={episodes.map((e) => ({ group: "Conversations" as const, title: e.title, note: e.guest, href: e.href, words: e.cat }))} />
+          </div>
+          <PricePanel asof={compass.asof} categories={prices} />
+        </div>
+      </section>
+
+      <section id="funds" className="shell grid scroll-mt-24 gap-10 py-16 lg:grid-cols-[7fr_5fr] lg:items-end lg:gap-16">
+        <div className="min-w-0">
+          <Heading title="Look up any mutual fund" text="Its returns, its worst year and its deepest fall, from AMFI's own data." />
+          <HomeFundSearch />
+          <p className="num mt-4 text-[15px] text-muted-foreground">{inr(funds.funds.length)} open ended funds from {funds.houses.length} fund houses. Prices are held back three months.</p>
+        </div>
+        <Rows rows={[["category-compass.html", "Each category against its own past", "Seven kinds of equity fund, three plain facts"], ["understanding-mutual-funds.html", "All 42 categories, explained", "The rule each one must follow"], ["multicap-vs-flexicap.html", "Multi cap or flexi cap?", "What the rules say, and what they hold"]]} />
+      </section>
+
+      <section id="tools" className="scroll-mt-20 border-t border-border bg-muted">
+        <div className="shell py-16 lg:py-20">
+          <Heading title="Tools that do the maths with you" text="Nothing you type leaves your browser." link={["calculators.html", "See all tools"]} />
+          <QuickSip />
+          <div className="mt-12 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+            {TOOL_GROUPS.map(([name, list]) => (
+              <div key={name}><h3 className="border-b border-foreground/20 pb-3 text-xl font-bold">{name}</h3>
+                <ul className="pt-1.5">{list.map((href) => <li key={href}><a href={href} className="flex min-h-11 items-center text-lg underline-offset-4 hover:text-primary hover:underline">{TOOLS[href][0]}</a></li>)}</ul></div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="research" className="scroll-mt-20 bg-tint" style={area("#e2f3e9")}>
+        <div className="shell grid gap-x-16 py-16 lg:grid-cols-[5fr_7fr] lg:py-20">
+          <Heading title="Research you can check" text="Every number shows its source and its date." />
+          <Rows rows={[["market-pulse.html", "Market Pulse", "Oil, the rupee and rates, and what they did to you", market.edition], ["mf-pulse.html", "Mutual Fund Industry Pulse", "Where India's fund money went this month", industry.month], ["ipo-checker.html", "How did your IPO really do?", "NSE mainboard listings since 2016, checked for splits and bonuses"]]} />
+        </div>
+      </section>
+
+      <section id="conversations" className="scroll-mt-20 bg-tint" style={area("#fff0c2")}>
+        <div className="shell py-16 lg:py-20">
+          <Heading title="Conversations with the people who run India's money" text={`${inr(episodes.length)} conversations with ${inr(guests.length)} guests, asking the questions you would ask.`} link={["episodes.html", "See all conversations"]} />
+          <Talks talks={episodes} />
+          <p className="mt-10 flex flex-wrap items-center gap-x-6 border-t border-foreground/20 pt-4">
+            {[...guests].sort((a, b) => b.eps - a.eps).slice(0, 5).map((g) => <a key={g.name} href={`guest-detail.html?g=${encodeURIComponent(g.name)}`} className="flex min-h-11 items-center underline-offset-4 hover:underline">{g.name}</a>)}
+            <a href="guests.html" className="flex min-h-11 items-center gap-1.5 font-semibold text-primary underline-offset-4 hover:underline">All guests<ArrowRight aria-hidden className="size-4" /></a>
+          </p>
+        </div>
+      </section>
+
+      <section id="learn" className="scroll-mt-20 bg-tint" style={area("#fdeae3")}>
+        <div className="shell grid gap-x-16 py-16 lg:grid-cols-[5fr_7fr] lg:py-20">
+          <Heading title="Start here if money feels confusing" text="That is the system's fault, not yours. These guides untangle it." />
+          <Rows rows={[["asset-classes.html", "Every place your money can live", "Equity, fixed income, gold, property and more"], ["wealth-levers.html", "Three things build wealth", "Saving, return and time. Try all three"], ["ways-to-invest-in-equity.html", "Ways to invest in equity", "From a single share to PMS and AIFs"], ["understanding-mutual-funds.html", "Understanding your mutual funds", "All 42 SEBI categories, family by family"]]} />
+        </div>
+      </section>
+
+      <section className="shell py-16 lg:py-20">
+        <div className="flex flex-wrap items-center justify-between gap-8 rounded-xl bg-marigold p-8 sm:p-12">
+          <div><h2 className="text-3xl font-bold tracking-[-0.025em] sm:text-[42px]">A new conversation most weeks</h2><p className="mt-2 text-lg">Subscribe on YouTube and the next one finds you.</p></div>
+          <Button asChild className="h-13 bg-foreground px-6 text-lg font-semibold hover:bg-foreground/85"><a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a></Button>
+        </div>
+      </section>
+    </SitePage>
+  );
+}

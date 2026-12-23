@@ -65,6 +65,17 @@
   --chart-indicator-color: #ffffff;
 }
 
+/* The homepage calculator's answer */
+.on-blue {
+  --chart-background: #0249b1;
+  --chart-foreground: #ffffff;
+  --chart-foreground-muted: #dbe6fa;
+  --chart-crosshair: #ffffff;
+  --chart-grid: #ffffff33;
+  --chart-label: #dbe6fa;
+  --chart-indicator-color: #ffffff;
+}
+
 @theme inline {
   --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
   --color-background: var(--background);
