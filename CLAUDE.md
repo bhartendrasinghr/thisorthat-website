@@ -3,7 +3,7 @@
 ## What this repo is
 Static website for the "This or That with Bhartendra" Indian personal-finance podcast.
 - Stack: Static HTML + Decap CMS + deployed on Vercel, moving to React in parts
-- React pages live in `react/` (Next.js static export, shadcn, Bklit charts, Motion, NumberFlow): `funds.html` and `calc-sip.html` so far. Build new tools there. `build.sh` builds them after `build.py`; they lift the header, footer and schema from the plain-HTML page of the same name, so keep that page: it is also the fallback if the React build fails. To add a page, add its route in `react/app/` and its file name in `build.sh`. Check with `npm test` and `npx tsc --noEmit` inside `react/`.
+- React pages live in `react/` (Next.js static export, shadcn, Bklit charts, Motion, NumberFlow): the pages listed in PAGES in `build.sh`. Build new tools there. A calculator is one file in `react/components/calc/` made from the parts in `kit.tsx` (fields, answer panel, chart, bars, year table) plus its sums in `react/lib/plans.ts` with a test; use the kit, not new styles. UI libraries are fixed: shadcn on Radix, cmdk, Bklit, Motion, NumberFlow, lucide. Don't mix in others. `build.sh` builds them after `build.py`; they lift the header, footer and schema from the plain-HTML page of the same name, so keep that page: it is also the fallback if the React build fails. To add a page, add its route in `react/app/` and its name to PAGES in `build.sh`. Check with `npm test` and `npx tsc --noEmit` inside `react/`.
 - Repo: bhartendrasinghr/thisorthat-website (PUBLIC)
 - Live: https://thisorthat-website.vercel.app
 
