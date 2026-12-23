@@ -24,5 +24,12 @@ export function sitePage(file: string) {
   };
 }
 
+/** The question and answer schema of a plain-HTML page, so that text also has one copy. */
+export function faqSchema(file: string) {
+  const m = readFileSync(path.join(ROOT, file), "utf8").match(/<script type="application\/ld\+json">\s*(\{[^<]*"FAQPage"[\s\S]*?)<\/script>/);
+  if (!m) throw new Error(`${file}: could not find the FAQ schema`);
+  return m[1];
+}
+
 /** A data file as it stands after the Python build, so a page's figures are in its HTML and not fetched later. */
 export const siteData = <T>(file: string): T => JSON.parse(readFileSync(path.join(ROOT, file), "utf8"));

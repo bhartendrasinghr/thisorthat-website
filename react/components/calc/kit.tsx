@@ -206,11 +206,12 @@ export function Workbench({ calc, formLabel, fields, label, answer, short, child
   /** What the answer is, the large figure, and the figure for the pinned bar. */
   label: string; answer: ReactNode; short: ReactNode; children?: ReactNode;
 }) {
-  const panel = useRef<HTMLDivElement>(null);
-  const seen = useOnScreen(panel);
+  const panel = useRef<HTMLDivElement>(null), bench = useRef<HTMLDivElement>(null);
+  // The bar repeats the answer while the fields are in view and the answer is not.
+  const seen = useOnScreen(panel), near = useOnScreen(bench);
   return (
     <>
-      <div className="shell grid gap-6 pb-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
+      <div ref={bench} className="shell grid gap-6 pb-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
         <form onSubmit={(e) => e.preventDefault()} aria-label={formLabel} className="order-2 min-w-0 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8 lg:order-1">{fields}</form>
         <div ref={panel} className="on-ink order-1 flex min-w-0 flex-col rounded-xl bg-foreground p-6 text-white sm:p-8 lg:sticky lg:top-24 lg:order-2">
           <div className="flex items-start justify-between gap-4">
@@ -221,7 +222,7 @@ export function Workbench({ calc, formLabel, fields, label, answer, short, child
           {children}
         </div>
       </div>
-      {!seen && (
+      {!seen && near && (
         <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/15 bg-foreground text-white lg:hidden">
           <div className="shell flex h-[72px] items-center justify-between gap-4">
             <span className="text-[15px] leading-tight text-[#c9c3b5]">{label}</span>

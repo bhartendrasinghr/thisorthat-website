@@ -10,7 +10,7 @@ import { Grid } from "@/components/charts/grid";
 import { ChartTooltip } from "@/components/charts/tooltip";
 import { XAxis } from "@/components/charts/x-axis";
 import { YAxis } from "@/components/charts/y-axis";
-import { inr, monthYear } from "@/lib/format";
+import { inr, monthYear, signed } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
 export type Month = { m: string; v: number };
@@ -33,6 +33,26 @@ export function MonthBars({ rows, label, height = 280, onInk }: { rows: Month[];
         </BarChart>
       </div>
       <p aria-hidden className={cn("num mt-1 flex justify-between pl-[66px] text-[14px]", onInk ? "text-[#c9c3b5]" : "text-muted-foreground")}><span>{data[0].name}</span><span>{data[data.length - 1].name}</span></p>
+    </div>
+  );
+}
+
+/** One bar a year, in percent. */
+export function YearBars({ rows, label }: { rows: [number, number][]; label: string }) {
+  const data = rows.map(([y, v]) => ({ name: String(y), v, fill: v < 0 ? "var(--loss)" : "var(--primary)" }));
+  return (
+    <div>
+      <div role="img" aria-label={label} className="h-[300px]">
+        <BarChart data={data} aspectRatio="auto" className="h-full" barGap={0.3} animationDuration={600} margin={{ top: 12, right: 4, bottom: 12, left: 52 }}>
+          <Grid strokeDasharray="" fadeHorizontal={false} numTicksRows={5} />
+          <YAxis numTicks={5} formatValue={(n) => `${n < 0 ? "\u2212" : ""}${Math.abs(n)}%`} />
+          <Bar dataKey="v" colorKey="fill" lineCap={2} fadedOpacity={0.45} />
+          <ChartTooltip showDatePill={false} content={({ point }) => (
+            <div className="px-3.5 py-3 text-[14px] text-foreground"><p className="text-muted-foreground">{point.name as string}</p><p className="num font-bold">{signed(point.v as number)}</p></div>
+          )} />
+        </BarChart>
+      </div>
+      <p aria-hidden className="num mt-1 flex justify-between pl-[52px] text-[14px] text-muted-foreground"><span>{rows[0][0]}</span><span>{rows[rows.length - 1][0]}</span></p>
     </div>
   );
 }
