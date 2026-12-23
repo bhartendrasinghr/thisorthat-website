@@ -163,8 +163,13 @@
 // quote and attribute it to a real, named person. With no quote yet, we fall back
 // to their own bio line, shown as plain text, not styled as a quotation.
 const realQuoteOf = (g) => (g.quote && g.quote.trim()) ? g.quote.trim() : '';
+// Every quote names the episode it was said in, so a reader can check it.
+const quoteEpOf = (g) => (window.EPISODES || []).find(e => e.id === g.quote_video && e.guest === g.name);
+const quoteSource = (g) => { const e = realQuoteOf(g) && quoteEpOf(g); return e ? `<p class="mt-3 text-[13px] text-ink/70">Said in episode ${e.n}</p>` : ''; };
 const trunc = (s, n) => { s = (s || '').trim(); if (s.length <= n) return s; const cut = s.lastIndexOf(' ', n); return s.slice(0, cut > 0 ? cut : n).trim() + '…'; };
-const cardLineOf = (g) => realQuoteOf(g) || trunc(g.excerpt || '', 130);
+// No quote and no bio yet: name their newest episode rather than leave the card blank.
+const newestTitleOf = (g) => { const e = (window.EPISODES || []).find(e => e.guest === g.name); return e ? `Episode ${e.n}: ${e.title}` : ''; };
+const cardLineOf = (g) => realQuoteOf(g) || trunc(g.excerpt || newestTitleOf(g), 130);
 
 // Categories come from the guest profiles, so the chips are whatever Bhartendra
 // has actually used. Nothing here to keep in sync when a new one appears.
@@ -209,7 +214,7 @@ function renderFeatured() {
     <a href="guest-detail.html?g=${encodeURIComponent(g.name)}" class="lift block bg-white rounded-2xl border-2 border-marigold p-6 flex flex-col">
       ${realQuoteOf(g)
         ? `<div class="quote-mark text-5xl mb-1">"</div>
-      <blockquote class="font-serif text-xl md:text-2xl font-extrabold text-ink leading-tight">${realQuoteOf(g)}</blockquote>`
+      <blockquote class="font-serif text-xl md:text-2xl font-extrabold text-ink leading-tight">${realQuoteOf(g)}</blockquote>${quoteSource(g)}`
         : `<p class="font-serif text-lg md:text-xl font-semibold text-ink/75 leading-snug">${cardLineOf(g)}</p>`}
       <div class="flex items-center gap-3 mt-6 pt-4 border-t border-navy/5">
         ${photoBadge(g, 'w-14 h-14', 'text-lg')}
@@ -239,7 +244,7 @@ function renderRest() {
       <div>
         ${realQuoteOf(g)
           ? `<div class="quote-mark text-3xl mb-1 leading-none">"</div>
-        <blockquote class="font-serif text-base md:text-lg font-bold text-ink leading-snug">${realQuoteOf(g)}</blockquote>`
+        <blockquote class="font-serif text-base md:text-lg font-bold text-ink leading-snug">${realQuoteOf(g)}</blockquote>${quoteSource(g)}`
           : `<p class="font-serif text-sm md:text-base font-semibold text-ink/75 leading-snug">${cardLineOf(g)}</p>`}
       </div>
       <div class="flex items-center gap-3 mt-5 pt-3 border-t border-navy/5">

@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "The fund's return and the investor's return are two different numbers, almost always."
+quote: "Stock market mein noise bahut hota hai, signals bahut kam hote hain."
+quote_video: "qR1CZ2dWr5Q"
+quote_time: ""
 ---
 
 Heads the equity desk at Groww Mutual Fund. Brings the perspective of a fund manager building portfolios for India's largest new-age investor base, what works, what doesn't, and why most retail investors never actually capture the returns their funds deliver.
-
-## In their own words
-
-> The fund's return and the investor's return are two different numbers, almost always.
 
 ## What they care about
 

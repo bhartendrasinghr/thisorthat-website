@@ -8,15 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: true
-quote: Everyone can be happy; it is the constant chase to be happier where the
-  trouble usually starts.
+quote: "We decided that we want to be happy, not happier."
+quote_video: "ukI6xDsrjyI"
+quote_time: ""
 ---
 
 Investment strategist focused on long-term wealth building strategies for Indian investors.
-
-## In their own words
-
-> Everyone can be happy; it is the constant chase to be happier where the trouble usually starts.
 
 ## What they care about
 

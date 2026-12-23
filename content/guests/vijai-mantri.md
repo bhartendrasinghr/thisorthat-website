@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "If you can hold for seven years, equity is the answer; if you can't, it isn't the question."
+quote: "Investing is not a selection process. It is an elimination process."
+quote_video: "oJ0kHSqJaqc"
+quote_time: ""
 ---
 
 Veteran asset manager and founder of Vijai Mantri Financial Services. Recurring guest on This or That with sharp views on Indian markets, family businesses, and behavioural investing.
-
-## In their own words
-
-> If you can hold for seven years, equity is the answer; if you can't, it isn't the question.
 
 ## What they care about
 

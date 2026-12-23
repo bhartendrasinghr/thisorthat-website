@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Behaviour beats the best fund: knowing when to exit matters more than owning the top performer."
+quote: "If you are getting your timing wrong then at least get your time right."
+quote_video: "3KvDSkQu-IY"
+quote_time: ""
 ---
 
 Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors.
-
-## In their own words
-
-> Behaviour beats the best fund: knowing when to exit matters more than owning the top performer.
 
 ## What they care about
 

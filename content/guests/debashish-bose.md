@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "A stuck feeling is not the same as a broken plan, valuations simply have to compress first."
+quote: "India is a place you can never be too bullish or too bearish."
+quote_video: "vIL33wnD5lk"
+quote_time: ""
 ---
 
 Founder of Infinite Circle. Brings a global macro lens to Indian markets, covers cross-border investing, bond-equity dynamics, and dollar flows.
-
-## In their own words
-
-> A stuck feeling is not the same as a broken plan, valuations simply have to compress first.
 
 ## What they care about
 

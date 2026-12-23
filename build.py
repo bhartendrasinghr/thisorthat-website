@@ -214,6 +214,9 @@ def build_guests():
         if len(q) >= 2 and q[0] in '"\u201c\u2018\'' and q[-1] in '"\u201d\u2019\'':
             q = q[1:-1].strip()
         meta['quote'] = q
+        # A quote with no episode behind it can't be checked, so say so in the log.
+        if q and not meta.get('quote_video'):
+            print(f'  ⚠ {path.name} has a quote with no "quote_video" (the YouTube id it was said in)')
         guests.append(meta)
 
     with GUESTS_OUT.open('w') as f:

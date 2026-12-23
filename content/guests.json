@@ -9,8 +9,10 @@
     "twitter": "",
     "website": "",
     "featured": true,
-    "quote": "Most investors don't lose to bad funds, they lose to fund-switching.",
-    "bio_html": "<p>CEO of WhiteOak Capital. Long-term, valuation-disciplined investor; explains the many paths to financial heaven.</p>\n<h2>In their own words</h2>\n<blockquote>Most investors don't lose to bad funds, they lose to fund-switching.</blockquote>\n<h2>What they care about</h2>\n<p>Aashish Sommaiya, equity partner at WhiteOak Capital Group and CEO of WhiteOak Capital Asset, keeps pulling investors back to a simpler first question: not which fund to buy, but why you are investing at all. His argument is that the goal decides the vehicle, that there is no single perfect road to wealth, and that staying inside regulated products beats chasing whatever the market is loudest about.</p>\n<p>What a listener takes away is that outcomes turn less on macroeconomics and more on how you handle your own emotions.</p>",
+    "quote": "You don't have to buy everything that a supermarket stocks and you don't have to buy everything out there.",
+    "quote_video": "qCMA_zCb-38",
+    "quote_time": "",
+    "bio_html": "<p>CEO of WhiteOak Capital. Long-term, valuation-disciplined investor; explains the many paths to financial heaven.</p>\n<h2>What they care about</h2>\n<p>Aashish Sommaiya, equity partner at WhiteOak Capital Group and CEO of WhiteOak Capital Asset, keeps pulling investors back to a simpler first question: not which fund to buy, but why you are investing at all. His argument is that the goal decides the vehicle, that there is no single perfect road to wealth, and that staying inside regulated products beats chasing whatever the market is loudest about.</p>\n<p>What a listener takes away is that outcomes turn less on macroeconomics and more on how you handle your own emotions.</p>",
     "excerpt": "CEO of WhiteOak Capital. Long-term, valuation-disciplined investor; explains the many paths to financial heaven."
   },
   {
@@ -23,9 +25,25 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Agar aap 60 mein ho aur aap ye kehte ho ki mera 10 crore ka equity portfolio ban gaya lekin mera ghar nahi hai khud ka, so there is seriously a question mark I would raise over there.",
+    "quote": "Agar aap 60 mein ho aur aap ye kehte ho ki mera 10 crore ka equity portfolio ban gaya lekin mera ghar nahi hai khud ka, so there is seriously a question mark.",
+    "quote_video": "Ms_2WqYOIsY",
+    "quote_time": "",
     "bio_html": "<p>Real estate specialist. Two conversations on the show, both on buying a home: whether to buy at all, and the costs nobody warns you about before you do.</p>",
     "excerpt": "Real estate specialist. Two conversations on the show, both on buying a home: whether to buy at all, and the costs nobody warns you about before you do."
+  },
+  {
+    "name": "Aditya Agarwala",
+    "slug": "aditya-agarwala",
+    "photo": "",
+    "linkedin": "",
+    "twitter": "",
+    "website": "",
+    "featured": false,
+    "quote": "Aap dekho ki sabse zyada euphoria na market ki peak pe hi hota hai.",
+    "quote_video": "WQukkSuHtaY",
+    "quote_time": "4:45",
+    "bio_html": "",
+    "excerpt": ""
   },
   {
     "name": "Ajit Menon",
@@ -37,8 +55,10 @@
     "twitter": "",
     "website": "",
     "featured": true,
-    "quote": "Everyone can be happy; it is the constant chase to be happier where the trouble usually starts.",
-    "bio_html": "<p>Investment strategist focused on long-term wealth building strategies for Indian investors.</p>\n<h2>In their own words</h2>\n<blockquote>Everyone can be happy; it is the constant chase to be happier where the trouble usually starts.</blockquote>\n<h2>What they care about</h2>\n<p>Ajit Menon, former CEO of PGIM Mutual Fund, brings 30 years to one reframe: retirement planning is really about financial freedom, security and peace of mind, and that shift changes the decisions you make. His core theme is happy versus happier, the idea that the constant chase to feel better is where the trouble usually begins.</p>\n<p>He walks through all seven asset classes and warns against concentrating in one while ignoring economic cycles, favouring simple rules like buying at a discount and keeping things uncomplicated with Balance Advantage Funds. For anyone investing on a limited income, he is honest about sequence of return risk and realistic expectations, so the anxiety that stops people from planning does not get the last word.</p>",
+    "quote": "We decided that we want to be happy, not happier.",
+    "quote_video": "ukI6xDsrjyI",
+    "quote_time": "",
+    "bio_html": "<p>Investment strategist focused on long-term wealth building strategies for Indian investors.</p>\n<h2>What they care about</h2>\n<p>Ajit Menon, former CEO of PGIM Mutual Fund, brings 30 years to one reframe: retirement planning is really about financial freedom, security and peace of mind, and that shift changes the decisions you make. His core theme is happy versus happier, the idea that the constant chase to feel better is where the trouble usually begins.</p>\n<p>He walks through all seven asset classes and warns against concentrating in one while ignoring economic cycles, favouring simple rules like buying at a discount and keeping things uncomplicated with Balance Advantage Funds. For anyone investing on a limited income, he is honest about sequence of return risk and realistic expectations, so the anxiety that stops people from planning does not get the last word.</p>",
     "excerpt": "Investment strategist focused on long-term wealth building strategies for Indian investors."
   },
   {
@@ -51,9 +71,25 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "The industry sells products. Your job is to buy outcomes.",
+    "quote": "Worst financial advice ek hai ki this time it's different. Nothing is different.",
+    "quote_video": "IbD02i7Xvys",
+    "quote_time": "",
     "bio_html": "<p>Founder of Sapient Wealth Advisors & Brokers. Pune-based wealth manager with two decades of advising HNIs through cycles. Outspoken on the gap between what the financial industry sells and what investors actually need.</p>",
     "excerpt": "Founder of Sapient Wealth Advisors & Brokers. Pune-based wealth manager with two decades of advising HNIs through cycles. Outspoken on the gap between what the …"
+  },
+  {
+    "name": "Amit Nigam",
+    "slug": "amit-nigam",
+    "photo": "",
+    "linkedin": "",
+    "twitter": "",
+    "website": "",
+    "featured": false,
+    "quote": "Persisting with a wrong decision is an even worse decision.",
+    "quote_video": "NqOq7acBujY",
+    "quote_time": "27:06",
+    "bio_html": "",
+    "excerpt": ""
   },
   {
     "name": "CA Anuj Jain",
@@ -65,8 +101,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Volatility is not risk. Risk is owning a business you never took the time to understand.",
-    "bio_html": "<p>Tell us about this guest…</p>\n<h2>In their own words</h2>\n<blockquote>Volatility is not risk. Risk is owning a business you never took the time to understand.</blockquote>\n<h2>What they care about</h2>\n<p>Anuj Jain is a chartered accountant and co-founder of Green Portfolio whose family has held equity for three generations, choosing stocks over gold and real estate. His core argument is that volatility is not the same as risk: what actually protects you is understanding the business you own, because even a largecap can be dangerous when you do not.</p>\n<p>In his episode he works through smallcaps, PMS and mutual funds while watching promoter ethics, balance sheet discipline and the red flags that expose a weak company. The takeaway for a listener is that equity rewards temperament far more than timing.</p>",
+    "quote": "Volatility is something you cannot manage in a good way, but risk is something that is in your hand.",
+    "quote_video": "pGdux5kFP3U",
+    "quote_time": "",
+    "bio_html": "<p>Tell us about this guest…</p>\n<h2>What they care about</h2>\n<p>Anuj Jain is a chartered accountant and co-founder of Green Portfolio whose family has held equity for three generations, choosing stocks over gold and real estate. His core argument is that volatility is not the same as risk: what actually protects you is understanding the business you own, because even a largecap can be dangerous when you do not.</p>\n<p>In his episode he works through smallcaps, PMS and mutual funds while watching promoter ethics, balance sheet discipline and the red flags that expose a weak company. The takeaway for a listener is that equity rewards temperament far more than timing.</p>",
     "excerpt": "Tell us about this guest…"
   },
   {
@@ -79,8 +117,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "The fund's return and the investor's return are two different numbers, almost always.",
-    "bio_html": "<p>Heads the equity desk at Groww Mutual Fund. Brings the perspective of a fund manager building portfolios for India's largest new-age investor base, what works, what doesn't, and why most retail investors never actually capture the returns their funds deliver.</p>\n<h2>In their own words</h2>\n<blockquote>The fund's return and the investor's return are two different numbers, almost always.</blockquote>\n<h2>What they care about</h2>\n<p>Anupam Tiwari, Head of Equities at Groww Mutual Fund, spends his time separating signal from noise. He argues India is structurally far stronger than it was 20 years ago, that FII selling reads better as redemption pressure than a vote against the country, and that investing abroad carries a real cost rather than being an obvious upgrade.</p>\n<p>A listener comes away with steadier return expectations, a clearer way to weigh active against passive, and the case for discipline and a written plan.</p>",
+    "quote": "Stock market mein noise bahut hota hai, signals bahut kam hote hain.",
+    "quote_video": "qR1CZ2dWr5Q",
+    "quote_time": "",
+    "bio_html": "<p>Heads the equity desk at Groww Mutual Fund. Brings the perspective of a fund manager building portfolios for India's largest new-age investor base, what works, what doesn't, and why most retail investors never actually capture the returns their funds deliver.</p>\n<h2>What they care about</h2>\n<p>Anupam Tiwari, Head of Equities at Groww Mutual Fund, spends his time separating signal from noise. He argues India is structurally far stronger than it was 20 years ago, that FII selling reads better as redemption pressure than a vote against the country, and that investing abroad carries a real cost rather than being an obvious upgrade.</p>\n<p>A listener comes away with steadier return expectations, a clearer way to weigh active against passive, and the case for discipline and a written plan.</p>",
     "excerpt": "Heads the equity desk at Groww Mutual Fund. Brings the perspective of a fund manager building portfolios for India's largest new-age investor base, what works, …"
   },
   {
@@ -93,8 +133,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "The cycle you can't sit through is the cycle you can't profit from.",
-    "bio_html": "<p>Three decades of mutual fund experience. On the show with the unsexy lesson nobody wants to hear: SIP works. He's seen it. The data backs it. The only thing that goes wrong is the investor.</p>\n<h2>In their own words</h2>\n<blockquote>The cycle you can't sit through is the cycle you can't profit from.</blockquote>\n<h2>What they care about</h2>\n<p>Bhalchandra Joshi has spent more than thirty years building India's mutual fund industry, and as COO of The Wealth Company he speaks from what he has lived through rather than theory: real crashes, real bull runs, real investor panic. His case is plain: SIPs keep working, and the hard part is not starting one but continuing it when markets fall.</p>\n<p>He watches investors repeat the same mistakes at each correction, and points out that even seasoned experts lean on an advisor, so going it alone is not automatically the smarter route. The takeaway is quieter than any tip: patience and a sensible number of funds, not constant activity, are what build wealth over decades.</p>",
+    "quote": "Aap ek paudha lagate ho, usko roz ukhaad ke dekhte nahi ho ki wo kitna grow ho raha hai.",
+    "quote_video": "Bnv2OOb5irs",
+    "quote_time": "",
+    "bio_html": "<p>Three decades of mutual fund experience. On the show with the unsexy lesson nobody wants to hear: SIP works. He's seen it. The data backs it. The only thing that goes wrong is the investor.</p>\n<h2>What they care about</h2>\n<p>Bhalchandra Joshi has spent more than thirty years building India's mutual fund industry, and as COO of The Wealth Company he speaks from what he has lived through rather than theory: real crashes, real bull runs, real investor panic. His case is plain: SIPs keep working, and the hard part is not starting one but continuing it when markets fall.</p>\n<p>He watches investors repeat the same mistakes at each correction, and points out that even seasoned experts lean on an advisor, so going it alone is not automatically the smarter route. The takeaway is quieter than any tip: patience and a sensible number of funds, not constant activity, are what build wealth over decades.</p>",
     "excerpt": "Three decades of mutual fund experience. On the show with the unsexy lesson nobody wants to hear: SIP works. He's seen it. The data backs it. The only thing tha…"
   },
   {
@@ -107,7 +149,9 @@
     "twitter": "",
     "website": "https://alphagrepim.com",
     "featured": false,
-    "quote": "",
+    "quote": "Problem tab aata hai jab expectation aur delivery mein difference aata hai. It's as simple as that.",
+    "quote_video": "pY0lhj6OCNw",
+    "quote_time": "",
     "bio_html": "<p>Bhautik Ambani is CEO and Director of AlphaGrep Mutual Fund, the fund house built out of AlphaGrep's quantitative trading business.</p>\n<h2>What they care about</h2>\n<p>He came on to answer a question most fund houses would rather not put on a poster: why a fund can show strong returns while the people who own it earn less. The gap is not in the fund, it is in when people arrive and when they leave, so the conversation ran through investor behaviour, market cycles, and why picking a fund on its recent performance is the most reliable way to be disappointed by it.</p>\n<p>The rest is about how the sausage is made. He explained quant investing in plain terms, how data actually gets used to build a portfolio and what can go wrong with a model, where human judgment still earns its place, and whether the Nifty is still the right yardstick. He also walked through AlphaGrep's multi-asset and flexi cap approach, what a SIF can do that a traditional mutual fund cannot, how long short strategies work, and where mutual funds, SIFs, PMS and AIFs each sit. It closes on the question everyone actually wants settled: SIP or lump sum.</p>",
     "excerpt": "Bhautik Ambani is CEO and Director of AlphaGrep Mutual Fund, the fund house built out of AlphaGrep's quantitative trading business."
   },
@@ -121,9 +165,25 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "Jab aap plane mein travel karte hain, hamesha turbulence aati hai. Toh kya aap plane se kood jaate ho?",
+    "quote_video": "p-fDdN8Tm6w",
+    "quote_time": "",
     "bio_html": "<p>Bio to be written.</p>",
     "excerpt": "Bio to be written."
+  },
+  {
+    "name": "Captain Raghu Raman",
+    "slug": "captain-raghu-raman",
+    "photo": "",
+    "linkedin": "",
+    "twitter": "",
+    "website": "",
+    "featured": false,
+    "quote": "The most valuable resource that most of us have is usually not money. It is our time.",
+    "quote_video": "w0GnNZ1gno4",
+    "quote_time": "4:26",
+    "bio_html": "",
+    "excerpt": ""
   },
   {
     "name": "Chirag Barjatya",
@@ -135,7 +195,7 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "bio_html": "<p>Founder of PFC (Personal Finance Coach). Pushes the inconvenient idea that wealth without health is meaningless.</p>\n<h2>In their own words</h2>\n<blockquote>Add a memorable quote from this guest's episode here. Use the > markdown to render it as a pull quote.</blockquote>\n<h2>What they care about</h2>\n<p>Write a few paragraphs about this guest's core ideas, recurring themes across their appearances, and what listeners take away. Markdown supported, use ## for headings, <strong>bold</strong>, <em>italic</em>, > for quotes.</p>",
+    "bio_html": "<p>Founder of PFC (Personal Finance Coach). Pushes the inconvenient idea that wealth without health is meaningless.</p>",
     "excerpt": "Founder of PFC (Personal Finance Coach). Pushes the inconvenient idea that wealth without health is meaningless.",
     "quote": ""
   },
@@ -149,8 +209,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "A stuck feeling is not the same as a broken plan, valuations simply have to compress first.",
-    "bio_html": "<p>Founder of Infinite Circle. Brings a global macro lens to Indian markets, covers cross-border investing, bond-equity dynamics, and dollar flows.</p>\n<h2>In their own words</h2>\n<blockquote>A stuck feeling is not the same as a broken plan, valuations simply have to compress first.</blockquote>\n<h2>What they care about</h2>\n<p>Debashish Bose founded Infinite Circle after stepping away from managing money in 2024, when a roughly fourfold jump in shareholder counts convinced him IPOs had become a tool for distribution rather than value creation. He argues India's market cap sitting near twice its GDP is hard to justify, and that valuations have to compress, sometimes for years, before the next real leg up.</p>\n<p>For a listener whose portfolio has felt stuck for months, his point is that a stuck feeling is not the same as a broken plan. He ties the local picture to a wider story of debt behind tariffs and wars and a derivatives market roughly twenty times GDP, then lands on the practical question of what sensible asset allocation looks like in 2026.</p>",
+    "quote": "India is a place you can never be too bullish or too bearish.",
+    "quote_video": "vIL33wnD5lk",
+    "quote_time": "",
+    "bio_html": "<p>Founder of Infinite Circle. Brings a global macro lens to Indian markets, covers cross-border investing, bond-equity dynamics, and dollar flows.</p>\n<h2>What they care about</h2>\n<p>Debashish Bose founded Infinite Circle after stepping away from managing money in 2024, when a roughly fourfold jump in shareholder counts convinced him IPOs had become a tool for distribution rather than value creation. He argues India's market cap sitting near twice its GDP is hard to justify, and that valuations have to compress, sometimes for years, before the next real leg up.</p>\n<p>For a listener whose portfolio has felt stuck for months, his point is that a stuck feeling is not the same as a broken plan. He ties the local picture to a wider story of debt behind tariffs and wars and a derivatives market roughly twenty times GDP, then lands on the practical question of what sensible asset allocation looks like in 2026.</p>",
     "excerpt": "Founder of Infinite Circle. Brings a global macro lens to Indian markets, covers cross-border investing, bond-equity dynamics, and dollar flows."
   },
   {
@@ -163,8 +225,10 @@
     "twitter": "",
     "website": "",
     "featured": true,
-    "quote": "Betting only on India can quietly cap your wealth, so spread risk across countries, currencies and assets.",
-    "bio_html": "<p>Founder of First Global. Among India's most-quoted contrarian investors on why Indian-only portfolios are risky.</p>\n<h2>In their own words</h2>\n<blockquote>Betting only on India can quietly cap your wealth, so spread risk across countries, currencies and assets.</blockquote>\n<h2>What they care about</h2>\n<p>Devina Mehra, founder of First Global, argues that good investing is meant to be boring: asset allocation, diversification and risk management doing the quiet work in the background, not clever stock tips. She pushes back on the small-cap and hot-IPO chase, pointing out that most small caps do not survive, and on the comfort of betting only on India, making the case for spreading risk across countries, currencies and assets.</p>\n<p>Her recurring theme is that your brain is not wired for markets, so sticking to a system tends to beat reacting to emotion or noise. A listener leaves questioning the investing truths they have quietly absorbed, including the assumption that they are automatically their own best fund manager.</p>",
+    "quote": "Jis samay aap nivesh karein, apne ko ye bolein ki ho sakta hai main galti kar rahi hoon.",
+    "quote_video": "baM9f9oeNEc",
+    "quote_time": "",
+    "bio_html": "<p>Founder of First Global. Among India's most-quoted contrarian investors on why Indian-only portfolios are risky.</p>\n<h2>What they care about</h2>\n<p>Devina Mehra, founder of First Global, argues that good investing is meant to be boring: asset allocation, diversification and risk management doing the quiet work in the background, not clever stock tips. She pushes back on the small-cap and hot-IPO chase, pointing out that most small caps do not survive, and on the comfort of betting only on India, making the case for spreading risk across countries, currencies and assets.</p>\n<p>Her recurring theme is that your brain is not wired for markets, so sticking to a system tends to beat reacting to emotion or noise. A listener leaves questioning the investing truths they have quietly absorbed, including the assumption that they are automatically their own best fund manager.</p>",
     "excerpt": "Founder of First Global. Among India's most-quoted contrarian investors on why Indian-only portfolios are risky."
   },
   {
@@ -177,8 +241,10 @@
     "twitter": "",
     "website": "",
     "featured": true,
-    "quote": "Don't be a fund collector: three or four funds, disciplined SIPs, and the noise tuned out.",
-    "bio_html": "<p>CEO of Value Research. India's most-read mutual fund analyst, and a 7-figure-view ThisOrThat episode.</p>\n<h2>In their own words</h2>\n<blockquote>Don't be a fund collector: three or four funds, disciplined SIPs, and the noise tuned out.</blockquote>\n<h2>What they care about</h2>\n<p>Dhirendra Kumar, CEO of Value Research, has spent 30 years arguing that investing is simpler than it looks. On the show he pushes back against over-engineering your portfolio: three or four funds, regular SIPs, and the discipline to ignore market and social media noise are what build lasting wealth in India, not clever timing.</p>\n<p>He treats equity, fixed income, and insurance as separate jobs, with asset allocation there mainly to manage risk. A listener leaves with the everyday calls sorted: how much to hold in equity, when to exit a fund, SIP versus lumpsum, and direct versus regular plans.</p>",
+    "quote": "Investor ka behaviour hi sabse bada driver hai aapke return ka.",
+    "quote_video": "Fy5Wzb40QhQ",
+    "quote_time": "",
+    "bio_html": "<p>CEO of Value Research. India's most-read mutual fund analyst, and a 7-figure-view ThisOrThat episode.</p>\n<h2>What they care about</h2>\n<p>Dhirendra Kumar, CEO of Value Research, has spent 30 years arguing that investing is simpler than it looks. On the show he pushes back against over-engineering your portfolio: three or four funds, regular SIPs, and the discipline to ignore market and social media noise are what build lasting wealth in India, not clever timing.</p>\n<p>He treats equity, fixed income, and insurance as separate jobs, with asset allocation there mainly to manage risk. A listener leaves with the everyday calls sorted: how much to hold in equity, when to exit a fund, SIP versus lumpsum, and direct versus regular plans.</p>",
     "excerpt": "CEO of Value Research. India's most-read mutual fund analyst, and a 7-figure-view ThisOrThat episode."
   },
   {
@@ -191,7 +257,9 @@
     "twitter": "",
     "website": "https://eticawealth.com/",
     "featured": false,
-    "quote": "There is no best fund. There is only a best investor.",
+    "quote": "Best fund hota hi nahi hai. Best investor hota hai.",
+    "quote_video": "oaiRSZnKaM0",
+    "quote_time": "",
     "bio_html": "<p>Gajendra Kothari is Managing Director and CEO of Etica Wealth, a mutual fund distribution and financial planning firm he has built over the better part of a decade. The name is the Spanish and Portuguese word for ethics, and the firm states its philosophy as ethics before everything.</p>\n<h2>What they care about</h2>\n<p>Etica works on goal-based plans rather than product sales, and deliberately serves middle net worth families rather than chasing the ultra wealthy: business owners, salaried professionals, retirees, single women and NRIs across more than twenty five countries. Alongside mutual funds the firm advises on term and health cover and on estate planning, on the view that a plan with a hole in its protection is not a plan.</p>\n<p>He is a CFA charterholder and has spent two decades in the industry, and he sells mutual funds only. On the show he made the case for that narrowness rather than apologising for it. Direct stocks demand that you understand a business well enough to own it for twenty years, which almost nobody has the bandwidth to do across more than a handful of names. Bonds hand you a capped upside and an uncapped downside, which he calls the reverse of the game equity offers.</p>\n<p>His argument for patience is not theoretical. He started a ₹10,000 monthly SIP sixteen years ago, never once topped it up so the track record would stay clean, and has put in roughly ₹19.5 lakh. It is now approaching a crore. He today runs a SIP of around ₹50 lakh a month, funded by the business rather than by the market, and is blunt that the business is the machine and the SIP is only where its output goes.</p>\n<p>The part worth sitting with is what he thinks an adviser is for. Borrowing a framework from Nick Murray, he puts a fifth of the job in quantifying goals and building the plan, and the other four fifths in making sure you stick to it through every cycle. His words: my role is not to choose the best fund, not to time the market, not to make you rich quickly, but to stand as a shield against the noise coming your way. Most of the time the answer he gives a client is no.</p>\n<p>Which is why, when people ask him for the best fund, he says the question is wrong. Hand an ordinary player Sachin Tendulkar's bat and no century follows. The bat was never the point.</p>",
     "excerpt": "Gajendra Kothari is Managing Director and CEO of Etica Wealth, a mutual fund distribution and financial planning firm he has built over the better part of a dec…"
   },
@@ -205,7 +273,9 @@
     "twitter": "",
     "website": "https://finideas.com",
     "featured": false,
-    "quote": "",
+    "quote": "Har samay par bazaar ki tezi ya mandi nahi jeeti. Patience jeeta.",
+    "quote_video": "LH_p3Qfvejk",
+    "quote_time": "",
     "bio_html": "<p>CA Govind Jhawar is the founder of Finideas Investment Advisor, a SEBI registered investment adviser. He has over 24 years of experience in financial markets and has trained more than 90,000 investors.</p>\n<h2>What they care about</h2>\n<p>His investment philosophy is what he calls \"Growth with Protection\". Most investors go looking for whatever produces the highest return; Govind argues the honest measure is risk adjusted, which is to say not just how much you made but how much risk you carried to make it.</p>\n<p>On ThisOrThat he explained how index investing can be paired with put options to limit the downside, where the put works like insurance: you pay a premium, and if the market falls hard you are covered, and if it does not, the premium was the cost of being covered. That runs straight into an uncomfortable fact, which is that SEBI data shows more than 90% of individual traders lose money in equity derivatives. His answer is that the instrument is not the problem, the intent is. Derivatives used for speculation and leverage magnify losses; used for hedging, they define and contain risk.</p>\n<p>He also walked through a hypothetical one crore protected portfolio built from index ETFs, put options, futures and debt, including what the protection costs and why no strategy should be sold as risk free. The conversation went on to diversification, realistic return expectations, retirement, mutual funds against AIFs, and why investors who say they want to buy the dip so rarely do when the dip actually arrives.</p>",
     "excerpt": "CA Govind Jhawar is the founder of Finideas Investment Advisor, a SEBI registered investment adviser. He has over 24 years of experience in financial markets an…"
   },
@@ -219,8 +289,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Buy good and hold it, and if you buy bad, do not hold even for a day.",
-    "bio_html": "<p>Tell us about this guest…</p>\n<h2>In their own words</h2>\n<blockquote>Buy good and hold it, and if you buy bad, do not hold even for a day.</blockquote>\n<h2>What they care about</h2>\n<p>Kalpen Parekh, CEO of DSP Mutual Fund, argues that 'which fund should I buy?' is almost always the wrong question, because it skips the personal context, your time horizon, risk appetite and current portfolio, that decides whether a fund actually fits you. His real subject is behaviour, not knowledge: Indian investors keep losing money even when they already know the right theory.</p>\n<p>He boils good investing down to three rules, quality, valuation and time horizon: buy good and hold, and if you buy bad, do not hold even for a day. With markets expensive, equities in a correction and gold at all-time highs, he leans on multi-asset investing precisely because you cannot know in advance what will win.</p>",
+    "quote": "Which fund should I buy is a very incomplete question.",
+    "quote_video": "ax-QZl75dbA",
+    "quote_time": "",
+    "bio_html": "<p>Tell us about this guest…</p>\n<h2>What they care about</h2>\n<p>Kalpen Parekh, CEO of DSP Mutual Fund, argues that 'which fund should I buy?' is almost always the wrong question, because it skips the personal context, your time horizon, risk appetite and current portfolio, that decides whether a fund actually fits you. His real subject is behaviour, not knowledge: Indian investors keep losing money even when they already know the right theory.</p>\n<p>He boils good investing down to three rules, quality, valuation and time horizon: buy good and hold, and if you buy bad, do not hold even for a day. With markets expensive, equities in a correction and gold at all-time highs, he leans on multi-asset investing precisely because you cannot know in advance what will win.</p>",
     "excerpt": "Tell us about this guest…"
   },
   {
@@ -233,9 +305,11 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "bio_html": "<p>Chief Business Officer at Axis Mutual Fund. Guest on This or That on silver, time vs money, and wealth psychology.</p>\n<h2>In their own words</h2>\n<blockquote>Add a memorable quote from this guest's episode here. Use the > markdown to render it as a pull quote.</blockquote>\n<h2>What they care about</h2>\n<p>Write a few paragraphs about this guest's core ideas, recurring themes across their appearances, and what listeners take away. Markdown supported, use ## for headings, <strong>bold</strong>, <em>italic</em>, > for quotes.</p>",
-    "excerpt": "Chief Business Officer at Axis Mutual Fund. Guest on This or That on silver, time vs money, and wealth psychology.",
-    "quote": ""
+    "quote": "How much is enough has no meaning unless you make it personal.",
+    "quote_video": "bah0QU9rHH8",
+    "quote_time": "",
+    "bio_html": "<p>Chief Business Officer at Axis Mutual Fund. Guest on This or That on silver, time vs money, and wealth psychology.</p>",
+    "excerpt": "Chief Business Officer at Axis Mutual Fund. Guest on This or That on silver, time vs money, and wealth psychology."
   },
   {
     "name": "Ketan Das",
@@ -247,7 +321,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "There is a very high likelihood that you make a mistake, because nobody knows what is EPS 1995.",
+    "quote_video": "0zxhAUjt-38",
+    "quote_time": "",
     "bio_html": "<p>Founding team member at FinRight.</p>",
     "excerpt": "Founding team member at FinRight."
   },
@@ -261,8 +337,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "For 99% of investors, global investing is FOMO, not strategy; a disciplined India portfolio does the work.",
-    "bio_html": "<p>Founder of Credence Wealth and one of India's most-followed CFPs. Guest on This or That on global investing and freedom-through-wealth.</p>\n<h2>In their own words</h2>\n<blockquote>For 99% of investors, global investing is FOMO, not strategy; a disciplined India portfolio does the work.</blockquote>\n<h2>What they care about</h2>\n<p>Kirtan Shah, founder of Credence Wealth, treats financial planning as far more than picking investments: it starts with managing risk, an emergency fund and taxes, and only then builds the portfolio. He is blunt that most of the online global-investing buzz is FOMO, and argues that for the vast majority of retail investors a disciplined, India-focused allocation is still the sensible path.</p>\n<p>His recurring point is that asset allocation is behavioral management meant to keep you steady, not just cap risk, and that your plan should shift with your life stage. A listener leaves with a calmer checklist: buy term insurance, keep investing toward clear goals, resist chasing last year's winner, and remember to actually enjoy the life you are saving for.</p>",
+    "quote": "I think asset allocation is to handle your behaviour.",
+    "quote_video": "ldoFnNk6Z2g",
+    "quote_time": "",
+    "bio_html": "<p>Founder of Credence Wealth and one of India's most-followed CFPs. Guest on This or That on global investing and freedom-through-wealth.</p>\n<h2>What they care about</h2>\n<p>Kirtan Shah, founder of Credence Wealth, treats financial planning as far more than picking investments: it starts with managing risk, an emergency fund and taxes, and only then builds the portfolio. He is blunt that most of the online global-investing buzz is FOMO, and argues that for the vast majority of retail investors a disciplined, India-focused allocation is still the sensible path.</p>\n<p>His recurring point is that asset allocation is behavioral management meant to keep you steady, not just cap risk, and that your plan should shift with your life stage. A listener leaves with a calmer checklist: buy term insurance, keep investing toward clear goals, resist chasing last year's winner, and remember to actually enjoy the life you are saving for.</p>",
     "excerpt": "Founder of Credence Wealth and one of India's most-followed CFPs. Guest on This or That on global investing and freedom-through-wealth."
   },
   {
@@ -275,9 +353,11 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "bio_html": "<p>Founder of Gateway to Financial Freedom. Frequent ThisOrThat guest on gold, investor behaviour, and fund selection.</p>\n<h2>In their own words</h2>\n<blockquote>Add a memorable quote from this guest's episode here. Use the > markdown to render it as a pull quote.</blockquote>\n<h2>What they care about</h2>\n<p>Write a few paragraphs about this guest's core ideas, recurring themes across their appearances, and what listeners take away. Markdown supported, use ## for headings, <strong>bold</strong>, <em>italic</em>, > for quotes.</p>",
-    "excerpt": "Founder of Gateway to Financial Freedom. Frequent ThisOrThat guest on gold, investor behaviour, and fund selection.",
-    "quote": ""
+    "quote": "Samajhdar investor wo hota hai jo tezi mein mandi ke baare mein sochta hai aur mandi mein tezi ke baare mein sochta hai.",
+    "quote_video": "HZqrNCLTWys",
+    "quote_time": "37:31",
+    "bio_html": "<p>Founder of Gateway to Financial Freedom. Frequent ThisOrThat guest on gold, investor behaviour, and fund selection.</p>",
+    "excerpt": "Founder of Gateway to Financial Freedom. Frequent ThisOrThat guest on gold, investor behaviour, and fund selection."
   },
   {
     "name": "Lakshmi Iyer",
@@ -289,7 +369,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "If you are smart you have one house. If you are rich you have two houses. If you are fool, you will buy a third one.",
+    "quote": "If you are smart, you have one house. If you are rich, you have two houses. And if you are a fool, you will buy the third one.",
+    "quote_video": "ejC8nevgQb0",
+    "quote_time": "",
     "bio_html": "<p>Finance,fitness,films,food in that order..Manage Money with the hope of maximising it for investors Have managed fixed income funds onshore and offshore at Kotak. Also conceived various products (including passives)and service offerings from time to time. Have seen 10year Indian sovereign yields at 11.5% and at sub 5% in my career span so far, Currently offering investment solutions across equity, fixed income, real estate and alternates to domestic and global investors</p>",
     "excerpt": "Finance,fitness,films,food in that order..Manage Money with the hope of maximising it for investors Have managed fixed income funds onshore and offshore at Kota…"
   },
@@ -303,8 +385,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Build awareness of your own numbers first, and every money conversation after that gets more honest.",
-    "bio_html": "<p>Financial journalist with a special interest in women and money. On the show on taking financial charge.</p>\n<h2>In their own words</h2>\n<blockquote>Build awareness of your own numbers first, and every money conversation after that gets more honest.</blockquote>\n<h2>What they care about</h2>\n<p>Lisa Pallavi Barbora, a financial coach and author of Money and Her, argues that women's hesitation with money is rarely about ability: it is fear of numbers, guilt, and the weight of family responsibility, often layered with self-doubt about whether they can even learn it. Her fix is plain and doable: know your own five simple numbers first, use the 50-30-20 rule as a starting frame, and secure the foundations of an emergency fund, health insurance, and term life before shifting from saving to investing.</p>\n<p>The takeaway a listener leaves with is that taking charge begins with a mindset shift and a willingness to learn, and that understanding your own numbers is what makes money talks with a partner easier and more honest.</p>",
+    "quote": "This is not a talent. Nobody is born with it. Everybody learns it.",
+    "quote_video": "jg9yRvRDqW0",
+    "quote_time": "",
+    "bio_html": "<p>Financial journalist with a special interest in women and money. On the show on taking financial charge.</p>\n<h2>What they care about</h2>\n<p>Lisa Pallavi Barbora, a financial coach and author of Money and Her, argues that women's hesitation with money is rarely about ability: it is fear of numbers, guilt, and the weight of family responsibility, often layered with self-doubt about whether they can even learn it. Her fix is plain and doable: know your own five simple numbers first, use the 50-30-20 rule as a starting frame, and secure the foundations of an emergency fund, health insurance, and term life before shifting from saving to investing.</p>\n<p>The takeaway a listener leaves with is that taking charge begins with a mindset shift and a willingness to learn, and that understanding your own numbers is what makes money talks with a partner easier and more honest.</p>",
     "excerpt": "Financial journalist with a special interest in women and money. On the show on taking financial charge."
   },
   {
@@ -317,8 +401,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "A policy should protect you, not invest for you, so never let one product quietly try to do both.",
-    "bio_html": "<p>Founder of Beshak.org. Speaks on health and life insurance, why most people are mis-sold both.</p>\n<h2>In their own words</h2>\n<blockquote>A policy should protect you, not invest for you, so never let one product quietly try to do both.</blockquote>\n<h2>What they care about</h2>\n<p>Mahavir Chopra, founder of Beshak.org, wants Indians to buy insurance for one job: protection. Across his episodes he keeps protection and investing apart, favouring plain term cover over bundled ULIPs and endowments, and pushing you to own a health policy that stays with you through a job change, a layoff or a diagnosis rather than leaning on corporate cover.</p>\n<p>He is unusually practical about the fine print: fill the proposal form honestly because it is legally binding, and judge an insurer by its complaints ratio and network hospitals, not the claim settlement ratio alone. A listener leaves seeing insurance as risk cover rather than a savings scheme, and knowing the smart choices are the careful ones made at the buying stage.</p>",
+    "quote": "Don't buy based on a number. Buy based on a calculation.",
+    "quote_video": "WhrfDxA1d7A",
+    "quote_time": "",
+    "bio_html": "<p>Founder of Beshak.org. Speaks on health and life insurance, why most people are mis-sold both.</p>\n<h2>What they care about</h2>\n<p>Mahavir Chopra, founder of Beshak.org, wants Indians to buy insurance for one job: protection. Across his episodes he keeps protection and investing apart, favouring plain term cover over bundled ULIPs and endowments, and pushing you to own a health policy that stays with you through a job change, a layoff or a diagnosis rather than leaning on corporate cover.</p>\n<p>He is unusually practical about the fine print: fill the proposal form honestly because it is legally binding, and judge an insurer by its complaints ratio and network hospitals, not the claim settlement ratio alone. A listener leaves seeing insurance as risk cover rather than a savings scheme, and knowing the smart choices are the careful ones made at the buying stage.</p>",
     "excerpt": "Founder of Beshak.org. Speaks on health and life insurance, why most people are mis-sold both."
   },
   {
@@ -331,8 +417,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "A debt fund is not a fixed deposit. Pretending otherwise is how people get hurt.",
-    "bio_html": "<p>Fund manager at Baroda BNP Paribas Mutual Fund. Spoke on This or That about global investing and the NASDAQ-vs-Nifty debate.</p>\n<h2>In their own words</h2>\n<blockquote>Add a memorable quote from this guest's episode here. Use the > markdown to render it as a pull quote.</blockquote>\n<h2>What they care about</h2>\n<p>Write a few paragraphs about this guest's core ideas, recurring themes across their appearances, and what listeners take away. Markdown supported, use ## for headings, <strong>bold</strong>, <em>italic</em>, > for quotes.</p>",
+    "quote": "How you behave with your investment determine[s] how successful you are.",
+    "quote_video": "3-nQQHiUBdo",
+    "quote_time": "",
+    "bio_html": "<p>Fund manager at Baroda BNP Paribas Mutual Fund. Spoke on This or That about global investing and the NASDAQ-vs-Nifty debate.</p>",
     "excerpt": "Fund manager at Baroda BNP Paribas Mutual Fund. Spoke on This or That about global investing and the NASDAQ-vs-Nifty debate."
   },
   {
@@ -345,7 +433,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "If I have Bitcoin and you are able to access my Bitcoin, you got the value. You don't even need to look at my face again.",
+    "quote_video": "IelwvNJNG3c",
+    "quote_time": "",
     "bio_html": "<p>Manhar Garegrat is Country Head for India and Global Partnerships at Liminal Custody. He joined ThisOrThat for two conversations on crypto: what the assets actually are, and what a ban would and would not touch.</p>\n<h2>What they care about</h2>\n<p>Bio to be written.</p>",
     "excerpt": "Manhar Garegrat is Country Head for India and Global Partnerships at Liminal Custody. He joined ThisOrThat for two conversations on crypto: what the assets actu…"
   },
@@ -359,8 +449,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Investing is simple to describe but hard to live: your behaviour, not the market, builds your wealth.",
-    "bio_html": "<p>Tell us about this guest…</p>\n<h2>In their own words</h2>\n<blockquote>Investing is simple to describe but hard to live: your behaviour, not the market, builds your wealth.</blockquote>\n<h2>What they care about</h2>\n<p>Mohit Bhatia keeps returning to one uncomfortable truth: the hard part of investing is not knowing the rules, it is living by them. He separates an information edge, an analytical edge and a behavioural edge, and argues the behavioural one decides most outcomes, since investor returns rarely match market returns.</p>\n<p>A listener leaves with practical framing: sensible diversification beats owning 10 to 20 random funds, asset allocation plus tools like SIP, STP and SWP can turn volatility into a friend, and a good advisor earns their value mostly by managing behaviour and simplifying choices.</p>",
+    "quote": "There are no fixed winners, year on year.",
+    "quote_video": "nT_TwhuIEPo",
+    "quote_time": "",
+    "bio_html": "<p>Tell us about this guest…</p>\n<h2>What they care about</h2>\n<p>Mohit Bhatia keeps returning to one uncomfortable truth: the hard part of investing is not knowing the rules, it is living by them. He separates an information edge, an analytical edge and a behavioural edge, and argues the behavioural one decides most outcomes, since investor returns rarely match market returns.</p>\n<p>A listener leaves with practical framing: sensible diversification beats owning 10 to 20 random funds, asset allocation plus tools like SIP, STP and SWP can turn volatility into a friend, and a good advisor earns their value mostly by managing behaviour and simplifying choices.</p>",
     "excerpt": "Tell us about this guest…"
   },
   {
@@ -373,8 +465,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Financial freedom is control over your time and meeting your goals, not a number chased for its own sake.",
-    "bio_html": "<p>30 years of experience in wealth management and financial education and inclusion. Her passion is to empower millions of working Indians by providing them the tools needed to manage their personal finance and be financially independent.</p>\n<h2>In their own words</h2>\n<blockquote>Financial freedom is control over your time and meeting your goals, not a number chased for its own sake.</blockquote>\n<h2>What they care about</h2>\n<p>Mrin Agarwal, founder of Finsafe, has educated over 300,000 investors, and she reframes financial freedom as control over your time and enough to meet your goals rather than a number chased for its own sake. Her guidance is practical and unhyped: start early so compounding has years to work, know your own risk profile, and diversify instead of chasing last year's returns.</p>\n<p>A listener leaves seeing equity funds and NPS as the long-term growth engine and debt funds as the safety net for emergency money, with a step-up SIP as a realistic path for those who started late.</p>",
+    "quote": "I think financial freedom is really being the master of your time. I've always believed time is the biggest asset.",
+    "quote_video": "YH2ZegF1ewk",
+    "quote_time": "",
+    "bio_html": "<p>30 years of experience in wealth management and financial education and inclusion. Her passion is to empower millions of working Indians by providing them the tools needed to manage their personal finance and be financially independent.</p>\n<h2>What they care about</h2>\n<p>Mrin Agarwal, founder of Finsafe, has educated over 300,000 investors, and she reframes financial freedom as control over your time and enough to meet your goals rather than a number chased for its own sake. Her guidance is practical and unhyped: start early so compounding has years to work, know your own risk profile, and diversify instead of chasing last year's returns.</p>\n<p>A listener leaves seeing equity funds and NPS as the long-term growth engine and debt funds as the safety net for emergency money, with a step-up SIP as a realistic path for those who started late.</p>",
     "excerpt": "30 years of experience in wealth management and financial education and inclusion. Her passion is to empower millions of working Indians by providing them the t…"
   },
   {
@@ -387,8 +481,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "India is 4% of global markets, so an all-India portfolio isn't diversification, it's a concentrated bet.",
-    "bio_html": "<p>Deputy Editor at Mint. One of India's clearest writers on personal finance, mutual funds, and global investing.</p>\n<h2>In their own words</h2>\n<blockquote>India is 4% of global markets, so an all-India portfolio isn't diversification, it's a concentrated bet.</blockquote>\n<h2>What they care about</h2>\n<p>Neil Borate, Deputy Editor at Mint, makes the case that investing is simpler than the industry suggests: for about 90% of people a plain core-satellite mix of mutual funds is enough, and PMS, AIF and 20% return dreams are mostly distractions. His steady refrain is that behaviour, not the product you pick, decides how you actually do.</p>\n<p>Where he pushes further is global investing: India is roughly 4% of world markets, so an India-only portfolio sits out whole engines of profit like AI, defence and commodities. A listener leaves knowing to keep it simple while building, and once the India base is serious, to weigh a global allocation with clear eyes about the routes and costs, from LRS to Gift City.</p>",
+    "quote": "Jab wo market upar jaata hai tab nikaalne ki bahut ek urge aati hai, jo maine kiya us time.",
+    "quote_video": "YOwd-k4VGPM",
+    "quote_time": "",
+    "bio_html": "<p>Deputy Editor at Mint. One of India's clearest writers on personal finance, mutual funds, and global investing.</p>\n<h2>What they care about</h2>\n<p>Neil Borate, Deputy Editor at Mint, makes the case that investing is simpler than the industry suggests: for about 90% of people a plain core-satellite mix of mutual funds is enough, and PMS, AIF and 20% return dreams are mostly distractions. His steady refrain is that behaviour, not the product you pick, decides how you actually do.</p>\n<p>Where he pushes further is global investing: India is roughly 4% of world markets, so an India-only portfolio sits out whole engines of profit like AI, defence and commodities. A listener leaves knowing to keep it simple while building, and once the India base is serious, to weigh a global allocation with clear eyes about the routes and costs, from LRS to Gift City.</p>",
     "excerpt": "Deputy Editor at Mint. One of India's clearest writers on personal finance, mutual funds, and global investing."
   },
   {
@@ -401,7 +497,9 @@
     "twitter": "",
     "website": "",
     "featured": true,
-    "quote": "Behaviour, not knowledge, separates good investors from great ones.",
+    "quote": "Knowledge is important but temperament is more important.",
+    "quote_video": "OlrHz1Og_kY",
+    "quote_time": "",
     "bio_html": "<p>Chief Investment Officer at Bajaj Finserv AMC. Known for his sharp framework on behavioural finance, the gap between what investors <em>should</em> do and what they actually do, and his writing on market cycles, valuations, and decision-making under uncertainty.</p>",
     "excerpt": "Chief Investment Officer at Bajaj Finserv AMC. Known for his sharp framework on behavioural finance, the gap between what investors should do and what they actu…"
   },
@@ -415,9 +513,25 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Behaviour beats the best fund: knowing when to exit matters more than owning the top performer.",
-    "bio_html": "<p>Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors.</p>\n<h2>In their own words</h2>\n<blockquote>Behaviour beats the best fund: knowing when to exit matters more than owning the top performer.</blockquote>\n<h2>What they care about</h2>\n<p>Niranjan Avasthi, Head of Product at Edelweiss Mutual Fund, is out to make fund investing feel less overwhelming. Faced with 36-plus categories, he hands listeners two plain frameworks: T.I.M.E. to choose your first funds, and F.I.T. to judge the fund house, team and track record instead of chasing whatever performed well recently.</p>\n<p>His recurring point is that behaviour beats performance: rolling returns tell a more honest story than cherry-picked point-to-point numbers, and knowing when to exit and staying steady matter more than owning the single best fund. A listener leaves with a simple 80:20 equity-debt starting formula and a clear-eyed take on SIPs, NFOs, gold and thematic funds.</p>",
+    "quote": "If you are getting your timing wrong then at least get your time right.",
+    "quote_video": "3KvDSkQu-IY",
+    "quote_time": "",
+    "bio_html": "<p>Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors.</p>\n<h2>What they care about</h2>\n<p>Niranjan Avasthi, Head of Product at Edelweiss Mutual Fund, is out to make fund investing feel less overwhelming. Faced with 36-plus categories, he hands listeners two plain frameworks: T.I.M.E. to choose your first funds, and F.I.T. to judge the fund house, team and track record instead of chasing whatever performed well recently.</p>\n<p>His recurring point is that behaviour beats performance: rolling returns tell a more honest story than cherry-picked point-to-point numbers, and knowing when to exit and staying steady matter more than owning the single best fund. A listener leaves with a simple 80:20 equity-debt starting formula and a clear-eyed take on SIPs, NFOs, gold and thematic funds.</p>",
     "excerpt": "Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors."
+  },
+  {
+    "name": "Nisha Sanghavi",
+    "slug": "nisha-sanghavi",
+    "photo": "",
+    "linkedin": "",
+    "twitter": "",
+    "website": "",
+    "featured": false,
+    "quote": "The house that you stay in is not part of your net worth, right?",
+    "quote_video": "8mUNIOWAOlQ",
+    "quote_time": "30:02",
+    "bio_html": "",
+    "excerpt": ""
   },
   {
     "name": "Pooja Bhinde",
@@ -429,8 +543,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Chasing returns is the wrong start: wealth is psychology, discipline and a plan you keep raising.",
-    "bio_html": "<p>Financial planner who turned a step-up SIP into a ₹10 crore corpus. Strong views on money psychology.</p>\n<h2>In their own words</h2>\n<blockquote>Chasing returns is the wrong start: wealth is psychology, discipline and a plan you keep raising.</blockquote>\n<h2>What they care about</h2>\n<p>Pooja Bhinde is a Certified Financial Planner who treats wealth as a question of psychology, discipline and planning rather than hot tips or the next product. She keeps returning to the step-up SIP, where you raise your contribution as your income grows, and to the wider plan around it: budgeting, cash flow, a contingency fund, insurance and staying clear of debt traps.</p>\n<p>Her stories run from a house help's SIP to security for senior citizens, and she is firm that women belong in a household's money decisions. A listener leaves seeing wealth-building as a habit almost anyone can start, not a game reserved for the rich.</p>",
+    "quote": "Main toh ye bhi nahi bol rahi hoon ki tum decision lo. Tum sirf awareness rakho.",
+    "quote_video": "HX4Ln_yjQBc",
+    "quote_time": "",
+    "bio_html": "<p>Financial planner who turned a step-up SIP into a ₹10 crore corpus. Strong views on money psychology.</p>\n<h2>What they care about</h2>\n<p>Pooja Bhinde is a Certified Financial Planner who treats wealth as a question of psychology, discipline and planning rather than hot tips or the next product. She keeps returning to the step-up SIP, where you raise your contribution as your income grows, and to the wider plan around it: budgeting, cash flow, a contingency fund, insurance and staying clear of debt traps.</p>\n<p>Her stories run from a house help's SIP to security for senior citizens, and she is firm that women belong in a household's money decisions. A listener leaves seeing wealth-building as a habit almost anyone can start, not a game reserved for the rich.</p>",
     "excerpt": "Financial planner who turned a step-up SIP into a ₹10 crore corpus. Strong views on money psychology."
   },
   {
@@ -443,8 +559,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Staying steady when markets swing is a skill you practice, not a temperament you were born with.",
-    "bio_html": "<p>CEO of Axis Mutual Fund. Veteran of the Indian asset management industry.</p>\n<h2>In their own words</h2>\n<blockquote>Staying steady when markets swing is a skill you practice, not a temperament you were born with.</blockquote>\n<h2>What they care about</h2>\n<p>Raghav Iyengar brings over three decades in the mutual fund industry, and what he cares about most is how investor behavior has shifted: from short-term trading to goal-based investing.</p>\n<p>His discipline is concrete: aim to save at least 30% of your monthly income, build an emergency fund before you reach for anything riskier, stick with regulated investment managers, and get honest about your own risk profile. The idea that stays with a listener is that staying calm through volatile markets is a practiced skill, not a personality trait, and it matters as much as which fund you pick.</p>",
+    "quote": "You could be a great chartered accountant but you may not be a great investor.",
+    "quote_video": "2IFKptd2Qyw",
+    "quote_time": "",
+    "bio_html": "<p>CEO of Axis Mutual Fund. Veteran of the Indian asset management industry.</p>\n<h2>What they care about</h2>\n<p>Raghav Iyengar brings over three decades in the mutual fund industry, and what he cares about most is how investor behavior has shifted: from short-term trading to goal-based investing.</p>\n<p>His discipline is concrete: aim to save at least 30% of your monthly income, build an emergency fund before you reach for anything riskier, stick with regulated investment managers, and get honest about your own risk profile. The idea that stays with a listener is that staying calm through volatile markets is a practiced skill, not a personality trait, and it matters as much as which fund you pick.</p>",
     "excerpt": "CEO of Axis Mutual Fund. Veteran of the Indian asset management industry."
   },
   {
@@ -457,7 +575,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "Compounding jab hota hai na, wo unfortunately aur fortunately bahut silent hota hai.",
+    "quote_video": "GFtYcvEftNQ",
+    "quote_time": "",
     "bio_html": "<p>Director at Sapient Wealth Advisors and Brokers, and an AMFI Registered Mutual Fund Distributor. Has guided families through markets for over 25 years.</p>",
     "excerpt": "Director at Sapient Wealth Advisors and Brokers, and an AMFI Registered Mutual Fund Distributor. Has guided families through markets for over 25 years."
   },
@@ -471,8 +591,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Your own fear, greed and FOMO do more damage to your wealth than any market move.",
-    "bio_html": "<p>Financial planner focused on the emotional side of wealth-building, why most investing decisions are about psychology, not math.</p>\n<h2>In their own words</h2>\n<blockquote>Your own fear, greed and FOMO do more damage to your wealth than any market move.</blockquote>\n<h2>What they care about</h2>\n<p>Shaymali Basu spent more than 30 years at HDFC Mutual Fund, and she keeps returning to one idea: the biggest threat to your wealth is not the market, it is your own FOMO, herd mentality, fear and greed. She makes the case for goal-based investing, where every rupee is tied to a purpose, over trying to time the market, and for letting your asset allocation shift as you move through your 20s, 30s and 40s.</p>\n<p>Her cautions are practical. Over-diversification and investing at random quietly hurt you, so a focused portfolio you actually review beats a scattered one you forget, and starting late is not a dead end when you build the saving habit and attach real goals to your money.</p>",
+    "quote": "It's not the intelligence which is very important, it is your patience and your behavioral aspects.",
+    "quote_video": "U9ZrWEL-Jqo",
+    "quote_time": "",
+    "bio_html": "<p>Financial planner focused on the emotional side of wealth-building, why most investing decisions are about psychology, not math.</p>\n<h2>What they care about</h2>\n<p>Shaymali Basu spent more than 30 years at HDFC Mutual Fund, and she keeps returning to one idea: the biggest threat to your wealth is not the market, it is your own FOMO, herd mentality, fear and greed. She makes the case for goal-based investing, where every rupee is tied to a purpose, over trying to time the market, and for letting your asset allocation shift as you move through your 20s, 30s and 40s.</p>\n<p>Her cautions are practical. Over-diversification and investing at random quietly hurt you, so a focused portfolio you actually review beats a scattered one you forget, and starting late is not a dead end when you build the saving habit and attach real goals to your money.</p>",
     "excerpt": "Financial planner focused on the emotional side of wealth-building, why most investing decisions are about psychology, not math."
   },
   {
@@ -485,8 +607,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "A SIP is only the pipe, not the investment: know the fund before you commit.",
-    "bio_html": "<p>Fund manager. Explains why SIP and equity investing remain misunderstood by most retail investors.</p>\n<h2>In their own words</h2>\n<blockquote>A SIP is only the pipe, not the investment: know the fund before you commit.</blockquote>\n<h2>What they care about</h2>\n<p>Sneha Jain, a fund manager and CEO of Wealth Trust, keeps pulling investors back to one distinction: the method is not the investment. A SIP is just the pipe, so what matters is the fund underneath it, and on equity she argues for mutual funds as the base of a portfolio, around 60 to 65 percent, with direct stocks kept as a smaller, disciplined satellite you actually have time to research.</p>\n<p>On retirement she is just as plain-spoken, asking you to face the real cost early, size your corpus against inflation and healthcare rather than today's expenses, and review the plan as life changes. A listener leaves knowing what to own, why starting early is the edge you cannot buy back, and how to keep a plan honest over time.</p>",
+    "quote": "There is nothing like quick money.",
+    "quote_video": "6H6GsUjCWfE",
+    "quote_time": "",
+    "bio_html": "<p>Fund manager. Explains why SIP and equity investing remain misunderstood by most retail investors.</p>\n<h2>What they care about</h2>\n<p>Sneha Jain, a fund manager and CEO of Wealth Trust, keeps pulling investors back to one distinction: the method is not the investment. A SIP is just the pipe, so what matters is the fund underneath it, and on equity she argues for mutual funds as the base of a portfolio, around 60 to 65 percent, with direct stocks kept as a smaller, disciplined satellite you actually have time to research.</p>\n<p>On retirement she is just as plain-spoken, asking you to face the real cost early, size your corpus against inflation and healthcare rather than today's expenses, and review the plan as life changes. A listener leaves knowing what to own, why starting early is the edge you cannot buy back, and how to keep a plan honest over time.</p>",
     "excerpt": "Fund manager. Explains why SIP and equity investing remain misunderstood by most retail investors."
   },
   {
@@ -499,7 +623,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "The returns belong to the investor who was invested, not the investor who is following those returns.",
+    "quote_video": "vB5XU4yRYSs",
+    "quote_time": "7:20",
     "bio_html": "<p>Suranjana Borthakur is Head of Distribution at Mirae Asset Management.</p>\n<h2>What they care about</h2>\n<p>She came on to separate two things most people treat as one: earning a return and actually building wealth. A fund can do well while the person holding it does not, because of when they arrive, what they chase and what they abandon.</p>\n<p>The conversation covers asset allocation, what to do with a SIP when markets go nowhere, why yesterday's best performing asset is the wrong thing to buy, and how equity, debt and gold fit together in one portfolio. It also gets into rebalancing, lifecycle funds, SIFs and investing abroad, with the argument running through it that the right portfolio is decided by your goal and your horizon rather than by what did well last year.</p>\n<p>The most candid moment is her own: during the COVID crash she was so heavily in equity that she could not take proper advantage of it. Being fully invested and being well positioned are not the same thing.</p>",
     "excerpt": "Suranjana Borthakur is Head of Distribution at Mirae Asset Management."
   },
@@ -513,7 +639,9 @@
     "twitter": "",
     "website": "",
     "featured": true,
-    "quote": "Buying low is easy. Holding through low is the hard part.",
+    "quote": "When you select anything based on past returns, please remember, past returns belong to past investors.",
+    "quote_video": "_pO65w9FnTo",
+    "quote_time": "",
     "bio_html": "<p>CEO of Mirae Asset Mutual Fund, one of India's most-respected fund houses, built on consistency rather than marketing. Long-standing advocate for low-cost, long-horizon investing and for transparent fund management.</p>",
     "excerpt": "CEO of Mirae Asset Mutual Fund, one of India's most-respected fund houses, built on consistency rather than marketing. Long-standing advocate for low-cost, long…"
   },
@@ -527,8 +655,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Judge a fund manager over five years, not a couple of underwhelming quarters.",
-    "bio_html": "<p>Tell us about this guest…</p>\n<h2>In their own words</h2>\n<blockquote>Judge a fund manager over five years, not a couple of underwhelming quarters.</blockquote>\n<h2>What they care about</h2>\n<p>Thomas Priju is a fund manager with more than 25 years across mutual funds, PMS, hedge funds and AIFs, and he talks about how managers actually think rather than how they pitch. His recurring themes are the honest ones: alpha is the real engine of returns, but stock picking is genuinely hard, which is why sector cycles and business inflection points carry so much weight, and why an oversubscribed IPO of a loss-making company should make you pause.</p>\n<p>The takeaway for a listener is patience over reaction: give a manager five years rather than a few quarters, and weigh process, humility and temperament more than any single clever call.</p>",
+    "quote": "The most important thing is to ensure that you don't have permanent loss of capital.",
+    "quote_video": "LULE5jPzlo0",
+    "quote_time": "",
+    "bio_html": "<p>Tell us about this guest…</p>\n<h2>What they care about</h2>\n<p>Thomas Priju is a fund manager with more than 25 years across mutual funds, PMS, hedge funds and AIFs, and he talks about how managers actually think rather than how they pitch. His recurring themes are the honest ones: alpha is the real engine of returns, but stock picking is genuinely hard, which is why sector cycles and business inflection points carry so much weight, and why an oversubscribed IPO of a loss-making company should make you pause.</p>\n<p>The takeaway for a listener is patience over reaction: give a manager five years rather than a few quarters, and weigh process, humility and temperament more than any single clever call.</p>",
     "excerpt": "Tell us about this guest…"
   },
   {
@@ -541,8 +671,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "If you can hold for seven years, equity is the answer; if you can't, it isn't the question.",
-    "bio_html": "<p>Veteran asset manager and founder of Vijai Mantri Financial Services. Recurring guest on This or That with sharp views on Indian markets, family businesses, and behavioural investing.</p>\n<h2>In their own words</h2>\n<blockquote>If you can hold for seven years, equity is the answer; if you can't, it isn't the question.</blockquote>\n<h2>What they care about</h2>\n<p>Vijai Mantri, founder of VMFS, keeps returning to one uncomfortable truth: the return a fund earns and the return an investor keeps are two different numbers, and behaviour is what widens or closes the gap. He points out that Indians will hold gold for 30 years yet sell equity within three, and that impatience, not a lack of intelligence, is what quietly breaks compounding.</p>\n<p>He reframes a falling NAV as a SIP investor's friend, favours productive assets over a metal sitting in a locker, and says a real advisor leads with risk and mentions returns last. The takeaway is less about picking cleverer funds and more about building a process you can actually hold through the noise.</p>",
+    "quote": "Investing is not a selection process. It is an elimination process.",
+    "quote_video": "oJ0kHSqJaqc",
+    "quote_time": "",
+    "bio_html": "<p>Veteran asset manager and founder of Vijai Mantri Financial Services. Recurring guest on This or That with sharp views on Indian markets, family businesses, and behavioural investing.</p>\n<h2>What they care about</h2>\n<p>Vijai Mantri, founder of VMFS, keeps returning to one uncomfortable truth: the return a fund earns and the return an investor keeps are two different numbers, and behaviour is what widens or closes the gap. He points out that Indians will hold gold for 30 years yet sell equity within three, and that impatience, not a lack of intelligence, is what quietly breaks compounding.</p>\n<p>He reframes a falling NAV as a SIP investor's friend, favours productive assets over a metal sitting in a locker, and says a real advisor leads with risk and mentions returns last. The takeaway is less about picking cleverer funds and more about building a process you can actually hold through the noise.</p>",
     "excerpt": "Veteran asset manager and founder of Vijai Mantri Financial Services. Recurring guest on This or That with sharp views on Indian markets, family businesses, and…"
   },
   {
@@ -555,8 +687,10 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "Your temperament, not your spreadsheet, decides your money, and Kabir and Rahim knew that before Excel did.",
-    "bio_html": "<p>Financial coach with a quiet, disciplined approach to wealth-building. Built financial freedom at 40.</p>\n<h2>In their own words</h2>\n<blockquote>Your temperament, not your spreadsheet, decides your money, and Kabir and Rahim knew that before Excel did.</blockquote>\n<h2>What they care about</h2>\n<p>Vinayak Sapre is a financial coach who reached financial freedom in 2011 and has argued ever since that money is mostly a temperament problem, not a products or Excel-sheet one. He leans on Kabir and Rahim's dohas to link old wisdom to modern decisions, reframes retirement as FILE, financial independence with life at ease, and warns that chasing the biggest returns usually ends in disappointment.</p>\n<p>A listener comes away seeing a good advisor as a filter, a saadhu jaisa soop that keeps only what belongs in your portfolio, and remembering that the point is to enjoy your money, not just accumulate it, even if you are starting late.</p>",
+    "quote": "Important cheez yahi hai ki aap usse salaah lein jo aapko jaanta hai.",
+    "quote_video": "seqzo4v-mlE",
+    "quote_time": "",
+    "bio_html": "<p>Financial coach with a quiet, disciplined approach to wealth-building. Built financial freedom at 40.</p>\n<h2>What they care about</h2>\n<p>Vinayak Sapre is a financial coach who reached financial freedom in 2011 and has argued ever since that money is mostly a temperament problem, not a products or Excel-sheet one. He leans on Kabir and Rahim's dohas to link old wisdom to modern decisions, reframes retirement as FILE, financial independence with life at ease, and warns that chasing the biggest returns usually ends in disappointment.</p>\n<p>A listener comes away seeing a good advisor as a filter, a saadhu jaisa soop that keeps only what belongs in your portfolio, and remembering that the point is to enjoy your money, not just accumulate it, even if you are starting late.</p>",
     "excerpt": "Financial coach with a quiet, disciplined approach to wealth-building. Built financial freedom at 40."
   },
   {
@@ -569,7 +703,9 @@
     "twitter": "",
     "website": "https://www.compoundexpress.com",
     "featured": false,
-    "quote": "If you can't click it and move it, don't buy that asset.",
+    "quote": "Any asset that cannot be transferred through a click, I don't want to hold that.",
+    "quote_video": "ykY1EPd_egk",
+    "quote_time": "",
     "bio_html": "<p>Vineet Malhotra is Co-Founder and CEO of compoundexpress, a DSP Group company. Before that he was a Managing Director at BlackRock.</p>\n<h2>What they care about</h2>\n<p>He brings a perspective shaped by experience across the US, China, the Middle East and India, and uses it to explain how investing behaviour differs from one of those markets to the next. On ThisOrThat he argued that the future of wealth management is not AI against the financial adviser but the two working together, and that the hunt for the \"best\" fund is the wrong hunt. The better question is how to become a better investor: start early, invest against a goal, understand risk, diversify properly, and ask for help once your financial life gets too complex to manage alone.</p>",
     "excerpt": "Vineet Malhotra is Co-Founder and CEO of compoundexpress, a DSP Group company. Before that he was a Managing Director at BlackRock."
   },
@@ -583,7 +719,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "Aapko market ko time nahi karna hai, but aapko market mein time spend karna hai.",
+    "quote_video": "QApks7nfIYI",
+    "quote_time": "",
     "bio_html": "<p>Bio to be written.</p>",
     "excerpt": "Bio to be written."
   },
@@ -597,7 +735,9 @@
     "twitter": "",
     "website": "",
     "featured": false,
-    "quote": "",
+    "quote": "What I have learnt in my 15 years of work experience is that behavioural risk of individual is the biggest risk.",
+    "quote_video": "9SvVl5FALK4",
+    "quote_time": "",
     "bio_html": "<p>Mutual fund distributor.</p>",
     "excerpt": "Mutual fund distributor."
   }

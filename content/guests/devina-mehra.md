@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: true
-quote: "Betting only on India can quietly cap your wealth, so spread risk across countries, currencies and assets."
+quote: "Jis samay aap nivesh karein, apne ko ye bolein ki ho sakta hai main galti kar rahi hoon."
+quote_video: "baM9f9oeNEc"
+quote_time: ""
 ---
 
 Founder of First Global. Among India's most-quoted contrarian investors on why Indian-only portfolios are risky.
-
-## In their own words
-
-> Betting only on India can quietly cap your wealth, so spread risk across countries, currencies and assets.
 
 ## What they care about
 

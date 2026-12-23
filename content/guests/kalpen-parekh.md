@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Buy good and hold it, and if you buy bad, do not hold even for a day."
+quote: "Which fund should I buy is a very incomplete question."
+quote_video: "ax-QZl75dbA"
+quote_time: ""
 ---
 
 Tell us about this guest…
-
-## In their own words
-
-> Buy good and hold it, and if you buy bad, do not hold even for a day.
 
 ## What they care about
 

@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: true
-quote: "Don't be a fund collector: three or four funds, disciplined SIPs, and the noise tuned out."
+quote: "Investor ka behaviour hi sabse bada driver hai aapke return ka."
+quote_video: "Fy5Wzb40QhQ"
+quote_time: ""
 ---
 
 CEO of Value Research. India's most-read mutual fund analyst, and a 7-figure-view ThisOrThat episode.
-
-## In their own words
-
-> Don't be a fund collector: three or four funds, disciplined SIPs, and the noise tuned out.
 
 ## What they care about
 

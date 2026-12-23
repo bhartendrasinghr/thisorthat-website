@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Judge a fund manager over five years, not a couple of underwhelming quarters."
+quote: "The most important thing is to ensure that you don't have permanent loss of capital."
+quote_video: "LULE5jPzlo0"
+quote_time: ""
 ---
 
 Tell us about this guest…
-
-## In their own words
-
-> Judge a fund manager over five years, not a couple of underwhelming quarters.
 
 ## What they care about
 

@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Staying steady when markets swing is a skill you practice, not a temperament you were born with."
+quote: "You could be a great chartered accountant but you may not be a great investor."
+quote_video: "2IFKptd2Qyw"
+quote_time: ""
 ---
 
 CEO of Axis Mutual Fund. Veteran of the Indian asset management industry.
-
-## In their own words
-
-> Staying steady when markets swing is a skill you practice, not a temperament you were born with.
 
 ## What they care about
 

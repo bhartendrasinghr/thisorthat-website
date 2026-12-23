@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Volatility is not risk. Risk is owning a business you never took the time to understand."
+quote: "Volatility is something you cannot manage in a good way, but risk is something that is in your hand."
+quote_video: "pGdux5kFP3U"
+quote_time: ""
 ---
 
 Tell us about this guest…
-
-## In their own words
-
-> Volatility is not risk. Risk is owning a business you never took the time to understand.
 
 ## What they care about
 

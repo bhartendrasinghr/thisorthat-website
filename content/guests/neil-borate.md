@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "India is 4% of global markets, so an all-India portfolio isn't diversification, it's a concentrated bet."
+quote: "Jab wo market upar jaata hai tab nikaalne ki bahut ek urge aati hai, jo maine kiya us time."
+quote_video: "YOwd-k4VGPM"
+quote_time: ""
 ---
 
 Deputy Editor at Mint. One of India's clearest writers on personal finance, mutual funds, and global investing.
-
-## In their own words
-
-> India is 4% of global markets, so an all-India portfolio isn't diversification, it's a concentrated bet.
 
 ## What they care about
 

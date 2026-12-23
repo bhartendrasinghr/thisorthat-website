@@ -8,7 +8,9 @@ linkedin: ""
 twitter: ""
 website: "https://finideas.com"
 featured: false
-quote: ""
+quote: "Har samay par bazaar ki tezi ya mandi nahi jeeti. Patience jeeta."
+quote_video: "LH_p3Qfvejk"
+quote_time: ""
 ---
 
 CA Govind Jhawar is the founder of Finideas Investment Advisor, a SEBI registered investment adviser. He has over 24 years of experience in financial markets and has trained more than 90,000 investors.

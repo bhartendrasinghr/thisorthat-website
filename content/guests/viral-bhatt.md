@@ -8,7 +8,9 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: ""
+quote: "Aapko market ko time nahi karna hai, but aapko market mein time spend karna hai."
+quote_video: "QApks7nfIYI"
+quote_time: ""
 ---
 
 Bio to be written.
