@@ -6,10 +6,13 @@ import { HomeFundSearch, SiteSearch } from "@/components/home/search";
 import { Talks } from "@/components/home/talks";
 import { Worry } from "@/components/home/worry";
 import { calcMetadata, TOOLS } from "@/components/calc/page";
+import { ArticleCards } from "@/components/library/article-list";
 import { SitePage } from "@/components/site-page";
 import { Button } from "@/components/ui/button";
 import { inr } from "@/lib/format";
+import { articleCards } from "@/lib/library";
 import { shows, siteData } from "@/lib/site";
+import { topic } from "@/lib/topics";
 
 const base = calcMetadata("", "ThisOrThat with Bhartendra: straight answers about your money", "Deep conversations with the people who run India’s money, a lookup for every mutual fund, research and honest calculators. Investor education, never advice.");
 export const metadata = base;
@@ -56,6 +59,7 @@ export default function Page() {
     key: c.key, name: c.name, pb: c.pb, usual: c.pb_median, since: c.history_from,
     points: c.series.filter((_, i) => (c.series.length - 1 - i) % 3 === 0).map((p) => [p.d, p.pb] as [string, number]),
   }));
+  const written = articleCards();
   const calculators = Object.keys(TOOLS).length - 1;
   return (
     <SitePage file="index.html" disclaimer="ThisOrThat is a media brand. It is not registered with SEBI as an investment adviser or a research analyst. Everything here is for education and is not a recommendation to buy or sell anything. Mutual fund investments are subject to market risks; read all scheme related documents carefully. Before you act, speak to a SEBI registered investment adviser.">
@@ -64,7 +68,7 @@ export default function Page() {
           <div className="min-w-0">
             <h1 className="max-w-[12ch] text-[clamp(44px,6.4vw,80px)] leading-[0.98] font-bold tracking-[-0.04em]">Straight answers about your money</h1>
             <p className="num mt-5 mb-7 max-w-[44ch] text-lg text-[#3d3a32] sm:text-xl">{inr(episodes.length)} conversations, every mutual fund, {calculators} tools and our research, in one search.</p>
-            <SiteSearch talks={episodes.map((e) => ({ group: "Conversations" as const, title: e.title, note: e.guest, href: e.href, words: e.cat }))} />
+            <SiteSearch talks={[...episodes.map((e) => ({ group: "Conversations" as const, title: e.title, note: e.guest, href: e.href, words: e.cat })), ...written.map((a) => ({ group: "Articles" as const, title: a.title, note: a.guest && `From the conversation with ${a.guest}`, href: a.href, words: topic(a.topic).label }))]} />
             <a href="#ask" className="group mt-6 flex max-w-[544px] flex-wrap items-center justify-between gap-x-4 rounded-[10px] bg-[#fff0c2] px-5 py-4"><span><strong className="block text-xl tracking-tight group-hover:text-primary">What’s your money worry?</strong>Hear what our guests said about it</span><ArrowDown aria-hidden className="size-5 text-primary transition-transform group-hover:translate-y-0.5" /></a>
           </div>
           <PricePanel asof={compass.asof} categories={prices} />
@@ -111,6 +115,11 @@ export default function Page() {
             <a href="guests.html" className="flex min-h-11 items-center gap-1.5 font-semibold text-primary underline-offset-4 hover:underline">All guests<ArrowRight aria-hidden className="size-4" /></a>
           </p>
         </div>
+      </section>
+
+      <section id="articles" className="shell scroll-mt-20 py-16 lg:py-20">
+        <Heading title="One idea at a time, in writing" text="Each article takes one idea from a conversation. About five minutes each." link={["articles.html", "See all articles"]} />
+        <ArticleCards items={written.slice(0, 3)} />
       </section>
 
       <section id="learn" className="scroll-mt-20 bg-tint" style={area("#fdeae3")}>

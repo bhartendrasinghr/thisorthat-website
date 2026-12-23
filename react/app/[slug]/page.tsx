@@ -1,19 +1,31 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
+import { ArticlePage } from "@/components/library/article-page";
 import { EpisodeCard, facts, Portrait } from "@/components/library/cards";
 import { Player } from "@/components/library/player";
 import { ShareButton } from "@/components/library/share-button";
 import { Newsletter } from "@/components/newsletter";
 import { TintPage } from "@/components/research";
-import { cards, episode, episodeHead, profiles } from "@/lib/library";
-import { guestHref } from "@/lib/library-text";
+import { type Article, articleCards, articles, cards, episode, episodeHead, profiles } from "@/lib/library";
+import { guestHref, pageTitle } from "@/lib/library-text";
 
 export const dynamicParams = false;
-export const generateStaticParams = () => cards().filter((e) => /^ep-.*\.html$/.test(e.href)).map((e) => ({ slug: e.href.replace(/\.html$/, "") }));
+export const generateStaticParams = () => cards().filter((e) => /^ep-.*\.html$/.test(e.href)).map((e) => e.href).concat(articles().map((a) => a.href)).map((href) => ({ slug: href.replace(/\.html$/, "") }));
+
+const article = (slug: string) => articles().find((a) => a.href === `${slug}.html`);
 
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params, { title, description, image } = episodeHead(slug), url = `/${slug}.html`;
+  const { slug } = await params, url = `/${slug}.html`, a = article(slug);
+  if (a) {
+    const title = pageTitle(a.title), description = a.excerpt, images = a.from?.thumb ?? "/og-image.png";
+    return {
+      title, description, alternates: { canonical: url },
+      openGraph: { title: a.title, description, url, siteName: "ThisOrThat with Bhartendra", type: "article", publishedTime: a.date, authors: a.author, images },
+      twitter: { card: "summary_large_image", title: a.title, description, images },
+    };
+  }
+  const { title, description, image } = episodeHead(slug);
   return {
     title, description, alternates: { canonical: url },
     openGraph: { title, description, url, siteName: "ThisOrThat with Bhartendra", type: "video.other", images: image },
@@ -22,7 +34,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function Page({ params }: Props) {
-  const { slug } = await params, e = episode(slug);
+  const { slug } = await params, a = article(slug);
+  if (a) return <ArticleRoute a={a} slug={slug} />;
+  const e = episode(slug), written = articleCards().filter((x) => x.episode === e.n);
   const guest = e.solo ? null : profiles().find((p) => p.name === e.guest);
   return (
     <TintPage area="conversations" file={`${slug}.html`} disclaimer={`${e.disclaimer || "The guest's views are their own."} This conversation is for education only. It is not investment advice or a recommendation. For a decision about your own money, speak to a SEBI registered investment adviser.`}>
@@ -37,6 +51,14 @@ export default async function Page({ params }: Props) {
         </div>
       </section>
       <div className="shell"><Player id={e.id} title={e.title} thumb={e.thumb} chapters={e.chapters} /></div>
+      {written.map((w) => (
+        <div key={w.slug} className="shell mt-6">
+          <a href={w.href} className="group flex flex-wrap items-center justify-between gap-x-10 gap-y-2 rounded-xl bg-tint px-6 py-5">
+            <span><span className="block font-semibold">Prefer to read? One idea from this conversation</span><strong className="mt-0.5 block text-2xl leading-tight tracking-tight group-hover:text-primary">{w.title}</strong></span>
+            <span className="num flex items-center gap-2 font-semibold text-primary">Read the article, {w.minutes} min<ArrowRight aria-hidden className="size-5 transition-transform group-hover:translate-x-1" /></span>
+          </a>
+        </div>
+      ))}
       <section className="shell grid gap-12 py-14 lg:grid-cols-[8fr_4fr] lg:gap-16 lg:py-16">
         <div>
           {e.summary && <><h2 className="text-3xl font-bold tracking-tight">What it is about</h2><p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{e.summary}</p></>}
@@ -72,6 +94,18 @@ export default async function Page({ params }: Props) {
         <h2 className="text-3xl font-bold tracking-tight">More conversations</h2>
         <ul className="mt-6 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">{e.more.map((x) => <EpisodeCard key={x.id} e={x} />)}</ul>
       </section>
+      <Newsletter page={slug} />
+    </TintPage>
+  );
+}
+
+function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
+  const rest = articleCards().filter((x) => x.slug !== a.slug), next = [...rest.filter((x) => x.topic === a.topic), ...rest.filter((x) => x.topic !== a.topic)].slice(0, 3);
+  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.excerpt, datePublished: a.date, author: { "@type": "Person", name: a.author }, publisher: { "@type": "Organization", name: "ThisOrThat with Bhartendra", url: "https://thisorthatshow.in" }, mainEntityOfPage: `https://thisorthatshow.in/${a.href}`, ...(a.from && { image: a.from.thumb }) };
+  return (
+    <TintPage area="learn" file="article-detail.html" disclaimer="This article is for education only. It is the writer's view, not investment advice or a recommendation. Figures are illustrations, not promises. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      <ArticlePage a={a} next={next} tool={a.from ? episode(a.from.href.replace(/\.html$/, "")).tool : null} />
       <Newsletter page={slug} />
     </TintPage>
   );

@@ -3,6 +3,7 @@ title: Why Your SIP Feels Like It's Doing Nothing
 slug: Why Your SIP Feels Like It's Doing Nothing
 category: Investing
 date: 2026-07-07
+topic: funds
 author: Bhartendra Singh
 read_minutes: 5
 featured: true

@@ -5,7 +5,9 @@ export const clock = (t: number) => {
 export const day = (iso: string) => new Date(`${iso.slice(0, 10)}T00:00:00Z`).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 export const initials = (n: string) => { const w = n.replace(/^(CA|Mr\.?|Dr\.?)\s+/i, "").split(/\s+/); return ((w[0]?.[0] ?? "") + (w.length > 1 ? w[w.length - 1][0] : "")).toUpperCase(); };
 export const guestHref = (name: string) => `guest-detail.html?g=${encodeURIComponent(name)}`;
-export const articleHref = (slug: string) => `article-detail.html?slug=${encodeURIComponent(slug)}`;
+/** An address of plain words. One early article was saved with its whole title as its slug. */
+export const plainSlug = (s: string) => s.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export const articleHref = (slug: string) => `article-${plainSlug(slug)}.html`;
 
 /** Summaries copied from YouTube start with a dash, carry emoji, or stop mid-sentence. Keep whole sentences only. */
 export function tidy(s: string) {

@@ -37,7 +37,9 @@ collections:
     fields:
       - { name: "title", label: "Title", widget: "string" }
       - { name: "subtitle", label: "Subtitle / dek", widget: "string", required: false }
-      - { name: "slug", label: "URL slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Lowercase letters, numbers and single hyphens only. No spaces or capitals, e.g. your-return-expectation"], hint: "Lowercase letters, numbers and hyphens only, no spaces. Used in the URL: /article-detail.html?slug=YOUR-SLUG" }
+      - { name: "slug", label: "URL slug", widget: "string", pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Lowercase letters, numbers and single hyphens only. No spaces or capitals, e.g. your-return-expectation"], hint: "Lowercase letters, numbers and hyphens only, no spaces. Used in the address: /article-YOUR-SLUG.html" }
+      - { name: "topic", label: "Topic on the Articles page", widget: "select", required: false, options: [{ label: "Stay calm", value: "mind" }, { label: "Choose funds and advice", value: "funds" }, { label: "Plan your money", value: "wealth" }, { label: "How markets work", value: "markets" }, { label: "Gold, global and newer products", value: "beyond" }, { label: "Retirement", value: "retirement" }, { label: "Home, cover and family", value: "home" }] }
+      - { name: "episode", label: "Episode number it came from", widget: "number", value_type: "int", required: false }
       - { name: "category", label: "Category", widget: "select", options: ["Behaviour", "Markets", "Investing", "SIP", "Mutual Fund", "Alternates", "Crypto", "Insurance", "Health", "Fitness", "Retirement", "Real Estate", "Tax", "Career", "Wealth", "Global", "Commodities", "Slow Thought"] }
       - { name: "date", label: "Publish date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
       - { name: "author", label: "Author", widget: "string", default: "Bhartendra Singh" }

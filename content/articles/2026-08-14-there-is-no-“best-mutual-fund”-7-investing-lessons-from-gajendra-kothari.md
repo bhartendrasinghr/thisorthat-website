@@ -3,6 +3,8 @@ title: "There Is No “Best Mutual Fund”: 7 Investing Lessons from Gajendra Ko
 slug: best-mutual-fund
 category: Investing
 date: 2026-08-15
+topic: funds
+episode: 55
 author: Bhartendra Singh
 read_minutes: 5
 featured: false

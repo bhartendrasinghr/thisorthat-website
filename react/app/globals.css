@@ -153,5 +153,8 @@
   .reading blockquote { background: var(--tint); border-radius: 16px; padding: 20px 24px; font-size: 22px; line-height: 1.4; font-weight: 600; }
   .reading ul { list-style: disc; padding-left: 1.25em; }
   .reading ol { list-style: decimal; padding-left: 1.25em; }
+  .reading .wide-table { overflow-x: auto; }
+  .reading table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 17px; line-height: 1.5; }
+  .reading th, .reading td { padding: 14px 16px 14px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
   .reading a { color: var(--primary); text-decoration: underline; text-underline-offset: 4px; }
 }

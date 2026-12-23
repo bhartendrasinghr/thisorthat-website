@@ -210,8 +210,8 @@
       "permanent": false
     },
     {
-      "source": "/article-detail",
-      "destination": "/article-detail.html",
+      "source": "/article-:slug([^.]+)",
+      "destination": "/article-:slug.html",
       "permanent": false
     },
     {

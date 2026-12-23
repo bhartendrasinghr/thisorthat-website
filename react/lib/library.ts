@@ -1,8 +1,9 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { TOOLS, type Tool } from "@/components/calc/page";
-import { bio, clock, isBlank, tidy, tidyMeta } from "./library-text";
+import { articleHref, bio, clock, isBlank, plainSlug, tidy, tidyMeta } from "./library-text";
 import { shows, siteData, type Show } from "./site";
+import { topicOf, type TopicKey } from "./topics";
 
 const ROOT = process.env.TOT_ROOT ?? path.resolve(process.cwd(), "..");
 type Line = string | { text?: string };
@@ -65,14 +66,19 @@ export function profiles(): Profile[] {
   return [...on, ...raw.filter((r) => r.name && !seen.some((g) => g.name === r.name)).map((r) => make(r.name!, "", 0))];
 }
 
-export type Article = { title: string; slug: string; category: string; date: string; author: string; minutes: number; subtitle: string; excerpt: string; body: string; heads: { id: string; text: string }[] };
+/** What a list needs. The words of the article stay on its own page. */
+export type ArticleCard = { title: string; slug: string; href: string; topic: TopicKey; date: string; minutes: number; excerpt: string; guest: string; photo: string; episode: number | null; episodeId: string };
+export type Article = ArticleCard & { author: string; subtitle: string; body: string; notes: string; heads: { id: string; text: string }[]; from: Card | null };
+/** An episode whose article is still being written. Shown on previews only, never on the live site. */
+export type Coming = { n: number; guest: string; topic: TopicKey };
 
 /** An opening line that ends in a colon promises something, so the next paragraph comes with it. */
 const teaser = (s: string, html: string) => (s.endsWith(":") ? `${s} ${html.match(/<\/p>\s*<p>([\s\S]*?)<\/p>/)?.[1].replace(/<[^>]+>/g, "") ?? ""}`.trim() : s);
 
-/** The CMS keeps "### Heading" as a paragraph. Readers should see a heading. */
+/** Every article, newest first. The CMS keeps "### Heading" as a paragraph; readers should see a heading. */
 export function articles(): Article[] {
-  type A = { title: string; slug: string; category?: string; date?: string; author?: string; read_minutes?: number; subtitle?: string; excerpt?: string; body_html: string };
+  type A = { title: string; slug: string; category?: string; topic?: string; episode?: number; date?: string; author?: string; read_minutes?: number; subtitle?: string; excerpt?: string; body_html: string; notes_html?: string };
+  const talks = cards(), people = profiles();
   return siteData<A[]>("content/articles.json").map((a) => {
     const heads: Article["heads"] = [];
     const body = a.body_html.replace(/<p>\s*#{2,4}\s+([\s\S]*?)<\/p>/g, "<h2>$1</h2>").replace(/\s—\s/g, ", ").replace(/<h2>([\s\S]*?)<\/h2>/g, (_, h: string) => {
@@ -80,6 +86,20 @@ export function articles(): Article[] {
       heads.push({ id, text });
       return `<h2 id="${id}">${h}</h2>`;
     });
-    return { title: a.title, slug: a.slug, category: a.category ?? "", date: a.date ?? "", author: (a.author ?? "Bhartendra Singh").replace(/ Rajawat$/, ""), minutes: a.read_minutes ?? 5, subtitle: a.subtitle ?? "", excerpt: teaser(a.excerpt ?? "", a.body_html), body, heads };
-  }).sort((a, b) => b.date.localeCompare(a.date));
+    const from = a.episode ? talks.find((e) => e.n === Number(a.episode)) ?? null : null;
+    if (a.episode && !from) throw new Error(`${a.slug}: there is no episode ${a.episode}`);
+    const guest = from && !from.solo ? from.guest : "";
+    return {
+      title: a.title, slug: plainSlug(a.slug), href: articleHref(a.slug), topic: topicOf(a.topic, a.category ?? from?.cat ?? ""), date: a.date ?? "", author: (a.author ?? "Bhartendra Singh").replace(/ Rajawat$/, ""),
+      minutes: a.read_minutes ?? 5, subtitle: a.subtitle ?? "", excerpt: teaser(a.excerpt ?? "", a.body_html), body, notes: a.notes_html ?? "", heads, from,
+      guest, photo: people.find((p) => p.name === guest)?.photo ?? "", episode: from?.n ?? null, episodeId: from?.id ?? "",
+    };
+  }).sort((a, b) => b.date.localeCompare(a.date) || (b.episode ?? 0) - (a.episode ?? 0));
+}
+export const articleCards = (): ArticleCard[] => articles().map(({ title, slug, href, topic, date, minutes, excerpt, guest, photo, episode, episodeId }) => ({ title, slug, href, topic, date, minutes, excerpt, guest, photo, episode, episodeId }));
+
+export function comingArticles(): Coming[] {
+  if (process.env.VERCEL_ENV !== "preview" && process.env.TOT_SHOW_COMING !== "1") return [];
+  const have = new Set(articles().map((a) => a.episode));
+  return cards().filter((e) => !have.has(e.n)).map((e) => ({ n: e.n, guest: e.guest, topic: topicOf(undefined, e.cat) }));
 }

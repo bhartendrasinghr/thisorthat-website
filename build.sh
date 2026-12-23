@@ -67,6 +67,9 @@ if [ -d react ]; then
     for p in $PAGES; do cp "$REACT_TMP/out/$p.html" .; done
     # One page per episode. The list comes from episodes.js, so a new one needs no change here.
     cp "$REACT_TMP"/out/ep-*.html .
+    # And one per article, from content/articles. They exist only now, so the sitemap is written again.
+    cp "$REACT_TMP"/out/article-*.html .
+    python3 -c "import build; build.build_sitemap()" || true
     echo "React pages built: $PAGES and $(ls "$REACT_TMP"/out/ep-*.html | wc -l) episodes"
   else
     echo "REACT BUILD FAILED: serving the plain-HTML versions of $PAGES"
