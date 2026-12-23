@@ -3,7 +3,7 @@
 ## What this repo is
 Static website for the "This or That with Bhartendra" Indian personal-finance podcast.
 - Stack: Static HTML + Decap CMS + deployed on Vercel, moving to React in parts
-- React pages live in `react/` (Next.js static export, shadcn, Bklit charts, Motion, NumberFlow): `funds.html` and `calc-sip.html` so far. Build new tools there. `build.sh` builds them after `build.py`; they lift the header, footer and schema from the plain-HTML page of the same name, so keep that page: it is also the fallback if the React build fails. To add a page, add its route in `react/app/` and its file name in `build.sh`. Check with `npm test` and `npx tsc --noEmit` inside `react/`.
+- React pages live in `react/` (Next.js static export, shadcn, Bklit charts, Motion, NumberFlow): `funds.html`, `calc-sip.html` and `ask.html` so far. Build new tools there. `build.sh` builds them after `build.py`; they lift the header, footer and schema from the plain-HTML page of the same name, so keep that page: it is also the fallback if the React build fails. To add a page, add its route in `react/app/` and its file name in `build.sh`. Check with `npm test` and `npx tsc --noEmit` inside `react/`.
 - Repo: bhartendrasinghr/thisorthat-website (PUBLIC)
 - Live: https://thisorthat-website.vercel.app
 
@@ -81,6 +81,7 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 5. CMS schema changes
 
 ## Ask the show (ask.html)
+- The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.
 - Search over guests' exact words. Data: `ask-data.json` (one moment per line) and `ask-guests.json` (roles). Matching: `ask-search.js`, plain words plus English and Hinglish synonyms, no AI and no server.
 - Quotes are exact caption words, Hindi in Roman script. Add a moment only when its time is confirmed against the video's captions. Leave out product, allocation and return calls.
 - Episode numbers and titles are read from `episodes.js`, so don't store them in the data.

@@ -59,12 +59,13 @@ if [ -d react ]; then
   cp -R react/. "$REACT_TMP"
   if (cd "$REACT_TMP" && npm ci --no-audit --no-fund --loglevel=error \
       && TOT_ROOT="$ROOT_DIR" npx --no-install next build) \
-     && [ -s "$REACT_TMP/out/funds.html" ] && [ -s "$REACT_TMP/out/calc-sip.html" ]; then
+     && [ -s "$REACT_TMP/out/funds.html" ] && [ -s "$REACT_TMP/out/calc-sip.html" ] \
+     && [ -s "$REACT_TMP/out/ask.html" ]; then
     rm -rf _next
     cp -R "$REACT_TMP/out/_next" _next
-    cp "$REACT_TMP/out/funds.html" "$REACT_TMP/out/calc-sip.html" .
-    echo "React pages built: funds.html, calc-sip.html"
+    cp "$REACT_TMP/out/funds.html" "$REACT_TMP/out/calc-sip.html" "$REACT_TMP/out/ask.html" .
+    echo "React pages built: funds.html, calc-sip.html, ask.html"
   else
-    echo "REACT BUILD FAILED: serving the plain-HTML funds.html and calc-sip.html"
+    echo "REACT BUILD FAILED: serving the plain-HTML funds.html, calc-sip.html and ask.html"
   fi
 fi
