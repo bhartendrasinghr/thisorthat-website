@@ -16,7 +16,7 @@ SECTIONS = [
     ('Funds', 'funds.html', r'^(funds|category-compass)\.html$'),
     ('Tools', 'calculators.html', r'^(calculators|calc-.*|asset-allocator)\.html$'),
     ('Research', 'index.html#research', r'^(market-pulse|mf-pulse|ipo-checker|ipo-tracker|articles|article-detail|feed)\.html$'),
-    ('Conversations', 'episodes.html', r'^(episodes|episode-detail|ep-.*|guests|guest-detail|quiet-army)\.html$'),
+    ('Conversations', 'episodes.html', r'^(episodes|ask|episode-detail|ep-.*|guests|guest-detail|quiet-army)\.html$'),
     ('Learn', 'index.html#learn', r'^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)\.html$'),
 ]
 
@@ -50,7 +50,7 @@ FOOTER = '''<footer class="tc-foot">
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
-        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="ask.html">Ask the show</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
       </ul></div>
       <div><h3>Research</h3><ul>
         <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li><li><a href="articles.html">Writing</a></li>
