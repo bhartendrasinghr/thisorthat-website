@@ -322,7 +322,7 @@ export function AskTheShow({ episodes }: { episodes: Record<string, [number, str
             <ul className="mt-4 flex flex-wrap gap-3 sm:gap-4">
               <AnimatePresence mode="popLayout" initial={false}>
                 {slips.map((s, i) => (
-                  <m.li key={s} layout initial={{ opacity: 0, y: -60, rotate: TILT[i] * 5 }} animate={{ opacity: 1, y: 0, rotate: TILT[i] }} exit={{ opacity: 0, y: 40, rotate: TILT[i] * -4 }}
+                  <m.li key={s} tabIndex={-1} layout initial={{ opacity: 0, y: -60, rotate: TILT[i] * 5 }} animate={{ opacity: 1, y: 0, rotate: TILT[i] }} exit={{ opacity: 0, y: 40, rotate: TILT[i] * -4 }}
                     whileHover={{ rotate: 0, y: -5 }} whileTap={{ scale: 0.96 }} transition={{ type: "spring", stiffness: 380, damping: 24, delay: i * 0.025 }}>
                     <button type="button" onClick={() => { setQ(s); ask(s); }}
                       className="min-h-12 rounded-[3px] border border-[#e3cf8d] bg-white px-4 py-3 text-left text-[17px] font-medium outline-offset-3 hover:border-primary hover:text-primary focus-visible:outline-3 focus-visible:outline-primary sm:px-5">
