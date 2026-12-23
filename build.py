@@ -279,7 +279,9 @@ def build_sitemap():
     # redirects to them, so it is not a URL to offer. brand.html is the
     # internal brand guide; it is served noindex and does not belong here.
     skip = {'404.html', 'admin', 'brand.html', 'episode-detail.html',
-            'article-detail.html', 'guest-detail.html'}
+            'article-detail.html', 'guest-detail.html',
+            # redirected in vercel.json: its cards are samples, not real quotes
+            'feed.html'}
     core = sorted(p.name for p in ROOT.glob('*.html')
                   if p.name not in skip and not p.name.endswith('-mock.html')
                   and 'content="noindex' not in p.read_text(encoding='utf-8', errors='ignore')[:600])
