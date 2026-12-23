@@ -23,7 +23,7 @@
       "auto": true,
       "asof": "2026-11-24",
       "plain": "The same money, put in America instead",
-      "means": "American shares did well, and a weaker rupee made them worth even more back home. This is the cost of having everything in one country."
+      "means": "American shares did well, and a weaker rupee made them worth even more back home. Someone holding only Indian shares did not get this."
     },
     {
       "k": "Gold in ₹",
@@ -353,7 +353,7 @@
         "v": -36.8
       }
     ],
-    "note": "In rupees the Sensex is down about 8%. The rest is the rupee's 6.4% fall, which is our calculation. India's correlation with the US is 0.17, so US equity does genuinely diversify an Indian portfolio."
+    "note": "In rupees the Sensex is down about 8%. The rest is the rupee's 6.4% fall, which is our calculation. India's correlation with the US is 0.17, which means the two have mostly moved on their own."
   },
   "gap": {
     "title": "Same funds, very different returns",
@@ -459,7 +459,7 @@
     "points": [
       {
         "t": "Your equity funds have had a flat to down year.",
-        "b": "India's 50 biggest companies are still below where they started in January, and most diversified equity funds will look similar. The live figure is in the scoreboard at the top of this page."
+        "b": "India's 50 biggest companies are still below where they started in January, and most diversified equity funds will look similar. The live figure is on this page."
       },
       {
         "t": "Oil eased in November. Interest rates went up anyway.",
@@ -467,7 +467,7 @@
       },
       {
         "t": "Nothing here says sell.",
-        "b": "This describes a year that has already happened. The part you control is not the oil price. It is whether you keep investing through a bad stretch, and that is the whole of section three."
+        "b": "This describes a year that has already happened. The part you control is not the oil price. It is whether you keep investing through a bad stretch, and that is what the last three links on this page are about."
       }
     ]
   },

@@ -24,6 +24,8 @@
   --radius: 10px;
   --marigold: #ffc21f;
   --goldink: #8f6600;
+  --gainink: #1b7a50;
+  --loss: #e0211e;
   --tint: #e6effd;
 
   --chart-1: #0249b1;
@@ -85,6 +87,8 @@
   --color-ring: var(--ring);
   --color-marigold: var(--marigold);
   --color-goldink: var(--goldink);
+  --color-gainink: var(--gainink);
+  --color-loss: var(--loss);
   --color-tint: var(--tint);
   --color-chart-label: var(--chart-label);
   --color-chart-grid: var(--chart-grid);
