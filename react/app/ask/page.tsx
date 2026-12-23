@@ -3,7 +3,7 @@ import { AskTheShow } from "@/components/ask-the-show";
 import { SitePage } from "@/components/site-page";
 import { episodeMap } from "@/lib/episode-map";
 
-const title = "Ask the show, ThisOrThat with Bhartendra";
+const title = "What’s your money worry? ThisOrThat with Bhartendra";
 const description = "Type a money question and see what guests of This or That said about it, in their own words, and play the episode from that minute.";
 export const metadata: Metadata = {
   title, description,
