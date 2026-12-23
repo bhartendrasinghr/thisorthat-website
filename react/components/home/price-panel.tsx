@@ -25,7 +25,7 @@ export function PricePanel({ asof, categories }: { asof: string; categories: Pri
     <section aria-labelledby="price-h" className="min-w-0 rounded-xl border border-border bg-background p-5 sm:p-7">
       <h2 id="price-h" className="text-xl leading-snug font-bold">What investors pay for each ₹1 a company owns</h2>
       <ToggleGroup type="single" value={key} onValueChange={(v) => v && setKey(v)} aria-label="Kind of company" className="mt-4 grid w-full grid-cols-4 gap-0.5 rounded-lg bg-muted p-1">
-        {categories.map((x) => <ToggleGroupItem key={x.key} value={x.key} className="h-11 min-w-0 rounded-md px-1 text-[15px] font-semibold text-muted-foreground data-[state=on]:bg-foreground data-[state=on]:text-white">{x.name.replace(" cap", "")}<span className="sr-only sm:not-sr-only">&nbsp;cap</span></ToggleGroupItem>)}
+        {categories.map((x) => <ToggleGroupItem key={x.key} value={x.key} className="h-11 min-w-0 gap-0 rounded-md px-1 text-[15px] font-semibold text-muted-foreground data-[state=on]:bg-foreground data-[state=on]:text-white">{x.name.replace(" cap", "")}<span className="sr-only sm:not-sr-only">&nbsp;cap</span></ToggleGroupItem>)}
       </ToggleGroup>
       <div aria-live="polite" className="mt-5 flex flex-wrap items-baseline gap-x-4">
         <NumberFlow value={c.pb} locales="en-IN" prefix="₹" format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }} className="num text-5xl leading-none font-bold tracking-[-0.03em]" />

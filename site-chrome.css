@@ -2,8 +2,12 @@
 .tc-top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid #E5E4E0;font-family:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;color:#1A1813}
 .tc-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .tc-top .tc-wrap{display:flex;align-items:center;gap:16px;height:72px}
-.tc-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;font-weight:800;font-size:19px;letter-spacing:-0.02em}
-.tc-brand img{width:40px;height:40px;border-radius:50%}
+.tc-brand{display:flex;align-items:center;gap:12px;flex:none;text-decoration:none;color:inherit}
+.tc-brand img{width:44px;height:44px;border-radius:50%}
+/* The full name, on two lines: the show in its own typeface, the host quieter beneath it. */
+.tc-name{display:grid;gap:3px;white-space:nowrap;line-height:1}
+.tc-name b{font-family:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;font-weight:800;font-size:20px;letter-spacing:-0.02em}
+.tc-name span{font-weight:500;font-size:14px;color:#5C5A54}
 .tc-menu{display:flex;gap:4px;margin-left:16px}
 .tc-menu a{text-decoration:none;color:inherit;font-weight:500;font-size:16px;padding:8px 12px;border-radius:8px;transition:background-color .15s ease}
 .tc-menu a:hover{background:#F7F7F5}
@@ -14,7 +18,7 @@
 .tc-burger{display:none;margin-left:auto;background:none;border:1px solid #85827A;border-radius:10px;min-height:40px;padding:0 12px;font:600 15px "Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;color:#1A1813;cursor:pointer}
 .tc-top :focus-visible,.tc-foot :focus-visible{outline:3px solid #0249B1;outline-offset:3px;border-radius:6px}
 @media (max-width:1100px){
-  .tc-menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#FFFFFF;border-bottom:1px solid #E5E4E0;padding:8px 24px 16px}
+  .tc-menu{display:none;margin-left:0;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#FFFFFF;border-bottom:1px solid #E5E4E0;padding:8px 24px 16px}
   .tc-menu.open{display:flex}
   .tc-menu a{padding:12px 0;border-bottom:1px solid #E5E4E0;border-radius:0}
   .tc-menu a[aria-current="page"]{background:none}
@@ -23,6 +27,7 @@
 .tc-foot{background:#1A1813;color:#FCFBF8;padding:64px 0 32px;font-family:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;font-size:16px;line-height:1.55}
 .tc-fcols{display:grid;grid-template-columns:minmax(0,4fr) repeat(3,minmax(0,2fr));gap:32px}
 .tc-foot .tc-brand{color:#FCFBF8}
+.tc-foot .tc-name span{color:#C9C3B5}
 .tc-foot .tc-about{color:#C9C3B5;max-width:34ch;margin:16px 0 0}
 .tc-foot h3{font:600 15px "Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;letter-spacing:0;color:#FFFFFF;margin:0 0 8px}
 .tc-foot ul{list-style:none;margin:0;padding:0}
@@ -45,4 +50,18 @@ body > section [class*="tracking-[0.3em]"],body > section [class*="tracking-[0.2
 .tc-menu .tc-phone{display:none}
 @media (max-width:1100px){.tc-top .tc-guest,.tc-top .tc-find{display:none}.tc-menu .tc-phone{display:block}}
 @media (max-width:1100px){.tc-top .tc-human{margin-left:auto}.tc-top .tc-burger{margin-left:0}}
-@media (max-width:440px){.tc-top .tc-wrap{gap:12px}.tc-top .tc-brand{font-size:0;gap:0}.tc-human{padding:0 12px;font-size:14px}}
+/* Phones: the full name stays, so the menu button becomes an icon (it is still read out as "Menu"). */
+@media (max-width:480px){
+  .tc-top .tc-wrap{gap:8px;padding:0 16px}
+  .tc-top .tc-brand{gap:8px}
+  .tc-top .tc-brand img{width:38px;height:38px}
+  .tc-top .tc-name b{font-size:18px}
+  .tc-top .tc-name span{font-size:13px}
+  .tc-top .tc-human{padding:0 10px;font-size:14px}
+  .tc-top .tc-burger{width:40px;padding:0;font-size:0;border-color:transparent;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231A1813' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='M3 6h14M3 10h14M3 14h14'/%3E%3C/svg%3E") center/22px no-repeat}
+  .tc-top .tc-burger[aria-expanded="true"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231A1813' stroke-width='1.75' stroke-linecap='round'%3E%3Cpath d='m5 5 10 10M15 5 5 15'/%3E%3C/svg%3E")}
+}
+/* Very narrow phones: "Talk to a human" moves into the menu. */
+.tc-menu .tc-tiny{display:none}
+@media (max-width:359px){.tc-top .tc-human{display:none}.tc-top .tc-burger{margin-left:auto}.tc-menu .tc-tiny{display:block}}
+
