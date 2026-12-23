@@ -1,57 +1,116 @@
-/* Page bodies matched to the homepage: one width, a marigold stage for the opening, ink headlines,
-   warm grey for small print, hairline cards, no drop shadows. Loaded after Tailwind and page styles. */
+/* Every inner page, matched to the homepage: white ground, one typeface, one content width,
+   hairline panels, blue for the action. Loaded after Tailwind and the page's own styles, which
+   still carry older rules, hence the !important. */
 
-/* One width everywhere, like the homepage */
+html,body{background:#FFFFFF !important}
+body{font-variant-numeric:tabular-nums}
+::selection{background:#FFC21F;color:#1A1813}
 .max-w-7xl,.max-w-6xl{max-width:1200px !important}
 
-/* Opening panel: the homepage's marigold stage, a rounded card inside the page width */
-[data-tc-hero]{background:#FFC21F !important;background-image:none !important;color:#1A1813 !important;
-  max-width:1152px;margin:32px auto 48px !important;border-radius:36px;overflow:hidden;border:0 !important;position:relative}
-@media (max-width:1200px){[data-tc-hero]{margin:24px 24px 48px !important}}
-@media (max-width:900px){[data-tc-hero]{border-radius:18px;margin:16px 16px 32px !important}}
+/* One typeface: headings, numbers and notes. The wordmark keeps its own. */
+h1,h2,h3,h4,.font-serif,.font-display,.font-mono,.tab-num,.num,.mono,.script,.font-script,main [style*="Bricolage"],main [style*="Plex"],main [style*="Caveat"]{
+  font-family:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif !important}
+h1,h2,h3{font-weight:700 !important;text-wrap:balance}
+h1{letter-spacing:-.035em !important;line-height:1.06 !important}
+h2{letter-spacing:-.025em !important;line-height:1.14 !important}
+h3{letter-spacing:-.012em !important}
+main .font-extrabold{font-weight:700 !important}
+.font-script,.script,main [style*="Caveat"]{font-size:19px !important;line-height:1.5 !important;color:#5C5A54 !important;transform:none !important}
+
+/* Page heading: plain, no coloured slab */
+[data-tc-hero]{background:#FFFFFF !important;background-image:none !important;color:#1A1813 !important;border:0 !important;border-bottom:1px solid #E5E4E0 !important;position:relative}
 [data-tc-hero] h1,[data-tc-hero] h2,[data-tc-hero] h3,[data-tc-hero] p,[data-tc-hero] span,[data-tc-hero] label,
 [data-tc-hero] li,[data-tc-hero] div,[data-tc-hero] a:not(.bg-thisblue):not(.bg-navy){color:#1A1813 !important}
-[data-tc-hero] h1{letter-spacing:-0.03em}
-[data-tc-hero] .bg-marigold,[data-tc-hero] .bg-mustard{background:#FFFEFA !important}
+[data-tc-hero] p:not([class*="font-bold"]){color:#5C5A54 !important}
+[data-tc-hero] .bg-marigold:not(a):not(button),[data-tc-hero] .bg-mustard:not(a):not(button){background:#F7F7F5 !important}
 [data-tc-hero] [aria-hidden="true"].absolute,[data-tc-hero] .absolute.inset-0.pointer-events-none{display:none !important}
-[data-tc-hero] input[type],[data-tc-hero] input:not([type]),[data-tc-hero] select[class],[data-tc-hero] select{background:#FFFEFA !important;color:#1A1813 !important;border:2px solid #1A1813 !important}
-[data-tc-hero] input::placeholder{color:#5C564B !important;opacity:1}
-[data-tc-hero] [class*="bg-white/"],[data-tc-hero] [class*="bg-cream/"],[data-tc-hero] [class*="bg-navy-ink/"]{background:rgba(255,254,250,.55) !important;border-color:rgba(26,24,19,.2) !important}
+[data-tc-hero] input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),[data-tc-hero] select{background:#FFFFFF !important;color:#1A1813 !important;border:1px solid #85827A !important}
+[data-tc-hero] [class*="bg-white/"],[data-tc-hero] [class*="bg-cream/"],[data-tc-hero] [class*="bg-navy-ink/"],
+[data-tc-hero] [class*="rounded"][style*="rgba(252,251,248"]{background:#F7F7F5 !important;border-color:#E5E4E0 !important}
 [data-tc-hero] .text-gain,[data-tc-hero] .text-gainink{color:#1B7A50 !important}
-[data-tc-hero] .text-loss,[data-tc-hero] .text-alert,[data-tc-hero] .text-thatred{color:#A3160F !important}
+[data-tc-hero] .text-loss,[data-tc-hero] .text-alert,[data-tc-hero] .text-thatred{color:#C01D1A !important}
+input::placeholder,textarea::placeholder{color:#5C5A54 !important;opacity:1 !important}
 
-/* Headlines in ink, never blue */
+/* Headlines in ink, small print in one grey that passes 4.5:1 */
 h1.text-navy,h2.text-navy,h3.text-navy,h1.text-thisblue,h2.text-thisblue,h3.text-thisblue,
 h1 .text-navy,h2 .text-navy,h1 .text-thisblue,h2 .text-thisblue{color:#1A1813 !important}
+[class*="text-navy/"]:not([class*="hover:text-navy/"]),.text-meta,.text-ink-3,.text-goldink,
+.text-ink\/40,.text-ink\/45,.text-ink\/50,.text-ink\/55,.text-ink\/60,.text-ink\/65,.text-ink\/70,
+.text-navy-ink\/40,.text-navy-ink\/50,.text-navy-ink\/55,.text-navy-ink\/60,.text-navy-ink\/65,.text-navy-ink\/70{color:#5C5A54 !important}
+.hover\:text-navy:hover{color:#0249B1 !important}
+.text-gain{color:#1B7A50 !important}
 
-/* Small print and breadcrumbs in warm grey, not faded blue */
-.text-navy\/40,.text-navy\/50,.text-navy\/60,.text-navy\/70,.text-navy\/80,.text-meta,.text-ink-3{color:#5C564B !important}
-.hover\:text-navy:hover{color:#1A1813 !important}
-
-/* Cards: hairline edges, the homepage's radii, flat */
-.rounded-2xl,.rounded-3xl{border-radius:18px !important}
+/* Panels: a hairline edge or a tint, never both a colour and a border */
+.rounded-2xl,.rounded-3xl,.rounded-\[18px\]{border-radius:16px !important}
 .rounded-xl{border-radius:12px !important}
-.border-navy\/5,.border-navy\/10,.border-navy\/15,.border-navy\/20,.border-warmpaper-3,.border-ink\/10,.border-line{border-color:#E1DDD1 !important}
-.shadow-sm,.shadow,.shadow-md,.shadow-xl,.shadow-2xl,[class*="shadow-["]{box-shadow:none !important}
-.lift{transition:box-shadow .2s ease !important}
-.lift:hover{transform:none !important;box-shadow:0 0 0 3px #D99B00 !important}
+.border-navy\/5,.border-navy\/10,.border-navy\/15,.border-navy\/20,.border-warmpaper-3,.border-ink\/10,.border-ink\/15,.border-ink\/20,.border-line{border-color:#E5E4E0 !important}
+.shadow-sm,.shadow,.shadow-md,.shadow-lg,.shadow-xl,.shadow-2xl,[class*="shadow-["]{box-shadow:none !important}
+.border-2.border-marigold:not(a):not(button):not(input),.border-2.border-mustard:not(a):not(button):not(input),
+.border-2.border-navy-ink:not(a):not(button):not(input),.border-2.border-ink:not(a):not(button):not(input){border:1px solid #E5E4E0 !important}
+div.bg-marigold.rounded-2xl,div.bg-mustard.rounded-2xl,div.bg-marigold.rounded-3xl,div.bg-mustard.rounded-3xl,div.bg-marigold.rounded-\[18px\],
+section.bg-marigold.rounded-2xl,section.bg-mustard.rounded-2xl{background:#F7F7F5 !important}
+section.bg-marigold:not([data-tc-hero]):not([class*="rounded"]),section.bg-mustard:not([data-tc-hero]):not([class*="rounded"]){background:#F7F7F5 !important}
+.lift{transition:border-color .15s ease !important}
+.lift:hover{transform:none !important;box-shadow:none !important;border-color:#85827A !important}
 
-/* Episode player: dark frame, no blue glow */
-.yt-frame{background:#1A1813 !important;box-shadow:none !important;border-radius:18px !important}
+/* Buttons: one shape */
+a.rounded-full[class*="px-"],button.rounded-full[class*="px-"]{border-radius:10px !important;font-weight:600 !important}
+a.border-2.rounded-full,button.border-2.rounded-full{border-width:1px !important;border-color:#85827A !important}
 
-/* Spaced-out capital labels become plain sentence-case labels, like the homepage */
-main [class*="tracking-[0."],body > section [class*="tracking-[0."],body > div [class*="tracking-[0."],
-main .tracking-widest,body > section .tracking-widest,main .tracking-wider,body > section .tracking-wider{text-transform:none !important;letter-spacing:0 !important;font-size:14px !important}
-[data-tc-hero] select{background-color:#FFFEFA !important}
+.yt-frame{background:#1A1813 !important;box-shadow:none !important;border-radius:16px !important}
 
-/* Full-width blue bands become the homepage's dark ink band: blue is kept for the one action per view */
+/* Labels in sentence case, not spaced-out capitals */
+main [class*="tracking-[0."],main .tracking-widest,main .tracking-wider,main .uppercase,.kicker{
+  text-transform:none !important;letter-spacing:0 !important;font-size:15px !important;font-weight:500 !important}
+main [class*="text-[9"],main [class*="text-[10"],main [class*="text-[11"],main [class*="text-[12"]{font-size:13px !important}
+
+/* Full-width colour bands become ink */
 section.bg-thisblue:not([data-tc-hero]),section.bg-navy:not([data-tc-hero]){background:#1A1813 !important}
-section.bg-thisblue:not([data-tc-hero]) .text-mustard,section.bg-navy:not([data-tc-hero]) .text-mustard{color:#FFC21F !important}
-[data-tc-hero] .uppercase,[data-tc-hero] [class*="tracking-"]:not(h1):not(h2){text-transform:none !important;letter-spacing:0 !important}
-.kicker{text-transform:none !important;letter-spacing:0 !important;font-size:14px !important}
 
-/* Line length: body text runs to about 65 characters (easy to read), never narrower; headlines get room to breathe */
+/* Reading width */
 p.max-w-md,p.max-w-lg,p.max-w-xl,div.max-w-md>p,div.max-w-lg>p,
 p[class*="max-w-[2"],p[class*="max-w-[3"],p[class*="max-w-[4"],p[class*="max-w-[5"]{max-width:65ch !important}
 h1[class*="max-w-"],h2[class*="max-w-"],h3[class*="max-w-"]{max-width:28ch !important}
-h1,h2{text-wrap:balance}
+@media (max-width:760px){main .grid>*{min-width:0}}
+.kicker{color:#5C5A54 !important}
+.text-ink\/30,.text-ink\/35,.text-navy-ink\/30,.text-navy-ink\/35{color:#5C5A54 !important}
+/* Sliders: the homepage's thumb */
+input[type="range"]::-webkit-slider-thumb{width:24px !important;height:24px !important;margin-top:-8px !important;background:#FFFFFF !important;border:6px solid #0249B1 !important;box-shadow:none !important}
+input[type="range"]::-moz-range-thumb{width:12px !important;height:12px !important;background:#FFFFFF !important;border:6px solid #0249B1 !important;box-shadow:none !important}
+.bg-marigold-50{background:#F7F7F5 !important}
+.border-marigold-200,.border-marigold-600,.border-marigold-600\/40{border-color:#E5E4E0 !important}
+input.rounded-full,select.rounded-full{border-radius:10px !important}
+/* Two-way switch between the Pulse pages */
+.seg:has(>a){background:#F7F7F5 !important;border-color:#E5E4E0 !important;border-radius:10px !important}
+.seg>a{border-radius:8px !important;font-weight:600 !important}
+.seg>a[aria-current]{background:#EAF1FC !important;color:#0249B1 !important}
+
+/* Contrast: red, green and faded text that fell under 4.5:1 */
+main .text-thatred,main .text-alert,main .text-loss,main .money.neg,main [style*="var(--thatred)"],main [style*="color:#FF302D"]{color:#C01D1A !important}
+main .bg-ink .text-thatred,main .bg-navy-ink .text-thatred,main .bg-ink .text-alert,main .bg-navy-ink .text-alert,main .bg-navy-ink .text-loss{color:#FF8A87 !important}
+main .bg-thatred,main .bg-alert{background-color:#A3160F !important}
+main .bg-gain{background-color:#17633F !important}
+/* The answer panel on every tool: ink, whatever the verdict. The words carry the verdict. */
+main div.rounded-2xl.bg-thatred,main div.rounded-2xl.bg-alert,main div.rounded-2xl.bg-gain,main div.rounded-2xl.bg-thisblue,main div.rounded-2xl.bg-navy{background-color:#1A1813 !important;background-image:none !important}
+main .opacity-50,main .opacity-55,main .opacity-60,main .opacity-70,main .opacity-80{opacity:.88 !important}
+main .text-cream\/40,main .text-cream\/45,main .text-cream\/50,main .text-cream\/55{color:#C9C3B5 !important}
+main [data-tc-hero] [class*="text-cream/"],main [data-tc-hero] [style*="color:#9FD9BC"]{color:#5C5A54 !important}
+main .bg-marigold [class*="text-"]:not(.bg-ink):not(.bg-thisblue):not(.bg-navy):not(.text-cream):not(.text-white),
+main .bg-mustard [class*="text-"]:not(.bg-ink):not(.bg-thisblue):not(.bg-navy):not(.text-cream):not(.text-white){color:#1A1813 !important}
+main .text-thisblue\/70,main .text-navy\/70{color:#0249B1 !important}
+main .text-thatred\/70{color:#C01D1A !important}
+main .text-warmpaper\/80{color:#FFFFFF !important}
+main .qa-source,main .kd-meta,main section:not(.bg-ink):not(.bg-navy-ink) th,main .swipe,main [style*="color:#8A8275"],main [style*="color:#7A7368"]{color:#5C5A54 !important}
+main [style*="color:#D99B00"]{color:#7A5700 !important}
+main [style*="color:#1F8A5B"]{color:#17633F !important}
+/* Words set apart inside a headline stay part of the headline */
+h1 .font-script,h2 .font-script,h1 [style*="Caveat"],h2 [style*="Caveat"]{font-size:inherit !important;line-height:inherit !important;letter-spacing:inherit !important;color:#5C5A54 !important}
+[data-tc-hero] [style*="rgba(255,194,31"]{background:#F7F7F5 !important;border-color:#E5E4E0 !important}
+.lift.border-2.border-marigold,.lift.border-2.border-mustard{border:1px solid #E5E4E0 !important}
+main .bg-ink .kicker,main .bg-navy-ink .kicker,main .kicker[style*="#FFC21F"]{color:#FFC21F !important}
+main .bg-ink .qa-source,main .bg-ink .qa-mono{color:#C9C3B5 !important}
+main .neg,main [style*="color:#E0211E"]{color:#C01D1A !important}
+main .text-gainink,main .text-gain{color:#17633F !important}
+main [data-tc-hero] .kicker[style]{color:#5C5A54 !important}
+main [style*="var(--ink-4)"]{color:#5C5A54 !important}
+main .bg-marigold [class*="text-ink/"]{color:#1A1813 !important}

@@ -168,6 +168,11 @@
   ],
   "redirects": [
     {
+      "source": "/feed.html",
+      "destination": "/episodes.html",
+      "permanent": false
+    },
+    {
       "source": "/ep-:slug([^.]+)",
       "destination": "/ep-:slug.html",
       "permanent": false
@@ -294,7 +299,7 @@
     },
     {
       "source": "/feed",
-      "destination": "/feed.html",
+      "destination": "/episodes.html",
       "permanent": false
     },
     {

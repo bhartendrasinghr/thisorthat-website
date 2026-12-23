@@ -116,7 +116,7 @@
             <span class="text-ink/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-span" type="range" min="1" max="20" value="5" class="w-full mt-2" />
+        <input aria-label="Years span" id="in-span" type="range" min="1" max="20" value="5" class="w-full mt-2" />
         <div class="text-[11px] text-navy/55 mt-1">How far back you're comparing. Defaults to 5 years.</div>
       </div>
 
@@ -131,7 +131,7 @@
               <input type="text" id="lbl-inc-then" value="60,000" inputmode="text" class="editable-num tab-num text-base font-bold text-thisblue w-24 text-right" />
             </div>
           </div>
-          <input id="in-inc-then" type="range" min="10000" max="2000000" step="2000" value="60000" class="w-full mt-2" />
+          <input aria-label="Monthly income" id="in-inc-then" type="range" min="10000" max="2000000" step="2000" value="60000" class="w-full mt-2" />
         </div>
 
         <div class="mt-5">
@@ -142,7 +142,7 @@
               <input type="text" id="lbl-exp-then" value="40,000" inputmode="text" class="editable-num tab-num text-base font-bold text-thisblue w-24 text-right" />
             </div>
           </div>
-          <input id="in-exp-then" type="range" min="5000" max="2000000" step="1000" value="40000" class="w-full mt-2" />
+          <input aria-label="Monthly expenses" id="in-exp-then" type="range" min="5000" max="2000000" step="1000" value="40000" class="w-full mt-2" />
         </div>
       </div>
 
@@ -157,7 +157,7 @@
               <input type="text" id="lbl-inc-now" value="1,20,000" inputmode="text" class="editable-num tab-num text-base font-bold text-thisblue w-24 text-right" />
             </div>
           </div>
-          <input id="in-inc-now" type="range" min="10000" max="2000000" step="2000" value="120000" class="w-full mt-2" />
+          <input aria-label="Monthly income" id="in-inc-now" type="range" min="10000" max="2000000" step="2000" value="120000" class="w-full mt-2" />
         </div>
 
         <div class="mt-5">
@@ -168,7 +168,7 @@
               <input type="text" id="lbl-exp-now" value="90,000" inputmode="text" class="editable-num tab-num text-base font-bold text-thisblue w-24 text-right" />
             </div>
           </div>
-          <input id="in-exp-now" type="range" min="5000" max="2000000" step="1000" value="90000" class="w-full mt-2" />
+          <input aria-label="Monthly expenses" id="in-exp-now" type="range" min="5000" max="2000000" step="1000" value="90000" class="w-full mt-2" />
         </div>
       </div>
 
@@ -178,11 +178,11 @@
           <div class="flex justify-between items-baseline">
             <label class="text-xs font-medium text-ink/70">What the "extra savings" would have earned</label>
             <div class="flex items-baseline">
-              <input type="text" id="lbl-ret" value="11.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
+              <input aria-label="Return, per year" type="text" id="lbl-ret" value="11.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
               <span class="text-ink/60 text-xs">%</span>
             </div>
           </div>
-          <input id="in-ret" type="range" min="5" max="15" step="0.5" value="11" class="w-full mt-1" />
+          <input aria-label="Return, per year" id="in-ret" type="range" min="5" max="15" step="0.5" value="11" class="w-full mt-1" />
           <div class="text-[11px] text-ink/55 mt-1">Used for the "what could have been" corpus.</div>
         </div>
       </details>

@@ -120,7 +120,7 @@
             <input type="text" id="lbl-sip" value="10,000" inputmode="text" class="editable-num tab-num text-lg font-bold text-navy w-24 text-right" />
           </div>
         </div>
-        <input id="in-sip" type="range" min="500" max="200000" step="500" value="10000" class="w-full mt-2" />
+        <input aria-label="Monthly SIP" id="in-sip" type="range" min="500" max="200000" step="500" value="10000" class="w-full mt-2" />
       </div>
 
       <div>
@@ -131,7 +131,7 @@
             <span class="text-navy/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-age" type="range" min="1" max="65" value="30" class="w-full mt-2" />
+        <input aria-label="Your age today" id="in-age" type="range" min="1" max="65" value="30" class="w-full mt-2" />
       </div>
 
       <div>
@@ -142,7 +142,7 @@
             <span class="text-navy/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-stop" type="range" min="2" max="80" value="60" class="w-full mt-2" />
+        <input aria-label="Stop SIP at age" id="in-stop" type="range" min="2" max="80" value="60" class="w-full mt-2" />
       </div>
 
       <div>
@@ -153,7 +153,7 @@
             <span class="text-navy/60 text-sm">%</span>
           </div>
         </div>
-        <input id="in-ret" type="range" min="4" max="18" step="0.5" value="12" class="w-full mt-2" />
+        <input aria-label="Expected annual return" id="in-ret" type="range" min="4" max="18" step="0.5" value="12" class="w-full mt-2" />
         <div class="text-xs text-navy/50 mt-1">Indian equity has averaged ~13% over 25 years. After tax + fund underperformance, 10-12% is the honest number.</div>
       </div>
 
@@ -165,7 +165,7 @@
             <span class="text-navy/60 text-sm">%</span>
           </div>
         </div>
-        <input id="in-step" type="range" min="0" max="15" step="1" value="0" class="w-full mt-2" />
+        <input aria-label="Annual SIP step-up" id="in-step" type="range" min="0" max="15" step="1" value="0" class="w-full mt-2" />
         <div class="text-xs text-navy/50 mt-1">Increase your SIP by this % every year (matches typical salary growth).</div>
       </div>
     </div>
