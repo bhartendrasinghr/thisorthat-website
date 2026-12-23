@@ -23,3 +23,6 @@ export function sitePage(file: string) {
     fonts: grab("fonts link", /<link href="(https:\/\/fonts\.googleapis\.com\/css2[^"]+)"/),
   };
 }
+
+/** A data file as it stands after the Python build, so a page's figures are in its HTML and not fetched later. */
+export const siteData = <T>(file: string): T => JSON.parse(readFileSync(path.join(ROOT, file), "utf8"));

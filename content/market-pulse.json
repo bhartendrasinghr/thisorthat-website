@@ -23,7 +23,7 @@
       "auto": true,
       "asof": "2026-11-24",
       "plain": "The same money, put in America instead",
-      "means": "American shares did well, and a weaker rupee made them worth even more back home. This is the cost of having everything in one country."
+      "means": "American shares did well, and a weaker rupee made them worth even more back home. Someone holding only Indian shares did not get this, in either direction."
     },
     {
       "k": "Gold in ₹",
@@ -353,7 +353,7 @@
         "v": -36.8
       }
     ],
-    "note": "In rupees the Sensex is down about 8%. The rest is the rupee's 6.4% fall, which is our calculation. India's correlation with the US is 0.17, so US equity does genuinely diversify an Indian portfolio."
+    "note": "In rupees the Sensex is down about 8%. The rest is the rupee's 6.4% fall, which is our calculation. India's correlation with the US is 0.17, which means the two have mostly moved on their own."
   },
   "gap": {
     "title": "Same funds, very different returns",
