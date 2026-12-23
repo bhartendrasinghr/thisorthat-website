@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Your temperament, not your spreadsheet, decides your money, and Kabir and Rahim knew that before Excel did."
+quote: "Important cheez yahi hai ki aap usse salaah lein jo aapko jaanta hai."
+quote_video: "seqzo4v-mlE"
+quote_time: ""
 ---
 
 Financial coach with a quiet, disciplined approach to wealth-building. Built financial freedom at 40.
-
-## In their own words
-
-> Your temperament, not your spreadsheet, decides your money, and Kabir and Rahim knew that before Excel did.
 
 ## What they care about
 

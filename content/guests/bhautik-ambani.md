@@ -8,7 +8,9 @@ linkedin: "https://www.linkedin.com/in/bhautikambani"
 twitter: ""
 website: "https://alphagrepim.com"
 featured: false
-quote: ""
+quote: "Problem tab aata hai jab expectation aur delivery mein difference aata hai. It's as simple as that."
+quote_video: "pY0lhj6OCNw"
+quote_time: ""
 ---
 
 Bhautik Ambani is CEO and Director of AlphaGrep Mutual Fund, the fund house built out of AlphaGrep's quantitative trading business.

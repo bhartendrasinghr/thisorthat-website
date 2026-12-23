@@ -9,14 +9,12 @@ linkedin: https://www.linkedin.com/in/aashishpsomaiyaa/
 twitter: ""
 website: ""
 featured: true
-quote: "Most investors don't lose to bad funds, they lose to fund-switching."
+quote: "You don't have to buy everything that a supermarket stocks and you don't have to buy everything out there."
+quote_video: "qCMA_zCb-38"
+quote_time: ""
 ---
 
 CEO of WhiteOak Capital. Long-term, valuation-disciplined investor; explains the many paths to financial heaven.
-
-## In their own words
-
-> Most investors don't lose to bad funds, they lose to fund-switching.
 
 ## What they care about
 

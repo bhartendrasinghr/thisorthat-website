@@ -8,7 +8,9 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: ""
+quote: "Jab aap plane mein travel karte hain, hamesha turbulence aati hai. Toh kya aap plane se kood jaate ho?"
+quote_video: "p-fDdN8Tm6w"
+quote_time: ""
 ---
 
 Bio to be written.

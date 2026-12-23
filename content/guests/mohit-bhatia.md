@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Investing is simple to describe but hard to live: your behaviour, not the market, builds your wealth."
+quote: "There are no fixed winners, year on year."
+quote_video: "nT_TwhuIEPo"
+quote_time: ""
 ---
 
 Tell us about this guest…
-
-## In their own words
-
-> Investing is simple to describe but hard to live: your behaviour, not the market, builds your wealth.
 
 ## What they care about
 

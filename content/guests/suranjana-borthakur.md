@@ -8,7 +8,9 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: ""
+quote: "The returns belong to the investor who was invested, not the investor who is following those returns."
+quote_video: "vB5XU4yRYSs"
+quote_time: "7:20"
 ---
 
 Suranjana Borthakur is Head of Distribution at Mirae Asset Management.

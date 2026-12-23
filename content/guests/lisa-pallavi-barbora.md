@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Build awareness of your own numbers first, and every money conversation after that gets more honest."
+quote: "This is not a talent. Nobody is born with it. Everybody learns it."
+quote_video: "jg9yRvRDqW0"
+quote_time: ""
 ---
 
 Financial journalist with a special interest in women and money. On the show on taking financial charge.
-
-## In their own words
-
-> Build awareness of your own numbers first, and every money conversation after that gets more honest.
 
 ## What they care about
 

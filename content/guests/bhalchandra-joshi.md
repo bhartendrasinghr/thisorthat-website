@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "The cycle you can't sit through is the cycle you can't profit from."
+quote: "Aap ek paudha lagate ho, usko roz ukhaad ke dekhte nahi ho ki wo kitna grow ho raha hai."
+quote_video: "Bnv2OOb5irs"
+quote_time: ""
 ---
 
 Three decades of mutual fund experience. On the show with the unsexy lesson nobody wants to hear: SIP works. He's seen it. The data backs it. The only thing that goes wrong is the investor.
-
-## In their own words
-
-> The cycle you can't sit through is the cycle you can't profit from.
 
 ## What they care about
 

@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "A SIP is only the pipe, not the investment: know the fund before you commit."
+quote: "There is nothing like quick money."
+quote_video: "6H6GsUjCWfE"
+quote_time: ""
 ---
 
 Fund manager. Explains why SIP and equity investing remain misunderstood by most retail investors.
-
-## In their own words
-
-> A SIP is only the pipe, not the investment: know the fund before you commit.
 
 ## What they care about
 

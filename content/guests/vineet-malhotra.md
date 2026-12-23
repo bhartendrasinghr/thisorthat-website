@@ -8,7 +8,9 @@ linkedin: "https://www.linkedin.com/in/vineetmalhotra123"
 twitter: ""
 website: "https://www.compoundexpress.com"
 featured: false
-quote: "If you can't click it and move it, don't buy that asset."
+quote: "Any asset that cannot be transferred through a click, I don't want to hold that."
+quote_video: "ykY1EPd_egk"
+quote_time: ""
 ---
 
 Vineet Malhotra is Co-Founder and CEO of compoundexpress, a DSP Group company. Before that he was a Managing Director at BlackRock.

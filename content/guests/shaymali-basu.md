@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Your own fear, greed and FOMO do more damage to your wealth than any market move."
+quote: "It's not the intelligence which is very important, it is your patience and your behavioral aspects."
+quote_video: "U9ZrWEL-Jqo"
+quote_time: ""
 ---
 
 Financial planner focused on the emotional side of wealth-building, why most investing decisions are about psychology, not math.
-
-## In their own words
-
-> Your own fear, greed and FOMO do more damage to your wealth than any market move.
 
 ## What they care about
 

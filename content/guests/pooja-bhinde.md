@@ -8,14 +8,12 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Chasing returns is the wrong start: wealth is psychology, discipline and a plan you keep raising."
+quote: "Main toh ye bhi nahi bol rahi hoon ki tum decision lo. Tum sirf awareness rakho."
+quote_video: "HX4Ln_yjQBc"
+quote_time: ""
 ---
 
 Financial planner who turned a step-up SIP into a ₹10 crore corpus. Strong views on money psychology.
-
-## In their own words
-
-> Chasing returns is the wrong start: wealth is psychology, discipline and a plan you keep raising.
 
 ## What they care about
 
