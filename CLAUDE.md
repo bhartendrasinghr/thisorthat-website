@@ -80,7 +80,8 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 4. Design updates (HTML/CSS)
 5. CMS schema changes
 
-## Ask the show (ask.html)
+## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
+- The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.
 - The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.
 - Search over guests' exact words. Data: `ask-data.json` (one moment per line) and `ask-guests.json` (roles). Matching: `ask-search.js`, plain words plus English and Hinglish synonyms, no AI and no server.
 - Quotes are exact caption words, Hindi in Roman script. Add a moment only when its time is confirmed against the video's captions. Leave out product, allocation and return calls.
