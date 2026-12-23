@@ -48,24 +48,24 @@ fi
 # says so beats a site that will not build.
 python3 build.py || true
 
-# The React pages (react/): fund search and the SIP calculator, for now. They
-# are built after build.py because they lift the finished header, footer and
-# schema from the matching plain-HTML page, then replace that page. The build
-# happens in a temporary folder so its 600 MB of packages never sit in the
-# folder Vercel serves. If anything fails, the plain-HTML pages stay.
+# The React pages (react/). They are built after build.py because they lift the
+# finished header, footer and schema from the matching plain-HTML page, then
+# replace that page. The build happens in a temporary folder so its 600 MB of
+# packages never sit in the folder Vercel serves. If anything fails, the
+# plain-HTML pages stay. To add a page, add its name here.
+PAGES="ask funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome"
 if [ -d react ]; then
   ROOT_DIR=$(pwd)
   REACT_TMP=$(mktemp -d)
   cp -R react/. "$REACT_TMP"
   if (cd "$REACT_TMP" && npm ci --no-audit --no-fund --loglevel=error \
-      && TOT_ROOT="$ROOT_DIR" npx --no-install next build) \
-     && [ -s "$REACT_TMP/out/funds.html" ] && [ -s "$REACT_TMP/out/calc-sip.html" ] \
-     && [ -s "$REACT_TMP/out/ask.html" ]; then
+      && TOT_ROOT="$ROOT_DIR" npx --no-install next build \
+      && for p in $PAGES; do [ -s "out/$p.html" ] || exit 1; done); then
     rm -rf _next
     cp -R "$REACT_TMP/out/_next" _next
-    cp "$REACT_TMP/out/funds.html" "$REACT_TMP/out/calc-sip.html" "$REACT_TMP/out/ask.html" .
-    echo "React pages built: funds.html, calc-sip.html, ask.html"
+    for p in $PAGES; do cp "$REACT_TMP/out/$p.html" .; done
+    echo "React pages built: $PAGES"
   else
-    echo "REACT BUILD FAILED: serving the plain-HTML funds.html, calc-sip.html and ask.html"
+    echo "REACT BUILD FAILED: serving the plain-HTML versions of $PAGES"
   fi
 fi
