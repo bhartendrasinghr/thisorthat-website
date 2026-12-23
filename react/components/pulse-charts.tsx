@@ -23,15 +23,16 @@ export function MonthBars({ rows, label, height = 280, onInk }: { rows: Month[];
   return (
     <div>
       <div role="img" aria-label={label} style={{ height }}>
-        <BarChart data={data} aspectRatio="auto" className="h-full" barGap={rows.length > 40 ? 0.2 : 0.35} animationDuration={600} margin={{ top: 12, right: 4, bottom: 12, left: 4 }}>
+        <BarChart data={data} aspectRatio="auto" className="h-full" barGap={rows.length > 40 ? 0.2 : 0.35} animationDuration={600} margin={{ top: 12, right: 4, bottom: 12, left: 66 }}>
           <Grid strokeDasharray="" fadeHorizontal={false} numTicksRows={4} />
+          <YAxis numTicks={4} formatValue={(n) => `${n < 0 ? "\u2212" : ""}${inr(Math.abs(n))}`} />
           <Bar dataKey="v" colorKey="fill" lineCap={2} fadedOpacity={0.45} />
           <ChartTooltip showDatePill={false} content={({ point }) => (
             <div className="px-3.5 py-3 text-[14px] text-foreground"><p className="text-muted-foreground">{point.name as string}</p><p className="num font-bold">{crore(point.v as number)}</p></div>
           )} />
         </BarChart>
       </div>
-      <p aria-hidden className={cn("num mt-1 flex justify-between text-[14px]", onInk ? "text-[#c9c3b5]" : "text-muted-foreground")}><span>{data[0].name}</span><span>{data[data.length - 1].name}</span></p>
+      <p aria-hidden className={cn("num mt-1 flex justify-between pl-[66px] text-[14px]", onInk ? "text-[#c9c3b5]" : "text-muted-foreground")}><span>{data[0].name}</span><span>{data[data.length - 1].name}</span></p>
     </div>
   );
 }
