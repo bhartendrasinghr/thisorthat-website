@@ -3,7 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 import { SitePage } from "@/components/site-page";
 
 const TINT = { research: "#e2f3e9", learn: "#fdeae3", conversations: "#fff0c2", general: "#e6effd" };
-type Frame = { file: string; title: string; intro: ReactNode; disclaimer: string; children: ReactNode };
+type Frame = { file: string; title: ReactNode; intro: ReactNode; disclaimer: string; children: ReactNode };
 
 /** The frame every reading page shares: the area's tint, one heading, one sentence of purpose. */
 export function AreaPage({ area, file, title, intro, disclaimer, children }: Frame & { area: keyof typeof TINT }) {
