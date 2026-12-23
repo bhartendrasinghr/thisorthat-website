@@ -80,6 +80,13 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 4. Design updates (HTML/CSS)
 5. CMS schema changes
 
+## Ask the show (ask.html)
+- The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.
+- Search over guests' exact words. Data: `ask-data.json` (one moment per line) and `ask-guests.json` (roles). Matching: `ask-search.js`, plain words plus English and Hinglish synonyms, no AI and no server.
+- Quotes are exact caption words, Hindi in Roman script. Add a moment only when its time is confirmed against the video's captions. Leave out product, allocation and return calls.
+- Episode numbers and titles are read from `episodes.js`, so don't store them in the data.
+- The reader's question must never be sent anywhere, analytics included. The page says so.
+
 ## Deploy
 Push to main → Vercel auto-deploys.
 

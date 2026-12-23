@@ -1,0 +1,23 @@
+/** The question slips on the Ask page. lib/ask.test.ts checks that every one has an answer. */
+export const QUESTIONS = [
+  "Should I stop my SIP in a crash?",
+  "Should I buy a house or keep renting?",
+  "Is F&O trading profitable?",
+  "How many mutual funds should I have?",
+  "Mandi mein kya karein?",
+  "How much health insurance do I need?",
+  "Is gold as safe as people say?",
+  "Do I really need a financial adviser?",
+  "How do I talk to my partner about money?",
+  "Nominee or legal heir, who gets it?",
+  "Should I follow finance influencers?",
+  "When can I retire?",
+  "Is crypto safe?",
+  "Should I invest in US stocks?",
+  "Are FDs safe?",
+  "How do I save tax?",
+  "Kitna term insurance lena chahiye?",
+  "Should I buy that new IPO?",
+  "How big should my emergency fund be?",
+  "Should I prepay my home loan?",
+];
