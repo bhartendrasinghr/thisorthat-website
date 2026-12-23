@@ -94,6 +94,33 @@
       ]
     },
     {
+      "source": "/ask-data.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/ask-guests.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/ask-search.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/cap-mix.json",
       "headers": [
         {
@@ -190,6 +217,11 @@
     {
       "source": "/articles",
       "destination": "/articles.html",
+      "permanent": false
+    },
+    {
+      "source": "/ask",
+      "destination": "/ask.html",
       "permanent": false
     },
     {
