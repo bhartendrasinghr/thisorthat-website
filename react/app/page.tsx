@@ -1,9 +1,10 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import { PricePanel } from "@/components/home/price-panel";
 import { QuickSip } from "@/components/home/quick-sip";
 import { HomeFundSearch, SiteSearch } from "@/components/home/search";
 import { Talks } from "@/components/home/talks";
+import { Worry } from "@/components/home/worry";
 import { calcMetadata, TOOLS } from "@/components/calc/page";
 import { SitePage } from "@/components/site-page";
 import { Button } from "@/components/ui/button";
@@ -64,10 +65,13 @@ export default function Page() {
             <h1 className="max-w-[12ch] text-[clamp(44px,6.4vw,80px)] leading-[0.98] font-bold tracking-[-0.04em]">Straight answers about your money</h1>
             <p className="num mt-5 mb-7 max-w-[44ch] text-lg text-[#3d3a32] sm:text-xl">{inr(episodes.length)} conversations, every mutual fund, {calculators} tools and our research, in one search.</p>
             <SiteSearch talks={episodes.map((e) => ({ group: "Conversations" as const, title: e.title, note: e.guest, href: e.href, words: e.cat }))} />
+            <a href="#ask" className="group mt-6 flex max-w-[544px] flex-wrap items-center justify-between gap-x-4 rounded-[10px] bg-[#fff0c2] px-5 py-4"><span><strong className="block text-xl tracking-tight group-hover:text-primary">What’s your money worry?</strong>Hear what our guests said about it</span><ArrowDown aria-hidden className="size-5 text-primary transition-transform group-hover:translate-y-0.5" /></a>
           </div>
           <PricePanel asof={compass.asof} categories={prices} />
         </div>
       </section>
+
+      <Worry />
 
       <section id="funds" className="shell grid scroll-mt-24 gap-10 py-16 lg:grid-cols-[7fr_5fr] lg:items-end lg:gap-16">
         <div className="min-w-0">

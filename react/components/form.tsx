@@ -85,7 +85,7 @@ export function Area({ name, label, hint, optional, problem, className, ...rest 
 
 /** Tap one, or with `many` as many as fit. Real radios and checkboxes underneath. */
 export function Choices({ name, label, hint, options, many, value, onChange, problem }: {
-  name: string; label: string; hint?: string; options: (readonly [value: string, label: string])[]; many?: boolean; value?: string; onChange?: (v: string) => void; problem?: Problem | null;
+  name: string; label: string; hint?: string; options: readonly (readonly [value: string, label: string])[]; many?: boolean; value?: string; onChange?: (v: string) => void; problem?: Problem | null;
 }) {
   return (
     <fieldset aria-invalid={problem?.field === name || undefined}>

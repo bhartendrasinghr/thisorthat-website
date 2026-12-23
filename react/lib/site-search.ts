@@ -3,6 +3,7 @@ import type { Fund } from "./fund-index";
 export type Entry = { group: "Conversations" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string };
 
 export const PAGES: Entry[] = ([
+  ["Conversations", "What’s your money worry?", "ask.html", "ask the show question worry guests said answer"],
   ["Tools", "The SIP Reality Check", "calc-sip-reality.html", "sip returns sensex range"],
   ["Tools", "Honest SIP", "calc-sip.html", "sip calculator corpus start early"],
   ["Tools", "The Crore Ladder", "calc-crore-ladder.html", "crore sip target"],
