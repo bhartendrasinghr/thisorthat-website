@@ -31,10 +31,12 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - **Bricolage Grotesque** is for the ThisOrThat wordmark only.
 
 **Design rules:**
-- White page, `#F7F7F5` for a second surface, `#E5E4E0` hairlines, `#5C5A54` for quiet text. No cream, no coloured slabs behind headings.
+- White page, `#F7F7F5` for a second surface, `#E5E4E0` hairlines, `#5C5A54` for quiet text. No cream.
+- Each area has one soft tint, used at the top of its pages (fading to white) and for its band on the homepage: Funds, Tools and general pages `#E6EFFD`, Research `#E2F3E9`, Conversations `#FFF0C2`, Learn `#FDEAE3`. Set by `data-area` on the header (build/chrome.py). Don't use a tint outside its area.
+- The homepage calculator's answer is a solid this-blue panel with a marigold growth area.
 - This-blue marks actions, links, the current choice and the main line on a chart. One solid blue button per view.
-- Marigold is rare: the logo, the "today" dot on a chart, and one closing panel on the homepage. Never white text on it.
-- Answer panels in tools are ink, whatever the verdict. The words carry the verdict.
+- Marigold is rare: the logo, the "today" dot and the calculator's growth area on charts, and one closing panel on the homepage. Never white text on it.
+- Answer panels on tool pages are ink, whatever the verdict. The words carry the verdict.
 - A panel has a hairline edge or a tint, not a coloured border, a shadow or a blur. Radii: controls 10px, panels 16px.
 - No small label above a heading on new pages, no pills as decoration, no emoji as icons, no pulsing dots.
 - Numbers use lining tabular figures and Indian separators (1,20,000). Headlines in sentence case.

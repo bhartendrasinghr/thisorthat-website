@@ -124,3 +124,17 @@ main .thumb{background:#1A1813 !important}
 main .thumb::before,main .thumb::after{display:none !important}
 main .thumb:empty{display:none}
 main .qa-mono[style*="color:#8A8275"]{color:#C9C3B5 !important}
+
+/* colour: the top of each page carries its area's tint, fading into the white page */
+main{--area:#E6EFFD}
+.tc-top[data-area="research"] ~ main{--area:#E2F3E9}
+.tc-top[data-area="conversations"] ~ main{--area:#FFF0C2}
+.tc-top[data-area="learn"] ~ main{--area:#FDEAE3}
+main{background:linear-gradient(var(--area),#fff 480px) no-repeat}
+[data-tc-hero]{background:transparent !important;border-bottom:0 !important}
+[data-tc-hero] [class*="bg-white/"],[data-tc-hero] [class*="bg-cream/"],[data-tc-hero] [class*="bg-navy-ink/"]{background:#fff !important}
+main section.bg-cream:not(.sticky){background:transparent !important}
+main{background-color:#fff}
+main [style*="background:var(--ink)"] .qa-source{color:#C9C3B5 !important}
+main .bg-marigold .text-ink\/65,main .bg-mustard .text-ink\/65{color:#1A1813 !important}
+main .editable-num{opacity:1 !important}

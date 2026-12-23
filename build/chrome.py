@@ -24,13 +24,16 @@ STUBS = ('<span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="
          '<span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>')
 
 def header(name):
-    links = []
+    links, area = [], 'home'
     for t, h, rx in SECTIONS:
         cur = ' aria-current="page"' if re.match(rx, name) else ''
+        if cur:
+            area = t.lower()   # site-body.css gives each area its own tint
         links.append(f'<a href="{h}"{cur}>{t}</a>')
     cur_g = ' aria-current="page"' if name == 'be-a-guest.html' else ''
     cur_h = ' aria-current="page"' if name == 'money-person.html' else ''
-    return ('<header class="tc-top">\n  <div class="tc-wrap">\n'
+    return (f'<header class="tc-top" data-area="{area}">\n'
+            '  <div class="tc-wrap">\n'
             '    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>\n'
             '    <nav class="tc-menu" id="tc-menu" aria-label="Main">' + ''.join(links) + f'<a class="tc-phone" href="be-a-guest.html"{cur_g}>Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>\n'
             '    <a class="tc-find" href="index.html#search" aria-label="Search the site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg></a>\n'

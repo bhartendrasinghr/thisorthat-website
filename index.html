@@ -207,6 +207,26 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
 .weekly .btn{background:var(--ink)}
 .weekly .btn:hover{background:#000}
 
+/* colour: one calm tint per area of the site, one strong blue panel for the answer */
+.hero{background:#E6EFFD}
+.hero .panel{border-color:transparent}
+.funds{background:var(--bg)}
+.ruled{border-top:0;background:#E2F3E9}
+.ruled .rows li+li{border-color:#C4E0CF}
+.talk{background:var(--bg)}
+.talk .tab:hover{background:var(--surface)}
+#learn{background:#FDEAE3}
+#learn .rows li+li{border-color:#F3CFC2}
+.ruled .rows svg,#learn .rows svg{stroke:var(--ink)}
+#tools{padding-top:0}
+.weekly{padding-top:88px}
+.quick .out{background:var(--blue);color:#fff}
+.out .soft,.out .key,.out .chart text{color:#DCE7FB;fill:#DCE7FB}
+.out .key b{color:#fff}
+.out .key i{background:var(--marigold)}
+.out .key i.a{background:#8FB2EE}
+.out .tip{background:#fff;color:var(--ink)}
+
 @media (max-width:1000px){
   .hgrid,.fgrid,.split{grid-template-columns:minmax(0,1fr);gap:40px}
   .quick{grid-template-columns:minmax(0,1fr)}
@@ -218,7 +238,8 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;bac
   .hero{padding:36px 0 56px}
   .wrap{padding:0 20px}
   .panel,.quick>div,.weekly .in{padding:20px}
-  .weekly{padding-bottom:56px}
+  .weekly{padding:56px 0}
+  #tools{padding-top:0}
   .panel .seg{margin-left:-10px;margin-right:-10px;gap:0}
   .panel .tab{padding:0 10px}
   .searchbox .btn{padding:0 16px}
@@ -553,8 +574,7 @@ if(EPS.length) $('lede').textContent='Search '+inr(EPS.length)+' conversations, 
 
 /* dates on the research index */
 fetch('content/market-pulse.json').then(function(r){return r.json();}).then(function(d){
-  var opens=new Date((d.auto_refreshed||d.updated)+'T00:00:00Z').getTime()+92*864e5;
-  if(d.edition) $('mpWhen').textContent=Date.now()<opens?d.edition+', opens '+new Date(opens).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):d.edition;
+  if(d.edition) $('mpWhen').textContent=d.edition; /* latest public data, no hold (owner, 17 Dec 2026) */
 }).catch(function(){});
 /* ---------- charts ---------- */
 function yr(d){return new Date(d+'T00:00:00Z').getTime();}
@@ -621,9 +641,9 @@ fetch('category-compass.json').then(function(r){return r.json();}).then(function
     var X=function(i){return +(i/N*W).toFixed(1);},Z=function(v){return +(b-v/end*(b-t)).toFixed(1);};
     var top=pts.map(function(p,i){return X(i)+' '+Z(p.v);}),mid=pts.map(function(p,i){return X(i)+' '+Z(p.p);});
     box.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" tabindex="0" aria-label="Value each year at '+Q.value+'% a year. Use the arrow keys to read each point.">'+
-      '<path d="M'+top.join('L')+'L'+mid.slice().reverse().join('L')+'Z" fill="#0249B1" fill-opacity=".16"/>'+
-      '<path d="M'+mid.join('L')+'L'+W+' '+b+'L0 '+b+'Z" fill="#B9B6AD" fill-opacity=".5"/>'+
-      '<path d="M'+top.join('L')+'" fill="none" stroke="#0249B1" stroke-width="2"/><path d="M'+mid.join('L')+'" fill="none" stroke="#85827A" stroke-width="2"/>'+
+      '<path d="M'+top.join('L')+'L'+mid.slice().reverse().join('L')+'Z" fill="#FFC21F" fill-opacity=".9"/>'+
+      '<path d="M'+mid.join('L')+'L'+W+' '+b+'L0 '+b+'Z" fill="#8FB2EE" fill-opacity=".55"/>'+
+      '<path d="M'+top.join('L')+'" fill="none" stroke="#FFC21F" stroke-width="2"/><path d="M'+mid.join('L')+'" fill="none" stroke="#C5D8F8" stroke-width="2"/>'+
       '<line x1="0" x2="'+W+'" y1="'+b+'" y2="'+b+'" stroke="#85827A"/>'+
       '<text x="0" y="224">Today</text><text x="'+W+'" y="224" text-anchor="end">'+(y===1?'Year 1':'Year '+y)+'</text><g class="cur" visibility="hidden"></g></svg><div class="tip" hidden></div>';
     hover(box,W,pts.map(function(p,i){return X(i);}),function(i){var p=pts[i];return (y>=12?'Year '+Math.round(p.m/12):'Month '+Math.round(p.m))+': '+short(p.v)+'<br>You put in '+short(p.p);},{y:pts.map(function(p){return Z(p.v);}),b:b});
