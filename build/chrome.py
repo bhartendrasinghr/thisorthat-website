@@ -34,8 +34,8 @@ def header(name):
     cur_h = ' aria-current="page"' if name == 'money-person.html' else ''
     return (f'<header class="tc-top" data-area="{area}">\n'
             '  <div class="tc-wrap">\n'
-            '    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>\n'
-            '    <nav class="tc-menu" id="tc-menu" aria-label="Main">' + ''.join(links) + f'<a class="tc-phone" href="be-a-guest.html"{cur_g}>Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>\n'
+            '    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="44" height="44" /><span class="tc-name"><b>This or That</b> <span>with Bhartendra</span></span></a>\n'
+            '    <nav class="tc-menu" id="tc-menu" aria-label="Main">' + ''.join(links) + f'<a class="tc-phone" href="be-a-guest.html"{cur_g}>Be a guest</a><a class="tc-phone" href="index.html#search">Search</a><a class="tc-tiny" href="money-person.html"{cur_h}>Talk to a human</a></nav>\n'
             '    <a class="tc-find" href="index.html#search" aria-label="Search the site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg></a>\n'
             f'    <a class="tc-guest" href="be-a-guest.html"{cur_g}>Be a guest</a>\n'
             f'    <a class="tc-human" href="money-person.html"{cur_h}>Talk to a human</a>\n'
@@ -46,7 +46,7 @@ FOOTER = '''<footer class="tc-foot">
   <div class="tc-wrap">
     <div class="tc-fcols">
       <div>
-        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="44" height="44" /><span class="tc-name"><b>This or That</b> <span>with Bhartendra</span></span></a>
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>

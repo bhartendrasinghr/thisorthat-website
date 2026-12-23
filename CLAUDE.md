@@ -30,7 +30,7 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 
 **Typography (since the Dec 2026 fintech redesign):**
 - One family for everything: **Hanken Grotesk**. Headings 700, buttons and links 600, body 400. `font-serif`, `font-display`, `font-mono` and `font-script` all map to it, so older class names keep working.
-- **Bricolage Grotesque** is for the ThisOrThat wordmark only.
+- **Bricolage Grotesque** is for the "This or That" wordmark only. Beside the logo the name is always the full "This or That with Bhartendra", on two lines (`.tc-name`).
 
 **Design rules:**
 - White page, `#F7F7F5` for a second surface, `#E5E4E0` hairlines, `#5C5A54` for quiet text. No cream.
