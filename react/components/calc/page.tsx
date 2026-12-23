@@ -23,6 +23,12 @@ const TOOLS = {
   "calc-rentbuy.html": ["Rent vs Buy", "Both paths, with stamp duty and upkeep counted"],
   "calc-prepay.html": ["Home Loan Prepayment", "What paying early saves in interest and years"],
   "calc-lifestyle.html": ["Lifestyle Inflation", "How much of each raise you kept"],
+  "calc-rule72.html": ["Rule of 72", "How many years money takes to double at any rate"],
+  "calc-sip-reality.html": ["The SIP Reality Check", "The worst, average and best a Sensex SIP has done"],
+  "calc-crore-ladder.html": ["The Crore Ladder", "What each crore asks for, by years and rate"],
+  "asset-allocator.html": ["Asset mix explorer", "What a split across equity, debt, gold and cash holds"],
+  "calc-mf-portfolio.html": ["Equity fund mix explorer", "What a mix of fund categories holds underneath"],
+  "asset-classes.html": ["Asset classes", "What each kind of asset is, and how it behaves"],
 } as const;
 export type Tool = keyof typeof TOOLS;
 
@@ -35,7 +41,7 @@ export function CalcPage({ file, title, intro, limits, next, children }: {
   limits: string; next: Tool[]; children: ReactNode;
 }) {
   return (
-    <SitePage file={file} disclaimer={`This calculator is an illustration for education only. ${limits} ${EDUCATION}`}>
+    <SitePage file={file} disclaimer={`This page is an illustration for education only. ${limits} ${EDUCATION}`}>
       <section className="bg-linear-to-b from-tint to-background">
         <div className="shell pt-12 pb-10 sm:pt-16">
           <h1 className="max-w-[20ch] text-[clamp(40px,6vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">{title}</h1>
