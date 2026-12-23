@@ -327,7 +327,9 @@
       ['q', 'funds', null]
     ];
     SURFACES.forEach(function (s) {
-      var input = document.getElementById(s[0]);
+      // React search fields own their id, so they carry data-search instead.
+      var input = document.getElementById(s[0]) ||
+        document.querySelector('[data-search="' + s[0] + '"]');
       if (!input) return;
       var timer = null, last = '';
       input.addEventListener('input', function () {
