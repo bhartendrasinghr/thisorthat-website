@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><!-- Google tag (gtag.js) -->
+<!doctype html><html lang="en"><head><meta charset=utf8><!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QDF1DKH66W"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -71,12 +71,6 @@
   --hand:"Caveat","Comic Sans MS",cursive;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#17160F; --grid:#24221B; --card:#211F18; --ink:#F2EFE6; --muted:#A8A396;
-  --mari:#FFC21F; --blue:#6FA2F2; --red:#FF6B66; --green:#5CC28E; --shadow:#000; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --paper:#17160F; --grid:#24221B; --card:#211F18; --ink:#F2EFE6; --muted:#A8A396;
-  --mari:#FFC21F; --blue:#6FA2F2; --red:#FF6B66; --green:#5CC28E; --shadow:#000; color-scheme:dark}
 body{background:var(--paper);color:var(--ink);font-family:var(--display);
   background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
 .wrap{max-width:1060px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
@@ -136,6 +130,37 @@ td button:focus-visible{outline:3px solid var(--mari)}
 .hand{font-family:var(--hand);font-size:24px;color:var(--red)}
 @media (max-width:520px){.bar{grid-template-columns:90px 1fr 56px}.stat .v{font-size:30px}}
 @media (prefers-reduced-motion:no-preference){.track i{transition:width .5s ease}}
+/* fintech look, Dec 2026: overrides the notebook styles above */
+:root{--paper:#fff;--grid:#E5E4E0;--card:#fff;--muted:#5C5A54;--red:#C01D1A;--shadow:transparent;--display:"Hanken Grotesk",system-ui,sans-serif;--hand:var(--display);--mono:var(--display)}
+body{background-image:none}
+.eyebrow,.search label,.stat .k,th{letter-spacing:0!important;text-transform:none!important;font-size:13px;font-weight:600;color:var(--muted)}
+h1{font-weight:700;letter-spacing:-.03em;line-height:1.08}
+.box{border:1px solid var(--grid);border-radius:16px;box-shadow:none;overflow:hidden}
+.search{padding:24px;overflow:visible}
+#q{font-weight:500;font-size:18px;border:1px solid #85827A;border-radius:12px}
+#q:focus{outline:2px solid var(--blue);outline-offset:2px}
+#sug{border:1px solid var(--grid);border-radius:12px;box-shadow:0 8px 24px rgba(26,24,19,.1)}
+#sug li button:hover,#sug li button:focus-visible{background:#EAF1FC}
+.chip,.amt{border:1px solid var(--grid);border-radius:10px;font-weight:500;padding:8px 12px}
+.chip:hover{background:#F7F7F5}
+.chip:focus-visible,.amt:focus-visible{background:#EAF1FC;outline:2px solid var(--blue)}
+.amt[aria-pressed="true"]{background:#EAF1FC;color:var(--blue);border-color:var(--blue);font-weight:600}
+.rhead{background:#fff;border-bottom:1px solid var(--grid);padding:20px 24px}
+.rhead h2,.stat .v,.sum .v{font-weight:700;letter-spacing:-.02em}
+.rhead .meta{color:var(--muted)}
+.stat{border-right:0;border-bottom:1px solid var(--grid);padding:20px 24px}
+.stat .v{font-size:30px}.sum .v{font-size:32px}.sum{padding:20px}
+.bars{padding:20px 24px 8px}
+.track{height:12px;border:0;border-radius:4px;background:#F0EFEC}
+.track i{border-radius:4px}
+.verdict{padding:12px 24px 24px}
+.stamp{font-size:15px;font-weight:600;border:0;padding:0;transform:none}
+.verdict p{font-size:17px;color:var(--ink)}
+.lbar{border-bottom:1px solid var(--grid);padding:20px 24px}
+select{font-weight:500;border:1px solid #85827A;border-radius:10px;padding:8px 10px}
+th{border-bottom:1px solid var(--grid)}
+tr:hover td{background:#F7F7F5}
+th:first-child,td:first-child{padding-left:24px}
 </style>
 <header class="tc-top">
   <div class="tc-wrap">
@@ -150,19 +175,19 @@ td button:focus-visible{outline:3px solid var(--mari)}
 <div class="wrap">
   <header>
     <div class="eyebrow">This or That with Bhartendra · IPO data</div>
-    <h1>How did your IPO <mark>really</mark> do?</h1>
+    <h1>How did your IPO really do?</h1>
     <p class="lede">Every mainboard IPO listed on NSE from February 2016 to October 2026: 541 in all. Look one up to see its listing day, its return since the issue price, and how the same money would have done in the Nifty 50 over the same period.</p>
   </header>
 
   <section class="box search" aria-label="Find an IPO">
-    <label for="q">TYPE A COMPANY OR NSE SYMBOL</label>
+    <label for="q">Company name or NSE symbol</label>
     <div class="field">
       <input id="q" type="search" autocomplete="off" placeholder="e.g. LIC, Zomato, Tata Technologies" aria-controls="sug">
       <ul id="sug" hidden></ul>
     </div>
     <div class="chips" id="chips"></div>
     <div style="border-top:1px dashed var(--grid);margin-top:4px;padding-top:12px">
-      <label class="eyebrow" style="display:block;margin-bottom:6px">AND IF YOU PUT IN</label>
+      <label class="eyebrow" style="display:block;margin-bottom:6px">If you had put in</label>
       <div class="amtrow">
         <button class="amt" data-amt="10000" aria-pressed="true">&#8377;10,000</button>
         <button class="amt" data-amt="25000" aria-pressed="false">&#8377;25,000</button>
@@ -230,8 +255,8 @@ function show(row) {
       <div class="stat"><div class="k">Per year</div><div class="v ${cls(cagr)}">${y >= 1 && cagr != null ? pct(cagr, 1) : "–"}</div><div class="n">${y >= 1 ? "annualised, since issue" : "listed under a year ago"}</div></div>
       <div class="stat"><div class="k">If bought on day 1</div><div class="v ${cls(rfl)}">${pct(rfl)}</div><div class="money ${cls(rfl)}">${money(rfl)}</div><div class="n">from listing-day close</div></div>
     </div>
-    <div class="bars">${bar("This IPO", ret, ret >= 0 ? "var(--blue)" : "var(--red)")}${bar("Nifty 50", nr, "var(--mari)")}</div>
-    <div class="verdict"><span class="stamp ${beat ? "pos" : "neg"}">${beat ? "BEAT THE NIFTY" : "LAGGED THE NIFTY"}</span>
+    <div class="bars">${bar("This IPO", ret, ret >= 0 ? "var(--blue)" : "var(--red)")}${bar("Nifty 50", nr, "#85827A")}</div>
+    <div class="verdict"><span class="stamp ${beat ? "pos" : "neg"}">${beat ? "Beat the Nifty" : "Lagged the Nifty"}</span>
       <p>${beat ? `Ahead of the index by ${Math.abs(gap).toFixed(0)} percentage points.` : `Behind the index by ${Math.abs(gap).toFixed(0)} percentage points.`}${y < 1 ? " Early days: under a year old." : ""}</p></div>`;
   $("q").value = name; $("sug").hidden = true;
   try { localStorage.setItem("ipo-last", sym); } catch (e) {}

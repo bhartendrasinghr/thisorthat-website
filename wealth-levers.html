@@ -132,14 +132,14 @@
           <div class="mt-3 space-y-3 text-sm">
             <div class="flex items-center justify-between gap-2">
               <span class="text-ink/70">Invests ₹</span>
-              <input id="a-monthly" type="text" value="5,000" inputmode="text" class="editable-num tab-num font-bold text-thisblue w-20 text-right" />
+              <input aria-label="Adhiraj: monthly amount" id="a-monthly" type="text" value="5,000" inputmode="text" class="editable-num tab-num font-bold text-thisblue w-20 text-right" />
               <span class="text-ink/70">/mo</span>
             </div>
             <div class="flex items-center justify-between gap-2">
               <span class="text-ink/70">From age</span>
-              <input id="a-start" type="text" value="25" inputmode="numeric" class="editable-num tab-num font-bold text-thisblue w-10 text-right" />
+              <input aria-label="Adhiraj: starting age" id="a-start" type="text" value="25" inputmode="numeric" class="editable-num tab-num font-bold text-thisblue w-10 text-right" />
               <span class="text-ink/70">to</span>
-              <input id="a-stop" type="text" value="60" inputmode="numeric" class="editable-num tab-num font-bold text-thisblue w-10 text-right" />
+              <input aria-label="Adhiraj: stopping age" id="a-stop" type="text" value="60" inputmode="numeric" class="editable-num tab-num font-bold text-thisblue w-10 text-right" />
             </div>
           </div>
         </div>
@@ -153,14 +153,14 @@
           <div class="mt-3 space-y-3 text-sm">
             <div class="flex items-center justify-between gap-2">
               <span class="text-ink/70">Invests ₹</span>
-              <input id="b-monthly" type="text" value="5,000" inputmode="text" class="editable-num tab-num font-bold text-thatred w-20 text-right" />
+              <input aria-label="Ananya: monthly amount" id="b-monthly" type="text" value="5,000" inputmode="text" class="editable-num tab-num font-bold text-thatred w-20 text-right" />
               <span class="text-ink/70">/mo</span>
             </div>
             <div class="flex items-center justify-between gap-2">
               <span class="text-ink/70">From age</span>
-              <input id="b-start" type="text" value="35" inputmode="numeric" class="editable-num tab-num font-bold text-thatred w-10 text-right" />
+              <input aria-label="Ananya: starting age" id="b-start" type="text" value="35" inputmode="numeric" class="editable-num tab-num font-bold text-thatred w-10 text-right" />
               <span class="text-ink/70">to</span>
-              <input id="b-stop" type="text" value="60" inputmode="numeric" class="editable-num tab-num font-bold text-thatred w-10 text-right" />
+              <input aria-label="Ananya: stopping age" id="b-stop" type="text" value="60" inputmode="numeric" class="editable-num tab-num font-bold text-thatred w-10 text-right" />
             </div>
           </div>
         </div>
@@ -169,7 +169,7 @@
       <!-- Shared return -->
       <div class="mt-4 flex items-center gap-2 text-sm text-ink/70">
         <span>Both earn</span>
-        <input id="race-return" type="text" value="11.0" inputmode="decimal" class="editable-num tab-num font-bold text-ink w-12 text-right" />
+        <input aria-label="Return, earned per year" id="race-return" type="text" value="11.0" inputmode="decimal" class="editable-num tab-num font-bold text-ink w-12 text-right" />
         <span>% a year</span>
         <span class="text-ink/40 text-xs ml-1">(same market, so this race is only about time)</span>
       </div>
@@ -237,26 +237,26 @@
           <div class="flex justify-between items-baseline">
             <label class="text-sm font-semibold text-ink">Save, invest per month</label>
             <div class="flex items-baseline gap-1"><span class="text-ink/60 text-sm">₹</span>
-              <input id="m-save" type="text" value="10,000" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" /></div>
+              <input aria-label="Save, invest per month" id="m-save" type="text" value="10,000" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" /></div>
           </div>
-          <input id="s-save" type="range" min="500" max="200000" step="500" value="10000" class="w-full mt-2" />
+          <input aria-label="Save, invest per month" id="s-save" type="range" min="500" max="200000" step="500" value="10000" class="w-full mt-2" />
         </div>
         <div>
           <div class="flex justify-between items-baseline">
             <label class="text-sm font-semibold text-ink">Return, earned per year</label>
             <div class="flex items-baseline gap-1">
-              <input id="m-ret" type="text" value="11.0" inputmode="decimal" class="editable-num tab-num text-lg font-bold text-thisblue w-12 text-right" /><span class="text-ink/60 text-sm">%</span></div>
+              <input aria-label="Return, earned per year" id="m-ret" type="text" value="11.0" inputmode="decimal" class="editable-num tab-num text-lg font-bold text-thisblue w-12 text-right" /><span class="text-ink/60 text-sm">%</span></div>
           </div>
-          <input id="s-ret" type="range" min="1" max="18" step="0.5" value="11" class="w-full mt-2" />
+          <input aria-label="Return, earned per year" id="s-ret" type="range" min="1" max="18" step="0.5" value="11" class="w-full mt-2" />
           <div class="text-[11px] text-navy/55 mt-1">FD ~6% · balanced ~9% · equity ~12% long-run</div>
         </div>
         <div>
           <div class="flex justify-between items-baseline">
             <label class="text-sm font-semibold text-ink">Time, years invested</label>
             <div class="flex items-baseline gap-1">
-              <input id="m-yrs" type="text" value="25" inputmode="numeric" class="editable-num tab-num text-lg font-bold text-thisblue w-12 text-right" /><span class="text-ink/60 text-sm">yrs</span></div>
+              <input aria-label="Time, years invested" id="m-yrs" type="text" value="25" inputmode="numeric" class="editable-num tab-num text-lg font-bold text-thisblue w-12 text-right" /><span class="text-ink/60 text-sm">yrs</span></div>
           </div>
-          <input id="s-yrs" type="range" min="1" max="45" step="1" value="25" class="w-full mt-2" />
+          <input aria-label="Time, years invested" id="s-yrs" type="range" min="1" max="45" step="1" value="25" class="w-full mt-2" />
         </div>
       </div>
 

@@ -33,14 +33,14 @@ input[type="range"].mt-2 { margin-top: -4px; }   /* 8px  - 12px */
 input[type="range"].mt-3 { margin-top: 0; }      /* 12px - 12px */
 input[type="range"]::-webkit-slider-runnable-track {
   height: 8px;
-  background: #E1DDD1;
+  background: #E5E4E0;
   border-radius: 999px;
 }
 /* Centre a 32px thumb on an 8px track: (8 - 32) / 2. */
 input[type="range"]::-webkit-slider-thumb { margin-top: -12px; }
 input[type="range"]::-moz-range-track {
   height: 8px;
-  background: #E1DDD1;
+  background: #E5E4E0;
   border-radius: 999px;
 }
 
@@ -73,16 +73,13 @@ input[type="range"]:focus-visible {
 }
 #tool-bar[data-show="1"] { transform: translateY(0); }
 #tool-bar .tool-bar-label {
-  font-size: 10.5px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: rgba(252, 251, 248, 0.55);
+  font-size: 13px;
+    color: #C9C3B5;
   font-weight: 600;
   line-height: 1.2;
 }
 #tool-bar .tool-bar-value {
-  font-family: 'Bricolage Grotesque', Georgia, serif;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 22px;
   line-height: 1.15;
   color: #FFC21F;

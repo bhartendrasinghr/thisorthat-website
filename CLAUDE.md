@@ -12,11 +12,11 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 **Big idea:** Deep, honest conversations about money with the people who run India's money. Never frame the show as either/or (owner's rule, Dec 2026).
 
 **Colors** (use brand names; legacy `navy`/`mustard`/`alert` are aliases mapped to these):
-- **Marigold** #FFC21F — the stage; brand moments only (headers, hero cards). Class: `bg-marigold` or legacy `bg-mustard`
+- **Marigold** #FFC21F — the brand accent; rare, see Design rules. Class: `bg-marigold` or legacy `bg-mustard`
 - **This-blue** #0249B1 — "This" side; the ONE primary action per view (CTAs, links). Class: `bg-thisblue` or legacy `bg-navy`
 - **That-red** #FF302D — "That" side; rare counter accent. Class: `bg-thatred` or legacy `bg-alert`
-- **Warm paper** #FCFBF8 — background. Class: `bg-warmpaper` or legacy `bg-cream`
-- **Paper-2** #F6F4EE — secondary surface. Class: `bg-warmpaper-2` or legacy `bg-paper`
+- **Page** #FFFFFF — background. Class: `bg-warmpaper` or legacy `bg-cream`
+- **Surface** #F7F7F5 — secondary surface. Class: `bg-warmpaper-2` or legacy `bg-paper`
 - **Ink** #1A1813 — primary text. Class: `text-ink` or legacy `text-navy-ink`
 - **Gain/Loss** #1F8A5B / #E0211E — numbers only, always with +/− sign
 
@@ -26,19 +26,23 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - `text-loss` #E0211E passes at 4.61:1. `that-red` #FF302D is 3.55:1, so it is for graphics and large type only, never small text.
 - #D99B00 and #FFC21F remain correct for **borders, backgrounds and chart fills**. The restriction is text only.
 
-**Typography:**
-- Display: **Bricolage Grotesque** 700–800 (was Fraunces) — `font-serif` or `font-display`
-- UI / body: **Hanken Grotesk** 400–700 (was Inter) — `font-sans`
-- Numbers: **IBM Plex Mono** — `font-mono`
-- Script accent: **Caveat** — `font-script` (use for "or" / margin notes only)
+**Typography (since the Dec 2026 fintech redesign):**
+- One family for everything: **Hanken Grotesk**. Headings 700, buttons and links 600, body 400. `font-serif`, `font-display`, `font-mono` and `font-script` all map to it, so older class names keep working.
+- **Bricolage Grotesque** is for the ThisOrThat wordmark only.
 
-**Rules:**
-- One blue primary per view; marigold is for brand moments only, never for text background
-- Never put white text on marigold (fails AA contrast)
-- Numbers always in mono, always with thousands separators (Indian system: 1,20,000)
-- Headlines in sentence case (not Title Case)
-- 8px grid for spacing (8/16/24/32/48/64)
-- Radii: sm 6px · md 12px · lg 18px · xl 36px
+**Design rules:**
+- White page, `#F7F7F5` for a second surface, `#E5E4E0` hairlines, `#5C5A54` for quiet text. No cream.
+- Each area has one soft tint, used at the top of its pages (fading to white) and for its band on the homepage: Funds, Tools and general pages `#E6EFFD`, Research `#E2F3E9`, Conversations `#FFF0C2`, Learn `#FDEAE3`. Set by `data-area` on the header (build/chrome.py). Don't use a tint outside its area.
+- The homepage calculator's answer is a solid this-blue panel with a marigold growth area.
+- This-blue marks actions, links, the current choice and the main line on a chart. One solid blue button per view.
+- Marigold is rare: the logo, the "today" dot and the calculator's growth area on charts, and one closing panel on the homepage. Never white text on it.
+- Answer panels on tool pages are ink, whatever the verdict. The words carry the verdict.
+- A panel has a hairline edge or a tint, not a coloured border, a shadow or a blur. Radii: controls 10px, panels 16px.
+- No small label above a heading on new pages, no pills as decoration, no emoji as icons, no pulsing dots.
+- Numbers use lining tabular figures and Indian separators (1,20,000). Headlines in sentence case.
+- Text is at least 13px and passes 4.5:1 contrast. Every field has a label.
+- 8px spacing grid.
+- Shared styles: `site-chrome.css` (header, footer), `site-body.css` (inner pages), `tailwind.config.js`. The homepage carries its own styles and must not load `tw.css`.
 
 **Voice (warm AND sharp — locked in July 2026, applies to ALL copy):**
 - On the reader's side, never across the table. "A friend who has their life sorted, helping you get there" — not "a smart person correcting you."

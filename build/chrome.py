@@ -14,9 +14,9 @@ SKIP = {'index.html', 'home-preview.html', 'brand.html'}
 
 SECTIONS = [
     ('Funds', 'funds.html', r'^(funds|category-compass)\.html$'),
-    ('Conversations', 'episodes.html', r'^(episodes|episode-detail|ep-.*|guests|guest-detail|quiet-army)\.html$'),
-    ('Research', 'index.html#research', r'^(market-pulse|mf-pulse|ipo-checker|ipo-tracker|articles|article-detail|feed)\.html$'),
     ('Tools', 'calculators.html', r'^(calculators|calc-.*|asset-allocator)\.html$'),
+    ('Research', 'index.html#research', r'^(market-pulse|mf-pulse|ipo-checker|ipo-tracker|articles|article-detail|feed)\.html$'),
+    ('Conversations', 'episodes.html', r'^(episodes|episode-detail|ep-.*|guests|guest-detail|quiet-army)\.html$'),
     ('Learn', 'index.html#learn', r'^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)\.html$'),
 ]
 
@@ -24,18 +24,21 @@ STUBS = ('<span hidden aria-hidden="true"><button id="mobile-menu-toggle" type="
          '<span id="icon-open"></span><span id="icon-close"></span></span><div id="mobile-menu" hidden></div>')
 
 def header(name):
-    links = []
+    links, area = [], 'home'
     for t, h, rx in SECTIONS:
         cur = ' aria-current="page"' if re.match(rx, name) else ''
+        if cur:
+            area = t.lower()   # site-body.css gives each area its own tint
         links.append(f'<a href="{h}"{cur}>{t}</a>')
     cur_g = ' aria-current="page"' if name == 'be-a-guest.html' else ''
     cur_h = ' aria-current="page"' if name == 'money-person.html' else ''
-    return ('<header class="tc-top">\n  <div class="tc-wrap">\n'
+    return (f'<header class="tc-top" data-area="{area}">\n'
+            '  <div class="tc-wrap">\n'
             '    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>\n'
             '    <nav class="tc-menu" id="tc-menu" aria-label="Main">' + ''.join(links) + f'<a class="tc-phone" href="be-a-guest.html"{cur_g}>Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>\n'
+            '    <a class="tc-find" href="index.html#search" aria-label="Search the site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13.2 13.2 3.8 3.8"/></svg></a>\n'
             f'    <a class="tc-guest" href="be-a-guest.html"{cur_g}>Be a guest</a>\n'
             f'    <a class="tc-human" href="money-person.html"{cur_h}>Talk to a human</a>\n'
-            '    <a class="tc-find" href="index.html#search">Search</a>\n'
             '    <button class="tc-burger" type="button" id="tc-burger" aria-expanded="false" aria-controls="tc-menu">Menu</button>\n'
             '  </div>\n</header>' + STUBS)
 
@@ -105,7 +108,7 @@ def apply(path):
             band = ('<section class="tc-disc"><div class="tc-wrap">' +
                     ''.join(f'<p>{n}</p>' for n in notes) + '</div></section>\n') if notes else ''
         s = s[:f.start()] + band + FOOTER + s[f.end():]
-    # mark the opening panel so site-body.css can give it the homepage's marigold stage
+    # mark the opening panel so site-body.css can give it the page heading style
     s = s.replace(' data-tc-hero', '')
     h = s.find('</header>')
     win = s[h:h+4000]
@@ -116,6 +119,16 @@ def apply(path):
             at = h + hm.start(1)
             s = s[:at] + ' data-tc-hero' + s[at:]
             break
+    # one main landmark per page, so a screen reader can jump past the header
+    if '<main' not in s:
+        a = s.find('</header>') + len('</header>')
+        if s.startswith(STUBS, a):
+            a += len(STUBS)
+        z = s.find('<section class="tc-disc">', a)
+        if z < 0:
+            z = s.find('<footer class="tc-foot">', a)
+        if z > 0:
+            s = s[:a] + '\n<main id="main">' + s[a:z] + '</main>\n' + s[z:]
     if 'site-body.css' not in s:
         s = s.replace('</head>', '<link rel="stylesheet" href="site-body.css" />\n</head>', 1)
     if 'site-chrome.css' not in s:

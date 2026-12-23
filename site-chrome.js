@@ -1,1 +1,3 @@
 (function(){var b=document.getElementById('tc-burger'),m=document.getElementById('tc-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));});})();
+/* wide tables scroll sideways: let the keyboard reach them */
+(function(){function f(){[].forEach.call(document.querySelectorAll('.scroller,.overflow-x-auto'),function(e){if(e.scrollWidth>e.clientWidth&&!e.hasAttribute('tabindex')){e.tabIndex=0;e.setAttribute('role','region');e.setAttribute('aria-label','Table, scrolls sideways');}});}window.addEventListener('load',function(){setTimeout(f,400);});window.addEventListener('resize',f);})();

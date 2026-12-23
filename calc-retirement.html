@@ -137,7 +137,7 @@
             <span class="text-navy/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-age" type="range" min="20" max="65" value="30" class="w-full mt-2" />
+        <input aria-label="Your age today" id="in-age" type="range" min="20" max="65" value="30" class="w-full mt-2" />
       </div>
 
       <div>
@@ -148,7 +148,7 @@
             <span class="text-navy/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-ret" type="range" min="40" max="75" value="60" class="w-full mt-2" />
+        <input aria-label="Retirement age" id="in-ret" type="range" min="40" max="75" value="60" class="w-full mt-2" />
       </div>
 
       <div>
@@ -159,7 +159,7 @@
             <span class="text-navy/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-life" type="range" min="60" max="100" value="85" class="w-full mt-2" />
+        <input aria-label="Expected lifespan" id="in-life" type="range" min="60" max="100" value="85" class="w-full mt-2" />
       </div>
 
       <div>
@@ -170,7 +170,7 @@
             <input type="text" id="lbl-exp" value="50,000" inputmode="text" class="editable-num tab-num text-lg font-bold text-navy w-24 text-right" />
           </div>
         </div>
-        <input id="in-exp" type="range" min="20000" max="500000" step="5000" value="50000" class="w-full mt-2" />
+        <input aria-label="Monthly expenses today" id="in-exp" type="range" min="20000" max="500000" step="5000" value="50000" class="w-full mt-2" />
       </div>
 
       <div>
@@ -181,7 +181,7 @@
             <input type="text" id="lbl-cur" value="0" inputmode="numeric" class="editable-num tab-num text-lg font-bold text-navy w-24 text-right" />
           </div>
         </div>
-        <input id="in-cur" type="range" min="0" max="50000000" step="100000" value="0" class="w-full mt-2" />
+        <input aria-label="Current investment corpus" id="in-cur" type="range" min="0" max="50000000" step="100000" value="0" class="w-full mt-2" />
         <div class="text-[11px] text-navy/50 mt-1">Tip: type "5L" or "1.5Cr", both work.</div>
       </div>
 
@@ -196,7 +196,7 @@
                 <span class="text-navy-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-inf" type="range" min="3" max="10" step="0.5" value="6" class="w-full mt-1" />
+            <input aria-label="Inflation rate" id="in-inf" type="range" min="3" max="10" step="0.5" value="6" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
@@ -206,7 +206,7 @@
                 <span class="text-navy-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-pre" type="range" min="6" max="16" step="0.5" value="12" class="w-full mt-1" />
+            <input aria-label="Return before retirement (equity-heavy)" id="in-pre" type="range" min="6" max="16" step="0.5" value="12" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
@@ -216,7 +216,7 @@
                 <span class="text-navy-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-post" type="range" min="5" max="12" step="0.5" value="8" class="w-full mt-1" />
+            <input aria-label="Return after retirement (conservative)" id="in-post" type="range" min="5" max="12" step="0.5" value="8" class="w-full mt-1" />
           </div>
         </div>
       </details>

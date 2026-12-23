@@ -29,7 +29,7 @@ module.exports = {
         thisblue:  { DEFAULT: '#0249B1', 700: '#013580' },
         thatred:   { DEFAULT: '#FF302D', 700: '#B4231F' },
         ink:       { DEFAULT: '#1A1813', 2: '#2C2A23', 3: '#57534A' },
-        warmpaper: { DEFAULT: '#FCFBF8', 2: '#F6F4EE', 3: '#E1DDD1', 4: '#8A8275' },
+        warmpaper: { DEFAULT: '#FFFFFF', 2: '#F7F7F5', 3: '#E5E4E0', 4: '#85827A' },
 
         // Accessible text tokens. The brand gold #D99B00 is 2.35:1 on warm
         // paper and fails AA for small text; these are the ones for type.
@@ -43,15 +43,15 @@ module.exports = {
         navy:    { DEFAULT: '#0249B1', deep: '#013580', ink: '#1A1813' },
         mustard: { DEFAULT: '#FFC21F', soft: '#FFD15C', deep: '#D99B00' },
         alert:   '#FF302D',
-        cream:   '#FCFBF8',
-        paper:   '#F6F4EE',
+        cream:   '#FFFFFF',
+        paper:   '#F7F7F5',
 
         // ── The homepage's own set, kept because only it uses them ──────
-        surf: '#F6F4EE',
+        surf: '#F7F7F5',
         body: '#57534A',
-        meta: '#7A7368',
-        line: '#E1DDD1',
-        edge: '#8E8574',
+        meta: '#5C5A54',
+        line: '#E5E4E0',
+        edge: '#85827A',
         dark: '#16150F',
         gold: '#8F6600',
       },
@@ -61,10 +61,10 @@ module.exports = {
       },
       fontFamily: {
         sans:    ['Hanken Grotesk', 'system-ui', 'sans-serif'],
-        serif:   ['Bricolage Grotesque', 'Georgia', 'serif'],
-        display: ['Bricolage Grotesque', 'Georgia', 'serif'],
-        mono:    ['IBM Plex Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
-        script:  ['Caveat', 'cursive'],
+        serif:   ['Hanken Grotesk', 'system-ui', 'sans-serif'],
+        display: ['Hanken Grotesk', 'system-ui', 'sans-serif'],
+        mono:    ['Hanken Grotesk', 'system-ui', 'sans-serif'],
+        script:  ['Hanken Grotesk', 'system-ui', 'sans-serif'],
       },
     },
   },

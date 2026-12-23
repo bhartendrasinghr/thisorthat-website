@@ -192,7 +192,7 @@
 
 <!-- segments -->
 <section class="bg-warmpaper-2 border-y border-warmpaper-3 py-14">
-  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 [&>*]:min-w-0">
     <div>
       <div class="kicker">What the industry holds</div>
       <h2 class="font-display font-extrabold text-[clamp(24px,3vw,32px)] mt-3">Assets by kind of fund</h2>
@@ -597,7 +597,7 @@ Promise.all([
       monthLabel(firstPos.m) + ' has not broken once, through every fall in between.';
     barSeries(hist.map(function(r){ return {m:r.m, v:r.equity}; }), $('streak'), {
       dark:true, px:200,
-      color:function(r){ return r.v >= 0 ? '#FFC21F' : '#FF302D'; },
+      color:function(r){ return r.v >= 0 ? '#0249B1' : '#E0211E'; },
       label:'Net inflow into equity mutual funds, every month from ' +
             monthLabel(hist[0].m) + ' to ' + monthLabel(hist[hist.length-1].m)
     });

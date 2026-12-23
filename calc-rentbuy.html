@@ -115,7 +115,7 @@
             <input type="text" id="lbl-price" value="1 Cr" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" />
           </div>
         </div>
-        <input id="in-price" type="range" min="2000000" max="100000000" step="500000" value="10000000" class="w-full mt-2" />
+        <input aria-label="House price" id="in-price" type="range" min="2000000" max="100000000" step="500000" value="10000000" class="w-full mt-2" />
         <div class="text-[11px] text-navy/55 mt-1">All-in price. Tip: type "1Cr" or "1,00,00,000".</div>
       </div>
 
@@ -127,7 +127,7 @@
             <input type="text" id="lbl-down" value="20 L" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" />
           </div>
         </div>
-        <input id="in-down" type="range" min="0" max="50000000" step="50000" value="2000000" class="w-full mt-2" />
+        <input aria-label="Down payment" id="in-down" type="range" min="0" max="50000000" step="50000" value="2000000" class="w-full mt-2" />
       </div>
 
       <div>
@@ -138,7 +138,7 @@
             <input type="text" id="lbl-rent" value="35,000" inputmode="text" class="editable-num tab-num text-lg font-bold text-thisblue w-24 text-right" />
           </div>
         </div>
-        <input id="in-rent" type="range" min="5000" max="500000" step="1000" value="35000" class="w-full mt-2" />
+        <input aria-label="Equivalent monthly rent" id="in-rent" type="range" min="5000" max="500000" step="1000" value="35000" class="w-full mt-2" />
         <div class="text-[11px] text-navy/55 mt-1">What you'd pay to rent the same house today. (Rent grows 6%/yr.)</div>
       </div>
 
@@ -150,7 +150,7 @@
             <span class="text-ink/60 text-sm">yrs</span>
           </div>
         </div>
-        <input id="in-years" type="range" min="1" max="30" value="10" class="w-full mt-2" />
+        <input aria-label="Years you'll stay" id="in-years" type="range" min="1" max="30" value="10" class="w-full mt-2" />
         <div class="text-[11px] text-navy/55 mt-1">Buying breaks even somewhere between 7 and 12 years for most cities.</div>
       </div>
 
@@ -161,61 +161,61 @@
             <div class="flex justify-between items-baseline">
               <label class="text-xs font-medium text-ink/70">Loan rate</label>
               <div class="flex items-baseline">
-                <input type="text" id="lbl-loanrate" value="8.5" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
+                <input aria-label="Loan rate" type="text" id="lbl-loanrate" value="8.5" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
                 <span class="text-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-loanrate" type="range" min="6" max="14" step="0.25" value="8.5" class="w-full mt-1" />
+            <input aria-label="Loan rate" id="in-loanrate" type="range" min="6" max="14" step="0.25" value="8.5" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
               <label class="text-xs font-medium text-ink/70">Loan tenure</label>
               <div class="flex items-baseline">
-                <input type="text" id="lbl-loanyrs" value="20" inputmode="numeric" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
+                <input aria-label="Loan tenure" type="text" id="lbl-loanyrs" value="20" inputmode="numeric" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
                 <span class="text-ink/60 text-xs">yrs</span>
               </div>
             </div>
-            <input id="in-loanyrs" type="range" min="5" max="30" value="20" class="w-full mt-1" />
+            <input aria-label="Loan tenure" id="in-loanyrs" type="range" min="5" max="30" value="20" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
               <label class="text-xs font-medium text-ink/70">Property appreciation</label>
               <div class="flex items-baseline">
-                <input type="text" id="lbl-appr" value="5.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
+                <input aria-label="Property appreciation" type="text" id="lbl-appr" value="5.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
                 <span class="text-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-appr" type="range" min="0" max="15" step="0.5" value="5" class="w-full mt-1" />
+            <input aria-label="Property appreciation" id="in-appr" type="range" min="0" max="15" step="0.5" value="5" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
               <label class="text-xs font-medium text-ink/70">Equity return (if you rent)</label>
               <div class="flex items-baseline">
-                <input type="text" id="lbl-eqret" value="11.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
+                <input aria-label="Equity return (if you rent)" type="text" id="lbl-eqret" value="11.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
                 <span class="text-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-eqret" type="range" min="6" max="15" step="0.5" value="11" class="w-full mt-1" />
+            <input aria-label="Equity return (if you rent)" id="in-eqret" type="range" min="6" max="15" step="0.5" value="11" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
               <label class="text-xs font-medium text-ink/70">Stamp duty & registration</label>
               <div class="flex items-baseline">
-                <input type="text" id="lbl-stamp" value="7.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
+                <input aria-label="Stamp duty & registration" type="text" id="lbl-stamp" value="7.0" inputmode="decimal" class="editable-num tab-num text-sm font-bold text-ink w-10 text-right" />
                 <span class="text-ink/60 text-xs">%</span>
               </div>
             </div>
-            <input id="in-stamp" type="range" min="0" max="12" step="0.5" value="7" class="w-full mt-1" />
+            <input aria-label="Stamp duty & registration" id="in-stamp" type="range" min="0" max="12" step="0.5" value="7" class="w-full mt-1" />
           </div>
           <div>
             <div class="flex justify-between items-baseline">
               <label class="text-xs font-medium text-ink/70">Society + maintenance / month</label>
               <div class="flex items-baseline">
                 <span class="text-ink/60 text-xs">₹</span>
-                <input type="text" id="lbl-maint" value="5,000" inputmode="text" class="editable-num tab-num text-sm font-bold text-ink w-16 text-right" />
+                <input aria-label="Society + maintenance / month" type="text" id="lbl-maint" value="5,000" inputmode="text" class="editable-num tab-num text-sm font-bold text-ink w-16 text-right" />
               </div>
             </div>
-            <input id="in-maint" type="range" min="0" max="50000" step="500" value="5000" class="w-full mt-1" />
+            <input aria-label="Society + maintenance / month" id="in-maint" type="range" min="0" max="50000" step="500" value="5000" class="w-full mt-1" />
           </div>
         </div>
       </details>
