@@ -36,6 +36,14 @@ const shuffled = <T,>(list: readonly T[]) => {
 const momentHash = (x: Moment) => `#${x.v}.${x.t}`;
 const count = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`;
 
+function handedOver() {
+  try {
+    const typed = sessionStorage.getItem("ask-q");
+    sessionStorage.removeItem("ask-q");
+    return typed;
+  } catch { return null; }
+}
+
 function loadSearch() {
   if (window.AskSearch) return Promise.resolve(window.AskSearch);
   return new Promise<Search>((ok, fail) => {
@@ -247,7 +255,10 @@ export function AskTheShow({ episodes }: { episodes: Record<string, [number, str
       const moments = (all as Moment[]).filter((x) => episodes[x.v]);
       setData({ moments, roles, search, index: search.build(moments) });
       const shared = moments.find((x) => momentHash(x) === location.hash);
-      if (shared) setResult({ kind: "shared", asked: "", moments: [shared], id: Date.now() });
+      if (shared) { setResult({ kind: "shared", asked: "", moments: [shared], id: Date.now() }); return; }
+      // A question typed on the homepage. It is handed over in this tab only, never in the address.
+      const typed = handedOver();
+      if (typed) { setQ(typed); waiting.current = typed; }
     }).catch(() => { if (!off) setFailed(true); });
     return () => { off = true; };
   }, [episodes]);
@@ -292,9 +303,9 @@ export function AskTheShow({ episodes }: { episodes: Record<string, [number, str
       <MotionConfig reducedMotion="user">
         <section className="overflow-hidden bg-[#fff0c2]">
           <div className="shell pt-12 pb-14 sm:pt-16 sm:pb-20">
-            <h1 className="text-[clamp(52px,11vw,124px)] leading-[0.92] font-bold tracking-[-0.045em]">Ask the show</h1>
+            <h1 className="max-w-[11ch] text-[clamp(48px,9.5vw,112px)] leading-[0.94] font-bold tracking-[-0.045em]">What’s your money worry?</h1>
             <p className="mt-5 max-w-[46ch] text-lg text-[#3d3a32] sm:text-xl">
-              Got a money question? Our guests have probably talked about it. Ask, and hear the exact minute they did.
+              You’re not the only one with it. Type it here and hear what guests on our show said about it, from that exact minute.
             </p>
 
             <form onSubmit={submit} role="search" className="mt-8 max-w-[860px]">
