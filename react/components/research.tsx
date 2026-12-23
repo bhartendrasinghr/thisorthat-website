@@ -2,10 +2,13 @@ import { ArrowRight } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import { SitePage } from "@/components/site-page";
 
-/** The frame every Research page shares: green tint, one heading, one sentence of purpose. */
-export function ResearchPage({ file, title, intro, disclaimer, children }: { file: string; title: string; intro: string; disclaimer: string; children: ReactNode }) {
+const TINT = { research: "#e2f3e9", learn: "#fdeae3", conversations: "#fff0c2", general: "#e6effd" };
+type Frame = { file: string; title: ReactNode; intro: ReactNode; disclaimer: string; children: ReactNode };
+
+/** The frame every reading page shares: the area's tint, one heading, one sentence of purpose. */
+export function AreaPage({ area, file, title, intro, disclaimer, children }: Frame & { area: keyof typeof TINT }) {
   return (
-    <div className="contents" style={{ "--tint": "#e2f3e9" } as CSSProperties}>
+    <div className="contents" style={{ "--tint": TINT[area] } as CSSProperties}>
       <SitePage file={file} disclaimer={disclaimer}>
         <section className="bg-linear-to-b from-tint to-background">
           <div className="shell pt-12 pb-10 sm:pt-16">
@@ -18,6 +21,8 @@ export function ResearchPage({ file, title, intro, disclaimer, children }: { fil
     </div>
   );
 }
+
+export const ResearchPage = (p: Frame) => <AreaPage area="research" {...p} />;
 
 export function NotesAndNext({ title, notes, next }: { title: string; notes: [string, ReactNode][]; next: [string, string][] }) {
   return (

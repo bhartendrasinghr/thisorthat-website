@@ -10,7 +10,7 @@ export function SitePage({ file, disclaimer, children }: { file: string; disclai
       <link rel="stylesheet" href="/site-chrome.css" precedence="default" />
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-QDF1DKH66W" />
       <script dangerouslySetInnerHTML={{ __html: site.analytics }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: site.schema }} />
+      {site.schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: site.schema }} />}
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white">
         Skip to content
       </a>

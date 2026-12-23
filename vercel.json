@@ -380,6 +380,11 @@
       "permanent": false
     },
     {
+      "source": "/quiet-army",
+      "destination": "/quiet-army.html",
+      "permanent": false
+    },
+    {
       "source": "/terms",
       "destination": "/terms.html",
       "permanent": false
