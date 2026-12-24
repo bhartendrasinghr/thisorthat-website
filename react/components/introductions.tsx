@@ -134,11 +134,11 @@ export function Introductions({ people }: { people: Person[] }) {
                 <>
                   <div className="flex items-center gap-5"><Face p={p} className="size-28 shrink-0" /><div><h2 className="text-3xl font-bold tracking-tight">{p.name}</h2><p className="mt-1 text-muted-foreground">{p.firm}</p></div></div>
                   <dl className="num mt-6 border-t border-border">
-                    {[["Registered with AMFI as", p.sif ? "Mutual fund and SIF distributor" : "Mutual fund distributor"], ["ARN", p.reg], ["City", p.city], ["Assets they look after", p.assets], ["Families they serve", p.families]].filter(([, v]) => v).map(([k, v]) => (
+                    {[["Registered with AMFI as", p.sif ? "Mutual fund and SIF distributor" : "Mutual fund distributor"], ["ARN", p.reg], ["ARN held by", p.holder], ["City", p.city], ["Assets they look after", p.assets], ["Families they serve", p.families]].filter(([, v]) => v).map(([k, v]) => (
                       <div key={k} className="flex flex-wrap justify-between gap-x-6 border-b border-border py-3"><dt className="text-muted-foreground">{k}</dt><dd className="font-semibold">{v}</dd></div>
                     ))}
                   </dl>
-                  <p className="mt-3 mb-8"><a href="https://www.amfiindia.com/locate-your-nearest-mutual-fund-distributor-details" target="_blank" rel="noopener" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">Check this ARN on AMFI</a></p>
+                  <p className="mt-3 mb-8"><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">Check this ARN on AMFI</a></p>
                   <Talks key={p.slug} p={p} />
                 </>
               ) : (
