@@ -7,7 +7,9 @@ import { ShareButton } from "@/components/library/share-button";
 import { Newsletter } from "@/components/newsletter";
 import { TintPage } from "@/components/research";
 import { type Article, articleCards, articles, cards, episode, episodeHead, profiles } from "@/lib/library";
-import { guestHref, pageTitle } from "@/lib/library-text";
+import { guestHref } from "@/lib/library-text";
+
+const SITE = "https://thisorthatshow.in";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => cards().filter((e) => /^ep-.*\.html$/.test(e.href)).map((e) => e.href).concat(articles().map((a) => a.href)).map((href) => ({ slug: href.replace(/\.html$/, "") }));
@@ -18,7 +20,7 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params, url = `/${slug}.html`, a = article(slug);
   if (a) {
-    const title = pageTitle(a.title), description = a.excerpt, images = a.from?.thumb ?? "/og-image.png";
+    const { title, description } = a.search, images = a.from?.thumb ?? "/og-image.png";
     return {
       title, description, alternates: { canonical: url },
       openGraph: { title: a.title, description, url, siteName: "ThisOrThat with Bhartendra", type: "article", publishedTime: a.date, authors: a.author, images },
@@ -101,9 +103,9 @@ export default async function Page({ params }: Props) {
 
 function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
   const rest = articleCards().filter((x) => x.slug !== a.slug), next = [...rest.filter((x) => x.topic === a.topic), ...rest.filter((x) => x.topic !== a.topic)].slice(0, 3);
-  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.excerpt, datePublished: a.date, author: { "@type": "Person", name: a.author }, publisher: { "@type": "Organization", name: "ThisOrThat with Bhartendra", url: "https://thisorthatshow.in" }, mainEntityOfPage: `https://thisorthatshow.in/${a.href}`, ...(a.from && { image: a.from.thumb }) };
+  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.search.description, datePublished: a.date, author: { "@type": "Person", name: a.author, url: `${SITE}/about.html` }, publisher: { "@type": "Organization", "@id": `${SITE}/#org`, name: "This or That with Bhartendra", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/logo.png` } }, mainEntityOfPage: `${SITE}/${a.href}`, ...(a.from && { image: a.from.thumb, isBasedOn: `${SITE}/${a.from.href}` }) };
   return (
-    <TintPage area="learn" file="article-detail.html" disclaimer="This article is for education only. It is the writer's view, not investment advice or a recommendation. Figures are illustrations, not promises. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.">
+    <TintPage area="learn" file="article-detail.html" trail={[["Articles", "articles.html"], [a.title, a.href]]} disclaimer="This article is for education only. It is the writer's view, not investment advice or a recommendation. Figures are illustrations, not promises. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <ArticlePage a={a} next={next} tool={a.from ? episode(a.from.href.replace(/\.html$/, "")).tool : null} />
       <Newsletter page={slug} />

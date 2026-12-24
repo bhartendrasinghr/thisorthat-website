@@ -65,6 +65,9 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Clear space: 1× the cap-height of "T" on every side
 - Never on blue or red — strokes disappear
 
+## Search titles for articles
+`content/article-search.json` holds one search title (60 characters or fewer, the words people type) and one description (90 to 160 characters, what the article answers) per article slug. The headline on the page stays as written. Add an entry with every new article; without one, the page falls back to its headline and opening line. The SEBI rules below apply to these lines too.
+
 ## SEBI compliance (owner's standing rule, Dec 2026: be compliant ALL the time)
 ThisOrThat is not registered with SEBI as an investment adviser or research analyst. Every page and every change must follow this:
 - No recommendations: never tell a reader to buy, sell, switch, hold, tilt towards or away from any fund, scheme, category, stock or asset. No "we pick", "lean", "favoured", "best fund".
