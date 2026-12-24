@@ -19,7 +19,7 @@ export default function Page() {
   const social = ([["LinkedIn", a.host.linkedin_url], ["X", a.host.twitter_url], ["Instagram", a.host.instagram_url]] as const).filter(([, u]) => u);
   const facts = [[inr(episodes.length), "conversations"], [inr(people), "guests"], [String(Object.keys(TOOLS).length - 1), "calculators"], [a.stats_extra_value, "the first episode"]];
   return (
-    <AreaPage area="general" file="about.html" title={a.host.name} intro={a.host.tagline} disclaimer="ThisOrThat is a media brand, not a SEBI registered investment adviser or research analyst. Everything on this site is education, not investment advice.">
+    <AreaPage area="general" file="about.html" title={a.host.name} intro={<span className="lg:whitespace-nowrap">{a.host.tagline}</span>} disclaimer="ThisOrThat is a media brand, not a SEBI registered investment adviser or research analyst. Everything on this site is education, not investment advice.">
       <section className="shell grid gap-10 pb-16 lg:grid-cols-[5fr_7fr] lg:gap-16 lg:pb-20">
         <div>
           <img src={a.host.photo} alt={`${a.host.name}, host of ThisOrThat`} width={800} height={800} className="aspect-square w-full max-w-[460px] rounded-xl object-cover" />
