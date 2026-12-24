@@ -1,7 +1,7 @@
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { SwpCalculator } from "@/components/calc/swp";
 
-export const metadata = calcMetadata("calc-swp.html", "SWP Calculator, Systematic Withdrawal Plan · ThisOrThat with Bhartendra", "Take a monthly amount from your savings and see how long the money lasts, with inflation counted. See the most that would last as long as you need.");
+export const metadata = calcMetadata("calc-swp.html", "SWP Calculator, Systematic Withdrawal Plan · This or That with Bhartendra", "Take a monthly amount from your savings and see how long the money lasts, with inflation counted. See the most that would last as long as you need.");
 
 export default function Page() {
   return (

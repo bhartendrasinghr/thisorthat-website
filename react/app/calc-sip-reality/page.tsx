@@ -1,7 +1,7 @@
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { SipRealityCalculator } from "@/components/calc/sip-reality";
 
-export const metadata = calcMetadata("calc-sip-reality.html", "The SIP Reality Check, ThisOrThat with Bhartendra", "Most SIP calculators show one smooth line. This shows 30 years of Sensex history: how often a SIP ended in a loss, and the worst, average and best it did.");
+export const metadata = calcMetadata("calc-sip-reality.html", "The SIP Reality Check, This or That with Bhartendra", "Most SIP calculators show one smooth line. This shows 30 years of Sensex history: how often a SIP ended in a loss, and the worst, average and best it did.");
 
 export default function Page() {
   return (

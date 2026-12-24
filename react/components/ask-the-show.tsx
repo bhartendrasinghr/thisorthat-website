@@ -228,7 +228,7 @@ const HEAD: Record<Result["kind"], (r: Result) => [string, string]> = {
   near: (r) => ["No guest has answered exactly this", `You asked: ${r.asked} These are the closest moments we found.`],
   none: (r) => ["No guest has covered this one yet", `You asked: ${r.asked} We would rather say so than show you something unrelated.`],
   vague: () => ["Tell us a little more", "Name the topic you have in mind, such as SIP, home loan, gold or retirement."],
-  surprise: (r) => ["Here is one you did not ask for", `Something ${r.moments[0].g} said on the show.`],
+  surprise: (r) => ["Here's a random one", `Something ${r.moments[0].g} said on the show.`],
   shared: (r) => ["Someone shared this moment", `Something ${r.moments[0].g} said on the show.`],
 };
 
@@ -305,7 +305,7 @@ export function AskTheShow({ episodes }: { episodes: Record<string, [number, str
           <div className="shell pt-12 pb-14 sm:pt-16 sm:pb-20">
             <h1 className="max-w-[11ch] text-[clamp(48px,9.5vw,112px)] leading-[0.94] font-bold tracking-[-0.045em]">What’s your money worry?</h1>
             <p className="mt-5 max-w-[46ch] text-lg text-[#3d3a32] sm:text-xl">
-              You’re not the only one with it. Type it here and hear what guests on our show said about it, from that exact minute.
+              You’re not the only one with it. Type it here and we’ll play the part of the episode where a guest talks about it.
             </p>
 
             <form onSubmit={submit} role="search" className="mt-8 max-w-[860px]">

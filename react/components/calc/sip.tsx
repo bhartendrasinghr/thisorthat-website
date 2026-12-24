@@ -36,8 +36,8 @@ export function SipCalculator() {
   const takeaway = years < 10
     ? `With ${years} ${years === 1 ? "year" : "years"} to go, the amount you put in matters more than the return. Even a small increase makes a real difference.`
     : gap > plan.now.worth
-      ? `Ten more years would add ₹${shortINR(gap)}, more than the whole plan is worth now. That is no reason to regret the past. It is the reason to protect the years ahead.`
-      : `Ten more years would add ₹${shortINR(gap)}, about ${Math.round((gap / plan.now.worth) * 100)}% more for the same monthly effort. That is no reason to regret the past. It is the reason to guard every year ahead.`;
+      ? `Ten more years would add ₹${shortINR(gap)}, more than the whole plan is worth now. You can't go back, but you can add years at the other end.`
+      : `Ten more years would add ₹${shortINR(gap)}, about ${Math.round((gap / plan.now.worth) * 100)}% more for the same monthly effort. You can't go back, but you can add years at the other end.`;
 
   return (
     <>

@@ -5,7 +5,7 @@ import { YearBars } from "@/components/pulse-charts";
 import { AreaPage, NotesAndNext } from "@/components/research";
 import data from "@/content/fund-categories.json";
 
-export const metadata = calcMetadata("understanding-mutual-funds.html", "Understanding Your Mutual Funds, All 42 SEBI Categories · ThisOrThat with Bhartendra", "Every SEBI mutual fund category in plain words: what it must hold, the index it is measured against, and how far it has fallen. Education, not advice.");
+export const metadata = calcMetadata("understanding-mutual-funds.html", "Understanding Your Mutual Funds, All 42 SEBI Categories · This or That with Bhartendra", "Every SEBI mutual fund category in plain words: what it must hold, the index it is measured against, and how far it has fallen. Education, not advice.");
 
 /** Nifty 50 Total Return Index, calendar years. */
 const NIFTY: [number, number][] = [39.3, 41.9, 56.8, -51.3, 77.6, 19.2, -23.8, 29.4, 8.1, 32.9, -3.0, 4.4, 30.3, 4.6, 13.5, 16.1, 25.6, 5.7, 21.3, 10.1, 11.9].map((v, i) => [2005 + i, v]);

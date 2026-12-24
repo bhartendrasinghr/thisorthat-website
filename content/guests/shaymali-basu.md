@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Your own fear, greed and FOMO do more damage to your wealth than any market move."
+quote: ""
 ---
 
 Financial planner focused on the emotional side of wealth-building, why most investing decisions are about psychology, not math.

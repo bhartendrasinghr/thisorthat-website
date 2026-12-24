@@ -28,7 +28,7 @@ export function SwpCalculator() {
   const rate = ((monthly * 12) / corpus) * 100;
   const rows = [{ x: 0, left: corpus }, ...d.years.map((y) => ({ x: y.year, left: y.end }))];
   const verdict = d.empty
-    ? { id: "short", title: `${target - lasted} ${target - lasted === 1 ? "year" : "years"} short`, text: `This isn't a no, it's a not-like-this. On these assumptions, about ₹${shortINR(most)} a month would last the full ${target} years.` }
+    ? { id: "short", title: `${target - lasted} ${target - lasted === 1 ? "year" : "years"} short`, text: `This doesn't fit yet. Here's what would change it: on these assumptions, about ₹${shortINR(most)} a month would last the full ${target} years.` }
     : left > corpus ? { id: "grows", title: "It grows, even as you spend", text: `After ${target} years, ₹${shortINR(left)} would be left, more than you started with. That is on a smooth ${v["in-ret"]}% every year, which real markets never give.` }
     : { id: "lasts", title: "It lasts", text: `After ${target} years, ₹${shortINR(left)} would be left. A few poor years early on could change that, so some spare room helps.` };
 

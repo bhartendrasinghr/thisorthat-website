@@ -83,7 +83,7 @@ export function CrorepatiCalculator() {
       {!there && invested <= FAR && (
         <Band title="The first quarter is the slowest"
           text={<><p>At the start, nearly all the growth is your own money going in. Later, the money itself does more of the work. If the first stretch feels long, nothing is wrong.</p>
-            <p><strong className="text-foreground">What the poster leaves out:</strong> at 6% inflation, {goal} will buy then what <strong className="text-foreground">₹{shortINR(buys)}</strong> buys today. To arrive with today&apos;s {goal} of buying power, you would aim for <strong className="text-foreground">₹{shortINR(aim)}</strong>.</p></>}>
+            <p><strong className="text-foreground">One thing people forget:</strong> at 6% inflation, {goal} will buy then what <strong className="text-foreground">₹{shortINR(buys)}</strong> buys today. To arrive with today&apos;s {goal} of buying power, you would aim for <strong className="text-foreground">₹{shortINR(aim)}</strong>.</p></>}>
           <div className="space-y-7">
             {["First quarter", "Second quarter", "Third quarter", "Last quarter"].map((name, i) => (
               <Bar key={name} strong={i === 0} label={name} note={`to ₹${shortINR((target * (i + 1)) / 4)}`} value={legs[i] <= 0 ? "Done" : yearsText(legs[i])} share={(legs[i] / longest) * 100} />

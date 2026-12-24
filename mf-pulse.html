@@ -36,10 +36,10 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>MF Industry Pulse, ThisOrThat with Bhartendra</title>
+<title>MF Industry Pulse, This or That with Bhartendra</title>
 <meta name="description" content="Where India's mutual fund money is going. Monthly AUM, SIP, equity and passive flows, category by category, and the fund house table, read straight off AMFI's own filings." />
 <meta property="og:type" content="article" />
-<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
+<meta property="og:site_name" content="This or That with Bhartendra" />
 <meta property="og:title" content="MF Industry Pulse" />
 <meta property="og:description" content="Where India's mutual fund money is going, read straight off AMFI's own monthly filings." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
@@ -101,7 +101,7 @@
 
 <header class="tc-top">
   <div class="tc-wrap">
-    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
     <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research" aria-current="page">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
     <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
     <a class="tc-human" href="money-person.html">Talk to a human</a>
@@ -115,7 +115,7 @@
 <section data-tc-hero class="bg-navy-ink text-cream">
   <div class="max-w-7xl mx-auto px-6 py-12 md:py-14">
     <div class="flex flex-wrap items-center justify-between gap-3 text-[11px] font-extrabold uppercase tracking-[0.18em]">
-      <span class="text-marigold">ThisOrThat &middot; Pulse</span>
+      <span class="text-marigold">This or That &middot; Pulse</span>
       <span class="text-cream/55" id="edition">&nbsp;</span>
     </div>
 
@@ -277,7 +277,7 @@
   <div class="tc-wrap">
     <div class="tc-fcols">
       <div>
-        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
@@ -290,7 +290,7 @@
         <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <p class="tc-legal">&copy; 2026 This or That. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
@@ -774,10 +774,10 @@ Promise.all([
       'with a year ago. Until August 2026 AMFI reported silver, equity and every other ETF as a '+
       'single line, so a year-on-year for the rest would be comparing a part with a whole.</p>'
     : '';
-  $('passivenote').textContent = c.passive_note || '';
+  $('passivenote').textContent = (c.edition === d.month && c.passive_note) || '';
 
   /* ── equity categories ── */
-  $('eqnote').textContent = c.equity_note || '';
+  $('eqnote').textContent = (c.edition === d.month && c.equity_note) || '';
   /* Which categories climbed the table and which slipped. The flow numbers
      alone do not show it: a category can take more money than last month and
      still fall three places. */

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ThisOrThat with Bhartendra — site build script.
+This or That with Bhartendra — site build script.
 
 Runs on every Netlify deploy (configured in netlify.toml). Two jobs:
 
@@ -590,7 +590,7 @@ document.querySelectorAll('.nl-form').forEach(function (form) {
     var say = function (m) { if (note) note.textContent = m; };
     var value = (email.value || '').trim();
     if (value.indexOf('@') < 1 || value.indexOf('.') < 0) {
-      say('That address looks incomplete, have another look.');
+      say('That email address looks incomplete. Please check it.');
       ga('newsletter_error', { reason: 'malformed' });
       email.focus(); return;
     }
@@ -613,7 +613,7 @@ document.querySelectorAll('.nl-form').forEach(function (form) {
         } else {
           btn.disabled = false; btn.textContent = 'Send it to me';
           say(d && d.error === 'email'
-            ? 'That address looks incomplete, have another look.'
+            ? 'That email address looks incomplete. Please check it.'
             : 'That did not go through. Try again in a moment.');
           ga('newsletter_error', { reason: (d && d.error) || 'rejected' });
         }
@@ -845,7 +845,7 @@ def sync_schema():
                 crumbs.append({'@type': 'ListItem', 'position': 2,
                                'name': label, 'item': f'{site}/{hub}'})
             # The page's own name, without the brand tail the <title> carries.
-            own = _re.split(r'\s*[,|·]\s*ThisOrThat', title)[0].strip() or title
+            own = _re.split(r'\s*(?:[,|·]|(?<=\?))\s*This\s?[Oo]r\s?That', title)[0].strip() or title
             crumbs.append({'@type': 'ListItem', 'position': len(crumbs) + 1,
                            'name': own, 'item': url})
             graph.append({'@type': 'BreadcrumbList', 'itemListElement': crumbs})
@@ -993,7 +993,7 @@ def sync_nav():
 
 # ─── Main ────────────────────────────────────────────────────────────────
 def main():
-    print('=== ThisOrThat build ===')
+    print('=== This or That build ===')
     print()
     print('→ Compiling articles...')
     build_articles()

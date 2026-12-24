@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "The cycle you can't sit through is the cycle you can't profit from."
+quote: ""
 ---
 
 Three decades of mutual fund experience. On the show he talks about SIPs, and about why he thinks staying with one is the hard part.

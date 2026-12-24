@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Chasing returns is the wrong start: wealth is psychology, discipline and a plan you keep raising."
+quote: ""
 ---
 
 Financial planner with strong views on money psychology and on raising a SIP as income grows.

@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Staying steady when markets swing is a skill you practice, not a temperament you were born with."
+quote: ""
 ---
 
 CEO of Axis Mutual Fund. Veteran of the Indian asset management industry.

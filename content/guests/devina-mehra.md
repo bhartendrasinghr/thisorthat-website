@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: true
-quote: "Betting only on India can quietly cap your wealth, so spread risk across countries, currencies and assets."
+quote: ""
 ---
 
 Founder of First Global. Among India's most-quoted contrarian investors on why Indian-only portfolios are risky.

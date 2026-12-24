@@ -21,7 +21,7 @@ export function Worry() {
     <section id="ask" aria-labelledby="askH" className="scroll-mt-[72px] overflow-hidden bg-[#fff0c2]">
       <div className="shell py-16 lg:py-20">
         <h2 id="askH" className="text-[clamp(40px,5.4vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">What’s your money worry?</h2>
-        <p className="mt-4 max-w-[52ch] text-lg text-[#3d3a32] sm:text-xl">You’re not the only one with it. Type it here and hear what guests on our show said about it, from that exact minute.</p>
+        <p className="mt-4 max-w-[52ch] text-lg text-[#3d3a32] sm:text-xl">You’re not the only one with it. Type it here and we’ll play the part of the episode where a guest talks about it.</p>
         <form onSubmit={send} role="search" className="mt-7 grid max-w-[860px] gap-2 sm:grid-cols-[1fr_auto]">
           <label htmlFor="askQ" className="sr-only">Your money question, in English or Hinglish</label>
           <Input id="askQ" name="q" type="search" maxLength={200} autoComplete="off" enterKeyHint="search" placeholder="Should I stop my SIP in a crash?" className="h-16 rounded-[10px] border-foreground bg-white px-5 text-lg shadow-none md:text-xl" />

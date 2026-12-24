@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "A SIP is only the pipe, not the investment: know the fund before you commit."
+quote: ""
 ---
 
 Fund manager. Explains why SIP and equity investing remain misunderstood by most retail investors.

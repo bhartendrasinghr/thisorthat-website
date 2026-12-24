@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "A stuck feeling is not the same as a broken plan, valuations simply have to compress first."
+quote: ""
 ---
 
 Founder of Infinite Circle. Brings a global macro lens to Indian markets, covers cross-border investing, bond-equity dynamics, and dollar flows.

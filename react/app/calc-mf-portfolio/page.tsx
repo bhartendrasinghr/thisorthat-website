@@ -3,7 +3,7 @@ import { FundMix } from "@/components/calc/mix";
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { Questions } from "@/components/calc/questions";
 
-export const metadata = calcMetadata("calc-mf-portfolio.html", "Equity fund mix explorer, ThisOrThat with Bhartendra", "See what a mix of equity fund categories holds underneath: how much sits in large, mid and small companies under SEBI's category rules. An education tool, not a recommendation.");
+export const metadata = calcMetadata("calc-mf-portfolio.html", "Equity fund mix explorer, This or That with Bhartendra", "See what a mix of equity fund categories holds underneath: how much sits in large, mid and small companies under SEBI's category rules. An education tool, not a recommendation.");
 
 export default function Page() {
   return (

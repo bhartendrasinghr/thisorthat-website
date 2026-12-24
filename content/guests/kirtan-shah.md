@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "For 99% of investors, global investing is FOMO, not strategy; a disciplined India portfolio does the work."
+quote: ""
 ---
 
 Founder of Credence Wealth and one of India's most-followed CFPs. Guest on This or That on global investing and freedom-through-wealth.

@@ -24,7 +24,7 @@ export function LifestyleCalculator() {
   const up = p.raise > 0;
   const verdict = !up ? { id: "flat", title: "No raise to measure yet", text: "This one compares a higher income with an earlier one. Come back when the income line has moved." }
     : p.leak >= 90 ? { id: "all", title: "Nearly all of it went to spending", text: "This happens to almost everyone, and it says nothing bad about you. Rent, school and life rise to meet the pay. The next raise is a fresh chance." }
-    : p.leak >= 60 ? { id: "most", title: "Most of it went to spending", text: "Some of this is simply life getting dearer. The rest settled in quietly, which is how it usually goes." }
+    : p.leak >= 60 ? { id: "most", title: "Most of it went to spending", text: "Some of this is higher prices. The rest is spending that crept up, which happens to most people." }
     : p.leak >= 30 ? { id: "some", title: "You kept a good share", text: "Life got a little nicer, and a good part of the raise still stayed with you." }
     : { id: "held", title: "You kept most of it", text: "That is hard to do while income is rising. Whatever you are doing, it is working." };
 
@@ -58,7 +58,7 @@ export function LifestyleCalculator() {
       {up && (
         <Band title="The share you keep, then and now"
           text={<>
-            {p.extraMonthly > 0 ? <p>Had you kept the same share as {years} {years === 1 ? "year" : "years"} ago, you would be setting aside ₹{shortINR(p.extraMonthly)} more every month. Built up slowly over that time at {v["in-ret"]}% a year, it could have come to about <strong className="text-foreground">₹{shortINR(p.couldBe)}</strong>. That is not a scolding. The same sum works forward from today.</p>
+            {p.extraMonthly > 0 ? <p>Had you kept the same share as {years} {years === 1 ? "year" : "years"} ago, you would be setting aside ₹{shortINR(p.extraMonthly)} more every month. Built up slowly over that time at {v["in-ret"]}% a year, it could have come to about <strong className="text-foreground">₹{shortINR(p.couldBe)}</strong>. You can start doing this with your next raise.</p>
               : <p>You keep at least as large a share as you did {years} {years === 1 ? "year" : "years"} ago, on a higher income. Most people drift the other way.</p>}
             <p>One idea many people use: set aside part of a raise in the month it arrives, before life grows to fit it.</p>
           </>}>

@@ -30,7 +30,7 @@ export function GoalCalculator() {
   ];
   const verdict = p.sip <= 0
     ? { id: "there", title: "You are already there", text: `What you have saved could grow to ₹${shortINR(p.savedThen)}, which is ₹${shortINR(p.savedThen - p.cost)} more than the goal would cost.` }
-    : share > 70 ? { id: "far", title: "A stretch too far, for now", text: `That is ${pct}% of your take-home for one goal. This isn't a no, it's a not-like-this. A little more time or a slightly smaller goal changes it quickly.` }
+    : share > 70 ? { id: "far", title: "A stretch too far, for now", text: `That is ${pct}% of your take-home for one goal. This doesn't fit yet. Here's what would change it: a little more time or a slightly smaller goal.` }
     : share > 40 ? { id: "stretch", title: "A real stretch, but doable", text: `That is ${pct}% of your take-home, so you will feel it. Worth asking how much this goal matters to you.` }
     : { id: "fits", title: "This fits", text: `That is ${pct < 1 ? "under 1" : pct}% of your take-home. The sum works. Starting is the only hard part.` };
 

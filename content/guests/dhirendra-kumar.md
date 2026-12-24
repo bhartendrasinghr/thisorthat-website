@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: true
-quote: "Don't be a fund collector: three or four funds, disciplined SIPs, and the noise tuned out."
+quote: ""
 ---
 
 CEO of Value Research. India's most-read mutual fund analyst, and a 7-figure-view ThisOrThat episode.

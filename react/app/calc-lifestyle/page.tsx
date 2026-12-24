@@ -1,7 +1,7 @@
 import { LifestyleCalculator } from "@/components/calc/lifestyle";
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 
-export const metadata = calcMetadata("calc-lifestyle.html", "Lifestyle Inflation Tracker, ThisOrThat with Bhartendra", "You earn more than you did five years ago. See how much of each extra ₹100 you keep, and how your savings rate then compares with now.");
+export const metadata = calcMetadata("calc-lifestyle.html", "Lifestyle Inflation Tracker, This or That with Bhartendra", "You earn more than you did five years ago. See how much of each extra ₹100 you keep, and how your savings rate then compares with now.");
 
 export default function Page() {
   return (

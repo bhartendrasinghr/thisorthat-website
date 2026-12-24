@@ -3,7 +3,7 @@ import { ArticleMoved } from "@/components/library/article-moved";
 import { TintPage } from "@/components/research";
 import { articles } from "@/lib/library";
 
-export const metadata = { ...calcMetadata("articles.html", "Article, ThisOrThat with Bhartendra", "Plain-English writing on money, markets and behaviour from ThisOrThat with Bhartendra."), robots: { index: false } };
+export const metadata = { ...calcMetadata("articles.html", "Article, This or That with Bhartendra", "Plain-English writing on money, markets and behaviour from This or That with Bhartendra."), robots: { index: false } };
 
 export default function Page() {
   return (

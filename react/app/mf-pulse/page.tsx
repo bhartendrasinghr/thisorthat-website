@@ -30,7 +30,7 @@ const plain = (n: number) => `${minus(n)}${inr(Math.abs(Math.round(n)))}`;
 const crore = (n: number) => (Math.abs(n) >= 1e5 ? `${minus(n)}₹${(Math.abs(n) / 1e5).toFixed(2)} lakh crore` : `${minus(n)}₹${inr(Math.abs(Math.round(n)))} crore`);
 const change = (n: number | null) => (n == null ? "" : signed(n));
 
-export const metadata = calcMetadata("mf-pulse.html", "MF Industry Pulse, ThisOrThat with Bhartendra", "What India bought and sold through mutual funds, month by month, from AMFI's own figures: equity, debt, SIPs, passive funds and fund houses. Education, not advice.");
+export const metadata = calcMetadata("mf-pulse.html", "MF Industry Pulse, This or That with Bhartendra", "What India bought and sold through mutual funds, month by month, from AMFI's own figures: equity, debt, SIPs, passive funds and fund houses. Education, not advice.");
 
 export default function Page() {
   const d = siteData<Data>("mf-pulse-data.json"), c = siteData<Copy>("content/mf-pulse.json");
@@ -40,7 +40,8 @@ export default function Page() {
   const sips = sipSeries(h.sip), sip = sips[sips.length - 1], firstSip = sips[0];
   const added = d.industry.folios_prev == null ? null : d.industry.folios - d.industry.folios_prev;
   // Notes are written by hand, sometimes for an earlier month than the figures beside them. Say which.
-  const about = c.edition === d.month ? "" : `Our note on ${c.edition}: `;
+  // A note written for an older month does not belong under this month's figures.
+  const note = (text?: string) => (c.edition === d.month ? text : "");
   const lead = [
     ["Money the industry holds", crore(d.industry.aum), `${signed(d.industry.aum_mom)} on the month. About ₹${((d.industry.aum * 1e7) / d.industry.folios / 1e5).toFixed(2)} lakh for each account.`],
     ["Into equity funds, after withdrawals", crore(d.equity.flow), `Against ${crore(d.equity.flow_prev)} in ${d.prev_month_short}.`],
@@ -99,11 +100,11 @@ export default function Page() {
         <PlainTable label="Assets by kind of fund" head={["Kind of fund", d.month_short, d.prev_month_short, "On the month", "On the year"]}
           rows={d.segments.map((s) => ({ key: s.k, total: s.total, cells: [s.total ? "Everything" : s.k, (s.aum / 1e5).toFixed(2), s.aum_prev == null ? "" : (s.aum_prev / 1e5).toFixed(2), change(s.mom), change(s.yoy)] }))} />
         <h3 className="mt-14 text-xl font-bold">Inside passive funds</h3>
-        <p className="mt-1 mb-5 max-w-[72ch] text-muted-foreground">Net money in {d.month}, ₹ crore. {about}{c.passive_note}</p>
+        <p className="mt-1 mb-5 max-w-[72ch] text-muted-foreground">Net money in {d.month}, ₹ crore. {note(c.passive_note)}</p>
         <div className="max-w-[860px]"><ZeroBars rows={d.passive_rows.map((r) => ({ k: r.k, v: r.flow }))} format={plain} /></div>
       </Section>
 
-      <Section tone="muted" title="Which kinds of equity fund took in money" intro={<>Net money in {d.month}, ₹ crore. {about}{c.equity_note}</>}>
+      <Section tone="muted" title="Which kinds of equity fund took in money" intro={<>Net money in {d.month}, ₹ crore. {note(c.equity_note)}</>}>
         <div className="max-w-[860px]"><ZeroBars rows={d.equity_cats.map((r) => ({ k: r.k, v: r.flow }))} format={plain} /></div>
         <details className="group mt-8 border-y border-foreground/20">
           <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between text-lg font-semibold text-primary [&::-webkit-details-marker]:hidden">See it as a table, with assets and last month<span aria-hidden className="text-2xl leading-none transition-transform duration-200 group-open:rotate-45">+</span></summary>

@@ -3,7 +3,7 @@ import { EquityRoutes } from "@/components/equity-routes";
 import { AreaPage, NotesAndNext } from "@/components/research";
 import data from "@/content/equity-routes.json";
 
-export const metadata = calcMetadata("ways-to-invest-in-equity.html", `${data.routes.length} Ways to Invest in Equity in India · ThisOrThat with Bhartendra`, "Shares, funds, PMS, AIF, NPS, GIFT City and more: what you end up holding, how much you need to start, and how you get your money out. Education, not advice.");
+export const metadata = calcMetadata("ways-to-invest-in-equity.html", `${data.routes.length} Ways to Invest in Equity in India · This or That with Bhartendra`, "Shares, funds, PMS, AIF, NPS, GIFT City and more: what you end up holding, how much you need to start, and how you get your money out. Education, not advice.");
 
 export default function Page() {
   return (

@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "India is 4% of global markets, so an all-India portfolio isn't diversification, it's a concentrated bet."
+quote: ""
 ---
 
 Deputy Editor at Mint. One of India's clearest writers on personal finance, mutual funds, and global investing.

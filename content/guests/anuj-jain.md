@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Volatility is not risk. Risk is owning a business you never took the time to understand."
+quote: ""
 ---
 
 Tell us about this guest…

@@ -14,7 +14,7 @@ import { articleCards } from "@/lib/library";
 import { shows, siteData } from "@/lib/site";
 import { topic } from "@/lib/topics";
 
-const base = calcMetadata("", "ThisOrThat with Bhartendra: straight answers about your money", "Deep conversations with the people who run India’s money, a lookup for every mutual fund, research and honest calculators. Investor education, never advice.");
+const base = calcMetadata("", "This or That with Bhartendra: straight answers about your money", "Deep conversations with the people who run India’s money, a lookup for every mutual fund, research and honest calculators. Investor education, never advice.");
 export const metadata = base;
 
 type Compass = { asof: string; categories: { key: string; name: string; pb: number; pb_median: number; history_from: string; series: { d: string; pb: number }[] }[] };
@@ -62,7 +62,7 @@ export default function Page() {
   const written = articleCards();
   const calculators = Object.keys(TOOLS).length - 1;
   return (
-    <SitePage file="index.html" disclaimer="ThisOrThat is a media brand. It is not registered with SEBI as an investment adviser or a research analyst. Everything here is for education and is not a recommendation to buy or sell anything. Mutual fund investments are subject to market risks; read all scheme related documents carefully. Before you act, speak to a SEBI registered investment adviser.">
+    <SitePage file="index.html" disclaimer="This or That with Bhartendra is a podcast and website. It is not registered with SEBI as an investment adviser or a research analyst. Everything here is for education and is not a recommendation to buy or sell anything. Mutual fund investments are subject to market risks; read all scheme related documents carefully. Before you act, speak to a SEBI registered investment adviser.">
       <section className="bg-linear-to-b from-tint to-background">
         <div className="shell grid gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-16 lg:pt-16 lg:pb-20">
           <div className="min-w-0">
@@ -83,12 +83,12 @@ export default function Page() {
           <HomeFundSearch />
           <p className="num mt-4 text-[15px] text-muted-foreground">{inr(funds.funds.length)} open ended funds from {funds.houses.length} fund houses. Prices are held back three months.</p>
         </div>
-        <Rows rows={[["category-compass.html", "Each category against its own past", "Seven kinds of equity fund, three plain facts"], ["understanding-mutual-funds.html", "All 42 categories, explained", "The rule each one must follow"], ["multicap-vs-flexicap.html", "Multi cap or flexi cap?", "What the rules say, and what they hold"]]} />
+        <Rows rows={[["category-compass.html", "How expensive is each category?", "See how its price compares with its own past"], ["understanding-mutual-funds.html", "All 42 categories, explained", "The rule each one must follow"], ["multicap-vs-flexicap.html", "Multi cap or flexi cap?", "How the two differ, and what they own"]]} />
       </section>
 
       <section id="tools" className="scroll-mt-20 border-t border-border bg-muted">
         <div className="shell py-16 lg:py-20">
-          <Heading title="Tools that do the maths with you" text="Nothing you type leaves your browser." link={["calculators.html", "See all tools"]} />
+          <Heading title="Calculators" text="Nothing you type leaves your browser." link={["calculators.html", "See all tools"]} />
           <QuickSip />
           <div className="mt-12 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {TOOL_GROUPS.map(([name, list]) => (
@@ -102,7 +102,7 @@ export default function Page() {
       <section id="research" className="scroll-mt-20 bg-tint" style={area("#e2f3e9")}>
         <div className="shell grid gap-x-16 py-16 lg:grid-cols-[5fr_7fr] lg:py-20">
           <Heading title="Research you can check" text="Every number shows its source and its date." />
-          <Rows rows={[["market-pulse.html", "Market Pulse", "Oil, the rupee and rates, and what they did to you", market.edition], ["mf-pulse.html", "Mutual Fund Industry Pulse", "Where India's fund money went this month", industry.month], ["ipo-checker.html", "How did your IPO really do?", "NSE mainboard listings since 2016, checked for splits and bonuses"]]} />
+          <Rows rows={[["market-pulse.html", "Market Pulse", "What oil, the rupee and interest rates did to your money", market.edition], ["mf-pulse.html", "Mutual Fund Industry Pulse", "Where India's fund money went this month", industry.month], ["ipo-checker.html", "How did your IPO do?", "Look up a main-board IPO since 2016"]]} />
         </div>
       </section>
 
@@ -118,20 +118,20 @@ export default function Page() {
       </section>
 
       <section id="articles" className="shell scroll-mt-20 py-16 lg:py-20">
-        <Heading title="One idea at a time, in writing" text="Each article takes one idea from a conversation. About five minutes each." link={["articles.html", "See all articles"]} />
+        <Heading title="Articles" text="Each one explains one idea from an episode. About five minutes to read." link={["articles.html", "See all articles"]} />
         <ArticleCards items={written.slice(0, 3)} />
       </section>
 
       <section id="learn" className="scroll-mt-20 bg-tint" style={area("#fdeae3")}>
         <div className="shell grid gap-x-16 py-16 lg:grid-cols-[5fr_7fr] lg:py-20">
-          <Heading title="Start here if money feels confusing" text="That is the system's fault, not yours. These guides untangle it." />
-          <Rows rows={[["asset-classes.html", "Every place your money can live", "Equity, fixed income, gold, property and more"], ["wealth-levers.html", "Three things build wealth", "Saving, return and time. Try all three"], ["ways-to-invest-in-equity.html", "Ways to invest in equity", "From a single share to PMS and AIFs"], ["understanding-mutual-funds.html", "Understanding your mutual funds", "All 42 SEBI categories, family by family"]]} />
+          <Heading title="New to investing? Start here." text="Four short guides in plain language." />
+          <Rows rows={[["asset-classes.html", "Where you can put your money", "Equity, fixed income, gold, property and more"], ["wealth-levers.html", "How money grows", "Change how much you save, for how long and at what return"], ["ways-to-invest-in-equity.html", "Ways to invest in equity", "From a single share to PMS and AIFs"], ["understanding-mutual-funds.html", "Understanding your mutual funds", "All 42 SEBI categories, family by family"]]} />
         </div>
       </section>
 
       <section className="shell py-16 lg:py-20">
         <div className="flex flex-wrap items-center justify-between gap-8 rounded-xl bg-marigold p-8 sm:p-12">
-          <div><h2 className="text-3xl font-bold tracking-[-0.025em] sm:text-[42px]">A new conversation most weeks</h2><p className="mt-2 text-lg">Subscribe on YouTube and the next one finds you.</p></div>
+          <div><h2 className="text-3xl font-bold tracking-[-0.025em] sm:text-[42px]">A new episode most weeks</h2><p className="mt-2 text-lg">Subscribe on YouTube so you don&apos;t miss it.</p></div>
           <Button asChild className="h-13 bg-foreground px-6 text-lg font-semibold hover:bg-foreground/85"><a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a></Button>
         </div>
       </section>

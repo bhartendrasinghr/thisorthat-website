@@ -36,16 +36,16 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>Find Your Money Person, ThisOrThat with Bhartendra</title>
+<title>Find Your Money Person, This or That with Bhartendra</title>
 <link rel="canonical" href="https://thisorthatshow.in/money-person.html" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
-<meta property="og:title" content="Find Your Money Person, ThisOrThat with Bhartendra" />
+<meta property="og:site_name" content="This or That with Bhartendra" />
+<meta property="og:title" content="Find Your Money Person, This or That with Bhartendra" />
 <meta property="og:description" content="When you're ready for a human: tell us your goals and we'll connect you with a SEBI-registered investment adviser or AMFI-registered mutual fund distributor. No tips-sellers, no Telegram gurus." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/money-person.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Find Your Money Person, ThisOrThat with Bhartendra" />
+<meta name="twitter:title" content="Find Your Money Person, This or That with Bhartendra" />
 <meta name="twitter:description" content="When you're ready for a human: tell us your goals and we'll connect you with a SEBI-registered investment adviser or AMFI-registered mutual fund distributor. No tips-sellers, no Telegram gurus." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
 <meta name="description" content="When you're ready for a human: tell us your goals and we'll connect you with a SEBI-registered investment adviser or AMFI-registered mutual fund distributor. No tips-sellers, no Telegram gurus." />
@@ -151,7 +151,7 @@
 
 <header class="tc-top">
   <div class="tc-wrap">
-    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
     <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
     <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
     <a class="tc-human" href="money-person.html" aria-current="page">Talk to a human</a>
@@ -180,7 +180,7 @@
   <div class="kd-list">
     <ul class="kd-rows" id="kd-rows"></ul>
     <div class="kd-unsure">
-      <span>Not sure who to pick? Tell us your goals and we suggest someone.</span>
+      <span>Not sure who to pick? Tell us your goals and we’ll introduce you to someone.</span>
       <button type="button" class="kd-btn kd-btn-quiet" id="kd-generic">Tell us your goals</button>
     </div>
   </div>
@@ -274,12 +274,12 @@
 
 </main>
 
-<section class="tc-disc"><div class="tc-wrap"><p>ThisOrThat is a media brand, not a SEBI-registered investment adviser or a mutual fund distributor, and this page is not investment advice. We only make introductions to registered professionals; any engagement, fees and advice are strictly between you and them, so verify their registration before proceeding. Your details are used solely to make the introduction and are never sold or added to marketing lists.</p></div></section>
+<section class="tc-disc"><div class="tc-wrap"><p>This or That with Bhartendra is a podcast and website, not a SEBI-registered investment adviser or a mutual fund distributor, and this page is not investment advice. We only make introductions to registered professionals; any engagement, fees and advice are strictly between you and them, so verify their registration before proceeding. Your details are used solely to make the introduction and are never sold or added to marketing lists.</p></div></section>
 <footer class="tc-foot">
   <div class="tc-wrap">
     <div class="tc-fcols">
       <div>
-        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
@@ -292,7 +292,7 @@
         <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <p class="tc-legal">&copy; 2026 This or That. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
@@ -347,7 +347,7 @@ fetch('content/advisors.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() 
   const active = list.filter(a => a.active !== false);
   if (!active.length) return;              // keep the section hidden until someone is activated in the CMS
   if (section) section.classList.remove('hidden');
-  let html = advCard('', 'Not sure, help me choose', 'Tell us your goals below and we suggest someone. Most people pick this.', '', '', true);
+  let html = advCard('', 'Not sure, help me choose', 'Tell us your goals below and we’ll introduce you to someone. Most people pick this.', '', '', true);
   html += active.map(a => advCard(
     a.name, a.name,
     a.firm || '',
@@ -385,7 +385,7 @@ function validate() {
   let msg = '';
   if (!d.name) msg = 'A name would help, even just your first.';
   else if (!picked.size) msg = 'Tap at least one kind of help, so we know who fits you.';
-  else if (!d.email && !d.phone) msg = 'Leave an email or a mobile number, or the introduction has nowhere to go.';
+  else if (!d.email && !d.phone) msg = 'Please add an email or mobile number so we can introduce you.';
   else if (d.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) msg = 'That email does not look quite right.';
   else if (!d.consent) msg = 'Please tick the consent box, we only reach out if you say so.';
   if (msg) { err.textContent = msg; err.classList.remove('hidden'); return null; }

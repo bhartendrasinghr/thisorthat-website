@@ -1,7 +1,7 @@
 import { GoalCalculator } from "@/components/calc/goal";
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 
-export const metadata = calcMetadata("calc-goal.html", "Goal Planner, ThisOrThat with Bhartendra", "Start with the goal and the date. See what it could cost by then, what it asks of you each month, and how more time or a smaller goal changes the number.");
+export const metadata = calcMetadata("calc-goal.html", "Goal Planner, This or That with Bhartendra", "Start with the goal and the date. See what it could cost by then, how much to save each month, and how more time or a smaller goal changes the number.");
 
 export default function Page() {
   return (

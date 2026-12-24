@@ -2,7 +2,7 @@ import { AssetMix } from "@/components/calc/mix";
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { Questions } from "@/components/calc/questions";
 
-export const metadata = calcMetadata("asset-allocator.html", "Asset mix explorer, ThisOrThat with Bhartendra", "Set a split across equity, debt, gold and cash and see what each part is there to do. Investor education, not advice.");
+export const metadata = calcMetadata("asset-allocator.html", "Asset mix explorer, This or That with Bhartendra", "Set a split across equity, debt, gold and cash and see what each part is there to do. Investor education, not advice.");
 
 export default function Page() {
   return (

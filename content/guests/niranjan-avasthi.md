@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Behaviour beats the best fund: knowing when to exit matters more than owning the top performer."
+quote: ""
 ---
 
 Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors.

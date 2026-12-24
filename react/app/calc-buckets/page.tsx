@@ -1,7 +1,7 @@
 import { BucketsCalculator } from "@/components/calc/buckets";
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 
-export const metadata = calcMetadata("calc-buckets.html", "Three Buckets Retirement Planner, ThisOrThat with Bhartendra", "Split your retirement money by when you will spend it, then watch year by year whether it lasts, and what closes the gap if it does not.");
+export const metadata = calcMetadata("calc-buckets.html", "Three Buckets Retirement Planner, This or That with Bhartendra", "Split your retirement money by when you will spend it, then watch year by year whether it lasts, and what closes the gap if it does not.");
 
 export default function Page() {
   return (

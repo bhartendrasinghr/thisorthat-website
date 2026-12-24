@@ -8,7 +8,7 @@ linkedin: https://www.linkedin.com/in/mrin-agarwal-9445425/
 twitter: ""
 website: ""
 featured: false
-quote: "Financial freedom is control over your time and meeting your goals, not a number chased for its own sake."
+quote: ""
 ---
 
 30 years of experience in wealth management and financial education and inclusion. Her passion is to empower millions of working Indians by providing them the tools needed to manage their personal finance and be financially independent.

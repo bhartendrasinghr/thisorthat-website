@@ -3,7 +3,7 @@ import { calcMetadata } from "@/components/calc/page";
 import { CategoryCompass } from "@/components/category-compass";
 import { SitePage } from "@/components/site-page";
 
-export const metadata = calcMetadata("category-compass.html", "Category Compass, ThisOrThat with Bhartendra", "Seven equity categories against their own past: how expensive, which way prices moved and how much they swung. NSE index data held back three months. Education, not advice.");
+export const metadata = calcMetadata("category-compass.html", "Category Compass, This or That with Bhartendra", "Seven equity categories against their own past: how expensive, which way prices moved and how much they swung. NSE index data held back three months. Education, not advice.");
 
 const READ = [
   ["Expensive is not the same as bad", "A category can look cheap or dear against its past for years. Nothing here says when that changes."],

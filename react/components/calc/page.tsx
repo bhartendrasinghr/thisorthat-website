@@ -7,7 +7,7 @@ export function calcMetadata(file: string, title: string, description: string): 
   return {
     title, description,
     alternates: { canonical: `/${file}` },
-    openGraph: { title, description, url: `/${file}`, siteName: "ThisOrThat with Bhartendra", type: "website", images: "/og-image.png" },
+    openGraph: { title, description, url: `/${file}`, siteName: "This or That with Bhartendra", type: "website", images: "/og-image.png" },
     twitter: { card: "summary_large_image", title, description, images: "/og-image.png" },
   };
 }
@@ -16,11 +16,11 @@ export const TOOLS = {
   "calc-plan.html": ["Your full financial plan", "Every goal together, and whether it fits what you have left each month"],
   "calc-sip.html": ["Honest SIP", "What a monthly amount could grow to, and what more years add"],
   "calc-retirement.html": ["Real Retirement", "What you would need, after inflation"],
-  "calc-goal.html": ["Goal Planner", "What a goal asks of you every month"],
+  "calc-goal.html": ["Goal Planner", "How much to save each month for a goal"],
   "calc-buckets.html": ["3-Bucket Strategy", "How retirement money can be split by when it is needed"],
   "calc-swp.html": ["Systematic Withdrawal", "How long a pot lasts when you draw from it every month"],
   "calc-crorepati.html": ["Become a Crorepati", "When a monthly amount reaches the crore"],
-  "calc-dreamhome.html": ["Dream Home Plan", "How much home your income carries, and the EMI"],
+  "calc-dreamhome.html": ["Dream Home Plan", "How big a home loan your income can handle"],
   "calc-rentbuy.html": ["Rent vs Buy", "Both paths, with stamp duty and upkeep counted"],
   "calc-prepay.html": ["Home Loan Prepayment", "What paying early saves in interest and years"],
   "calc-lifestyle.html": ["Lifestyle Inflation", "How much of each raise you kept"],
@@ -33,7 +33,8 @@ export const TOOLS = {
 } as const;
 export type Tool = keyof typeof TOOLS;
 
-export const EDUCATION = "It is not investment advice or a recommendation. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.";
+export const RISK = "Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.";
+export const EDUCATION = `It is not investment advice or a recommendation. ${RISK}`;
 
 /** The frame every calculator shares: headline, the tool, where to go next, and the disclaimer. */
 export function CalcPage({ file, title, intro, limits, next, children }: {

@@ -5,7 +5,7 @@ fills the title, description, canonical, og: tags and schema in with JavaScript
 after the page loads. Google will usually render that eventually. WhatsApp,
 LinkedIn and X never will: none of them run JavaScript, they read the HTML as
 it arrives. So every episode anyone shared came out as a blank card with the
-title "Episode, ThisOrThat with Bhartendra", which is also the title all 74 of
+title "Episode, This or That with Bhartendra", which is also the title all 74 of
 them handed to Google.
 
 So: take the same values the page's own JS computes, and write them into the
@@ -86,8 +86,8 @@ def meta_for(ep, c, url):
     desc = re.sub(r'\s+', ' ', desc).strip()
     if len(desc) > 300:
         desc = desc[:297].rsplit(' ', 1)[0] + '...'
-    title = (f"{seo['title']} | ThisOrThat" if seo.get('title')
-             else f"Ep {ep['n']}, {ep['title']} | ThisOrThat")
+    title = (f"{seo['title']} | This or That" if seo.get('title')
+             else f"Ep {ep['n']}, {ep['title']} | This or That")
     img = f"https://i.ytimg.com/vi/{ep['id']}/maxresdefault.jpg"
     return title, desc, img
 
@@ -98,7 +98,7 @@ def schema_for(ep, c, url, title, desc, img):
         'thumbnailUrl': [img, f"https://i.ytimg.com/vi/{ep['id']}/hqdefault.jpg"],
         'embedUrl': f"https://www.youtube.com/embed/{ep['id']}",
         'contentUrl': f"https://www.youtube.com/watch?v={ep['id']}",
-        'publisher': {'@type': 'Organization', 'name': 'ThisOrThat with Bhartendra',
+        'publisher': {'@type': 'Organization', 'name': 'This or That with Bhartendra',
                       'logo': {'@type': 'ImageObject', 'url': f'{SITE}/logo.png'}},
     }
     if c.get('uploadDate'):
@@ -145,7 +145,7 @@ def render(shell, ep, c, slug):
         out = out.replace(old, new, 1)
 
     # The shell ships these empty for the JS to fill. Fill them here instead.
-    fill('<title>Episode, ThisOrThat with Bhartendra</title>', f'<title>{a(title)}</title>')
+    fill('<title>Episode, This or That with Bhartendra</title>', f'<title>{a(title)}</title>')
     fill('<meta name="description" id="meta-desc" content="" />',
          f'<meta name="description" id="meta-desc" content="{a(desc)}" />')
     fill('<link rel="canonical" id="canonical" href="" />',
@@ -250,7 +250,7 @@ def main(argv=None):
                 '<meta name="robots" content="noindex, follow">\n'
                 f'<link rel="canonical" href="{yt}">\n'
                 f'<meta http-equiv="refresh" content="0; url={yt}">\n'
-                '<title>This video is on YouTube | ThisOrThat</title></head>\n'
+                '<title>This video is on YouTube | This or That</title></head>\n'
                 f'<body><p>This video is not part of the podcast. <a href="{yt}">Watch it on YouTube</a> '
                 'or see <a href="/episodes">all podcast episodes</a>.</p></body></html>\n')
         path = os.path.join(ROOT, f'{slug}.html')

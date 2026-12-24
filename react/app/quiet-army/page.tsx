@@ -7,7 +7,7 @@ import { ShareBars } from "@/components/share-bars";
 import { Button } from "@/components/ui/button";
 import { siteData } from "@/lib/site";
 
-export const metadata = calcMetadata("quiet-army.html", "The quiet army: what 678 mutual fund distributors told Deloitte, ThisOrThat with Bhartendra", "1.88 lakh people decide whether India invests. The Human Link, by Wealthy and Monitor Deloitte, surveyed 678 of them across 17 cities. Every finding, chart by chart, plus the full report to download.");
+export const metadata = calcMetadata("quiet-army.html", "The quiet army: what 678 mutual fund distributors told Deloitte, This or That with Bhartendra", "India has about 1.88 lakh mutual fund distributors. The Human Link, by Wealthy and Monitor Deloitte, surveyed 678 of them across 17 cities. Every finding, chart by chart, plus the full report to download.");
 
 const PDF = "reports/the-human-link-wealthy-monitor-deloitte-2026.pdf";
 const bars = (rows: [string, number, string?][]) => rows.map(([k, v, t]) => ({ k, v, me: t === "me", quiet: t === "quiet" }));
@@ -22,7 +22,7 @@ export default function Page() {
   const yt = siteData<{ video_youtube_id: string }>("content/quiet-army.json").video_youtube_id;
   return (
     <AreaPage area="research" file="quiet-army.html" title="The quiet army"
-      intro={<span className="num">1.88 lakh people decide whether India invests. A 2026 study by Wealthy and Monitor Deloitte asked 678 of them, in 17 cities, what the job looks like. We read it so you do not have to.</span>}
+      intro={<span className="num">India has about 1.88 lakh mutual fund distributors. A 2026 study by Wealthy and Monitor Deloitte asked 678 of them, in 17 cities, what the job looks like. Here is what they said.</span>}
       disclaimer="Every figure on this page comes from The Human Link: Voice of the Mutual Fund Distributor in 2026, by Wealthy and Monitor Deloitte, with the page or figure number beside it. The report says its survey findings are directional and reflect 678 responses, not industry wide estimates. Nothing here is investment advice, a recommendation or a forecast. Mutual fund investments are subject to market risks; read all scheme related documents carefully. Before acting on any of it, speak to a SEBI registered investment adviser.">
       <section className="shell pb-16" aria-labelledby="film">
         <h2 id="film" className="mb-4 text-2xl font-bold tracking-tight">Watch the whole report in eight minutes</h2>
@@ -33,7 +33,7 @@ export default function Page() {
         </div>
       </section>
 
-      <Section tone="muted" title="Most people have heard of mutual funds. Few own one" intro="Just over half of Indian households know what a mutual fund is. Under seven in a hundred own one. Closing that gap is the job, one conversation at a time.">
+      <Section tone="muted" title="Most people have heard of mutual funds. Few own one" intro="Just over half of Indian households know what a mutual fund is. Under seven in a hundred own one.">
         <div className="grid gap-12 lg:grid-cols-[7fr_5fr] lg:items-center">
           <Facts rows={[["53%", "of households know about mutual funds or ETFs"], ["6.7%", "of households invest in them"], ["4%", "of all Indians are mutual fund investors, about 6.14 crore people"]]} />
           <figure>

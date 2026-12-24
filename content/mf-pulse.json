@@ -10,7 +10,7 @@
   },
   "how_to_read": "Debt swings are quarter-end money moving in and out of liquid and money market funds. That is company treasuries parking cash, not families investing. The equity and SIP columns are the household story.",
   "equity_note": "Small and mid caps keep leading, which is the opposite of what a falling market usually produces. ELSS has been in net outflow for months, and that is the tax regime rather than the funds: fewer people now claim the 80C deduction that comes with its lock-in.",
-  "passive_note": "Gold and silver are doing the heavy lifting in passive right now. Worth knowing before you read the headline number as proof that India has discovered index funds.",
+  "passive_note": "Most of the new money in index funds and ETFs went into gold and silver.",
   "leaderboard": {
     "quarter": "July to September 2026",
     "asof": "2026-11-01",
@@ -673,7 +673,7 @@
     },
     {
       "k": "SIP contribution",
-      "v": "The money collected through systematic investment plans in the month. The closest thing India has to a national savings heartbeat."
+      "v": "The money collected through systematic investment plans in the month."
     },
     {
       "k": "Passive",
