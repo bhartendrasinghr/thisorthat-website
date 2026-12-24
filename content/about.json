@@ -1,27 +1,27 @@
 {
-  "contact_body": "Press, partnerships, guest pitches, listener questions, all welcome.",
+  "contact_body": "Got a question, spotted a mistake, or want to work with me? Write to me. Press is welcome too.",
   "stats_extra_value": "2025",
   "values": [
     {
       "number": "01",
-      "title": "No sponsored advice.",
-      "body": "We do not take product sponsorships disguised as advice. Ever."
+      "title": "No ads dressed up as advice.",
+      "body": "If someone wants to pay me to pass off their product as advice, the answer is no. That won't change."
     },
     {
       "number": "02",
-      "title": "Inconvenient first.",
-      "body": "If the truth is uncomfortable, we lead with it. If the comfortable thing is wrong, we say so."
+      "title": "The uncomfortable part comes first.",
+      "body": "If the honest answer is one you won't like, you'll hear it early. If something most people believe is wrong, I'll say so."
     },
     {
       "number": "03",
-      "title": "Facts beat vibes.",
-      "body": "Every claim on the show has a number behind it. Or it doesn't get said."
+      "title": "Claims need numbers.",
+      "body": "If there's no number behind a claim, it shouldn't be on the show."
     }
   ],
   "stats_heading": "The show, today.",
   "contact_heading": "Want to be on the show?",
-  "stats_extra_label": "Episode 1 dropped",
-  "values_heading": "What this brand stands for.",
+  "stats_extra_label": "Year of the first episode",
+  "values_heading": "How I run the show.",
   "host": {
     "name": "Bhartendra Singh",
     "tagline": "I ask experts about money, health and careers until the answers make sense.",
@@ -35,12 +35,12 @@
   },
   "press_kit_url": "",
   "story_paragraphs": [
-    "Most of us have a money problem that no one names clearly. We are told to save, then told what to save in, often by people whose income depends on us picking the wrong thing. The advice is loud, the conflicts are quiet, and the cost is decades of compounding lost, usually by those who can least afford it.",
-    "ThisOrThat with Bhartendra began in 2025, with a single conversation with Mrin Agarwal. Every episode since has chased the same objective: talk about money with candour, and ask the questions that actually matter.",
-    "And because money is never the whole story, the same lens now turns to health and career, the other two decisions that compound. What you earn, what you keep and how long you stay well enough to enjoy it are one conversation, not three.",
-    "If the show has one goal, it is this: that every listener learns to think about money, work, health and their own behaviour with clarity, purpose and confidence. These decisions shape most of a life. They deserve that kind of attention."
+    "Most of us never really learned about money. We were told to save. Then we were told what to buy, often by someone who earned something when we bought it, and nobody explained that part. Many people only work it out years later, after losing time in which their money could have grown. It hurts most when you didn't have much to begin with.",
+    "I started This or That in 2025 with one conversation, with Mrin Agarwal. I've kept doing the same thing since. I sit down with someone who knows the subject and ask the questions you would ask if you were in the room.",
+    "Then I started asking about health and careers too. Your work decides what you earn, and your health decides how long you get to enjoy it. It made no sense to talk about money and leave those out.",
+    "I hope you finish an episode understanding your own situation a little better, and knowing what to ask next. That's why I make it."
   ],
   "contact_kicker": "Get in touch",
   "stats_kicker": "By the numbers",
-  "story_heading": "Why this show exists."
+  "story_heading": "Why I started this show."
 }
