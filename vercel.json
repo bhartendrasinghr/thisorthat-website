@@ -210,6 +210,16 @@
       "permanent": false
     },
     {
+      "source": "/article-how-does-your-adviser-get-paid.html",
+      "destination": "/article-what-is-your-distributor-for.html",
+      "permanent": true
+    },
+    {
+      "source": "/article-how-does-your-adviser-get-paid",
+      "destination": "/article-what-is-your-distributor-for.html",
+      "permanent": true
+    },
+    {
       "source": "/article-:slug([^.]+)",
       "destination": "/article-:slug.html",
       "permanent": false

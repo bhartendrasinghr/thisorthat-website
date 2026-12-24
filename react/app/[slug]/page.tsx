@@ -41,7 +41,7 @@ export default async function Page({ params }: Props) {
   const e = episode(slug), written = articleCards().filter((x) => x.episode === e.n);
   const guest = e.solo ? null : profiles().find((p) => p.name === e.guest);
   return (
-    <TintPage area="conversations" file={`${slug}.html`} disclaimer={`${e.disclaimer || "The guest's views are their own."} This conversation is for education only. It is not investment advice or a recommendation. For a decision about your own money, speak to a SEBI registered investment adviser.`}>
+    <TintPage area="conversations" file={`${slug}.html`} disclaimer={`${e.disclaimer || (e.solo ? "The views here are the host's own." : "The guest's views are their own.")} This conversation is for education only. It is not investment advice or a recommendation. For a decision about your own money, speak to a SEBI registered investment adviser.`}>
       <section className="bg-linear-to-b from-tint to-background">
         <div className="shell pt-6 pb-8">
           <a href="episodes.html" className="inline-flex min-h-11 items-center gap-2 font-semibold hover:text-primary"><ArrowLeft aria-hidden className="size-5" />Every conversation</a>
