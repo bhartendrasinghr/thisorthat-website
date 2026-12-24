@@ -36,16 +36,16 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>Be a guest, ThisOrThat with Bhartendra</title>
+<title>Be a guest, This or That with Bhartendra</title>
 <link rel="canonical" href="https://thisorthatshow.in/be-a-guest.html" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
-<meta property="og:title" content="Be a guest, ThisOrThat with Bhartendra" />
+<meta property="og:site_name" content="This or That with Bhartendra" />
+<meta property="og:title" content="Be a guest, This or That with Bhartendra" />
 <meta property="og:description" content="Want to come on This or That with Bhartendra, or know someone who should? Money, career, leadership, communication: send a short request and get a reply." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/be-a-guest.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Be a guest, ThisOrThat with Bhartendra" />
+<meta name="twitter:title" content="Be a guest, This or That with Bhartendra" />
 <meta name="twitter:description" content="Want to come on This or That with Bhartendra, or know someone who should? Money, career, leadership, communication: send a short request and get a reply." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
 <meta name="description" content="Want to come on This or That with Bhartendra, or know someone who should? Money, career, leadership, communication: send a short request and get a reply." />
@@ -87,7 +87,7 @@
 <!-- NAV -->
 <header class="tc-top">
   <div class="tc-wrap">
-    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
     <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html" aria-current="page">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
     <a class="tc-guest" href="be-a-guest.html" aria-current="page">Be a guest</a>
     <a class="tc-human" href="money-person.html">Talk to a human</a>
@@ -138,7 +138,7 @@
         <li class="flex gap-3"><span class="font-mono font-bold text-ink">3.</span><span>Whoever sent the request hears back either way. If it fits, we pick a date and talk it through before we record.</span></li>
       </ol>
       <div class="mt-6 pt-5 border-t border-navy/10 space-y-3 text-[14px] text-ink/65">
-        <p><strong class="text-ink">No product pitches.</strong> Talking about a fund or a company is fine when it helps make a point. It should not be the point.</p>
+        <p><strong class="text-ink">No product pitches.</strong> You can mention your fund or company as an example. Please don’t come on to sell it.</p>
       </div>
     </div>
   </div>
@@ -233,7 +233,7 @@
 
       <div class="mt-7 flex flex-wrap items-center gap-4">
         <button type="submit" id="guest-send" class="bg-thisblue text-warmpaper px-6 py-3 rounded-full font-semibold hover:bg-navy-ink transition">Send request &rarr;</button>
-        <p class="text-[12px] text-ink/55 leading-snug flex-1 min-w-[200px]">Goes to Bhartendra and nowhere else. These details are used only to reply about this request.</p>
+        <p class="text-[12px] text-ink/55 leading-snug flex-1 min-w-[200px]">I’ll use these details only to reply to you.</p>
       </div>
     </form>
 
@@ -248,7 +248,7 @@
   <div class="tc-wrap">
     <div class="tc-fcols">
       <div>
-        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
@@ -261,7 +261,7 @@
         <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <p class="tc-legal">&copy; 2026 This or That. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
@@ -326,7 +326,7 @@
     if (!fix('profile', 'g-profile')) return fail('That link does not look quite right. Paste the full address.', 'g-profile');
     if (!d.area) return fail('Pick the topic area that fits best. Something else is fine.');
     if (!d.topic) return fail('Give the topic in one line. It does not need to be polished.', 'g-topic');
-    if (!d.email) return fail('Leave an email, or a reply has nowhere to go.', 'g-email');
+    if (!d.email) return fail('Please add your email so we can reply.', 'g-email');
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return fail('That email does not look quite right.', 'g-email');
     if (!fix('link', 'g-link')) return fail('The talk or interview link does not look quite right. Paste the full address.', 'g-link');
     $('guest-error').classList.add('hidden');

@@ -28,7 +28,7 @@ export function GuestForm() {
       if (webAddress(d.profile) === null) return { say: "That link does not look quite right. Paste the full address.", field: "profile" };
       if (!d.area) return { say: "Pick the topic area that fits best. Something else is fine.", field: "area" };
       if (!d.topic) return { say: "Give the topic in one line. It does not need to be polished.", field: "topic" };
-      if (!d.email) return { say: "Leave an email, or a reply has nowhere to go.", field: "email" };
+      if (!d.email) return { say: "Please add your email so we can reply.", field: "email" };
       if (!isEmail(d.email)) return { say: "That email does not look quite right.", field: "email" };
       if (webAddress(d.link) === null) return { say: "The talk or interview link does not look quite right. Paste the full address.", field: "link" };
       return null;
@@ -74,7 +74,7 @@ export function GuestForm() {
           <Area name="why" label="Why would this show's audience care?" maxLength={3000} placeholder="What would people understand or do differently after the episode?" />
         </div>
         <Trap />
-        <SendRow state={state} problem={problem} label="Send request" note="Goes to Bhartendra and nowhere else. These details are used only to reply about this request." />
+        <SendRow state={state} problem={problem} label="Send request" note="I'll use these details only to reply to you." />
       </form>
     </>
   );

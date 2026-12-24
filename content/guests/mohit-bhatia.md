@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Investing is simple to describe but hard to live: your behaviour, not the market, builds your wealth."
+quote: ""
 ---
 
 Tell us about this guest…

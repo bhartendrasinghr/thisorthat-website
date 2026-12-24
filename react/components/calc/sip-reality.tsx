@@ -59,7 +59,7 @@ export function SipRealityCalculator() {
       <Band title="Longer SIPs ended in a loss less often"
         text={<>
           <p>Same index, same monthly amount. Of the one-year runs, {PAST[1].lost}% ended below what was put in. Of the ten-year runs, {PAST[10].lost}% did.</p>
-          <p>Less often is not never. The worst ten-year run still ended {Math.abs(PAST[10].worst)}% down. That is why money with a fixed date needs more thought than a smooth line on a calculator.</p>
+          <p>It still happens. The worst ten-year run still ended {Math.abs(PAST[10].worst)}% down. That is why money with a fixed date needs more thought than a smooth line on a calculator.</p>
           <p className="text-[15px]">Source: compiled by Vijai Mantri Financial Services from BSE Sensex data, June 1996 to June 2026.</p>
         </>}>
         <p className="mb-6 font-semibold">Share of start months that ended in a loss</p>

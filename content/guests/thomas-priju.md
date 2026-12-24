@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Judge a fund manager over five years, not a couple of underwhelming quarters."
+quote: ""
 ---
 
 Tell us about this guest…

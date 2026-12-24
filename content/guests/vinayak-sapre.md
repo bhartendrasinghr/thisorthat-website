@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Your temperament, not your spreadsheet, decides your money, and Kabir and Rahim knew that before Excel did."
+quote: ""
 ---
 
 Financial coach with a quiet, disciplined approach to wealth-building. Built financial freedom at 40.

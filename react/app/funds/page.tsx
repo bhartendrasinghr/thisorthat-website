@@ -3,12 +3,12 @@ import { ArrowRight } from "lucide-react";
 import { FundLookup } from "@/components/fund-lookup";
 import { SitePage } from "@/components/site-page";
 
-const title = "Look up a fund, ThisOrThat with Bhartendra";
+const title = "Look up a fund, This or That with Bhartendra";
 const description = "Look up any Indian mutual fund and see what it actually did: returns, its worst twelve months, its deepest fall and how long it took to recover. Facts only, no recommendations.";
 export const metadata: Metadata = {
   title, description,
   alternates: { canonical: "/funds.html" },
-  openGraph: { title, description, url: "/funds.html", siteName: "ThisOrThat with Bhartendra", type: "website", images: "/og-image.png" },
+  openGraph: { title, description, url: "/funds.html", siteName: "This or That with Bhartendra", type: "website", images: "/og-image.png" },
   twitter: { card: "summary_large_image", title, description, images: "/og-image.png" },
 };
 

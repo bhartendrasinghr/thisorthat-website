@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "A policy should protect you, not invest for you, so never let one product quietly try to do both."
+quote: ""
 ---
 
 Founder of Beshak.org. Speaks on health and life insurance, why most people are mis-sold both.

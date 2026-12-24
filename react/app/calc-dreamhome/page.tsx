@@ -1,7 +1,7 @@
 import { DreamHomeCalculator } from "@/components/calc/dream-home";
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 
-export const metadata = calcMetadata("calc-dreamhome.html", "Dream Home Plan, ThisOrThat with Bhartendra", "How much home fits your income? The 3/20/30/40 rule of thumb, with the real EMI, the interest, and how long the down payment takes to save.");
+export const metadata = calcMetadata("calc-dreamhome.html", "Dream Home Plan, This or That with Bhartendra", "How much home fits your income? The 3/20/30/40 rule of thumb, with the real EMI, the interest, and how long the down payment takes to save.");
 
 export default function Page() {
   return (

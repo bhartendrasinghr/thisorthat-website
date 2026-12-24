@@ -4,7 +4,7 @@ import { Newsletter } from "@/components/newsletter";
 import { AreaPage } from "@/components/research";
 import { articleCards, comingArticles } from "@/lib/library";
 
-export const metadata = calcMetadata("articles.html", "Articles, ThisOrThat with Bhartendra", "Short essays on money and how we behave with it, each built on one idea from a conversation on the show. In plain English.");
+export const metadata = calcMetadata("articles.html", "Articles, This or That with Bhartendra", "Short essays on money and how we behave with it, each built on one idea from a conversation on the show. In plain English.");
 
 export default function Page() {
   return (

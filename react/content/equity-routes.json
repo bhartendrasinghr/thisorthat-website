@@ -39,7 +39,7 @@
    "d": "Buying listed shares on NSE or BSE through a broker. The default meaning of \"buying a stock\".",
    "min": "One share",
    "liq": "Same day, T+1 settlement",
-   "catch": "You are the fund manager now. Every concentration and timing mistake is yours."
+   "catch": "You choose the shares, so the mistakes are yours too."
   },
   {
    "g": "direct",
@@ -48,7 +48,7 @@
    "d": "Applying for shares when a company first lists. Money goes to the company or the selling shareholders, not to another investor.",
    "min": "One lot, usually around ₹15,000",
    "liq": "Locked until listing day",
-   "catch": "Allotment is a lottery when oversubscribed, and listing pop is not a strategy."
+   "catch": "Allotment is a lottery when oversubscribed, and a jump on listing day is not guaranteed."
   },
   {
    "g": "direct",
@@ -93,7 +93,7 @@
    "d": "Buying into a company before it lists, through brokers and platforms that match buyers with existing shareholders.",
    "min": "Often ₹50,000 and up",
    "liq": "Poor. You exit when someone will buy",
-   "catch": "Prices are quoted, not discovered. There is no daily market keeping anyone honest."
+   "catch": "There is no daily market price. You pay what the seller asks."
   },
   {
    "g": "direct",
@@ -183,7 +183,7 @@
    "d": "Professionally run funds buying into private companies, usually structured as AIFs in India.",
    "min": "₹1 crore and up",
    "liq": "Closed end, often ten years",
-   "catch": "Returns arrive late and unevenly. Early paper marks tell you very little."
+   "catch": "Returns arrive late and unevenly. Early valuations tell you very little."
   },
   {
    "g": "wrapper",

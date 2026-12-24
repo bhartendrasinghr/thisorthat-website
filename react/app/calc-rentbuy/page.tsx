@@ -1,7 +1,7 @@
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { RentBuyCalculator } from "@/components/calc/rent-buy";
 
-export const metadata = calcMetadata("calc-rentbuy.html", "Rent vs Buy Calculator, ThisOrThat with Bhartendra", "Rent or buy, with stamp duty, society fees and the down payment's other uses all counted. See which path leaves you with more on your own numbers.");
+export const metadata = calcMetadata("calc-rentbuy.html", "Rent vs Buy Calculator, This or That with Bhartendra", "Rent or buy, with stamp duty, society fees and the down payment's other uses all counted. See which path leaves you with more on your own numbers.");
 
 export default function Page() {
   return (

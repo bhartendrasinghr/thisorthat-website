@@ -4,14 +4,14 @@ import { Section } from "@/components/pulse";
 import { AreaPage, NotesAndNext } from "@/components/research";
 import { ASSETS } from "@/content/asset-classes";
 
-export const metadata = calcMetadata("asset-classes.html", "Asset Classes in India, Explained Plainly · ThisOrThat with Bhartendra", "Where your money can go, from fixed deposits to crypto: what each one is, how it can lose money, how easily you can sell, and how it is taxed. Education, not advice.");
+export const metadata = calcMetadata("asset-classes.html", "Asset Classes in India, Explained Plainly · This or That with Bhartendra", "Where your money can go, from fixed deposits to crypto: what each one is, how it can lose money, how easily you can sell, and how it is taxed. Education, not advice.");
 
 const TOP = 15;
 const ranged = ASSETS.filter((a) => a.range);
 
 export default function Page() {
   return (
-    <AreaPage area="learn" file="asset-classes.html" title="Every place your money can live" intro={`${ASSETS.length} kinds of asset in seven families. What each one is, how it can lose money, how easily you can sell it, and how it is taxed.`}
+    <AreaPage area="learn" file="asset-classes.html" title="Where you can put your money" intro={`${ASSETS.length} kinds of asset in seven families. What each one is, how it can lose money, how easily you can sell it, and how it is taxed.`}
       disclaimer="This page is for education only. It is not investment advice, and nothing here is a recommendation to buy, sell or hold anything. The ranges are rough long-run figures, not promises. Past returns tell you what happened, not what will. Tax rules change; check the current year's rules or ask a tax professional. Before you invest, speak to a SEBI registered investment adviser.">
       <Section tone="muted" title="What long stretches have looked like" intro="Rough yearly returns over windows of about 10 to 20 years. Only the kinds with a public record we can name are drawn. The rest have no fair single range, so we do not give one.">
         <ul className="space-y-2">

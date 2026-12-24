@@ -36,16 +36,16 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>Full Financial Plan, ThisOrThat with Bhartendra</title>
+<title>Full Financial Plan, This or That with Bhartendra</title>
 <link rel="canonical" href="https://thisorthatshow.in/calc-plan.html" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
-<meta property="og:title" content="Full Financial Plan, ThisOrThat with Bhartendra" />
+<meta property="og:site_name" content="This or That with Bhartendra" />
+<meta property="og:title" content="Full Financial Plan, This or That with Bhartendra" />
 <meta property="og:description" content="Every goal, every SIP, in one honest plan that's on your side. Not sure of your numbers? Each goal helps you size it, no guesswork needed." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/calc-plan.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Full Financial Plan, ThisOrThat with Bhartendra" />
+<meta name="twitter:title" content="Full Financial Plan, This or That with Bhartendra" />
 <meta name="twitter:description" content="Every goal, every SIP, in one honest plan that's on your side. Not sure of your numbers? Each goal helps you size it, no guesswork needed." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
 <meta name="description" content="Every goal, every SIP, in one honest plan that's on your side. Not sure of your numbers? Each goal helps you size it, no guesswork needed." />
@@ -95,7 +95,7 @@
 
 <header class="tc-top">
   <div class="tc-wrap">
-    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
     <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html" aria-current="page">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
     <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
     <a class="tc-human" href="money-person.html">Talk to a human</a>
@@ -416,7 +416,7 @@
   <div class="tc-wrap">
     <div class="tc-fcols">
       <div>
-        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
@@ -429,7 +429,7 @@
         <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <p class="tc-legal">&copy; 2026 This or That. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
@@ -1078,7 +1078,7 @@ function recalc() {
     bar.className = 'bg-marigold';
     status.innerHTML = `<strong>Everything you earn is already spoken for.</strong> Right now there's nothing left to invest, and that's the first thing to free up. Every plan needs a little breathing room to grow from.`;
     tradeoffCard.classList.add('hidden');
-    realityText = `For now, your spending uses up every rupee that comes in. This isn't a no, it's a start-here. Find a little room on the spending side first, and the goals get much easier from there.`;
+    realityText = `For now, your spending uses up every rupee that comes in. Start with your spending. Free up a little there first, and the goals get easier.`;
   } else if (totalSIP <= available) {
     card.className = 'bg-gain text-warmpaper rounded-2xl p-7';
     kicker.className = baseKicker + ' text-marigold';
@@ -1101,7 +1101,7 @@ function recalc() {
     kicker.className = baseKicker + ' text-marigold';
     bar.className = 'bg-marigold';
     const gap = totalSIP - available;
-    status.innerHTML = `<strong>A stretch too far, for now.</strong> Your goals need ₹${fmtINR(gap)}/month more than you have today. This isn't a no, it's a not-like-this. Give one goal a little more time or a slightly smaller target below, rather than shaving them all.`;
+    status.innerHTML = `<strong>A stretch too far, for now.</strong> Your goals need ₹${fmtINR(gap)}/month more than you have today. This doesn't fit yet. Here's what would change it: give one goal a little more time or a slightly smaller target below, rather than shaving them all.`;
     tradeoffCard.classList.remove('hidden');
     renderTradeoffs(available);
     realityText = `Your goals ask for more than you can invest right now, and that's okay. The kinder fix is to give ONE goal more time or a smaller target, on your own terms, rather than quietly straining all of them.`;

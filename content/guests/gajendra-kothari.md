@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: "https://eticawealth.com/"
 featured: false
-quote: "There is no best fund. There is only a best investor."
+quote: ""
 ---
 
 Gajendra Kothari is Managing Director and CEO of Etica Wealth, a mutual fund distribution and financial planning firm he has built over the better part of a decade. The name is the Spanish and Portuguese word for ethics, and the firm states its philosophy as ethics before everything.

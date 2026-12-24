@@ -1,7 +1,7 @@
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { Rule72Calculator } from "@/components/calc/rule-72";
 
-export const metadata = calcMetadata("calc-rule72.html", "Rule of 72, How fast does your money double? · ThisOrThat", "Divide 72 by a yearly rate to see how many years money takes to double. It works on savings, loans and prices.");
+export const metadata = calcMetadata("calc-rule72.html", "Rule of 72, How fast does your money double? · This or That", "Divide 72 by a yearly rate to see how many years money takes to double. It works on savings, loans and prices.");
 
 export default function Page() {
   return (

@@ -48,7 +48,7 @@ FOOTER = '''<footer class="tc-foot">
     <div class="tc-fcols">
       <div>
         <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="44" height="44" /><span class="tc-name"><b>This or That</b> <span>with Bhartendra</span></span></a>
-        <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
+        <p class="tc-about">A podcast and website that explains money to Indian investors, with free tools and fund data.</p>
       </div>
       <div><h3>Explore</h3><ul>
         <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Conversations</a></li><li><a href="articles.html">Articles</a></li><li><a href="ask.html">What’s your money worry?</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-person.html">Talk to a human</a></li>
@@ -60,7 +60,7 @@ FOOTER = '''<footer class="tc-foot">
         <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <p class="tc-legal">&copy; 2026 This or That. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>'''
 

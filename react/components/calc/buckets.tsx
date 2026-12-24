@@ -42,12 +42,12 @@ export function BucketsCalculator() {
   const total = d.first + d.next + d.rest;
   const split = [
     { name: "First", color: GOLD, amount: d.first, job: `The first ${v["in-b1y"]} years of bills. Kept where it can be reached and does not swing.` },
-    { name: "Second", color: WHITE, amount: d.next, job: `The ${v["in-b2y"]} years after that. Steadier money, waiting its turn.` },
+    { name: "Second", color: WHITE, amount: d.next, job: `Safer investments for the ${v["in-b2y"]} years after that.` },
     { name: "Third", color: SKY, amount: d.rest, job: "Everything later. It has the longest to wait, so it can ride out bad years." },
   ];
   const verdict = lasts
-    ? { id: "lasts", title: "The money lasts", text: `At ${until} there would still be ₹${shortINR(p.left)}. That is not waste. It is the cushion for a health scare, a helping hand or a longer life.` }
-    : { id: "short", title: "It runs short, as it stands", text: `This isn't a no, it's a not-like-this. ${needed ? `₹${shortINR(needed)} at retirement would carry it to ${until}, ₹${shortINR(needed - input.corpus)} more than you have here.` : ""} ${income ? `So would an income of ₹${shortINR(income)} a month until ${earnUntil}.` : ""} Spending less or retiring later also closes the gap.` };
+    ? { id: "lasts", title: "The money lasts", text: `At ${until} there would still be ₹${shortINR(p.left)}. It's there if you fall ill, need to help someone, or live longer than you planned.` }
+    : { id: "short", title: "It runs short, as it stands", text: `This doesn't fit yet. Here's what would change it. ${needed ? `₹${shortINR(needed)} at retirement would carry it to ${until}, ₹${shortINR(needed - input.corpus)} more than you have here.` : ""} ${income ? `So would an income of ₹${shortINR(income)} a month until ${earnUntil}.` : ""} Spending less or retiring later also closes the gap.` };
   const own = (r: (typeof p.rows)[number]) => ({ x: r.age, first: r.first, next: r.next, rest: r.rest, upTo2: r.first + r.next, upTo3: r.first + r.next + r.rest });
   return (
     <>

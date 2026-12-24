@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { track } from "@/lib/format";
 
-const BAD = "That address looks incomplete, have another look.";
+const BAD = "That email address looks incomplete. Please check it.";
 const FAILED = "That did not go through. Try again in a moment.";
 
 /** The weekly email. Only the outcome is recorded in analytics, never the address. */
@@ -41,8 +41,8 @@ export function Newsletter({ page }: { page: string }) {
     <section className="border-t border-border bg-muted">
       <div className="shell grid gap-8 py-16 lg:grid-cols-[5fr_7fr] lg:items-center lg:gap-16">
         <div>
-          <h2 className="text-3xl leading-tight font-bold tracking-tight">One idea about money, every week</h2>
-          <p className="mt-3 text-muted-foreground">A short essay on money and behaviour, and first word when a new tool is ready.</p>
+          <h2 className="text-3xl leading-tight font-bold tracking-tight">A short email about money, once a week</h2>
+          <p className="mt-3 text-muted-foreground">We&apos;ll also tell you when we add a new tool.</p>
         </div>
         <div>
           {state === "done" ? <p role="status" className="text-xl font-bold">You are on the list. Look out for the first one.</p> : (
@@ -53,7 +53,7 @@ export function Newsletter({ page }: { page: string }) {
                 <Button type="submit" disabled={state === "sending"} className="h-12 px-6 text-base font-semibold">{state === "sending" ? "Sending" : "Send it to me"}</Button>
               </div>
               <input name="website" type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute left-[-9999px]" />
-              <p id="nl-note" role="status" className="mt-2 text-[15px] text-muted-foreground">{note || "One email a week. Leave whenever you like."}</p>
+              <p id="nl-note" role="status" className="mt-2 text-[15px] text-muted-foreground">{note || "One email a week. Unsubscribe any time."}</p>
             </form>
           )}
         </div>

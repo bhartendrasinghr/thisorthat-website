@@ -37,7 +37,7 @@ export function bio(html: string) {
   }).join("");
 }
 
-export const pageTitle = (name: string) => `${name}, ThisOrThat with Bhartendra`;
+export const pageTitle = (name: string) => `${name}, This or That with Bhartendra`;
 
 /** Guests and articles each share one file, so the browser writes which address is the real one. */
 export function setCanonical(address: string) {

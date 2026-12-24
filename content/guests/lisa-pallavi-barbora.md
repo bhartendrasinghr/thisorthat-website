@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Build awareness of your own numbers first, and every money conversation after that gets more honest."
+quote: ""
 ---
 
 Financial journalist with a special interest in women and money. On the show on taking financial charge.

@@ -96,7 +96,7 @@
       "means": "Buy the index today and you pay this many rupees for each rupee of annual profit those companies make. Higher means you are paying more for the same earnings."
     }
   ],
-  "chain_intro": "Each link pulls the next. The world owns most of the chain. You own the last three, and those decide how much of the market's return reaches you.",
+  "chain_intro": "Each of these affects the next. You can't control most of them. You can control the last three.",
   "chain": [
     {
       "n": "01",
@@ -250,7 +250,7 @@
           "auto": false,
           "asof": "2026-12-12",
           "plain": "How fast prices are rising",
-          "means": "If this is higher than what your savings earn, your money is quietly shrinking even while the number in the account grows."
+          "means": "If this is higher than what your savings earn, your balance goes up, but it buys less."
         },
         {
           "k": "Real interest rate",
@@ -467,7 +467,7 @@
       },
       {
         "t": "Nothing here says sell.",
-        "b": "This describes a year that has already happened. The part you control is not the oil price. It is whether you keep investing through a bad stretch, and that is what the last three links on this page are about."
+        "b": "This describes a year that has already happened. You can't control the oil price. You can decide now what you'll do in a bad year. The last three links on this page are about that."
       }
     ]
   },

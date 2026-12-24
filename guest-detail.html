@@ -36,16 +36,16 @@
   });
 </script>
 <script src="/analytics.js" defer></script>
-<title>Guest, ThisOrThat with Bhartendra</title>
+<title>Guest, This or That with Bhartendra</title>
 <meta name="description" content="Guest profiles from This or That with Bhartendra: what they argued, in their own words, and every episode they appeared in." />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="ThisOrThat with Bhartendra" />
-<meta property="og:title" content="Guest, ThisOrThat with Bhartendra" />
+<meta property="og:site_name" content="This or That with Bhartendra" />
+<meta property="og:title" content="Guest, This or That with Bhartendra" />
 <meta property="og:description" content="Guest profiles from This or That with Bhartendra: what they argued, in their own words, and every episode they appeared in." />
 <meta property="og:image" content="https://thisorthatshow.in/og-image.png" />
 <meta property="og:url" content="https://thisorthatshow.in/guest-detail.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Guest, ThisOrThat with Bhartendra" />
+<meta name="twitter:title" content="Guest, This or That with Bhartendra" />
 <meta name="twitter:description" content="Guest profiles from This or That with Bhartendra: what they argued, in their own words, and every episode they appeared in." />
 <meta name="twitter:image" content="https://thisorthatshow.in/og-image.png" />
 <link rel="icon" type="image/png" href="logo.png" />
@@ -87,7 +87,7 @@
 <!-- NAV -->
 <header class="tc-top">
   <div class="tc-wrap">
-    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+    <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
     <nav class="tc-menu" id="tc-menu" aria-label="Main"><a href="funds.html">Funds</a><a href="episodes.html" aria-current="page">Conversations</a><a href="index.html#research">Research</a><a href="calculators.html">Tools</a><a href="index.html#learn">Learn</a><a class="tc-phone" href="be-a-guest.html">Be a guest</a><a class="tc-phone" href="index.html#search">Search</a></nav>
     <a class="tc-guest" href="be-a-guest.html">Be a guest</a>
     <a class="tc-human" href="money-person.html">Talk to a human</a>
@@ -151,7 +151,7 @@
   <div class="tc-wrap">
     <div class="tc-fcols">
       <div>
-        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />ThisOrThat</a>
+        <a class="tc-brand" href="index.html"><img src="logo.png" alt="" width="40" height="40" />This or That</a>
         <p class="tc-about">Straight answers about money for Indian investors: data, tools and deep conversations. Beyond the noise.</p>
       </div>
       <div><h3>Explore</h3><ul>
@@ -164,7 +164,7 @@
         <li><a href="about.html">About</a></li><li><a href="be-a-guest.html">Be a guest</a></li><li><a href="https://www.youtube.com/@ThisOrThatPodcastIndia" rel="noopener">YouTube</a></li><li><a href="https://instagram.com/officialthisorthat" rel="noopener">Instagram</a></li><li><a href="privacy.html">Privacy</a></li>
       </ul></div>
     </div>
-    <p class="tc-legal">&copy; 2026 ThisOrThat. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
+    <p class="tc-legal">&copy; 2026 This or That. For education only. Nothing on this site is investment advice, and no fund here is a recommendation. Speak to a SEBI-registered adviser before you act on your own money.</p>
   </div>
 </footer>
 
@@ -216,7 +216,7 @@ Promise.all([
 
   // Header / title / breadcrumb
   const isUpcoming = guestEps.length === 0;
-  document.title = `${guest.name}, ThisOrThat with Bhartendra`;
+  document.title = `${guest.name}, This or That with Bhartendra`;
   document.getElementById('bc-guest').textContent = guest.name;
   document.getElementById('g-name').textContent = guest.name;
   document.getElementById('g-role').textContent = guest.role || guest.category || 'Guest';
@@ -289,7 +289,7 @@ Promise.all([
     epsGrid.innerHTML = `
       <div class="md:col-span-3 bg-paper border border-navy/10 rounded-2xl p-10 text-center">
         <div class="text-xs uppercase tracking-[0.3em] text-goldink font-semibold">Coming soon</div>
-        <p class="mt-3 font-serif text-2xl text-navy-ink leading-snug max-w-xl mx-auto">${shortName(guest.name)}'s ThisOrThat episode hasn't aired yet, subscribe to be first to hear it.</p>
+        <p class="mt-3 font-serif text-2xl text-navy-ink leading-snug max-w-xl mx-auto">${shortName(guest.name)}'s This or That episode hasn't aired yet, subscribe to be first to hear it.</p>
         <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" target="_blank" class="mt-6 inline-flex bg-navy text-cream px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-navy-ink transition">Subscribe on YouTube →</a>
       </div>
     `;

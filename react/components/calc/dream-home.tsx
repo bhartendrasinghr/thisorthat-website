@@ -30,7 +30,7 @@ export function DreamHomeCalculator() {
   const share = Math.round(p.share);
   const verdict = p.share <= 30 ? { id: "ok", title: "Room to breathe", text: `The EMI takes ${share}% of your take-home, inside the 30% line. What is left has to cover everything else you want from life.` }
     : p.share <= 40 ? { id: "tight", title: "A stretch", text: `The EMI takes ${share}% of your take-home, past the 30% line. You would feel it every month for ${years} years.` }
-    : { id: "heavy", title: "Heavy, as it stands", text: `The EMI takes ${share}% of your take-home. This isn't a no, it's a not-like-this. A smaller price, a larger down payment or more time each brings it down.` };
+    : { id: "heavy", title: "Heavy, as it stands", text: `The EMI takes ${share}% of your take-home. This doesn't fit yet. Here's what would change it: a smaller price, a larger down payment or more time.` };
   const rules = [
     { rule: "Price up to 3 times your yearly income", yours: `${v["in-mult"].toFixed(1).replace(/\.0$/, "")} times`, ok: v["in-mult"] <= 3.001 },
     { rule: "Loan of 20 years or less", yours: `${years} years`, ok: years <= 20 },
@@ -59,7 +59,7 @@ export function DreamHomeCalculator() {
         <Verdict id={verdict.id} title={verdict.title}>{verdict.text}</Verdict>
         <Note>Interest over the full loan: ₹{shortINR(p.interest)}, at a steady {v["in-rate"]}%. Stamp duty, registration, GST and upkeep are extra.</Note>
       </Workbench>
-      <Band title="The down payment is the real climb"
+      <Band title="The down payment is the hard part"
         text={<><p>{v["in-save"] > 0
           ? <>Saving ₹{shortINR(v["in-save"])} a month, the ₹{shortINR(p.down)} takes about <strong className="text-foreground">{howLong(p.down / v["in-save"])}</strong>, before the first EMI. That leaves out any interest the savings earn, and any rise in the price.</>
           : <>Set what you can save each month to see how long the ₹{shortINR(p.down)} takes.</>}</p>

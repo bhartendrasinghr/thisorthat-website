@@ -8,14 +8,14 @@ const QUESTIONS: { q: string; tools: [href: string, name: string, what: string][
   { q: "Am I on track?", tools: [
     ["calc-plan.html", "Your full financial plan", "Every goal together, and whether it fits"],
     ["calc-retirement.html", "Real Retirement", "What you would need, after inflation"],
-    ["calc-goal.html", "Goal Planner", "What one goal asks of you every month"]] },
+    ["calc-goal.html", "Goal Planner", "How much to save each month for a goal"]] },
   { q: "I'm starting a SIP", tools: [
     ["calc-sip.html", "Honest SIP", "What it could grow to, and what more years add"],
     ["calc-sip-reality.html", "The SIP Reality Check", "The worst, average and best a Sensex SIP has done"],
     ["calc-crorepati.html", "Become a Crorepati", "When a monthly amount reaches the crore"]] },
   { q: "Should I buy a house?", tools: [
     ["calc-rentbuy.html", "Rent vs Buy", "Both paths, with stamp duty and upkeep counted"],
-    ["calc-dreamhome.html", "Dream Home Plan", "How much home your income carries"],
+    ["calc-dreamhome.html", "Dream Home Plan", "How big a home loan your income can handle"],
     ["calc-prepay.html", "Home Loan Prepayment", "What paying early saves"]] },
   { q: "I'm near retirement", tools: [
     ["calc-buckets.html", "3-Bucket Strategy", "Money split by when you will need it"],

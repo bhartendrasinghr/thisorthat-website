@@ -60,7 +60,7 @@ function Ask({ p }: { p: Person | null }) {
     }),
     check: (d) => !d.name ? { say: "A name would help, even just your first.", field: "name" }
       : !d.types.length ? { say: "Tap at least one kind of help, so we know who fits you.", field: "types" }
-      : !d.email && !d.phone ? { say: "Leave an email or a mobile number, or the introduction has nowhere to go.", field: "email" }
+      : !d.email && !d.phone ? { say: "Please add an email or mobile number so we can introduce you.", field: "email" }
       : d.email && !isEmail(d.email) ? { say: "That email does not look quite right.", field: "email" }
       : !d.consent ? { say: "Please tick the consent box. We only reach out if you say so.", field: "consent" } : null,
     // Only the step reached. No name, age or goal typed here ever goes to analytics.
@@ -169,7 +169,7 @@ export function Introductions({ people }: { people: Person[] }) {
             ))}
           </ul>
           <div className="mt-14 flex flex-wrap items-center justify-between gap-6 rounded-xl bg-tint p-6 sm:p-8">
-            <div><h2 className="text-2xl font-bold tracking-tight">Not sure who to talk to?</h2><p className="mt-1 text-lg">Tell us your goals and we suggest someone.</p></div>
+            <div><h2 className="text-2xl font-bold tracking-tight">Not sure who to talk to?</h2><p className="mt-1 text-lg">Tell us your goals and we'll introduce you to someone.</p></div>
             <Button asChild className="h-13 rounded-[10px] px-7 text-lg font-semibold"><a href={`#${GOALS}`}>Tell us your goals</a></Button>
           </div>
         </>

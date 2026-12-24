@@ -88,10 +88,10 @@ export function FullPlan() {
 
   const verdict = {
     empty: { title: "Ready when you are", text: "Add the first thing you are saving for, and the monthly figure appears here." },
-    nothing: { title: "Every rupee is already spoken for", text: "This isn't a no, it's a start-here. A little room on the spending side comes first, and the goals get easier from there." },
+    nothing: { title: "Every rupee is already spoken for", text: "Start with your spending. Free up a little there first, and the goals get easier." },
     fits: { title: "It fits", text: `Every goal is covered, with ₹${shortINR(w.free - w.need)} a month to spare. The hard part now is keeping it going.` },
     close: { title: "A stretch, but close", text: `You are ₹${shortINR(gap)} a month short. One small change below would close it.` },
-    far: { title: "Too much at once, for now", text: `The goals ask for ₹${shortINR(gap)} a month more than you have. This isn't a no, it's a not-like-this. More time or a smaller target on one goal often does more than trimming them all.` },
+    far: { title: "Too much at once, for now", text: `The goals ask for ₹${shortINR(gap)} a month more than you have. This doesn't fit yet. Here's what would change it: more time or a smaller target on one goal. That often does more than trimming them all.` },
   }[w.state];
 
   const flexible = w.flexible.filter((f) => f.fits).map((f) => f.name);

@@ -8,8 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: true
-quote: Everyone can be happy; it is the constant chase to be happier where the
-  trouble usually starts.
+quote: ""
 ---
 
 Investment strategist focused on long-term wealth building strategies for Indian investors.

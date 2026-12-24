@@ -21,14 +21,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const title = pageTitle(a.title), description = a.excerpt, images = a.from?.thumb ?? "/og-image.png";
     return {
       title, description, alternates: { canonical: url },
-      openGraph: { title: a.title, description, url, siteName: "ThisOrThat with Bhartendra", type: "article", publishedTime: a.date, authors: a.author, images },
+      openGraph: { title: a.title, description, url, siteName: "This or That with Bhartendra", type: "article", publishedTime: a.date, authors: a.author, images },
       twitter: { card: "summary_large_image", title: a.title, description, images },
     };
   }
   const { title, description, image } = episodeHead(slug);
   return {
     title, description, alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: "ThisOrThat with Bhartendra", type: "video.other", images: image },
+    openGraph: { title, description, url, siteName: "This or That with Bhartendra", type: "video.other", images: image },
     twitter: { card: "summary_large_image", title, description, images: image },
   };
 }
@@ -101,7 +101,7 @@ export default async function Page({ params }: Props) {
 
 function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
   const rest = articleCards().filter((x) => x.slug !== a.slug), next = [...rest.filter((x) => x.topic === a.topic), ...rest.filter((x) => x.topic !== a.topic)].slice(0, 3);
-  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.excerpt, datePublished: a.date, author: { "@type": "Person", name: a.author }, publisher: { "@type": "Organization", name: "ThisOrThat with Bhartendra", url: "https://thisorthatshow.in" }, mainEntityOfPage: `https://thisorthatshow.in/${a.href}`, ...(a.from && { image: a.from.thumb }) };
+  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.excerpt, datePublished: a.date, author: { "@type": "Person", name: a.author }, publisher: { "@type": "Organization", name: "This or That with Bhartendra", url: "https://thisorthatshow.in" }, mainEntityOfPage: `https://thisorthatshow.in/${a.href}`, ...(a.from && { image: a.from.thumb }) };
   return (
     <TintPage area="learn" file="article-detail.html" disclaimer="This article is for education only. It is the writer's view, not investment advice or a recommendation. Figures are illustrations, not promises. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />

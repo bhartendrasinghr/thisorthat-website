@@ -1,7 +1,7 @@
 import { CalcPage, calcMetadata } from "@/components/calc/page";
 import { PrepayCalculator } from "@/components/calc/prepay";
 
-export const metadata = calcMetadata("calc-prepay.html", "Home Loan Prepayment, ThisOrThat with Bhartendra", "See when your home loan clears if you prepay, and how much interest it saves. Add a little every month, once a year or today, or set the date you want to be free of it.");
+export const metadata = calcMetadata("calc-prepay.html", "Home Loan Prepayment, This or That with Bhartendra", "See when your home loan clears if you prepay, and how much interest it saves. Add a little every month, once a year or today, or set the date you want to be free of it.");
 
 export default function Page() {
   return (

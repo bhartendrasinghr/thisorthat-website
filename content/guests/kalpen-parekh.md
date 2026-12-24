@@ -8,7 +8,7 @@ linkedin: ""
 twitter: ""
 website: ""
 featured: false
-quote: "Buy good and hold it, and if you buy bad, do not hold even for a day."
+quote: ""
 ---
 
 Tell us about this guest…

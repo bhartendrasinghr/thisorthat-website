@@ -10,7 +10,7 @@
   "growth": "~15–16%",
   "worst": "−58% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 Multicap 50:25:25 TRI. Nifty 500 reweighted 50% large, 25% mid, 25% small. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −58% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 58% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Large cap",
@@ -23,7 +23,7 @@
   "growth": "~12–13%",
   "worst": "−51% (2008–09)",
   "whyBm": "The benchmark is Nifty 100 TRI / BSE 100 TRI. Top 100 companies by free-float market cap, dividends reinvested. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −51% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 51% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Large & mid cap",
@@ -36,7 +36,7 @@
   "growth": "~14–16%",
   "worst": "−56% (2008–09)",
   "whyBm": "The benchmark is Nifty LargeMidcap 250 TRI. Nifty 100 plus Midcap 150 combined, each segment capped at 50%. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "Mid caps fall further than the largest 100 companies and less than the smallest. The benchmark dropped −56%, which sits between the two."
+  "whyVol": "Mid caps fall further than the largest 100 companies and less than the smallest. The benchmark fell 56%, which sits between the two."
  },
  {
   "name": "Mid cap",
@@ -49,7 +49,7 @@
   "growth": "~18–19%",
   "worst": "−61% (2008–09)",
   "whyBm": "The benchmark is Nifty Midcap 150 TRI. Companies ranked 101–250 by market cap. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "Mid caps fall further than the largest 100 companies and less than the smallest. The benchmark dropped −61%, which sits between the two."
+  "whyVol": "Mid caps fall further than the largest 100 companies and less than the smallest. The benchmark fell 61%, which sits between the two."
  },
  {
   "name": "Small cap",
@@ -62,7 +62,7 @@
   "growth": "~16–17%",
   "worst": "−65% (2008–09)",
   "whyBm": "The benchmark is Nifty Smallcap 250 TRI. Companies ranked 251–500 by market cap. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "Small companies are harder to sell when markets fall, because fewer people want to buy them. That is why this benchmark dropped −65%, more than large caps did. A fund in this category holds the same kind of companies, so it falls in a similar way."
+  "whyVol": "Small companies are harder to sell when markets fall, because fewer people want to buy them. That is why this benchmark fell 65%, more than large caps did. A fund in this category holds the same kind of companies, so it falls in a similar way."
  },
  {
   "name": "Flexi cap",
@@ -75,7 +75,7 @@
   "growth": "~13–14%",
   "worst": "−57% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 TRI. Top 500 companies, over 90% of listed free-float market cap. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Dividend yield",
@@ -88,7 +88,7 @@
   "growth": "~13–14%",
   "worst": "−57% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 TRI. Top 500 companies, broad-market yardstick. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Value",
@@ -101,7 +101,7 @@
   "growth": "~13–14%",
   "worst": "−57% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 TRI. Top 500 companies, broad-market yardstick. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Contra",
@@ -114,7 +114,7 @@
   "growth": "~13–14%",
   "worst": "−57% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 TRI. Top 500 companies, broad-market yardstick. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Focused",
@@ -127,7 +127,7 @@
   "growth": "~13–14%",
   "worst": "−57% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 TRI. Top 500 companies, broad-market yardstick. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Sectoral",
@@ -140,7 +140,7 @@
   "growth": "Varies by sector",
   "worst": "Can exceed −70%",
   "whyBm": "There is no fixed index for this category. Each scheme is measured against an index that matches what it said it would do, so two funds here can have different benchmarks. Check the scheme document to see which one applies.",
-  "whyVol": "Everything in this basket is exposed to the same sector or theme, so it all moves together. When that area does badly, the fall can exceed −70%. There is nothing else in the fund to offset it."
+  "whyVol": "Everything in this basket is exposed to the same sector or theme, so it all moves together. When that area does badly, the fall can be more than 70%. There is nothing else in the fund to offset it."
  },
  {
   "name": "Thematic",
@@ -153,7 +153,7 @@
   "growth": "Varies by theme",
   "worst": "Can exceed −60%",
   "whyBm": "There is no fixed index for this category. Each scheme is measured against an index that matches what it said it would do, so two funds here can have different benchmarks. Check the scheme document to see which one applies.",
-  "whyVol": "Everything in this basket is exposed to the same sector or theme, so it all moves together. When that area does badly, the fall can exceed −60%. There is nothing else in the fund to offset it."
+  "whyVol": "Everything in this basket is exposed to the same sector or theme, so it all moves together. When that area does badly, the fall can be more than 60%. There is nothing else in the fund to offset it."
  },
  {
   "name": "ELSS (tax saver)",
@@ -166,7 +166,7 @@
   "growth": "~13–14%",
   "worst": "−57% (2008–09)",
   "whyBm": "The benchmark is Nifty 500 TRI. Top 500 companies, broad-market yardstick. TRI means dividends are counted as reinvested, so the fund is compared against the index including its income, not just its price.",
-  "whyVol": "The benchmark dropped −57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
+  "whyVol": "The benchmark fell 57% in the crash. A fund in this category has to hold the same kind of companies, so it falls by a similar amount. The category rule sets that range, not the fund manager."
  },
  {
   "name": "Overnight",

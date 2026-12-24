@@ -9,7 +9,7 @@ type Window = { n: number; med: number; worstMed: number };
 type Mix = { n: number; large: number; mid: number; small: number; r2: number; midSmall: number[]; midSmallMed: number; under40: number; schemes: number; bornAfterRule: number; medianStart: string; ruleWindow?: Window; w3y?: Window };
 type CapMix = { asOf: string; window: { from: string; to: string }; cats: Record<string, Mix> };
 
-export const metadata = calcMetadata("multicap-vs-flexicap.html", "Multi Cap vs Flexi Cap Funds: What They Actually Hold · ThisOrThat with Bhartendra", "The rules, the history, and what multi cap and flexi cap funds really hold, worked out from their daily prices. No ranking and no recommendation.");
+export const metadata = calcMetadata("multicap-vs-flexicap.html", "Multi Cap vs Flexi Cap Funds: What They Actually Hold · This or That with Bhartendra", "The rules, the history, and what multi cap and flexi cap funds really hold, worked out from their daily prices. No ranking and no recommendation.");
 
 const ORDER = ["Large Cap", "Flexi Cap", "Multi Cap", "Mid Cap", "Small Cap"];
 const SIZES = [["large", "Large companies", "bg-primary text-white"], ["mid", "Mid-sized", "bg-marigold text-foreground"], ["small", "Small", "bg-[#5c5a54] text-white"]] as const;

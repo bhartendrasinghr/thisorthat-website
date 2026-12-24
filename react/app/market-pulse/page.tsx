@@ -16,10 +16,10 @@ type Pulse = {
   gap: { title: string; blurb: string; src: string; rows: { k: string; fund: number; investor: number }[] };
   watching: { k: string; v: string }[]; ten: { k: string; f: string }[]; sources: string;
 };
-const TAG: Record<string, string> = { headwind: "Headwind for Indian shares", tailwind: "Tailwind for Indian shares", mixed: "Cuts both ways", watch: "Worth watching" };
+const TAG: Record<string, string> = { headwind: "Usually bad for Indian shares", tailwind: "Usually good for Indian shares", mixed: "Cuts both ways", watch: "Worth watching" };
 const on = (iso: string) => fullDate(Date.parse(`${iso}T00:00:00Z`));
 
-export const metadata = calcMetadata("market-pulse.html", "Market Pulse, ThisOrThat with Bhartendra", "What moved your money this month: shares, gold, oil, the rupee and interest rates in plain words, each figure with its date. Education, not advice.");
+export const metadata = calcMetadata("market-pulse.html", "Market Pulse, This or That with Bhartendra", "What moved your money this month: shares, gold, oil, the rupee and interest rates in plain words, each figure with its date. Education, not advice.");
 
 export default function Page() {
   const d = siteData<Pulse>("content/market-pulse.json");

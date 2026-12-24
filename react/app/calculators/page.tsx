@@ -1,10 +1,10 @@
 import { ArrowRight } from "lucide-react";
 import { Finder } from "@/components/calc/finder";
-import { calcMetadata, EDUCATION, type Tool, TOOLS } from "@/components/calc/page";
+import { calcMetadata, RISK, type Tool, TOOLS } from "@/components/calc/page";
 import { Newsletter } from "@/components/newsletter";
 import { SitePage } from "@/components/site-page";
 
-export const metadata = calcMetadata("calculators.html", "Calculators, ThisOrThat with Bhartendra", "A full financial plan and honest calculators for SIPs, retirement, home loans and goals. See the real number and the working behind it. No signup, nothing to buy.");
+export const metadata = calcMetadata("calculators.html", "Calculators, This or That with Bhartendra", "A full financial plan and honest calculators for SIPs, retirement, home loans and goals. See the real number and the working behind it. No signup, nothing to buy.");
 
 const GROUPS: { title: string; what: string; tools: Tool[] }[] = [
   { title: "Plan", what: "Start from what you want the money to do.", tools: ["calc-plan.html", "calc-goal.html", "calc-lifestyle.html"] },
@@ -24,11 +24,11 @@ const READ: [href: string, name: string, what: string][] = [
 
 export default function Page() {
   return (
-    <SitePage file="calculators.html" disclaimer={`These tools are illustrations for education only. Their growth rates are assumptions, not promises. ${EDUCATION}`}>
+    <SitePage file="calculators.html" disclaimer={`These tools are illustrations for education only. Their growth rates are assumptions, not promises. They are not investment advice or a recommendation. ${RISK}`}>
       <section className="bg-linear-to-b from-tint to-background">
         <div className="shell pt-12 pb-10 sm:pt-16">
-          <h1 className="max-w-[18ch] text-[clamp(40px,6vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">Calculators that stay on your side</h1>
-          <p className="mt-4 max-w-[56ch] text-lg text-[#3d3a32] sm:text-xl">The real number, and the working behind it. No signup, and nothing to buy at the end.</p>
+          <h1 className="max-w-[18ch] text-[clamp(40px,6vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">Free calculators</h1>
+          <p className="mt-4 max-w-[56ch] text-lg text-[#3d3a32] sm:text-xl">See the answer and how we got it. No sign-up, and we don&apos;t sell you anything.</p>
         </div>
       </section>
       <div className="shell"><Finder /></div>

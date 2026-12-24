@@ -139,12 +139,12 @@ export function FundLookup() {
         {picked.length === 0 ? (
           <section className="grid items-center gap-10 border-t border-border pt-12 lg:grid-cols-[5fr_7fr]">
             <div>
-              <h2 className="text-3xl font-bold tracking-tight">A return tells you half the story</h2>
+              <h2 className="text-3xl font-bold tracking-tight">Returns don&apos;t show you the falls</h2>
               <p className="mt-4 max-w-[48ch] text-muted-foreground">
                 Two funds can end at the same place and feel completely different to hold. One falls 15% and is back in five months.
                 The other falls 40% and takes four years.
               </p>
-              <p className="mt-3 max-w-[48ch] text-muted-foreground">Look up a fund and you will see both the ending and the journey.</p>
+              <p className="mt-3 max-w-[48ch] text-muted-foreground">Look up a fund and you&apos;ll see the return and the falls along the way.</p>
             </div>
             <FallFigure />
           </section>

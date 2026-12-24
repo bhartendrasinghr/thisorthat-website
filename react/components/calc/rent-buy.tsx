@@ -56,7 +56,7 @@ export function RentBuyCalculator() {
         text={<>
           <p>That is what makes it a fair race. Whoever has the cheaper month invests the difference. The renter also starts with the down payment and stamp duty still invested.</p>
           <p>{turn > 0 ? <>On these numbers buying first pulls ahead in <strong className="text-foreground">year {turn}</strong>.</> : <>On these numbers buying does not pull ahead within 30 years.</>} The house costs {ratio} times a year&apos;s rent. The higher that number, the harder buying has to work.</p>
-          <p>What no sum can price is a home you can paint without asking anyone. That is real, and it is allowed to win.</p>
+          <p>A calculator can&apos;t tell you what owning a home means to you. If it matters a lot, count that too.</p>
         </>}>
         <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
           {[
