@@ -130,6 +130,22 @@
       "aum_band": "Above ₹1,000 Cr"
     },
     {
+      "active": true,
+      "name": "Nisha Sanghavi",
+      "featured": false,
+      "guest_slug": "nisha-sanghavi",
+      "photo": "/media/nisha-sanghavi.jpg",
+      "reg": "ARN-171088",
+      "reg_holder": "Promore Fintech Pvt Ltd",
+      "consent_confirmed": false,
+      "type": "Mutual Fund Distributor",
+      "blurb": "",
+      "specialties": [],
+      "firm": "Co-founder, Promore Fintech",
+      "city": "Mumbai",
+      "aum_band": "₹50 to 250 Cr"
+    },
+    {
       "active": false,
       "name": "Devina Mehra",
       "featured": false,
