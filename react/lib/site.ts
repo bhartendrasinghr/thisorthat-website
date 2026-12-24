@@ -26,6 +26,14 @@ export function sitePage(file: string) {
   };
 }
 
+/** The shared structured data with its breadcrumb replaced by this page's own. */
+export function withTrail(schema: string, trail: [name: string, href: string][]) {
+  const data = JSON.parse(schema) as { "@graph": Record<string, unknown>[] };
+  const crumbs = [["Home", ""], ...trail].map(([name, href], i) => ({ "@type": "ListItem", position: i + 1, name, item: `https://thisorthatshow.in/${href}` }));
+  data["@graph"] = [...data["@graph"].filter((x) => x["@type"] !== "BreadcrumbList"), { "@type": "BreadcrumbList", itemListElement: crumbs }];
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
 /** The question and answer schema of a plain-HTML page, so that text also has one copy. */
 export function faqSchema(file: string) {
   const m = readFileSync(path.join(ROOT, file), "utf8").match(/<script type="application\/ld\+json">\s*(\{[^<]*"FAQPage"[\s\S]*?)<\/script>/);
