@@ -79,10 +79,6 @@
   "title": "Are You Holding a Losing Investment Out of Hope?",
   "description": "If your reasons are about the investment, you are expecting. If they are about what you paid, you are hoping. How to tell which one it is."
  },
- "how-does-your-adviser-get-paid": {
-  "title": "How Do Mutual Fund Distributors and Advisers Get Paid?",
-  "description": "Distributors earn commission from the fund company. Registered advisers charge you a fee. What each means for you, and four questions to ask kindly."
- },
  "how-much-is-enough": {
   "title": "How Much Money Is Enough to Retire in India?",
   "description": "Your number comes from what you spend, not from what others have. How to work it out, why the 25 times rule needs care in India, and when to revisit it."
@@ -290,5 +286,9 @@
  "best-mutual-fund": {
   "title": "How to Find the Best Mutual Fund? Ask This First",
   "description": "The search for the best fund can hide a bigger question: will your behaviour let it work? Seven ideas on saving, patience and reviewing funds."
+ },
+ "what-is-your-distributor-for": {
+  "title": "What Does a Mutual Fund Distributor Do for You?",
+  "description": "You can buy a fund on your phone in four minutes. What a distributor is paid for, what a survey of 678 of them says, and four questions to ask yourself."
  }
 }
