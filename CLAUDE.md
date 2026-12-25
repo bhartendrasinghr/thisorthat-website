@@ -91,6 +91,8 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - No email signup on this page until the weekly email is really being sent.
 - State dates and rules, never what to do with an investment.
 - What a reader picks or types stays in their browser (`tot-money-dates`). Never send it anywhere, analytics included.
+- The month calendar opens first and the list is one tap away. Both draw the same items with the same `DateItem`; the only extra on the calendar is later turns of monthly dates.
+- "Add to calendar" opens Google Calendar or downloads an .ics file. Keep both as buttons, never links: `analytics.js` sends the address and text of outside links, and those would hold the name of a date the reader typed. Analytics gets only one/many and google/file.
 
 ## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
 - The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.

@@ -1,12 +1,13 @@
 "use client";
 
-import { CalendarArrowDown, Check, Pencil, Undo2, X } from "lucide-react";
+import { CalendarPlus, Check, Pencil, Undo2, X } from "lucide-react";
 import { type FormEvent, type ReactNode, useEffect, useId, useRef, useState } from "react";
 import { isDate } from "@/components/money-dates-store";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { fullDate } from "@/lib/format";
-import { daysTo, type Kind, type MoneyDate, type Own } from "@/lib/money-dates";
+import { daysTo, isDeadline, isPersonal, type Kind, type MoneyDate, type Own } from "@/lib/money-dates";
 import { cn } from "@/lib/utils";
 
 export const at = (date: string) => Date.parse(`${date}T00:00:00Z`);
@@ -21,8 +22,8 @@ export function Out({ href, children }: { href: string; children: ReactNode }) {
   return <a href={href} target="_blank" rel="noopener" className="underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">{children}<span className="sr-only"> (opens in a new tab)</span></a>;
 }
 
-type Item = { d: MoneyDate; today: string; before: string; done?: boolean; onDone: (d: MoneyDate) => void; onRemove: (d: MoneyDate) => void; onEdit: (o: Own) => void; onDownload: (d: MoneyDate) => void };
-export function DateItem({ d, today, before, done, onDone, onRemove, onEdit, onDownload }: Item) {
+type Item = { d: MoneyDate; today: string; before: string; done?: boolean; onDone: (d: MoneyDate) => void; onRemove: (d: MoneyDate) => void; onEdit: (o: Own) => void; onCalendar: (d: MoneyDate, how: "google" | "file") => void };
+export function DateItem({ d, today, before, done, onDone, onRemove, onEdit, onCalendar }: Item) {
   const [editing, setEditing] = useState(false);
   const edit = useRef<HTMLButtonElement>(null), was = useRef(false);
   // Closing the form puts the reader back on the button that opened it.
@@ -53,7 +54,7 @@ export function DateItem({ d, today, before, done, onDone, onRemove, onEdit, onD
         ) : (
           <p className="mt-1 flex flex-wrap items-center gap-x-5 text-[15px]">
             {canTick && <button type="button" onClick={() => onDone(d)} className={action}>{done ? <Undo2 aria-hidden className="size-4" /> : <Check aria-hidden className="size-4" />}{done ? "Not done yet" : "Mark as done"}{about}</button>}
-            {!done && left >= 0 && <button type="button" onClick={() => onDownload(d)} className={action}><CalendarArrowDown aria-hidden className="size-4" />Download for calendar{about}</button>}
+            {!done && left >= 0 && <AddToCalendar d={d} onPick={(how) => onCalendar(d, how)} />}
             {d.kind === "own" && !done && <button ref={edit} type="button" onClick={() => setEditing(true)} className={action}><Pencil aria-hidden className="size-4" />Edit{about}</button>}
             {d.kind === "own" && <button type="button" onClick={() => onRemove(d)} className={action}><X aria-hidden className="size-4" />Remove{about}</button>}
             {!done && d.link && <a href={d.link[0]} className={action}>{d.link[1]}</a>}
@@ -61,6 +62,26 @@ export function DateItem({ d, today, before, done, onDone, onRemove, onEdit, onD
         )}
       </div>
     </li>
+  );
+}
+
+/** One date into the reader's own calendar. These are buttons, not links: our click counting reads a link's address, and that would hold the date's name. */
+function AddToCalendar({ d, onPick }: { d: MoneyDate; onPick: (how: "google" | "file") => void }) {
+  const [open, setOpen] = useState(false);
+  const pick = (how: "google" | "file") => { setOpen(false); onPick(how); };
+  const row = "block w-full rounded-lg border border-border px-4 py-3 text-left hover:border-foreground";
+  return (
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger className={action}><CalendarPlus aria-hidden className="size-4" />Add to calendar<span className="sr-only">: {d.title}</span></PopoverTrigger>
+      <PopoverContent aria-label={`Add to calendar: ${d.title}`}>
+        <p className="num font-semibold">{fullDate(at(d.date))}, all day</p>
+        <div className="mt-3 space-y-2">
+          <button type="button" onClick={() => pick("google")} className={row}><strong className="block">Google Calendar</strong><span className="block text-[15px] text-muted-foreground">Opens in a new tab with the date filled in. You press Save.</span></button>
+          <button type="button" onClick={() => pick("file")} className={row}><strong className="block">Apple, Outlook or another app</strong><span className="block text-[15px] text-muted-foreground">Downloads a calendar file{isDeadline(d) && " with a reminder"}. Open it to add the date.</span></button>
+        </div>
+        {isPersonal(d) && <p className="mt-3 text-[15px]">This is your own date. Google Calendar will see its name and day. The file is made on this device, and we never see either.</p>}
+      </PopoverContent>
+    </Popover>
   );
 }
 
