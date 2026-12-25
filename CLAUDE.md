@@ -83,6 +83,11 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 4. Design updates (HTML/CSS)
 5. CMS schema changes
 
+## Money dates (money-dates.html)
+- Dates and rule changes live in `content/money-dates.json`. Every entry needs a source link, who it applies to (`who`, from GROUPS in `react/lib/money-dates.ts`) and the day it was `added`, which is what marks it as new for a returning reader. Mark a date nobody has announced with `approx`. Update `checked` only after checking the dates again.
+- State dates and rules, never what to do with an investment.
+- What a reader picks or types stays in their browser (`tot-money-dates`). Never send it anywhere, analytics included.
+
 ## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
 - The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.
 - The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.

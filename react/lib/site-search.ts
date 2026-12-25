@@ -21,6 +21,7 @@ export const PAGES: Entry[] = ([
   ["Tools", "Lifestyle Inflation", "calc-lifestyle.html", "lifestyle inflation savings rate"],
   ["Tools", "Rule of 72", "calc-rule72.html", "double money rate"],
   ["Tools", "How money grows", "wealth-levers.html", "save return time compounding levers"],
+  ["Tools", "Money dates", "money-dates.html", "calendar due deadline tax return itr advance tax ppf gold bonds sgb rbi budget rule changes arn renewal"],
   ["Research", "Market Pulse", "market-pulse.html", "oil rupee rates inflation repo market"],
   ["Research", "Mutual Fund Industry Pulse", "mf-pulse.html", "amfi aum sip flows industry"],
   ["Research", "How did your IPO do?", "ipo-checker.html", "ipo listing nse study"],
