@@ -6,11 +6,13 @@ import { HomeFundSearch, SiteSearch } from "@/components/home/search";
 import { Talks } from "@/components/home/talks";
 import { Worry } from "@/components/home/worry";
 import { calcMetadata, TOOLS } from "@/components/calc/page";
+import { NextDates } from "@/components/money-dates";
 import { ArticleCards } from "@/components/library/article-list";
 import { SitePage } from "@/components/site-page";
 import { Button } from "@/components/ui/button";
 import { inr } from "@/lib/format";
 import { articleCards } from "@/lib/library";
+import type { MoneyDates } from "@/lib/money-dates";
 import { shows, siteData } from "@/lib/site";
 import { topic } from "@/lib/topics";
 
@@ -73,6 +75,11 @@ export default function Page() {
           </div>
           <PricePanel asof={compass.asof} categories={prices} />
         </div>
+      </section>
+
+      <section className="shell pt-16 lg:pt-20">
+        <Heading title="Coming up for your money" text="Tax deadlines, rate decisions and rule changes. Pick what applies to you." link={["money-dates.html", "See all dates"]} />
+        <NextDates data={siteData<MoneyDates>("content/money-dates.json")} />
       </section>
 
       <Worry />

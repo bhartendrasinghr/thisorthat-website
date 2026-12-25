@@ -415,6 +415,11 @@
       "permanent": false
     },
     {
+      "source": "/money-dates",
+      "destination": "/money-dates.html",
+      "permanent": false
+    },
+    {
       "source": "/ipo-tracker",
       "destination": "/ipo-tracker.html",
       "permanent": false

@@ -83,6 +83,15 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 4. Design updates (HTML/CSS)
 5. CMS schema changes
 
+## Money dates (money-dates.html)
+- Dates and rule changes live in `content/money-dates.json`. Every entry needs who it applies to (`who`, from GROUPS in `react/lib/money-dates.ts`), a link to the body that sets the date (government, RBI, SEBI, AMFI or a registrar, not a news site), the day it was last `checked` and the day it was `added`, which marks it as new for a returning reader.
+- USER RULE (25 Dec 2026): list only what an official source confirms. No expected or approximate dates, and nothing taken from a title we could not read. Leave it out until it is confirmed. If an official date moves, change `date`, keep the `id`, and add `moved: {from, on}`.
+- `kind`: `do` needs action, `choice` is a cut-off that matters only if the reader wants to act, `know` and `watch` are information. Use `applies` to say who a tax date is for ("For you if ...").
+- Change an entry's `checked` only after opening its source again. The top-level `checked` is the day the whole list was last gone through.
+- No email signup on this page until the weekly email is really being sent.
+- State dates and rules, never what to do with an investment.
+- What a reader picks or types stays in their browser (`tot-money-dates`). Never send it anywhere, analytics included.
+
 ## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
 - The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.
 - The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.
