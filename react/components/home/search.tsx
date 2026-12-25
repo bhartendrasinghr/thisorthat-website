@@ -77,7 +77,7 @@ export function SiteSearch({ talks }: { talks: Entry[] }) {
       </div>
       <div role="group" aria-label="Try a search" className="mt-3 -ml-2.5 flex flex-wrap items-center">
         <span className="mx-2.5 text-[15px] text-muted-foreground">Try</span>
-        {TRY.map((t) => <button key={t} type="button" onClick={() => { setQuery(t); wake(); setOpen(true); input.current?.focus(); }} className="min-h-11 rounded-lg px-2.5 text-[15px] font-semibold underline decoration-foreground/25 underline-offset-[5px] hover:bg-white/70 hover:decoration-primary">{t}</button>)}
+        {TRY.map((t, i) => <button key={t} type="button" onClick={() => { setQuery(t); wake(); setOpen(true); input.current?.focus(); }} className={cn("min-h-11 rounded-lg px-2.5 text-[15px] font-semibold underline decoration-foreground/25 underline-offset-[5px] hover:bg-white/70 hover:decoration-primary", i > 2 && "max-sm:hidden")}>{t}</button>)}
       </div>
     </div>
   );

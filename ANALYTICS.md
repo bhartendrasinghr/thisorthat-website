@@ -63,7 +63,7 @@ Every event also carries `page_type` and `page_name`.
 | `episode_progress` | `episode`, `video_id`, `percent` (25 / 50 / 75 / 95) |
 | `chapter_click` | `episode`, `chapter_seconds`, `chapter_label` |
 | `episode_tool_nudge` | `episode`, `tool` |
-| `episode_click` | `episode`, `region` |
+| `episode_click` | `episode_page` (the address, because its number is not always the episode number), `region` |
 
 **Forms**
 
@@ -79,7 +79,7 @@ Every event also carries `page_type` and `page_name`.
 | Event | Parameters |
 |---|---|
 | `scroll_depth` | `percent` (25 / 50 / 75 / 100) |
-| `search` | `search_term`, `surface` (episodes / guests / funds), `results` |
+| `search` | `search_term` (funds only; emails, phone numbers and amounts become "(removed)"), `surface`, `results` |
 | `filter_click` | `filter` (topic / role), `label` |
 | `outbound_click` | `destination`, `link_domain`, `link_url`, `link_text`, `region`, `episode` |
 | `internal_click` | `target`, `label`, `region` (nav / footer / body) |

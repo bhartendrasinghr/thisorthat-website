@@ -3,6 +3,9 @@ export const clock = (t: number) => {
   return h ? `${h}:${p(m)}:${p(t % 60)}` : `${m}:${p(t % 60)}`;
 };
 export const day = (iso: string) => new Date(`${iso.slice(0, 10)}T00:00:00Z`).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+/** Typed words stay with this step of the browser's history, so Back brings them within reach. They never go into the address, which analytics reads. */
+export const keepTyped = (q: string, url: string, how: "pushState" | "replaceState" = "replaceState") => history[how]({ ...history.state, typed: q.trim() }, "", url);
+export const typedBefore = () => String(history.state?.typed ?? new URLSearchParams(location.search).get("q") ?? "");
 export const initials = (n: string) => { const w = n.replace(/^(CA|Mr\.?|Dr\.?)\s+/i, "").split(/\s+/); return ((w[0]?.[0] ?? "") + (w.length > 1 ? w[w.length - 1][0] : "")).toUpperCase(); };
 export const guestHref = (name: string) => `guest-detail.html?g=${encodeURIComponent(name)}`;
 /** An address of plain words. One early article was saved with its whole title as its slug. */

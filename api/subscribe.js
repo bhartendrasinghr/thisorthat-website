@@ -7,7 +7,7 @@
 // does not own.
 //
 // POST: stores the address as a JSON blob in the private thisorthat-leads
-// store, the same place the "talk to a human" leads go.
+// store, the same place the "Meet a distributor" requests go.
 // GET ?key=<LEADS_KEY>: the list, as HTML or CSV, for Bhartendra.
 import { put, list } from '@vercel/blob';
 

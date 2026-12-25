@@ -9,7 +9,6 @@ import { ChartTooltip } from "@/components/charts/tooltip";
 import { XAxis } from "@/components/charts/x-axis";
 import { YAxis } from "@/components/charts/y-axis";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import NumberFlow from "@number-flow/react";
 import { fullDate } from "@/lib/format";
 
 export type PriceCategory = { key: string; name: string; pb: number; usual: number; since: string; points: [string, number][] };
@@ -28,7 +27,8 @@ export function PricePanel({ asof, categories }: { asof: string; categories: Pri
         {categories.map((x) => <ToggleGroupItem key={x.key} value={x.key} className="h-11 min-w-0 gap-0 rounded-md px-1 text-[15px] font-semibold text-muted-foreground data-[state=on]:bg-foreground data-[state=on]:text-white">{x.name.replace(" cap", "")}<span className="sr-only sm:not-sr-only">&nbsp;cap</span></ToggleGroupItem>)}
       </ToggleGroup>
       <div aria-live="polite" className="mt-5 flex flex-wrap items-baseline gap-x-4">
-        <NumberFlow value={c.pb} locales="en-IN" prefix="₹" format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }} className="num text-5xl leading-none font-bold tracking-[-0.03em]" />
+        {/* Plain text, so the figure and the sentence beside it change together. */}
+        <span className="num text-5xl leading-none font-bold tracking-[-0.03em]">₹{c.pb.toFixed(2)}</span>
         <span className="num text-muted-foreground">{gap === 0 ? "In line with" : `${Math.abs(gap)}% ${gap > 0 ? "above" : "below"}`} its usual ₹{c.usual.toFixed(2)}</span>
       </div>
       <p className="mt-3 flex flex-wrap gap-x-5 text-[15px] text-muted-foreground">

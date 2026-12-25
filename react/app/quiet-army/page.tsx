@@ -121,7 +121,7 @@ export default function Page() {
           <Button asChild className="mt-6 h-13 rounded-[10px] px-6 text-lg font-semibold"><a href={PDF} download data-analytics="report_download"><Download aria-hidden className="size-5" />Download the PDF, 1.8 MB</a></Button>
           <p className="mt-5 text-[15px] text-[#4d4b45]">Published by Wealthy (Buildwealth Technologies Private Limited) and Deloitte Touche Tohmatsu India LLP. We did not write it, commission it or pay for it.</p>
         </div>
-        <NextLinks links={[["mf-pulse.html", "Where the industry's money went this month"], ["market-pulse.html", "What the market did this month"], ["money-person.html", "Talk to a human"]]} />
+        <NextLinks links={[["mf-pulse.html", "Where the industry's money went this month"], ["market-pulse.html", "What the market did this month"], ["money-person.html", "Meet a distributor"]]} />
       </section>
     </AreaPage>
   );

@@ -46,7 +46,8 @@ export function useCalc<K extends string>(tool: string, specs: Specs<K>) {
   const [values, setValues] = useState(start);
   const [ready, setReady] = useState(false);
   const store = `tot:tool:/${tool}.html`;
-  const query = (v: Record<K, number>) => `?${new URLSearchParams(keys.map((k) => [k, String(v[k])]))}`;
+  // After the #, which browsers never send to a server.
+  const packed = (v: Record<K, number>) => `#${new URLSearchParams(keys.map((k) => [k, String(v[k])]))}`;
 
   useEffect(() => {
     const merge = (source: Record<string, unknown>) => {
@@ -57,9 +58,10 @@ export function useCalc<K extends string>(tool: string, specs: Specs<K>) {
       }
       setValues(next);
     };
-    const url = Object.fromEntries(new URLSearchParams(location.search));
+    // Links shared before December 2026 used "?". The tag in <head> moves those behind the # too.
+    const url = Object.fromEntries([...new URLSearchParams(location.search), ...new URLSearchParams(location.hash.slice(1))]);
     let from = "blank";
-    if (keys.some((k) => k in url)) { merge(url); from = "url"; }
+    if (keys.some((k) => k in url)) { merge(url); from = "url"; window.history.replaceState(null, "", location.pathname); }
     else {
       try {
         const saved = localStorage.getItem(store);
@@ -75,8 +77,7 @@ export function useCalc<K extends string>(tool: string, specs: Specs<K>) {
   useEffect(() => {
     if (!ready) return;
     const t = setTimeout(() => {
-      if (keys.every((k) => values[k] === start[k]) && !location.search) return;
-      window.history.replaceState(null, "", location.pathname + query(values));
+      // Kept in this browser only. The numbers never go into the address, because analytics reads the address.
       try { localStorage.setItem(store, JSON.stringify(values)); } catch { /* private mode */ }
     }, 400);
     return () => clearTimeout(t);
@@ -86,7 +87,7 @@ export function useCalc<K extends string>(tool: string, specs: Specs<K>) {
   const set = (k: K, v: number) => setValues((old) => ({ ...old, [k]: v }));
   return {
     v: values, set,
-    link: () => location.origin + location.pathname + query(values),
+    link: () => location.origin + location.pathname + packed(values),
     field: (k: K) => ({ spec: specs[k], value: values[k], onChange: (n: number) => set(k, n) }),
     tool,
   };

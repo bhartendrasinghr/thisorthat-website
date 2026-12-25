@@ -9,7 +9,7 @@ import { track } from "@/lib/format";
 import type { Person } from "@/lib/people";
 import { cn } from "@/lib/utils";
 
-const HELP = [["A full financial plan", "A full financial plan"], ["Starting to invest", "Starting to invest"], ["Retirement planning", "Retirement"], ["Kids' education", "Kids' education"], ["Portfolio review", "Portfolio review"], ["Insurance check", "Insurance check"], ["Tax planning", "Tax planning"], ["NRI money matters", "NRI money matters"], ["Something else", "Something else"]] as const;
+const HELP = [["Starting to invest", "Starting to invest"], ["Retirement planning", "Retirement"], ["Kids' education", "Kids' education"], ["Portfolio review", "Portfolio review"], ["Insurance check", "Insurance check"], ["Tax planning", "Tax planning"], ["NRI money matters", "NRI money matters"], ["Something else", "Something else"]] as const;
 const BANDS = ["Under ₹50 Cr", "₹50 to 250 Cr", "₹250 to 1,000 Cr", "Above ₹1,000 Cr"];
 const GOALS = "goals";
 
@@ -143,8 +143,8 @@ export function Introductions({ people }: { people: Person[] }) {
                 </>
               ) : (
                 <div className="rounded-xl bg-tint p-6 sm:p-8">
-                  <h2 className="text-2xl font-bold tracking-tight">We suggest someone to talk to</h2>
-                  <p className="mt-3 text-lg">Tell us what you are working towards. We read every request and introduce you to one registered person: an adviser if you want a full plan and are happy to pay a fee, or a distributor if you want help investing.</p>
+                  <h2 className="text-2xl font-bold tracking-tight">We suggest one distributor</h2>
+                  <p className="mt-3 text-lg">Tell us what you are working towards. We read every request and introduce you to one of the AMFI-registered distributors on this page.</p>
                 </div>
               )}
             </div>

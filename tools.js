@@ -77,27 +77,28 @@
     return p.toString();
   }
 
-  // ── state in the URL, so the address bar is always the shareable thing ──
+  // ── state is kept in this browser. It goes into a link only when someone
+  // asks to share, and then after the #, which is never sent to a server ──
   var saveTimer = null;
   function persist() {
     clearTimeout(saveTimer);
     saveTimer = setTimeout(function () {
       var s = read();
       if (!Object.keys(s).length) return;
-      var q = encode(s);
-      try {
-        history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
-      } catch (e) { /* history is unavailable in some embedded views */ }
       try { localStorage.setItem(LS_KEY, JSON.stringify(s)); } catch (e) { /* private mode */ }
     }, SAVE_MS);
   }
 
   function restore() {
-    var q = new URLSearchParams(location.search);
+    // Older shared links used "?". The tag in <head> moves those behind the #.
+    var q = new URLSearchParams(location.hash.slice(1) || location.search);
     if (q.toString()) {
       var fromUrl = {};
       q.forEach(function (v, k) { fromUrl[k] = v; });
-      if (apply(fromUrl)) return 'url';
+      if (apply(fromUrl)) {
+        try { history.replaceState(null, '', location.pathname); } catch (e) { /* embedded view */ }
+        return 'url';
+      }
     }
     // No link to go on: pick up where this browser left off. A shared link
     // always wins, so someone else's numbers are never silently replaced by
@@ -112,7 +113,7 @@
   // ── share ───────────────────────────────────────────────────────────────
   function shareUrl() {
     var q = encode(read());
-    return location.origin + location.pathname + (q ? '?' + q : '');
+    return location.origin + location.pathname + (q ? '#' + q : '');
   }
 
   function ga(name, params) {

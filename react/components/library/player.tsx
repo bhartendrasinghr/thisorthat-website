@@ -28,9 +28,9 @@ export function Player({ id, title, thumb, chapters }: { id: string; title: stri
         {at !== null ? (
           <iframe key={at} ref={frame} src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(origin)}${at ? `&start=${at}` : ""}`} title={title} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen className="size-full" />
         ) : (
-          <button type="button" onClick={() => play(0)} aria-label={`Play: ${title}`} className="group size-full focus-visible:outline-3 focus-visible:-outline-offset-4 focus-visible:outline-white">
+          <button type="button" onClick={() => play(0)} aria-label={`Play the conversation: ${title}`} className="group size-full focus-visible:outline-3 focus-visible:-outline-offset-4 focus-visible:outline-white">
             <img src={thumb} alt="" className="size-full object-cover" />
-            <span aria-hidden className="absolute bottom-4 left-4 flex h-14 items-center gap-3 rounded-[10px] bg-primary px-6 text-lg font-semibold text-white group-hover:bg-[#023a8d] sm:bottom-6 sm:left-6"><Play className="size-5 fill-current" />Play the conversation</span>
+            <span aria-hidden className="absolute top-1/2 left-1/2 flex h-14 -translate-x-1/2 -translate-y-1/2 items-center gap-3 whitespace-nowrap rounded-[10px] bg-primary px-6 text-lg font-semibold text-white group-hover:bg-[#023a8d]"><Play className="size-5 fill-current" />Play the conversation</span>
           </button>
         )}
       </div>

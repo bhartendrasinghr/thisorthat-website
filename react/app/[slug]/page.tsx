@@ -50,7 +50,7 @@ export default async function Page({ params }: Props) {
           </div>
         </div>
       </section>
-      <div className="shell"><Player id={e.id} title={e.title} thumb={e.thumb} chapters={e.chapters} /></div>
+      <div className="shell" data-episode={e.n}><Player id={e.id} title={e.title} thumb={e.thumb} chapters={e.chapters} /></div>
       {written.map((w) => (
         <div key={w.slug} className="shell mt-6">
           <a href={w.href} className="group flex flex-wrap items-center justify-between gap-x-10 gap-y-2 rounded-xl bg-tint px-6 py-5">
@@ -68,7 +68,7 @@ export default async function Page({ params }: Props) {
               <ul className="mt-5 border-t border-border">{e.takeaways.map((t) => <li key={t} className="max-w-[66ch] border-b border-border py-4 text-lg leading-relaxed">{t}</li>)}</ul>
             </div>
           )}
-          {!e.summary && e.takeaways.length === 0 && <><h2 className="text-3xl font-bold tracking-tight">Watch the full conversation</h2><p className="mt-4 max-w-[62ch] text-lg">There are no written notes for this one yet. Press play above to watch it.</p></>}
+          {!e.summary && e.takeaways.length === 0 && <><h2 className="text-3xl font-bold tracking-tight">Watch the full conversation</h2><p className="mt-4 max-w-[62ch] text-lg">{written.length > 0 ? `Notes for this episode are not written yet. The article above explains one idea from it, and takes about ${written[0].minutes} minutes to read.` : "Notes for this episode are not written yet. Press play above to watch it."}</p></>}
         </div>
         <aside className="space-y-8">
           {guest && (

@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { about, ArticleRows } from "@/components/library/article-list";
 import { Button } from "@/components/ui/button";
 import type { ArticleCard, Coming } from "@/lib/library";
-import { matches } from "@/lib/library-text";
+import { keepTyped, matches, typedBefore } from "@/lib/library-text";
 import { topic as topicInfo, TOPICS, type TopicKey } from "@/lib/topics";
 
 type Choice = TopicKey | "all";
@@ -22,7 +22,7 @@ export function ArticleLibrary({ all, coming }: { all: ArticleCard[]; coming: Co
   useEffect(() => {
     const read = () => {
       const p = new URLSearchParams(location.search);
-      setQ(p.get("q") ?? "");
+      setQ(typedBefore());
       setTopic(TOPICS.find((t) => t.key === p.get("topic"))?.key ?? "all");
     };
     read();
@@ -32,10 +32,10 @@ export function ArticleLibrary({ all, coming }: { all: ArticleCard[]; coming: Co
   const change = (next: { q?: string; topic?: Choice }) => {
     const now = { q, topic, ...next }, p = new URLSearchParams(location.search);
     setQ(now.q); setTopic(now.topic);
-    if (now.q.trim()) p.set("q", now.q.trim()); else p.delete("q");
+    p.delete("q");
     if (now.topic !== "all") p.set("topic", now.topic); else p.delete("topic");
     // Opening a topic is a step Back can undo. Typing is not.
-    history[next.topic ? "pushState" : "replaceState"](null, "", `${location.pathname}${p.size ? `?${p}` : ""}`);
+    keepTyped(now.q, `${location.pathname}${p.size ? `?${p}` : ""}`, next.topic ? "pushState" : "replaceState");
   };
   const open = (key: TopicKey) => { change({ topic: key }); document.getElementById("topics")?.scrollIntoView(); };
 

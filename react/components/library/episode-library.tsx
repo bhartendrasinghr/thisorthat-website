@@ -6,7 +6,7 @@ import { EpisodeCard, facts } from "@/components/library/cards";
 import { SearchBox } from "@/components/library/search-box";
 import { Button } from "@/components/ui/button";
 import type { Card } from "@/lib/library";
-import { matches } from "@/lib/library-text";
+import { keepTyped, matches, typedBefore } from "@/lib/library-text";
 
 const SORTS = { latest: "Latest first", oldest: "Oldest first", watched: "Most watched first" };
 type Sort = keyof typeof SORTS;
@@ -23,18 +23,18 @@ export function EpisodeLibrary({ all }: { all: Card[] }) {
     return [...n].sort((a, b) => b[1] - a[1]);
   }, [all]);
 
-  // The address holds the search, so a filtered list can be shared or returned to.
+  // The address holds the topic, so that list can be shared. Typed words are kept out of it.
   useEffect(() => {
     const p = new URLSearchParams(location.search), c = p.get("cat")?.toLowerCase();
-    setQ(p.get("q") ?? "");
+    setQ(typedBefore());
     setCat(cats.find(([k]) => k.toLowerCase() === c)?.[0] ?? "all");
   }, [cats]);
   const change = (next: { q?: string; cat?: string }) => {
     const now = { q, cat, ...next }, p = new URLSearchParams(location.search);
     setQ(now.q); setCat(now.cat); setShown(STEP);
-    if (now.q.trim()) p.set("q", now.q.trim()); else p.delete("q");
+    p.delete("q");
     if (now.cat !== "all") p.set("cat", now.cat); else p.delete("cat");
-    history.replaceState(null, "", `${location.pathname}${p.size ? `?${p}` : ""}${location.hash}`);
+    keepTyped(now.q, `${location.pathname}${p.size ? `?${p}` : ""}${location.hash}`);
   };
 
   const list = all.filter((e) => (cat === "all" || e.cat === cat) && matches(q, e.title, e.guest, e.cat));
