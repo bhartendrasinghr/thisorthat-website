@@ -7,12 +7,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series IX: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 5 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 5 December to 28 December, and the RBI pays on 5 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series IX"
   },
   {
    "id": "belated-2026",
@@ -22,10 +25,50 @@
    ],
    "kind": "do",
    "title": "Last day to file a late tax return for 2025-26",
-   "text": "After this you can no longer file a late return for income earned between April 2025 and March 2026. It is also the last day to correct a return you already filed without paying a fee.",
-   "source": "Simple Tax India",
-   "url": "https://www.simpletaxindia.net/2026/12/missed-itr-deadline-or-made-mistake.html",
-   "added": "2026-12-25"
+   "text": "A late fee of ₹1,000 or ₹5,000 can apply. Your window closes sooner if the tax department finishes assessing your case first. After that only an updated return is left. It costs extra tax and can’t be used to get a bigger refund.",
+   "source": "Income Tax Department, help on returns",
+   "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you have not filed for income earned between April 2025 and March 2026."
+  },
+  {
+   "id": "fast-ds-2026",
+   "date": "2026-12-31",
+   "who": [
+    "tax",
+    "invest"
+   ],
+   "kind": "do",
+   "title": "Last day to declare foreign assets under a one-time scheme",
+   "text": "Some people who left foreign shares, accounts or income out of past returns can declare them by paying an amount. There are conditions, so read the official page or ask a chartered accountant.",
+   "source": "Government press release, 22 December 2026",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353053&lang=2&reg=48",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you own or owned something abroad and did not report it."
+  },
+  {
+   "id": "revise-free-2026",
+   "date": "2026-12-31",
+   "who": [
+    "tax"
+   ],
+   "kind": "do",
+   "title": "Last day to correct your 2025-26 return without a fee",
+   "text": "You can still correct it until 31 March, but with a fee. Both windows close sooner if the tax department finishes assessing your return first.",
+   "source": "Income Tax Department, help on returns",
+   "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you have filed and found a mistake.",
+   "also": [
+    "Finance Act 2026, for the fee",
+    "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   ]
   },
   {
    "id": "small-savings-q4",
@@ -36,10 +79,17 @@
    ],
    "kind": "watch",
    "title": "New small savings rates are due",
-   "text": "The government reviews PPF, senior citizen and post office rates every three months. The rates for January to March should be out by this day. PPF has stayed at 7.1% since April 2020.",
-   "source": "Upstox",
-   "url": "https://upstox.com/news/personal-finance/investing/small-savings-schemes-6-things-ppf-nsc-scss-kvp-and-post-office-deposit-investors-should-know-going-into-2027/article-205589/",
-   "added": "2026-12-25"
+   "text": "The rates for PPF, senior citizen and post office schemes are set every three months. The last notice came on 30 September, so the one for January to March should be out by now. PPF has paid 7.1% since April 2020.",
+   "source": "Finance ministry, small savings notices",
+   "url": "https://dea.gov.in/budget-division/475",
+   "status": "expected",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "Expected by this date",
+   "also": [
+    "PPF rate history",
+    "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=132"
+   ]
   },
   {
    "id": "sgb-2020-21-series-iv",
@@ -47,12 +97,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series IV: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 14 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 14 December to 4 January, and the RBI pays on 14 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series IV"
   },
   {
    "id": "sgb-2019-20-series-ii",
@@ -60,12 +113,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2019-20 Series II: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 16 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 16 December to 6 January, and the RBI pays on 16 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2019-20 Series II"
   },
   {
    "id": "gdp-first-2027",
@@ -74,10 +130,12 @@
     "news"
    ],
    "kind": "watch",
-   "title": "First estimate of how much India's economy grew this year",
+   "title": "First estimate of how much India’s economy grew this year",
    "text": "The statistics ministry gives its first estimate of GDP growth for 2026-27.",
-   "source": "MoSPI release calendar",
+   "source": "Statistics ministry release calendar",
    "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25"
   },
   {
@@ -86,12 +144,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2021-22 Series IX: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 18 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 18 December to 8 January, and the RBI pays on 18 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2021-22 Series IX"
   },
   {
    "id": "sgb-2019-20-series-viii",
@@ -99,12 +160,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2019-20 Series VIII: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 21 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 21 December to 11 January, and the RBI pays on 21 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2019-20 Series VIII"
   },
   {
    "id": "sgb-2020-21-series-x",
@@ -112,12 +176,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series X: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 19 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 19 December to 11 January, and the RBI pays on 19 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series X"
   },
   {
    "id": "sgb-2021-22-series-iv",
@@ -125,12 +192,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2021-22 Series IV: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 20 January. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 19 December to 11 January, and the RBI pays on 20 January. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2021-22 Series IV"
   },
   {
    "id": "cpi-2027-01",
@@ -140,9 +210,11 @@
    ],
    "kind": "watch",
    "title": "December inflation number comes out",
-   "text": "This tells you how much prices rose over the past year. The RBI looks at it when it sets interest rates.",
-   "source": "MoSPI release calendar",
+   "text": "It shows how much prices rose over the past year. The RBI looks at it when it sets interest rates.",
+   "source": "Statistics ministry release calendar",
    "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25",
    "link": [
     "market-pulse.html",
@@ -155,12 +227,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series XI: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 9 February. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 8 January to 30 January, and the RBI pays on 9 February. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series XI"
   },
   {
    "id": "budget-2027",
@@ -171,12 +246,14 @@
     "news"
    ],
    "kind": "watch",
-   "title": "Union Budget, if the usual date holds",
-   "text": "The government has not announced the date yet. It has usually been 1 February. Tax changes are normally announced here.",
-   "source": "MF Analyser",
-   "url": "https://mfanalyser.com/news/budget-2027-date-february-1-what-happens-and-when",
+   "title": "Union Budget, if it follows last year’s date",
+   "text": "We found no official date when we checked. The last Budget was on 1 February 2026. Tax changes are normally announced here.",
+   "source": "All India Radio, on last year’s date",
+   "url": "https://www.newsonair.gov.in/union-budget-2026-27-to-be-presented-on-february-1",
+   "status": "expected",
+   "checked": "2026-12-25",
    "added": "2026-12-25",
-   "approx": "Expected, not announced"
+   "note": "Expected, not announced"
   },
   {
    "id": "sgb-2019-20-series-ix",
@@ -184,12 +261,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2019-20 Series IX: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 11 February. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 11 January to 1 February, and the RBI pays on 11 February. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2019-20 Series IX"
   },
   {
    "id": "sgb-2020-21-series-v",
@@ -197,12 +277,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series V: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 11 February. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 11 January to 1 February, and the RBI pays on 11 February. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series V"
   },
   {
    "id": "sgb-2019-20-series-iii",
@@ -210,12 +293,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2019-20 Series III: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 12 February. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 14 January to 2 February, and the RBI pays on 12 February. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2019-20 Series III"
   },
   {
    "id": "rbi-2027-02",
@@ -225,9 +311,11 @@
    ],
    "kind": "watch",
    "title": "RBI decides on interest rates",
-   "text": "The repo rate is 6% now, after a half point rise in December. If you have a floating rate home loan, this can change your EMI or how long you pay it.",
-   "source": "Potoos Research, quoting the RBI",
-   "url": "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/",
+   "text": "The rate committee meets from 3 to 5 February and normally announces on the last day. The repo rate is 6% now, after a half point rise in December. If you have a floating rate home loan, a change can alter your EMI or how long you pay it.",
+   "source": "RBI policy statement, 4 December 2026",
+   "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25",
    "link": [
     "calc-prepay.html",
@@ -240,12 +328,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2021-22 Series V: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 17 February. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 16 January to 8 February, and the RBI pays on 17 February. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2021-22 Series V"
   },
   {
    "id": "cpi-2027-02",
@@ -255,9 +346,11 @@
    ],
    "kind": "watch",
    "title": "January inflation number comes out",
-   "text": "This tells you how much prices rose over the past year. The RBI looks at it when it sets interest rates.",
-   "source": "MoSPI release calendar",
+   "text": "It shows how much prices rose over the past year. The RBI looks at it when it sets interest rates.",
+   "source": "Statistics ministry release calendar",
    "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25",
    "link": [
     "market-pulse.html",
@@ -270,12 +363,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2021-22 Series VI: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 5 March. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 4 February to 23 February, and the RBI pays on 5 March. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2021-22 Series VI"
   },
   {
    "id": "gdp-q3-2027",
@@ -286,8 +382,10 @@
    "kind": "watch",
    "title": "Economic growth for October to December",
    "text": "The same release updates the estimate for the full year.",
-   "source": "MoSPI release calendar",
+   "source": "Statistics ministry release calendar",
    "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25"
   },
   {
@@ -296,12 +394,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series VI: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 8 March. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 5 February to 26 February, and the RBI pays on 8 March. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series VI"
   },
   {
    "id": "sgb-2021-22-series-x",
@@ -309,12 +410,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2021-22 Series X: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 8 March. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 5 February to 26 February, and the RBI pays on 8 March. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2021-22 Series X"
   },
   {
    "id": "sgb-2019-20-series-x",
@@ -322,12 +426,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2019-20 Series X: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 11 March. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 8 February to 1 March, and the RBI pays on 11 March. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2019-20 Series X"
   },
   {
    "id": "sgb-2020-21-series-xii",
@@ -335,12 +442,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2020-21 Series XII: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 9 March. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 6 February to 1 March, and the RBI pays on 9 March. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2020-21 Series XII"
   },
   {
    "id": "sgb-2019-20-series-iv",
@@ -348,12 +458,15 @@
    "who": [
     "sgb"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "Gold bond 2019-20 Series IV: last day to ask for early repayment",
-   "text": "If you hold this series and want your money back early, your request must be in by today. The RBI repays on 17 March. You can also keep the bond until it matures.",
-   "source": "Chartered Online, from the RBI calendar",
-   "url": "https://charteredonline.in/rbi-announces-sgb-premature-redemption-calendar-for-2026-27-check-all-32-eligible-gold-bond-tranches-and-taxability-thereof/",
-   "added": "2026-12-25"
+   "text": "Requests are open from 12 February to 8 March, and the RBI pays on 17 March. You don’t have to do anything if you want to keep the bond until it matures.",
+   "source": "RBI press release, 21 August 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "series": "2019-20 Series IV"
   },
   {
    "id": "cpi-2027-03",
@@ -363,9 +476,11 @@
    ],
    "kind": "watch",
    "title": "February inflation number comes out",
-   "text": "This tells you how much prices rose over the past year. The RBI looks at it when it sets interest rates.",
-   "source": "MoSPI release calendar",
+   "text": "It shows how much prices rose over the past year. The RBI looks at it when it sets interest rates.",
+   "source": "Statistics ministry release calendar",
    "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1796812454321-ARC%202026-27%20updated%20till%20November%202026.pdf",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25",
    "link": [
     "market-pulse.html",
@@ -380,36 +495,13 @@
    ],
    "kind": "do",
    "title": "Last advance tax payment for the year",
-   "text": "By today you should have paid all of the tax you expect to owe for April 2026 to March 2027. Paying less can mean interest.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/income-tax/income-tax-compliance-calendar-fy-2026-27.html",
-   "added": "2026-12-25"
-  },
-  {
-   "id": "revise-2026",
-   "date": "2027-03-31",
-   "who": [
-    "tax"
-   ],
-   "kind": "do",
-   "title": "Last day to correct your 2025-26 tax return",
-   "text": "From January to March, a correction comes with a fee: ₹1,000 if your total income is up to ₹5 lakh, and ₹5,000 if it is more.",
-   "source": "Simple Tax India",
-   "url": "https://www.simpletaxindia.net/2026/12/missed-itr-deadline-or-made-mistake.html",
-   "added": "2026-12-25"
-  },
-  {
-   "id": "old-regime-2027",
-   "date": "2027-03-31",
-   "who": [
-    "tax"
-   ],
-   "kind": "do",
-   "title": "Last day for tax-saving investments under the old tax regime",
-   "text": "This matters only if you use the old regime. Money put in after today counts for next year.",
-   "source": "Upstox",
-   "url": "https://upstox.com/news/personal-finance/tax/income-tax-calendar-for-fy-2026-27-full-list-of-key-deadlines-for-new-financial-year/article-192015/",
-   "added": "2026-12-25"
+   "text": "By today you should have paid all the tax you expect to owe for April 2026 to March 2027. Paying less can mean interest.",
+   "source": "Income Tax Department, advance tax questions",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/faq-on-advance-tax",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you expect to owe ₹10,000 or more after tax already deducted. Residents aged 60 or over with no business or professional income don’t have to pay it."
   },
   {
    "id": "ltcg-2027",
@@ -418,11 +510,29 @@
     "invest"
    ],
    "kind": "know",
-   "title": "This year's tax-free limit on long-term share gains ends",
-   "text": "Long-term gains on shares and equity funds up to ₹1.25 lakh a year are not taxed. What you don't use does not carry over. Whether that matters to you is a question for your tax adviser.",
-   "source": "Upstox",
-   "url": "https://upstox.com/news/personal-finance/tax/1-25-lakh-ltcg-exemption-is-use-it-or-lose-it-what-equity-investors-should-know-before-budget-2027/article-205012/",
+   "title": "This year’s tax-free limit on long-term share gains ends",
+   "text": "The first ₹1.25 lakh of long-term gains in a tax year on listed shares and equity funds is not taxed. The limit is for one year, so any part you don’t use does not carry over. Whether that matters to you is a question for your tax adviser.",
+   "source": "Income-tax Act 2025, section 198",
+   "url": "https://wm.incometaxindia.gov.in/w/section-198-78",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25"
+  },
+  {
+   "id": "old-regime-2027",
+   "date": "2027-03-31",
+   "who": [
+    "tax"
+   ],
+   "kind": "choice",
+   "title": "Last day for this year’s ₹1.5 lakh tax deduction",
+   "text": "It covers things like PPF, life insurance premiums and tax-saving funds. Only money paid by today counts for April 2026 to March 2027.",
+   "source": "Income-tax Act 2025, section 123",
+   "url": "https://www.incometaxindia.gov.in/w/section-123-96",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you use the old tax regime."
   },
   {
    "id": "ppf-min-2027",
@@ -432,10 +542,33 @@
    ],
    "kind": "do",
    "title": "Put at least ₹500 in your PPF for the year",
-   "text": "Miss a year and the account goes inactive. You then pay ₹500 for each missed year, and a ₹50 penalty for each, to restart it.",
-   "source": "TaxFetch",
-   "url": "https://taxfetchindia.com/blog/investment-guide/public-provident-fund-ppf-complete-guide-india",
-   "added": "2026-12-25"
+   "text": "If you miss a year, the account is marked discontinued. To restart it you pay a ₹50 fee and ₹500 for each year you missed.",
+   "source": "National Savings Institute, PPF scheme",
+   "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=169",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you have not put in ₹500 since 1 April 2026."
+  },
+  {
+   "id": "revise-2026",
+   "date": "2027-03-31",
+   "who": [
+    "tax"
+   ],
+   "kind": "do",
+   "title": "Last day to correct your 2025-26 tax return",
+   "text": "From 1 January a correction has a fee: ₹1,000 if your total income is up to ₹5 lakh, and ₹5,000 if it is more. The window closes sooner if the tax department finishes assessing your return first.",
+   "source": "Income Tax Department, help on returns",
+   "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you have filed, on time or late, and found a mistake.",
+   "also": [
+    "Finance Act 2026, for the fee",
+    "https://egazette.gov.in/WriteReadData/2026/271439.pdf"
+   ]
   },
   {
    "id": "pms-rules-2027",
@@ -446,10 +579,16 @@
    ],
    "kind": "know",
    "title": "New PMS rules start",
-   "text": "They bring in a portfolio service that holds only direct mutual fund plans, with a ₹25 lakh minimum. A distributor who runs one has to keep it separate from their distribution business.",
-   "source": "Cafemutual",
-   "url": "https://cafemutual.com/news/cafe-alt/39033-new-pms-rules-from-april-1-2027-here-is-what-mfds-need-to-know",
-   "added": "2026-12-25"
+   "text": "They bring in a portfolio service that holds only direct mutual fund plans, with a ₹25 lakh minimum. SEBI’s board also said a distributor who runs one must keep it separate from their distribution business.",
+   "source": "SEBI Portfolio Managers Regulations 2026",
+   "url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-portfolio-managers-regulations-2026-with-effect-from-april-1-2027-_105159.html",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "also": [
+    "SEBI board decisions",
+    "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1790259036651.pdf"
+   ]
   },
   {
    "id": "form16-2027",
@@ -457,12 +596,19 @@
    "who": [
     "tax"
    ],
-   "kind": "watch",
-   "title": "Your employer should give you Form 16 by now",
-   "text": "It shows your salary and the tax already taken out for April 2026 to March 2027. You need it to file your return.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/income-tax/income-tax-compliance-calendar-fy-2026-27.html",
-   "added": "2026-12-25"
+   "kind": "know",
+   "title": "Your employer should give you Form 130 by now",
+   "text": "Form 130 replaces Form 16 for salary paid from April 2026. It shows your salary and the tax taken out of it, and you will need it to file your return.",
+   "source": "Income Tax Department, Form 130 questions",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-130-faqs",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "tax was deducted from your salary for April 2026 to March 2027.",
+   "also": [
+    "How the old and new forms fit together",
+    "https://www.incometaxindia.gov.in/documents/d/guest/income-tax-document-faqs-on-interplay-and-transition"
+   ]
   },
   {
    "id": "itr-2027",
@@ -472,10 +618,29 @@
    ],
    "kind": "do",
    "title": "File your tax return for 2026-27",
-   "text": "This is the date for people without business income, such as most salaried people.",
-   "source": "TaxGuru",
-   "url": "https://taxguru.in/income-tax/income-tax-compliance-calendar-fy-2026-27.html",
-   "added": "2026-12-25"
+   "text": "This is the date for most people whose income is salary, pension, rent, interest or capital gains. The government sometimes extends it.",
+   "source": "Income-tax Act 2025, section 263",
+   "url": "https://wm.incometaxindia.gov.in/w/section-263-74",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you have no business or professional income, are not a partner in a firm, and don’t need an audit."
+  },
+  {
+   "id": "itr-business-2027",
+   "date": "2027-08-31",
+   "who": [
+    "tax"
+   ],
+   "kind": "do",
+   "title": "File your 2026-27 return if you have a business or profession",
+   "text": "If your accounts, or your firm’s accounts, need an audit, the date is 31 October 2027 instead. Some cases with overseas group dealings get until 30 November.",
+   "source": "Income-tax Act 2025, section 263",
+   "url": "https://wm.incometaxindia.gov.in/w/section-263-74",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you have business or professional income, or are a partner in a firm, and no audit is needed."
   }
  ],
  "monthly": [
@@ -485,11 +650,13 @@
    "who": [
     "ppf"
    ],
-   "kind": "know",
+   "kind": "choice",
    "title": "PPF money in by today earns interest for this month",
    "text": "Interest is worked out on the lowest balance between the 5th and the end of the month. Money that goes in on the 6th starts earning next month.",
-   "source": "TaxFetch",
-   "url": "https://taxfetchindia.com/blog/investment-guide/public-provident-fund-ppf-complete-guide-india",
+   "source": "National Savings Institute, PPF scheme",
+   "url": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=169",
+   "status": "confirmed",
+   "checked": "2026-12-25",
    "added": "2026-12-25"
   },
   {
@@ -500,16 +667,18 @@
     "news"
    ],
    "kind": "watch",
-   "title": "Last month's mutual fund numbers come out",
+   "title": "Last month’s mutual fund numbers come out",
    "text": "AMFI publishes how much money went into funds and SIPs. We put it in plain words on the Industry Pulse page.",
-   "source": "AMFI",
-   "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
-   "approx": "Around this date",
+   "source": "AMFI monthly reports",
+   "url": "https://www.amfiindia.com/research-information/amfi-monthly",
+   "status": "approx",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "note": "Around this date",
    "link": [
     "mf-pulse.html",
     "See the latest numbers"
-   ],
-   "added": "2026-12-25"
+   ]
   },
   {
    "id": "gst-invoice",
@@ -518,11 +687,14 @@
     "mfd"
    ],
    "kind": "do",
-   "title": "Send your GST invoices to fund houses",
-   "text": "If you are registered for GST, fund houses release the GST on your commission only after they get a valid invoice.",
-   "source": "Cafemutual",
-   "url": "https://cafemutual.com/news/industry/38225-a-look-at-the-major-changes-for-distributors-since-the-beginning-of-the-year",
-   "added": "2026-12-25"
+   "title": "Upload your GST invoice for commission",
+   "text": "CAMS takes invoices from the 7th to the 15th of each month. If yours isn’t in by the 15th, the GST part of your commission is not paid that month. Check KFintech’s dates separately.",
+   "source": "CAMS, registrar for many fund houses",
+   "url": "https://www.camsonline.com/assets/PDF/GST-for-Mutual-Fund-Distributor-Commission-FAQs.pdf",
+   "status": "confirmed",
+   "checked": "2026-12-25",
+   "added": "2026-12-25",
+   "applies": "you are registered for GST."
   }
  ],
  "changes": [
@@ -534,10 +706,11 @@
     "mfd"
    ],
    "title": "Updating your KYC gets simpler",
-   "text": "Brokers and fund houses can pick up your details from the shared KYC records. If your phone number is already verified there, you should not have to verify it again.",
-   "means": "You don't have to redo your KYC because of this. You may be asked to confirm a change.",
-   "source": "INDmoney",
-   "url": "https://www.indmoney.com/blog/stocks/sebi-new-kyc-rules-2026"
+   "text": "Brokers and fund houses must now update your details from the shared KYC records. If your Aadhaar-linked mobile number is already verified there, they can skip checking it again.",
+   "means": "You may be asked to confirm a change to your details.",
+   "source": "SEBI circular, 25 November 2026",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf",
+   "checked": "2026-12-25"
   },
   {
    "id": "nominee-2026-09",
@@ -546,11 +719,12 @@
     "invest",
     "mfd"
    ],
-   "title": "New accounts ask for a nominee by default",
-   "text": "If you open a demat account or fund folio in your name alone, you now have to add a nominee or say clearly that you don't want one.",
-   "means": "Older accounts are not frozen for lacking a nominee. It is still worth checking who is named on yours.",
-   "source": "TaxGST",
-   "url": "https://taxgst.in/sebi-revises-nomination-rules-for-demat-accounts-and-mutual-funds/"
+   "title": "New accounts need a nominee, or a clear no",
+   "text": "If you open a demat account or fund folio in your name alone, you have to add a nominee or say that you don’t want one.",
+   "means": "If an older account has no nominee, you will get reminders twice a year. It is worth checking who is named on yours.",
+   "source": "SEBI circular, 29 May 2026",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1780397706130.pdf",
+   "checked": "2026-12-25"
   },
   {
    "id": "vd-2026-07",
@@ -558,11 +732,12 @@
    "who": [
     "mfd"
    ],
-   "title": "One exam covers mutual funds and SIFs",
-   "text": "AMFI's circular covers registering distributors for mutual funds and specialised investment funds through a single exam, NISM Series V-D.",
+   "title": "One exam for mutual funds and SIFs",
+   "text": "AMFI’s circular is about registering distributors for mutual funds and specialised investment funds through a single exam, NISM Series V-D.",
    "means": "Read the circular before you book an exam or renew.",
-   "source": "AMFI circulars",
-   "url": "https://www.amfiindia.com/distributor/amfi-circulars"
+   "source": "AMFI circular list",
+   "url": "https://www.amfiindia.com/distributor/amfi-circulars",
+   "checked": "2026-12-25"
   },
   {
    "id": "lag-2026-07",
@@ -571,10 +746,11 @@
     "mfd"
    ],
    "title": "Share prices used for teaching must be 30 days old",
-   "text": "SEBI replaced the earlier three month wait with 30 days.",
-   "means": "If you run investor education sessions, check the dates on your charts.",
-   "source": "SEBI circular",
-   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778242522289.pdf"
+   "text": "SEBI replaced the earlier three month wait with 30 days. The circular is addressed to exchanges and SEBI registered firms.",
+   "means": "If you teach investors using charts, ask your compliance contact how it applies to you.",
+   "source": "SEBI circular, 8 May 2026",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778242522289.pdf",
+   "checked": "2026-12-25"
   },
   {
    "id": "ads-2026-05",
@@ -582,11 +758,12 @@
    "who": [
     "mfd"
    ],
-   "title": "Your registered name and number go on your marketing",
-   "text": "This covers social media posts too.",
-   "means": "Check your profile, your posts and anything you print.",
-   "source": "Cafemutual",
-   "url": "https://cafemutual.com/news/industry/38225-a-look-at-the-major-changes-for-distributors-since-the-beginning-of-the-year"
+   "title": "Your registered name and number go on social media",
+   "text": "SEBI registered firms and their agents must show both on their social media, in the profile or at the start of a post.",
+   "means": "Check your profiles and your recent posts.",
+   "source": "SEBI circular, 26 February 2026",
+   "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/ease-of-doing-investment-eodi-disclosure-of-registered-name-and-registration-number-by-sebi-regulated-entities-and-their-agents-on-social-media-platforms-smps-_100005.html",
+   "checked": "2026-12-25"
   },
   {
    "id": "gst-2026-04",
@@ -595,10 +772,11 @@
     "mfd"
    ],
    "title": "GST on commission is paid only against an invoice",
-   "text": "If you are not registered for GST, fund houses can pay you only the base commission.",
-   "means": "If you are registered, invoices are due by the 15th of each month.",
-   "source": "Cafemutual",
-   "url": "https://cafemutual.com/news/industry/38225-a-look-at-the-major-changes-for-distributors-since-the-beginning-of-the-year"
+   "text": "Commission rates no longer include GST. If you are not registered for GST, you get only the base commission.",
+   "means": "If you are registered, upload an invoice by the 15th of each month.",
+   "source": "CAMS, registrar for many fund houses",
+   "url": "https://www.camsonline.com/assets/PDF/GST-for-Mutual-Fund-Distributor-Commission-FAQs.pdf",
+   "checked": "2026-12-25"
   }
  ]
 }

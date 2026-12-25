@@ -84,7 +84,11 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 5. CMS schema changes
 
 ## Money dates (money-dates.html)
-- Dates and rule changes live in `content/money-dates.json`. Every entry needs a source link, who it applies to (`who`, from GROUPS in `react/lib/money-dates.ts`) and the day it was `added`, which is what marks it as new for a returning reader. Mark a date nobody has announced with `approx`. Update `checked` only after checking the dates again.
+- Dates and rule changes live in `content/money-dates.json`. Every entry needs who it applies to (`who`, from GROUPS in `react/lib/money-dates.ts`), a link to the body that sets the date (government, RBI, SEBI, AMFI or a registrar, not a news site), the day it was last `checked` and the day it was `added`, which marks it as new for a returning reader.
+- `status` is `confirmed` only when an official page gives the date. Otherwise use `expected` or `approx`, with a `note` in plain words. If an official date moves, change `date`, keep the `id`, and add `moved: {from, on}`.
+- `kind`: `do` needs action, `choice` is a cut-off that matters only if the reader wants to act, `know` and `watch` are information. Use `applies` to say who a tax date is for ("For you if ...").
+- Change an entry's `checked` only after opening its source again. The top-level `checked` is the day the whole list was last gone through.
+- No email signup on this page until the weekly email is really being sent.
 - State dates and rules, never what to do with an investment.
 - What a reader picks or types stays in their browser (`tot-money-dates`). Never send it anywhere, analytics included.
 

@@ -1,204 +1,204 @@
 "use client";
 
-import { CalendarPlus, Check, X } from "lucide-react";
-import { type FormEvent, useEffect, useMemo, useState } from "react";
+import { CalendarArrowDown, Check } from "lucide-react";
+import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
+import { at, away, DateItem, DateStatus, Notice, Out, OwnForm, type Said } from "@/components/money-dates-parts";
+import { load, type Saved, useMoneyDates } from "@/components/money-dates-store";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { fullDate, track } from "@/lib/format";
-import { daysTo, DEFAULT_WHO, GROUPS, type Kind, type MoneyDate, type MoneyDates, type Own, toCalendar, todayInIndia, upcoming, type Who } from "@/lib/money-dates";
+import { addMonths, daysTo, DEFAULT_WHO, GROUPS, type MoneyDate, type MoneyDates, type Own, sections, toCalendar, todayInIndia, upcoming } from "@/lib/money-dates";
 import { cn } from "@/lib/utils";
 
-const KEY = "tot-money-dates";
-type Saved = { who: Who[]; own: Own[]; arn: string; done: string[]; seen: string };
-const EMPTY: Saved = { who: DEFAULT_WHO, own: [], arn: "", done: [], seen: "" };
-const KIND: Record<Kind, string> = { do: "To do", know: "Good to know", watch: "News to expect", own: "Added by you" };
-const at = (date: string) => Date.parse(`${date}T00:00:00Z`);
-const month = (date: string) => new Date(at(date)).toLocaleDateString("en-IN", { month: "long", year: "numeric", timeZone: "UTC" });
-const weekday = (date: string) => new Date(at(date)).toLocaleDateString("en-IN", { weekday: "short", timeZone: "UTC" });
-const away = (n: number) => (n === 0 ? "Today" : n === 1 ? "Tomorrow" : `In ${n} days`);
-const isDate = (v: string) => /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(at(v));
+const many = (n: number, one: string, more = `${one}s`) => `${n} ${n === 1 ? one : more}`;
+const big = "text-3xl font-bold tracking-tight sm:text-[42px]";
+const chip = (on: boolean) => cn("rounded-lg border transition-colors", on ? "border-foreground bg-foreground text-white" : "border-border bg-background hover:border-foreground");
 
-/** Reads what this browser saved. Anything odd is dropped, so an old or broken copy never breaks the page. */
-function load(): Saved {
-  try {
-    const s = JSON.parse(localStorage.getItem(KEY) ?? "{}") as Partial<Saved>;
-    const keys = GROUPS.map((g) => g.key);
-    return {
-      who: Array.isArray(s.who) ? s.who.filter((w) => keys.includes(w)) : DEFAULT_WHO,
-      own: Array.isArray(s.own) ? s.own.filter((o) => o && typeof o.title === "string" && isDate(o.date)) : [],
-      arn: typeof s.arn === "string" && isDate(s.arn) ? s.arn : "",
-      done: Array.isArray(s.done) ? s.done.filter((d) => typeof d === "string") : [],
-      seen: typeof s.seen === "string" ? s.seen : "",
-    };
-  } catch { return EMPTY; }
-}
-
-function download(items: MoneyDate[]) {
-  const url = URL.createObjectURL(new Blob([toCalendar(items)], { type: "text/calendar;charset=utf-8" }));
+function save(items: MoneyDate[], today: string) {
+  const url = URL.createObjectURL(new Blob([toCalendar(items, today)], { type: "text/calendar;charset=utf-8" }));
   const a = Object.assign(document.createElement("a"), { href: url, download: "money-dates.ics" });
   document.body.append(a);
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
-  track("money_dates_calendar", { count: items.length === 1 ? "one" : "all" });
+  track("money_dates_calendar", { count: items.length === 1 ? "one" : "many" });
 }
 
 export function MoneyDatesBoard({ data }: { data: MoneyDates }) {
   // The built page can be days old, so it lists from the day it was checked until the browser says what today is.
-  const [today, setToday] = useState("");
-  const [saved, setSaved] = useState<Saved>(EMPTY);
-  const [before, setBefore] = useState("");
-  const [canSave, setCanSave] = useState(true);
-  useEffect(() => {
-    const s = load(), now = todayInIndia();
-    setSaved(s);
-    setBefore(s.seen);
-    setToday(now);
-  }, []);
-  useEffect(() => {
-    if (!today) return;
-    try { localStorage.setItem(KEY, JSON.stringify({ ...saved, seen: today })); } catch { setCanSave(false); }
-  }, [saved, today]);
-
+  const { today, saved, before, canSave, set } = useMoneyDates();
+  const [said, setSaid] = useState<Said | null>(null);
+  const top = useRef<HTMLHeadingElement>(null);
   const from = today || data.checked;
-  const { who, own, arn, done } = saved;
-  const list = useMemo(() => upcoming(data, who, from, own, arn), [data, who, from, own, arn]);
-  const open = list.filter((d) => !done.includes(d.id));
-  const next = open[0];
+  const { who, own, arn, sgb, done } = saved;
+  const s = useMemo(() => sections(data, saved, from, done), [data, saved, from, done]);
+  const deadlines = [...s.soon, ...s.later], ahead = [...deadlines, ...s.news].sort((a, b) => a.date.localeCompare(b.date));
+  const next = deadlines[0];
   const changes = data.changes.filter((c) => c.who.some((w) => who.includes(w)));
-  const fresh = before && before < from ? [...open.filter((d) => (d.added ?? "") > before), ...changes.filter((c) => c.date > before)].length : 0;
-  const months = [...new Set(list.map((d) => month(d.date)))];
-  const set = (p: Partial<Saved>) => setSaved((s) => ({ ...s, ...p }));
+  const mine = ahead.filter((d) => d.kind === "own").length;
+  const fresh = before && before < from ? ahead.filter((d) => (d.added ?? "") > before || (d.moved?.on ?? "") > before).length + changes.filter((c) => c.date > before).length : 0;
+  const series = [...new Set(data.dates.filter((d) => d.series && d.date >= from).map((d) => d.series!))].sort();
+  const flip = <T,>(list: T[], x: T) => (list.includes(x) ? list.filter((y) => y !== x) : [...list, x]);
+
+  const back = (p: Partial<Saved>, text: string) => { set(p); setSaid({ text }); top.current?.focus({ preventScroll: true }); };
+  const item = {
+    today, before,
+    onDone: (d: MoneyDate) => {
+      const was = done.includes(d.id);
+      set({ done: flip(done, d.id) });
+      setSaid({ text: was ? `Back on your list: ${d.title}` : `Done: ${d.title}`, focus: true, undo: () => back({ done }, was ? "Marked as done again." : "Back on your list.") });
+    },
+    onRemove: (d: MoneyDate) => {
+      set({ own: own.filter((o) => o.id !== d.id), done: done.filter((x) => x !== d.id) });
+      setSaid({ text: `Removed: ${d.title}`, focus: true, undo: () => back({ own, done }, `Put back: ${d.title}`) });
+    },
+    onEdit: (o: Own) => { set({ own: own.map((x) => (x.id === o.id ? o : x)) }); setSaid({ text: `Saved: ${o.title}, ${fullDate(at(o.date))}` }); },
+    onDownload: (d: MoneyDate) => { save([d], from); setSaid({ text: "Calendar file downloaded. Open it to add the date to your calendar." }); },
+  };
+  const all = (items: MoneyDate[]) => { save(items, from); setSaid({ text: `Calendar file with ${many(items.length, "date")} downloaded. Open it to add them to your calendar.` }); };
+  const list = (items: MoneyDate[], done = false) => <ul className="border-t border-foreground/20">{items.map((d) => <DateItem key={d.id} d={d} done={done} {...item} />)}</ul>;
+  const arnGap = arn > "2000" && today ? daysTo(addMonths(arn, 3), today) : 0;
 
   return (
     <>
-      <section className="shell pb-14">
-        <fieldset>
-          <legend className="text-xl font-bold">What applies to you?</legend>
-          <div className="mt-4 flex flex-wrap gap-2">
-            {GROUPS.map((g) => {
-              const on = who.includes(g.key);
-              return (
-                <button key={g.key} type="button" aria-pressed={on} onClick={() => set({ who: on ? who.filter((w) => w !== g.key) : [...who, g.key] })}
-                  className={cn("inline-flex min-h-11 items-center gap-2 rounded-lg border px-4 font-semibold transition-colors", on ? "border-foreground bg-foreground text-white" : "border-border bg-background hover:border-foreground")}>
-                  {on && <Check aria-hidden className="size-4" />}{g.label}
-                </button>
-              );
-            })}
-          </div>
-        </fieldset>
-        <p className="mt-3 text-[15px] text-muted-foreground">{canSave ? "Your choices stay in this browser. We never see them." : "This browser won't let us save your choices, so you'll have to pick again next time."}</p>
+      <section className="shell pb-14" aria-labelledby="md-pick">
+        <h2 id="md-pick" className="text-2xl font-bold">What applies to you?</h2>
+        <p className="mt-1 text-muted-foreground">We&apos;ve picked three to start with. Tap to add or take away.</p>
+        <div role="group" aria-labelledby="md-pick" className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {GROUPS.map((g) => {
+            const on = who.includes(g.key);
+            return (
+              <button key={g.key} type="button" aria-pressed={on} onClick={() => set({ who: flip(who, g.key) })} className={cn(chip(on), "flex items-start gap-3 p-4 text-left")}>
+                <span aria-hidden className={cn("mt-0.5 grid size-5 shrink-0 place-items-center rounded border", on ? "border-white bg-white text-foreground" : "border-foreground/50")}>{on && <Check className="size-4" />}</span>
+                <span><span className="block font-semibold">{g.label}</span><span className={cn("mt-0.5 block text-[15px] leading-snug", on ? "text-[#ded9cd]" : "text-muted-foreground")}>{g.covers}</span></span>
+              </button>
+            );
+          })}
+        </div>
+        <div className="mt-4 flex flex-wrap items-center gap-x-5">
+          <p role="status" className="num font-semibold">{who.length ? `${many(ahead.length - mine, "date")} and ${many(changes.length, "rule change")} match your ${many(who.length, "choice")}.` : "Nothing picked."}{mine > 0 && ` You added ${many(mine, "date")} of your own.`}</p>
+          <button type="button" aria-disabled={!who.length} onClick={() => who.length && set({ who: [], sgb: [] })} className={cn("min-h-11 font-semibold text-primary underline-offset-4 hover:underline", !who.length && "cursor-default text-muted-foreground no-underline hover:no-underline")}>Clear all<span className="sr-only"> choices</span></button>
+          {!who.length && <button type="button" onClick={() => set({ who: DEFAULT_WHO })} className="min-h-11 font-semibold text-primary underline-offset-4 hover:underline">Use the first three again</button>}
+        </div>
+        <p className="mt-1 max-w-[70ch] text-[15px] text-muted-foreground">{canSave ? "Your choices are saved in this browser only. We never see them." : "This browser won’t let us save your choices, so you’ll have to pick again next time."}</p>
+
+        {who.includes("sgb") && series.length > 0 && (
+          <fieldset className="mt-8">
+            <legend className="font-semibold">Which gold bonds do you hold? Leave these blank to see every series.</legend>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {series.map((x) => <button key={x} type="button" aria-pressed={sgb.includes(x)} onClick={() => set({ sgb: flip(sgb, x) })} className={cn(chip(sgb.includes(x)), "num min-h-11 px-3 text-[15px]")}>{x}</button>)}
+            </div>
+            <p className="mt-2 text-[15px] text-muted-foreground">These are the series with a request window still to close before 31 March 2027. The name is on your bond certificate or demat statement.</p>
+          </fieldset>
+        )}
         {who.includes("mfd") && (
-          <div className="mt-6 max-w-md">
+          <div className="mt-8 max-w-md">
             <label htmlFor="arn-end" className="font-semibold">When does your ARN expire?</label>
             <Input id="arn-end" type="date" value={arn} onChange={(e) => set({ arn: e.target.value })} aria-describedby="arn-note" className="mt-2 h-12 bg-white text-lg shadow-none md:text-lg" />
-            <p id="arn-note" className="mt-2 text-[15px] text-muted-foreground">We&apos;ll add the day renewal opens, the day it expires and the last day to renew before you lose held commission.</p>
+            <p id="arn-note" className="mt-2 text-[15px] text-muted-foreground">{arnGap < 0 ? "That was more than three months ago, so there is no renewal date left to show. Check that you picked the right year." : "We’ll add the day renewal opens, the day it expires and the last day to renew before you lose held commission. This stays in your browser too."}</p>
           </div>
         )}
       </section>
 
       {next && (
-        <section className="shell pb-14">
-          <div className="on-ink grid gap-6 rounded-xl bg-foreground p-6 text-white sm:p-8 lg:grid-cols-[1fr_auto] lg:items-end">
-            <div>
-              <p className="num text-lg text-[#ded9cd]">{today ? `${away(daysTo(next.date, today))}, ` : ""}{fullDate(at(next.date))}{next.approx && `. ${next.approx}`}</p>
-              <h2 className="mt-2 max-w-[26ch] text-3xl leading-tight font-bold tracking-tight sm:text-4xl">{next.title}</h2>
-              {next.text && <p className="mt-3 max-w-[62ch] text-[#ded9cd]">{next.text}</p>}
-            </div>
-            <Button onClick={() => download(open)} className="h-12 bg-white px-5 text-base font-semibold text-foreground hover:bg-white/90"><CalendarPlus aria-hidden />Add all {open.length} to my calendar</Button>
+        <section className="shell pb-14" aria-labelledby="md-next">
+          <div className="on-ink rounded-xl bg-foreground p-6 text-white sm:p-8">
+            <p className="num text-lg text-[#ded9cd]">Your next deadline: {fullDate(at(next.date))}{today && `, ${away(daysTo(next.date, today)).toLowerCase()}`}</p>
+            <h2 id="md-next" className="mt-2 max-w-[28ch] text-3xl leading-tight font-bold tracking-tight break-words sm:text-4xl">{next.title}</h2>
+            {next.applies && <p className="mt-3 max-w-[62ch] text-[#ded9cd]"><strong className="text-white">For you if</strong> {next.applies}</p>}
           </div>
-          {fresh > 0 && <p role="status" className="num mt-4 font-semibold">{fresh} new since you were last here on {fullDate(at(before))}.</p>}
+          {fresh > 0 && <p className="num mt-4 font-semibold">{fresh} new or changed since you were last here on {fullDate(at(before))}.</p>}
         </section>
       )}
 
       <section className="border-t border-border bg-muted">
         <div className="shell grid gap-12 py-16 lg:grid-cols-[8fr_4fr] lg:gap-16">
-          <div>
-            <h2 className="text-3xl font-bold tracking-tight sm:text-[42px]">What&apos;s coming up</h2>
-            {!list.length && <p className="mt-4 text-lg">Pick something above, or add a date of your own, and it will show here.</p>}
-            {months.map((m) => (
-              <div key={m} className="mt-10">
-                <h3 className="border-b border-foreground/20 pb-3 text-xl font-bold">{m}</h3>
-                <ul>
-                  {list.filter((d) => month(d.date) === m).map((d) => {
-                    const ticked = done.includes(d.id), isNew = !!before && (d.added ?? "") > before;
-                    return (
-                      <li key={d.id} className="grid grid-cols-[56px_1fr] gap-x-4 border-b border-border py-5 sm:grid-cols-[72px_1fr]">
-                        <p className="num"><span className="block text-3xl leading-none font-bold">{Number(d.date.slice(8))}</span><span className="text-[15px] text-muted-foreground">{weekday(d.date)}</span></p>
-                        <div className="min-w-0">
-                          <p className="num text-[15px] text-muted-foreground">{[isNew && "New", KIND[d.kind], today && away(daysTo(d.date, today)), d.approx].filter(Boolean).join(" · ")}</p>
-                          <h4 className={cn("text-xl leading-snug font-bold break-words", ticked && "text-muted-foreground line-through")}>{d.title}</h4>
-                          {!ticked && d.text && <p className="mt-1 max-w-[62ch]">{d.text}</p>}
-                          <p className="mt-1 flex flex-wrap items-center gap-x-5 text-[15px] font-semibold text-primary">
-                            {(d.kind === "do" || d.kind === "own" || ticked) && <button type="button" aria-pressed={ticked} onClick={() => set({ done: ticked ? done.filter((x) => x !== d.id) : [...done, d.id] })} className="inline-flex min-h-11 items-center gap-1.5 hover:underline"><Check aria-hidden className="size-4" />{ticked ? "Not done yet" : "Mark as done"}</button>}
-                            {!ticked && <button type="button" onClick={() => download([d])} className="inline-flex min-h-11 items-center gap-1.5 hover:underline"><CalendarPlus aria-hidden className="size-4" />Add to calendar</button>}
-                            {d.kind === "own" && <button type="button" onClick={() => set({ own: own.filter((o) => o.id !== d.id) })} className="inline-flex min-h-11 items-center gap-1.5 hover:underline"><X aria-hidden className="size-4" />Remove</button>}
-                            {!ticked && d.link && <a href={d.link[0]} className="inline-flex min-h-11 items-center hover:underline">{d.link[1]}</a>}
-                            {!ticked && d.url && <a href={d.url} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center font-normal text-muted-foreground underline-offset-4 hover:underline">Source: {d.source}</a>}
-                          </p>
-                        </div>
-                      </li>
-                    );
-                  })}
-                </ul>
+          <div className="space-y-14">
+            <div>
+              <h2 ref={top} tabIndex={-1} className={cn(big, "outline-none")}>What you may need to act on</h2>
+              <p className="mt-2 flex flex-wrap gap-x-5 lg:hidden"><a href="#md-own" className="inline-flex min-h-11 items-center font-semibold text-primary hover:underline">Add your own date</a><a href="#md-calendar" className="inline-flex min-h-11 items-center font-semibold text-primary hover:underline">Put these in your calendar</a></p>
+              {daysTo(from, data.checked) > 45 && <p className="mt-4 max-w-[62ch] rounded-lg border border-foreground/30 bg-background p-4"><strong>We last checked this list on {fullDate(at(data.checked))}.</strong> New dates may be missing and some may have moved, so look at the official page first.</p>}
+              <Block title="In the next 30 days" count={s.soon.length} empty={who.length || own.length ? "Nothing due in the next 30 days." : "Pick something above, or add a date of your own, and it will show here."}>{list(s.soon)}</Block>
+              {s.passed.length > 0 && <Block title="Passed, and not marked as done" count={s.passed.length}>{list(s.passed)}</Block>}
+              {s.later.length > 0 && <Block title="Later" count={s.later.length}>{list(s.later)}</Block>}
+            </div>
+            {s.news.length > 0 && (
+              <div>
+                <h2 className={big}>Good to know</h2>
+                <p className="mt-2 text-lg text-muted-foreground">Announcements and changes. You don&apos;t have to file or pay anything on these days.</p>
+                <Block title="Coming up" count={s.news.length}>{list(s.news)}</Block>
               </div>
-            ))}
+            )}
+            {s.done.length > 0 && (
+              <details>
+                <summary className="min-h-11 cursor-pointer text-xl font-bold">Done ({s.done.length})</summary>
+                <h3 className="sr-only">Dates you marked as done</h3>
+                <div className="mt-4">{list(s.done, true)}</div>
+              </details>
+            )}
           </div>
-          <OwnDate min={from} onAdd={(o) => set({ own: [...own, o] })} />
+          <div className="space-y-6 self-start">
+            <div className="rounded-xl border border-border bg-background p-6">
+              <h2 id="md-own" className="scroll-mt-24 text-2xl font-bold tracking-tight">Add your own date</h2>
+              <p className="mt-2 text-muted-foreground">An FD that matures, an insurance premium, your child&apos;s school fees.</p>
+              <OwnForm min={from} onSave={(o) => { set({ own: [...own, o] }); setSaid({ text: `Added: ${o.title}, ${fullDate(at(o.date))}` }); }} />
+              <p className="mt-4 text-[15px] text-muted-foreground">{canSave ? "Your dates, choices and ticks are kept in this browser only. We never see them, and they don’t follow you to another phone or computer. Clearing your browser data removes them." : "This browser won’t let us save anything, so your dates will be gone when you close this page."}</p>
+            </div>
+            <div className="rounded-xl border border-border bg-background p-6">
+              <h2 id="md-calendar" className="scroll-mt-24 text-2xl font-bold tracking-tight">Put these in your calendar</h2>
+              <p className="mt-2 text-muted-foreground">This downloads a file. You then open it, or import it, in your calendar.</p>
+              <Button disabled={!deadlines.length} onClick={() => all(deadlines)} className="mt-5 h-auto min-h-12 w-full text-base font-semibold whitespace-normal"><CalendarArrowDown aria-hidden />Download {many(deadlines.length, "deadline")}</Button>
+              <Button variant="outline" disabled={!ahead.length} onClick={() => all(ahead)} className="mt-3 h-auto min-h-12 w-full text-base font-semibold whitespace-normal">Download all {many(ahead.length, "date")}, with news</Button>
+              <details className="mt-4">
+                <summary className="min-h-11 cursor-pointer font-semibold">How to add the file</summary>
+                <dl className="space-y-3 text-[15px]">
+                  <div><dt className="font-semibold">iPhone, iPad or Mac</dt><dd>Open the downloaded file and choose to add the events.</dd></div>
+                  <div><dt className="font-semibold">Google Calendar</dt><dd>Use a computer. Open Google Calendar, go to Settings, then Import &amp; export, and pick the file. <Out href="https://support.google.com/calendar/answer/37118?hl=en&co=GENIE.Platform%3DDesktop">Google&apos;s steps</Out></dd></div>
+                  <div><dt className="font-semibold">Outlook</dt><dd>Open the file on a computer, or add it from the calendar&apos;s upload option.</dd></div>
+                </dl>
+                <p className="mt-3 text-[15px] text-muted-foreground">The file is a copy from today. If a date moves later, your calendar won&apos;t change by itself.</p>
+              </details>
+            </div>
+          </div>
         </div>
       </section>
 
       {changes.length > 0 && (
         <section className="shell py-16">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-[42px]">Rules that changed</h2>
+          <h2 className={big}>Rules that changed</h2>
           <p className="mt-3 max-w-[58ch] text-lg text-muted-foreground">What changed this year, and what it means for you.</p>
           <ul className="mt-8 border-t border-border">
             {changes.map((c) => (
               <li key={c.id} className="grid gap-x-10 gap-y-2 border-b border-border py-6 lg:grid-cols-[180px_1fr_1fr]">
-                <p className="num text-muted-foreground">{fullDate(at(c.date))}{before && c.date > before ? " · New" : ""}</p>
+                <p className="num text-muted-foreground">{fullDate(at(c.date))}{before && c.date > before && <span className="block font-semibold text-primary">New</span>}</p>
                 <div><h3 className="text-xl leading-snug font-bold">{c.title}</h3><p className="mt-1">{c.text}</p></div>
-                <div><p>{c.means}</p><a href={c.url} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center text-[15px] text-muted-foreground underline-offset-4 hover:underline">Source: {c.source}</a></div>
+                <div><p>{c.means}</p><p className="num mt-2 text-[15px] text-muted-foreground">Source: <Out href={c.url}>{c.source}</Out>. Checked {fullDate(at(c.checked))}.</p></div>
               </li>
             ))}
           </ul>
         </section>
       )}
+      <Notice said={said} onClose={() => { setSaid(null); top.current?.focus({ preventScroll: true }); }} />
     </>
   );
 }
 
-function OwnDate({ min, onAdd }: { min: string; onAdd: (o: Own) => void }) {
-  const [note, setNote] = useState("");
-  const add = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const form = e.currentTarget, f = new FormData(form);
-    const title = String(f.get("title") ?? "").trim(), date = String(f.get("date") ?? "");
-    if (!title || !isDate(date)) { setNote("Give it a name and a date."); return; }
-    if (date < min) { setNote("That date has passed. Pick one from today onwards."); return; }
-    onAdd({ id: `own-${Date.now().toString(36)}`, title, date });
-    setNote(`Added for ${fullDate(at(date))}.`);
-    form.reset();
-  };
+function Block({ title, count, empty, children }: { title: string; count: number; empty?: string; children: ReactNode }) {
   return (
-    <form onSubmit={add} noValidate className="self-start rounded-xl border border-border bg-background p-6 lg:sticky lg:top-24">
-      <h2 className="text-2xl font-bold tracking-tight">Add your own date</h2>
-      <p className="mt-2 text-muted-foreground">An FD that matures, an insurance premium, your child&apos;s school fees.</p>
-      <label htmlFor="own-title" className="mt-5 block font-semibold">What is it?</label>
-      <Input id="own-title" name="title" maxLength={80} autoComplete="off" className="mt-2 h-12 bg-white text-lg shadow-none md:text-lg" />
-      <label htmlFor="own-date" className="mt-4 block font-semibold">When?</label>
-      <Input id="own-date" name="date" type="date" min={min} className="mt-2 h-12 bg-white text-lg shadow-none md:text-lg" />
-      <Button type="submit" className="mt-5 h-12 w-full text-base font-semibold">Add this date</Button>
-      <p role="status" className="mt-3 min-h-6 text-[15px] text-muted-foreground">{note}</p>
-    </form>
+    <div className="mt-8">
+      <h3 className="num pb-3 text-xl font-bold">{title}{count > 0 && <span className="font-normal text-muted-foreground"> ({count})</span>}</h3>
+      {count ? children : <p className="border-t border-foreground/20 pt-4 text-lg">{empty}</p>}
+    </div>
   );
 }
 
 /** The next three dates, for the homepage. It uses the reader's own choices if they have made any. */
 export function NextDates({ data }: { data: MoneyDates }) {
-  const [state, setState] = useState<{ today: string; saved: Saved }>({ today: "", saved: EMPTY });
+  const [state, setState] = useState<{ today: string; saved: Saved | null }>({ today: "", saved: null });
   useEffect(() => setState({ today: todayInIndia(), saved: load() }), []);
   const { today, saved } = state;
-  const list = upcoming(data, saved.who, today || data.checked, saved.own, saved.arn).filter((d) => !saved.done.includes(d.id)).slice(0, 3);
+  const list = upcoming(data, saved ?? { who: DEFAULT_WHO, own: [], arn: "", sgb: [] }, today || data.checked).filter((d) => !saved?.done.includes(d.id)).slice(0, 3);
+  if (!list.length) return <p className="border-t border-foreground/20 pt-5 text-lg">Nothing on your list yet. <a href="money-dates.html" className="font-semibold text-primary hover:underline">Pick what applies to you</a></p>;
   return (
     <ul className="grid gap-x-8 border-t border-foreground/20 lg:grid-cols-3">
       {list.map((d) => (
@@ -206,6 +206,7 @@ export function NextDates({ data }: { data: MoneyDates }) {
           <a href="money-dates.html" className="block py-5 hover:text-primary">
             <span className="num block text-[#4d4b45]">{fullDate(at(d.date))}{today && `, ${away(daysTo(d.date, today)).toLowerCase()}`}</span>
             <strong className="mt-1 block text-xl leading-snug break-words">{d.title}</strong>
+            {d.status !== "confirmed" && d.kind !== "own" && <span className="mt-2 inline-block text-[15px]"><DateStatus d={d} /></span>}
           </a>
         </li>
       ))}
