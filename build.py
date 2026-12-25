@@ -358,7 +358,7 @@ def check_redirects():
 #
 # This string is the single source of truth and is replaced wholesale on
 # every build (see GA_BLOCK_RE), so editing it here updates all 115 pages.
-ANALYTICS_TAG = """<!-- Google tag (gtag.js) -->
+ANALYTICS_TAG = r"""<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QDF1DKH66W"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -381,9 +381,47 @@ ANALYTICS_TAG = """<!-- Google tag (gtag.js) -->
     p == '404' ? 'not_found' :
     /-mock$|^brand$/.test(p) ? 'internal' : 'page'); })(
     location.pathname.replace(/^\/+/, '').replace(/\.html$/, ''));
+  /* What Google is told about the address. Calculator links carry the reader's
+     numbers, and the search boxes once left typed words there, so only the
+     parts listed here are passed on. A calculator's numbers are also moved
+     behind the #, before the tag loads, so nothing can pick them up later. */
+  window.TOT_CLEAN = function (url) {
+    try {
+      var u = new URL(url), keep = new URLSearchParams();
+      u.searchParams.forEach(function (v, k) {
+        if (/^(utm_[a-z]+|g|v|cat|topic|slug)$/.test(k)) keep.set(k, v);
+      });
+      return u.origin + u.pathname + (keep.toString() ? '?' + keep : '');
+    } catch (e) { return ''; }
+  };
+  var totPage = window.TOT_CLEAN(location.href);
+  var totFrom = document.referrer.indexOf(location.origin) === 0 ?
+    window.TOT_CLEAN(document.referrer) : document.referrer;
+  if (/^\/(calc-|asset-allocator)/.test(location.pathname) && location.search) {
+    (function () {
+      var stay = new URLSearchParams(), move = new URLSearchParams();
+      new URLSearchParams(location.search).forEach(function (v, k) {
+        (/^(utm_|ga_debug)/.test(k) ? stay : move).append(k, v);
+      });
+      if (move.toString()) history.replaceState(history.state, '', location.pathname +
+        (stay.toString() ? '?' + stay : '') + '#' + move);
+    })();
+  }
+  /* Links to a typed search, from before the words were kept out of the address.
+     The list still opens on them (see typedBefore in react/lib/library-text.ts). */
+  if (/^\/(episodes|articles)(\.html)?$/.test(location.pathname) && /[?&]q=/.test(location.search)) {
+    (function () {
+      var p = new URLSearchParams(location.search), typed = p.get('q');
+      p.delete('q');
+      history.replaceState(Object.assign({}, history.state, { typed: typed }), '',
+        location.pathname + (p.toString() ? '?' + p : '') + location.hash);
+    })();
+  }
   gtag('js', new Date());
   gtag('config', 'G-QDF1DKH66W', {
     page_type: window.TOT_PAGE_TYPE,
+    page_location: totPage,
+    page_referrer: totFrom,
     /* privacy.html says this is used to understand pages, not people.
        These two keep that true: no Google Signals, no ad personalisation. */
     allow_google_signals: false,

@@ -1,4 +1,4 @@
-// Lead capture for money-person.html ("Talk to a human").
+// Lead capture for money-person.html ("Meet a distributor").
 // POST: stores the lead as a JSON blob in the private thisorthat-leads store.
 // GET ?key=<LEADS_KEY>: renders all captured leads (newest first) for Bhartendra.
 import { put, list } from '@vercel/blob';
@@ -22,30 +22,14 @@ function leadsToCsv(leads) {
   return '\uFEFF' + [head.map(cell).join(','), ...body].join('\r\n');
 }
 
-// Every lead so far, newest first. Used to attach the running sheet to each
-// notification, so the newest email always holds the complete list.
-async function allLeads() {
-  const { blobs } = await list({ prefix: 'leads/', limit: 1000 });
-  blobs.sort((a, b) => (a.pathname < b.pathname ? 1 : -1));
-  const out = [];
-  for (const b of blobs) {
-    try {
-      let r = await fetch(b.downloadUrl || b.url);
-      if (!r.ok) r = await fetch(b.url, { headers: { authorization: `Bearer ${process.env.BLOB_READ_WRITE_TOKEN}` } });
-      if (r.ok) out.push(await r.json());
-    } catch (e) { /* skip unreadable blob */ }
-  }
-  return out;
-}
-
-async function emailLead(lead, sheet) {
+async function emailLead(lead) {
   const keyR = process.env.RESEND_API_KEY;
   const to = process.env.LEAD_EMAIL_TO;
   if (!keyR || !to) return { sent: false, why: 'not configured' };
 
   const row = (k, v) => v ? `<tr><td style="padding:6px 14px 6px 0;color:#7A7368;white-space:nowrap;vertical-align:top">${k}</td><td style="padding:6px 0;color:#1A1813"><strong>${esc(v)}</strong></td></tr>` : '';
   const html = `<div style="font-family:-apple-system,system-ui,sans-serif;max-width:560px">
-    <p style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8F6600;font-weight:800;margin:0 0 6px">New lead, talk to a human</p>
+    <p style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8F6600;font-weight:800;margin:0 0 6px">New request, meet a distributor</p>
     <h2 style="font-size:22px;margin:0 0 14px;color:#1A1813">${esc(lead.name)}${lead.age ? ', ' + esc(lead.age) : ''}</h2>
     <table style="font-size:14px;border-collapse:collapse">
       ${row('Email', lead.email)}${row('Phone', lead.phone)}
@@ -55,7 +39,7 @@ async function emailLead(lead, sheet) {
     ${lead.goals ? `<p style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7A7368;font-weight:800;margin:20px 0 6px">In their words</p>
       <div style="background:#F6F4EE;border-left:4px solid #FFC21F;padding:14px 16px;font-size:15px;line-height:1.6;color:#2C2A23;white-space:pre-wrap">${esc(lead.goals)}</div>` : ''}
     <p style="font-size:13px;color:#57534A;margin-top:22px;padding-top:16px;border-top:1px solid #E1DDD1">
-      Every lead so far is attached as a spreadsheet. Open it in Excel or Numbers.</p>
+      This email holds this one request. The full list stays in your private leads page.</p>
     <p style="font-size:12px;color:#9A9284;margin-top:10px">${esc(lead.at)} UTC &middot; from /${esc(lead.page)}</p>
   </div>`;
 
@@ -68,11 +52,7 @@ async function emailLead(lead, sheet) {
         to: to.split(',').map(x => x.trim()).filter(Boolean),
         reply_to: lead.email || undefined,
         subject: `New lead: ${lead.name}${lead.advisor ? ' wants ' + lead.advisor : ''}`,
-        html,
-        attachments: sheet ? [{
-          filename: `thisorthat-leads-${new Date().toISOString().slice(0, 10)}.csv`,
-          content: Buffer.from(sheet, 'utf8').toString('base64')
-        }] : undefined
+        html
       })
     });
     if (!r.ok) { console.error('lead email failed', r.status, (await r.text()).slice(0, 300)); return { sent: false, why: 'upstream' }; }
@@ -115,10 +95,7 @@ export default async function handler(req, res) {
         contentType: 'application/json'
       });
       // stored, so the lead is safe whatever happens next
-      let sheet = null;
-      try { sheet = leadsToCsv(await allLeads()); }
-      catch (e) { console.error('sheet build failed, sending without it', e); }
-      const mail = await emailLead(lead, sheet);
+      const mail = await emailLead(lead);
       return res.status(200).json({ ok: true, emailed: mail.sent });
     } catch (err) {
       console.error('lead store failed:', err);
@@ -170,7 +147,7 @@ export default async function handler(req, res) {
         h1{font-size:20px} table{border-collapse:collapse;width:100%;font-size:13px}
         th,td{border-bottom:1px solid #E1DDD1;padding:8px 10px;text-align:left;vertical-align:top}
         th{background:#F6F4EE;position:sticky;top:0}</style></head>
-        <body><h1>Talk-to-a-human leads &middot; ${leads.length}</h1>
+        <body><h1>Meet a distributor requests &middot; ${leads.length}</h1>
         <p style="margin:-6px 0 18px">
           <a href="?key=${encodeURIComponent(key)}&amp;format=csv" style="display:inline-block;background:#1A1813;color:#FCFBF8;font-weight:700;font-size:13px;padding:9px 16px;border-radius:99px;text-decoration:none">Download CSV</a>
           <a href="?key=${encodeURIComponent(key)}&amp;format=json" style="margin-left:10px;font-size:13px;color:#57534A">or JSON</a>

@@ -4,8 +4,8 @@ import { useCallback, useEffect, useState } from "react";
 import { type Choices, DEFAULT_WHO, GROUPS, todayInIndia } from "@/lib/money-dates";
 
 const KEY = "tot-money-dates";
-export type Saved = Choices & { done: string[]; seen: string };
-const EMPTY: Saved = { who: DEFAULT_WHO, own: [], arn: "", sgb: [], done: [], seen: "" };
+export type Saved = Choices & { done: string[]; seen: string; view: "month" | "list" };
+const EMPTY: Saved = { who: DEFAULT_WHO, own: [], arn: "", sgb: [], done: [], seen: "", view: "month" };
 export const isDate = (v: unknown): v is string => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(`${v}T00:00:00Z`));
 const texts = (v: unknown) => (Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : []);
 
@@ -18,7 +18,7 @@ export function load(): Saved {
       who: Array.isArray(s.who) ? s.who.filter((w) => keys.includes(w)) : DEFAULT_WHO,
       own: Array.isArray(s.own) ? s.own.filter((o) => o && typeof o.id === "string" && typeof o.title === "string" && isDate(o.date)) : [],
       arn: isDate(s.arn) ? s.arn : "",
-      sgb: texts(s.sgb), done: texts(s.done), seen: isDate(s.seen) ? s.seen : "",
+      sgb: texts(s.sgb), done: texts(s.done), seen: isDate(s.seen) ? s.seen : "", view: s.view === "list" ? "list" : "month",
     };
   } catch { return EMPTY; }
 }

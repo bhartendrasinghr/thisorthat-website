@@ -41,7 +41,10 @@
               window.TOT_ANALYTICS_DEBUG === true;
   var PAGE = location.pathname.replace(/^\/+/, '').replace(/\.html$/, '') || 'home';
   var PAGE_TYPE = window.TOT_PAGE_TYPE || 'page';
-  var EP_NUM = (PAGE.match(/^ep-(\d+)/) || [])[1] || '';
+  // The number in an episode's address is not always the episode's own number,
+  // so the page states it. No number is better than a wrong one.
+  var epEl = document.querySelector('[data-episode]');
+  var EP_NUM = PAGE_TYPE === 'episode' && epEl ? epEl.getAttribute('data-episode') : '';
 
   // ── sending ─────────────────────────────────────────────────────────────
 
@@ -284,7 +287,7 @@
     var reg = region(el);
 
     var ep = path.match(/^ep-(\d+)/);
-    if (ep) { track('episode_click', { episode: ep[1], region: reg }); return; }
+    if (ep) { track('episode_click', { episode_page: clip(path.replace(/\.html$/, '')), region: reg }); return; }
 
     var tool = path.match(TOOL_HREF);
     if (tool) {
@@ -338,7 +341,10 @@
           var term = (input.value || '').trim();
           if (term.length < 2 || term === last) return;
           last = term;
-          var p = { search_term: clip(term.toLowerCase()), surface: s[1] };
+          // Fund and guest names are useful. An email, a phone number or an
+          // amount is somebody's own business, so those are never sent.
+          var own = /@|\d[\d\s,.+-]{3,}/.test(term);
+          var p = { search_term: own ? '(removed)' : clip(term.toLowerCase()), surface: s[1] };
           if (s[2]) {
             var box = document.querySelector(s[2]);
             if (box) p.results = box.children.length;
@@ -538,8 +544,8 @@
   // knowing links are broken and knowing which link is broken.
   if (PAGE_TYPE === 'not_found') {
     track('not_found', {
-      broken_path: clip(location.pathname + location.search),
-      referrer: clip(document.referrer || 'none')
+      broken_path: clip(location.pathname),
+      referrer: clip(document.referrer.replace(/[?#].*$/, '') || 'none')
     });
   }
 

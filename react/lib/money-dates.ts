@@ -62,6 +62,31 @@ export function arnDates(expiry: string): MoneyDate[] {
   ];
 }
 
+/** Every later turn of the reader's monthly dates, for the month view. The list shows only the next one. It stops at `until`, or a year from today. */
+export function laterMonthly(data: MoneyDates, who: Who[], today: string, until: string): MoneyDate[] {
+  const year = addMonths(today, 12), end = until < year ? until : year;
+  return data.monthly.filter((m) => m.who.some((w) => who.includes(w))).flatMap((m) => {
+    const out: MoneyDate[] = [];
+    for (let d = addMonths(nextMonthly(m, today).date, 1); d <= end; d = addMonths(d, 1)) out.push(nextMonthly(m, d));
+    return out;
+  });
+}
+
+/** The days of a month ("2026-12") in rows of seven from Sunday, with blanks around them. */
+export function monthGrid(month: string): (string | null)[][] {
+  const [y, m] = month.split("-").map(Number);
+  const lead = new Date(Date.UTC(y, m - 1, 1)).getUTCDay(), last = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  const cells = Array.from({ length: Math.ceil((lead + last) / 7) * 7 }, (_, i) => (i < lead || i >= lead + last ? null : `${month}-${String(i - lead + 1).padStart(2, "0")}`));
+  return Array.from({ length: cells.length / 7 }, (_, r) => cells.slice(r * 7, r * 7 + 7));
+}
+export const addDays = (date: string, n: number) => iso(utc(date) + n * DAY);
+
+/** One word or two for a small calendar square, taken from the reader's own choices. */
+const SHORT: Record<Who, string> = { tax: "Tax", advance: "Advance tax", ppf: "PPF", sgb: "Gold bonds", invest: "Investing", news: "Economy", mfd: "Distributors" };
+export const shortLabel = (d: MoneyDate, who: Who[]) => (d.kind === "own" ? d.title : SHORT[d.who.find((w) => who.includes(w)) ?? d.who[0]]);
+/** Says something about this reader: a date they typed, or one worked out from what they typed. */
+export const isPersonal = (d: MoneyDate) => d.kind === "own" || d.id.startsWith("arn-");
+
 const RANK: Record<Kind, number> = { own: 0, do: 1, choice: 2, know: 3, watch: 4 };
 const bySoonest = (a: MoneyDate, b: MoneyDate) => a.date.localeCompare(b.date) || RANK[a.kind] - RANK[b.kind] || a.id.localeCompare(b.id);
 
@@ -107,18 +132,29 @@ function fold(line: string) {
   return [...out, cur].join("\r\n");
 }
 
+const PAGE = "https://thisorthatshow.in/money-dates.html";
+const compact = (d: string) => d.replace(/-/g, "");
+const about = (i: MoneyDate) => [i.applies && `This is for you if ${i.applies}`, i.text, i.url && `Source: ${i.url}`, i.kind !== "own" && `Dates can move. Check before you act: ${PAGE}`].filter(Boolean).join("\n\n");
+
+/** Google Calendar's own "new event" page with this one date filled in. Nothing is saved until the reader presses Save there. */
+export function googleLink(i: MoneyDate) {
+  const q = new URLSearchParams({ action: "TEMPLATE", text: i.title, dates: `${compact(i.date)}/${compact(addDays(i.date, 1))}` });
+  const details = about(i);
+  if (details) q.set("details", details);
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+
 /** An all-day calendar file. Deadlines get a reminder three days before, or at 9 that morning if they are closer than that. */
 export function toCalendar(items: MoneyDate[], today: string, stamp = new Date()) {
   const at = `${stamp.toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`;
-  const day = (d: string) => d.replace(/-/g, "");
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//This or That//Money dates//EN",
     ...items.flatMap((i) => {
-      const about = [i.applies && `This is for you if ${i.applies}`, i.text, i.url && `Source: ${i.url}`, i.kind !== "own" && "Dates can move. Check before you act: https://thisorthatshow.in/money-dates.html"].filter(Boolean).join("\n\n");
+      const text = about(i);
       return [
         "BEGIN:VEVENT", `UID:${i.id}@thisorthatshow.in`, `DTSTAMP:${at}`,
-        `DTSTART;VALUE=DATE:${day(i.date)}`, `DTEND;VALUE=DATE:${day(iso(utc(i.date) + DAY))}`, "TRANSP:TRANSPARENT",
+        `DTSTART;VALUE=DATE:${compact(i.date)}`, `DTEND;VALUE=DATE:${compact(addDays(i.date, 1))}`, "TRANSP:TRANSPARENT",
         `SUMMARY:${esc(i.title)}`,
-        ...(about ? [`DESCRIPTION:${esc(about)}`] : []),
+        ...(text ? [`DESCRIPTION:${esc(text)}`] : []),
         ...(isDeadline(i) ? ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(i.title)}`, `TRIGGER:${daysTo(i.date, today) > 3 ? "-P3D" : "PT9H"}`, "END:VALARM"] : []),
         "END:VEVENT",
       ];

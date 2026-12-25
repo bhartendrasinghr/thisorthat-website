@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { addMonths, arnDates, daysTo, GROUPS, type MoneyDates, nextMonthly, sections, toCalendar, todayInIndia, upcoming, type Who } from "./money-dates.ts";
+import { addDays, addMonths, arnDates, daysTo, googleLink, GROUPS, isPersonal, laterMonthly, monthGrid, type MoneyDates, nextMonthly, sections, shortLabel, toCalendar, todayInIndia, upcoming, type Who } from "./money-dates.ts";
 
 const data: MoneyDates = JSON.parse(readFileSync(new URL("../../content/money-dates.json", import.meta.url), "utf8"));
 
@@ -67,4 +67,35 @@ test("the calendar file is well formed", () => {
   assert.match(ics, /UID:belated-2026@[\s\S]*?TRIGGER:PT9H/);
   assert.match(ics, /UID:itr-2027@[\s\S]*?TRIGGER:-P3D/);
   for (const l of ics.split("\r\n")) assert.ok(new TextEncoder().encode(l).length <= 75, l);
+});
+test("the month grid holds every day once, from Sunday", () => {
+  for (const [month, days, first] of [["2026-12", 31, 2], ["2027-02", 28, 1], ["2028-02", 29, 2], ["2027-08", 31, 0]] as const) {
+    const rows = monthGrid(month);
+    assert.ok(rows.every((r) => r.length === 7), month);
+    assert.equal(rows.flat().filter(Boolean).length, days);
+    assert.equal(rows[0].indexOf(`${month}-01`), first, month);
+  }
+  assert.equal(addDays("2026-12-31", 1), "2027-01-01");
+});
+test("monthly dates come round in every later month, once each", () => {
+  const later = laterMonthly(data, ["ppf"], "2026-12-25", "2027-04-30");
+  assert.deepEqual(later.map((d) => d.date), ["2027-02-05", "2027-03-05", "2027-04-05"]);
+  assert.equal(later[0].id, "ppf-5th-2027-02");
+  assert.deepEqual(laterMonthly(data, ["tax"], "2026-12-25", "2027-04-30"), []);
+  assert.ok(laterMonthly(data, ["ppf"], "2026-12-25", "2090-01-01").length <= 12);
+});
+test("the Google link carries one all-day date", () => {
+  const d = data.dates.find((x) => x.id === "belated-2026")!;
+  const q = new URL(googleLink(d)).searchParams;
+  assert.equal(q.get("dates"), "20261231/20270101");
+  assert.equal(q.get("text"), d.title);
+  assert.ok(q.get("details")!.includes(d.url!));
+  for (const x of data.dates) assert.ok(googleLink(x).length < 2000, x.id);
+  const own = { id: "own-1", title: "FD & gold, 50%", date: "2027-01-20", who: [], kind: "own" as const, text: "" };
+  const o = new URL(googleLink(own)).searchParams;
+  assert.equal(o.get("text"), own.title);
+  assert.equal(o.get("details"), null);
+  assert.ok(isPersonal(own) && isPersonal(arnDates("2027-06-30")[0]) && !isPersonal(d));
+  assert.equal(shortLabel(own, []), own.title);
+  assert.equal(shortLabel(data.dates.find((x) => x.id === "pms-rules-2027")!, ["news"]), "Economy");
 });

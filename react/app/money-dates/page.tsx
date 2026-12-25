@@ -5,7 +5,7 @@ import { fullDate } from "@/lib/format";
 import type { MoneyDates } from "@/lib/money-dates";
 import { siteData } from "@/lib/site";
 
-export const metadata = calcMetadata("money-dates.html", "Money dates: what is due and what is changing. This or That with Bhartendra", "Tax deadlines, PPF, gold bonds, RBI dates, and rule changes for investors and mutual fund distributors. Pick what applies to you and download it for your calendar.");
+export const metadata = calcMetadata("money-dates.html", "Money dates: what is due and what is changing. This or That with Bhartendra", "Tax deadlines, PPF, gold bonds, RBI dates, and rule changes for investors and mutual fund distributors. Pick what applies to you, see it month by month and add it to your calendar.");
 
 export default function Page() {
   const data = siteData<MoneyDates>("content/money-dates.json");

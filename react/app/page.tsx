@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight } from "lucide-react";
+import { ArrowDown, ArrowRight, Play } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import { PricePanel } from "@/components/home/price-panel";
 import { QuickSip } from "@/components/home/quick-sip";
@@ -11,7 +11,8 @@ import { ArticleCards } from "@/components/library/article-list";
 import { SitePage } from "@/components/site-page";
 import { Button } from "@/components/ui/button";
 import { inr } from "@/lib/format";
-import { articleCards } from "@/lib/library";
+import { articleCards, cards } from "@/lib/library";
+import { day } from "@/lib/library-text";
 import type { MoneyDates } from "@/lib/money-dates";
 import { shows, siteData } from "@/lib/site";
 import { topic } from "@/lib/topics";
@@ -62,16 +63,28 @@ export default function Page() {
     points: c.series.filter((_, i) => (c.series.length - 1 - i) % 3 === 0).map((p) => [p.d, p.pb] as [string, number]),
   }));
   const written = articleCards();
-  const calculators = Object.keys(TOOLS).length - 1;
+  const latest = cards()[0];
   return (
     <SitePage file="index.html" disclaimer="This or That with Bhartendra is a podcast and website. It is not registered with SEBI as an investment adviser or a research analyst. Everything here is for education and is not a recommendation to buy or sell anything. Mutual fund investments are subject to market risks; read all scheme related documents carefully. Before you act, speak to a SEBI registered investment adviser.">
       <section className="bg-linear-to-b from-tint to-background">
-        <div className="shell grid gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-16 lg:pt-16 lg:pb-20">
+        <div className="shell grid gap-10 pt-10 pb-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start lg:gap-16 lg:pt-12 lg:pb-20">
           <div className="min-w-0">
-            <h1 className="max-w-[12ch] text-[clamp(44px,6.4vw,80px)] leading-[0.98] font-bold tracking-[-0.04em]">Straight answers about your money</h1>
-            <p className="num mt-5 mb-7 max-w-[44ch] text-lg text-[#3d3a32] sm:text-xl">{inr(episodes.length)} conversations, every mutual fund, {calculators} tools and our research, in one search.</p>
+            <h1 className="max-w-[12ch] text-[clamp(40px,5vw,68px)] leading-[0.98] font-bold tracking-[-0.04em]">Straight answers about your money</h1>
+            <p className="mt-4 mb-6 max-w-[48ch] text-lg text-[#3d3a32]">A podcast with people who manage money for a living, plus the fund data and calculators to check things yourself.</p>
             <SiteSearch talks={[...episodes.map((e) => ({ group: "Conversations" as const, title: e.title, note: e.guest, href: e.href, words: e.cat })), ...written.map((a) => ({ group: "Articles" as const, title: a.title, note: a.guest && `From the conversation with ${a.guest}`, href: a.href, words: topic(a.topic).label }))]} />
-            <a href="#ask" className="group mt-6 flex max-w-[544px] flex-wrap items-center justify-between gap-x-4 rounded-[10px] bg-[#fff0c2] px-5 py-4"><span><strong className="block text-xl tracking-tight group-hover:text-primary">What’s your money worry?</strong>Hear what our guests said about it</span><ArrowDown aria-hidden className="size-5 text-primary transition-transform group-hover:translate-y-0.5" /></a>
+            <div className="mt-4 grid max-w-[544px] grid-cols-[112px_minmax(0,1fr)] gap-x-4 gap-y-3 rounded-xl border border-border bg-background p-4 sm:grid-cols-[180px_minmax(0,1fr)]">
+              <a href={latest.href} tabIndex={-1} aria-hidden="true" className="self-start pt-1 sm:row-span-2"><img src={latest.thumb} alt="" width={480} height={270} className="aspect-video w-full rounded-lg bg-foreground/10 object-cover" /></a>
+              <div>
+                <p className="num text-[14px] text-muted-foreground">{["Latest episode", latest.date && day(latest.date), latest.minutes && `${latest.minutes} min`].filter(Boolean).join(" · ")}</p>
+                <h2 className="mt-1 text-lg leading-snug font-bold sm:text-xl"><a href={latest.href} className="hover:text-primary">{latest.title}</a></h2>
+                {!latest.solo && <p className="mt-0.5">with {latest.guest}</p>}
+              </div>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-1 max-sm:col-span-2 sm:col-start-2">
+                <Button asChild className="h-12 rounded-[10px] px-5 text-base font-semibold"><a href={latest.href} data-ga-event="latest_episode_click" data-ga-surface="home"><Play aria-hidden className="size-4 fill-current" />Watch the episode</a></Button>
+                <a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" rel="noopener" className="inline-flex min-h-11 items-center font-semibold text-primary underline-offset-4 hover:underline">Subscribe on YouTube</a>
+              </div>
+            </div>
+            <a href="#ask" className="group mt-4 flex max-w-[544px] flex-wrap items-center justify-between gap-x-4 rounded-[10px] bg-[#fff0c2] px-5 py-4"><span><strong className="block text-xl tracking-tight group-hover:text-primary">What’s your money worry?</strong>Hear what our guests said about it</span><ArrowDown aria-hidden className="size-5 text-primary transition-transform group-hover:translate-y-0.5" /></a>
           </div>
           <PricePanel asof={compass.asof} categories={prices} />
         </div>
@@ -138,7 +151,7 @@ export default function Page() {
 
       <section className="shell py-16 lg:py-20">
         <div className="flex flex-wrap items-center justify-between gap-8 rounded-xl bg-marigold p-8 sm:p-12">
-          <div><h2 className="text-3xl font-bold tracking-[-0.025em] sm:text-[42px]">A new episode most weeks</h2><p className="mt-2 text-lg">Subscribe on YouTube so you don&apos;t miss it.</p></div>
+          <div><h2 className="text-3xl font-bold tracking-[-0.025em] sm:text-[42px]">Hear the next conversation</h2><p className="mt-2 text-lg">Subscribe on YouTube and it will show up in your feed.</p></div>
           <Button asChild className="h-13 bg-foreground px-6 text-lg font-semibold hover:bg-foreground/85"><a href="https://www.youtube.com/@ThisOrThatPodcastIndia?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a></Button>
         </div>
       </section>
