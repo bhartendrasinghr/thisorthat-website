@@ -2,7 +2,7 @@
 
 import { CalendarArrowDown, Check } from "lucide-react";
 import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
-import { at, away, DateItem, DateStatus, Notice, Out, OwnForm, type Said } from "@/components/money-dates-parts";
+import { at, away, DateItem, Notice, Out, OwnForm, type Said } from "@/components/money-dates-parts";
 import { load, type Saved, useMoneyDates } from "@/components/money-dates-store";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -206,7 +206,6 @@ export function NextDates({ data }: { data: MoneyDates }) {
           <a href="money-dates.html" className="block py-5 hover:text-primary">
             <span className="num block text-[#4d4b45]">{fullDate(at(d.date))}{today && `, ${away(daysTo(d.date, today)).toLowerCase()}`}</span>
             <strong className="mt-1 block text-xl leading-snug break-words">{d.title}</strong>
-            {d.status !== "confirmed" && d.kind !== "own" && <span className="mt-2 inline-block text-[15px]"><DateStatus d={d} /></span>}
           </a>
         </li>
       ))}

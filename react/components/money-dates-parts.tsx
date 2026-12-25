@@ -16,13 +16,6 @@ const KIND: Partial<Record<Kind, string>> = { choice: "Only if you want to", own
 const field = "mt-2 h-12 bg-white text-lg shadow-none md:text-lg";
 const action = "inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary hover:underline";
 
-/** Confirmed dates are said quietly. Anything less certain gets an outline, so it can't be missed. */
-export function DateStatus({ d }: { d: MoneyDate }) {
-  if (d.kind === "own" || !d.status) return null;
-  if (d.status === "confirmed") return <span>Confirmed date</span>;
-  return <span className="rounded border border-dashed border-foreground/60 px-2 font-semibold text-foreground">{d.note}</span>;
-}
-
 /** An outside link that says it opens in a new tab. */
 export function Out({ href, children }: { href: string; children: ReactNode }) {
   return <a href={href} target="_blank" rel="noopener" className="underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">{children}<span className="sr-only"> (opens in a new tab)</span></a>;
@@ -47,7 +40,7 @@ export function DateItem({ d, today, before, done, onDone, onRemove, onEdit, onD
           {tag && <span className="font-semibold text-primary">{tag}</span>}
           {today && <span className={cn(!done && left >= 0 && left <= 7 && d.kind !== "watch" && d.kind !== "know" && "font-semibold text-foreground")}>{away(left)}</span>}
           {KIND[d.kind] && <span>{KIND[d.kind]}</span>}
-          <DateStatus d={d} />
+          {d.note && <span>{d.note}</span>}
         </p>
         {!done && d.moved && <p className="mt-2 font-semibold">This date moved. It was {fullDate(at(d.moved.from))}.</p>}
         {!done && d.applies && <p className="mt-2 max-w-[62ch]"><strong>For you if</strong> {d.applies}</p>}

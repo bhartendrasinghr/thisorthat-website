@@ -1,10 +1,9 @@
 export type Who = "tax" | "advance" | "ppf" | "sgb" | "invest" | "news" | "mfd";
 /** do: needs action. choice: a cut-off that matters only if the reader wants to act. know and watch: information. own: added by the reader. */
 export type Kind = "do" | "choice" | "know" | "watch" | "own";
-/** confirmed: an official notice or law gives the date. expected: nobody has announced it. approx: it moves a little each time. worked: we worked it out from a date the reader gave. */
-export type Status = "confirmed" | "expected" | "approx" | "worked";
 export type MoneyDate = {
-  id: string; date: string; who: Who[]; kind: Kind; title: string; text: string; status?: Status; note?: string;
+  id: string; date: string; who: Who[]; kind: Kind; title: string; text: string;
+  /** Said beside the date, for one we worked out from what the reader gave us. */ note?: string;
   applies?: string; source?: string; url?: string; also?: [string, string]; checked?: string; link?: [string, string];
   /** Day it joined the list. */ added?: string;
   /** Set when an official date moves: the old date and the day we changed it. */ moved?: { from: string; on: string };
@@ -18,13 +17,13 @@ export type Own = { id: string; title: string; date: string };
 export type Choices = { who: Who[]; own: Own[]; arn: string; sgb: string[] };
 
 export const GROUPS: { key: Who; label: string; covers: string }[] = [
-  { key: "tax", label: "I file a tax return", covers: "Late, corrected and yearly returns, Form 130, the Budget" },
+  { key: "tax", label: "I file a tax return", covers: "Late, corrected and yearly returns, and Form 130" },
   { key: "invest", label: "I own shares or funds", covers: "Yearly tax limits, foreign assets, KYC and nominee rules" },
-  { key: "news", label: "I follow rates and the economy", covers: "RBI decisions, inflation, growth, fund industry numbers" },
-  { key: "ppf", label: "I have a PPF", covers: "Monthly and yearly deposit dates, new rates" },
+  { key: "news", label: "I follow rates and the economy", covers: "RBI decisions, inflation and economic growth" },
+  { key: "ppf", label: "I have a PPF", covers: "Monthly and yearly deposit dates" },
   { key: "advance", label: "I pay advance tax", covers: "Instalment dates" },
   { key: "sgb", label: "I hold gold bonds", covers: "Last day to ask for early repayment, for each series" },
-  { key: "mfd", label: "I distribute mutual funds", covers: "ARN renewal, GST invoices, SEBI and AMFI rules" },
+  { key: "mfd", label: "I distribute mutual funds", covers: "ARN renewal, GST invoices for CAMS, SEBI rules" },
 ];
 export const DEFAULT_WHO: Who[] = ["tax", "invest", "news"];
 /** Dates the reader may have to act on, as opposed to news. */
@@ -55,7 +54,7 @@ export function nextMonthly(m: Monthly, today: string): MoneyDate {
 
 /** AMFI: renew in the six months before expiry. Up to three months late, held commission may be released. After that it is lost. */
 export function arnDates(expiry: string): MoneyDate[] {
-  const src = { who: ["mfd"] as Who[], status: "worked" as Status, note: "Worked out from your ARN date", source: "AMFI master circular, January 2026", url: "https://www.amfiindia.com/uploads/AMFI_Master_Cicular_for_MF_Ds_3c7f5ee44f.pdf", checked: "2026-12-25" };
+  const src = { who: ["mfd"] as Who[], note: "Worked out from your ARN date", source: "AMFI master circular, January 2026", url: "https://www.amfiindia.com/uploads/AMFI_Master_Cicular_for_MF_Ds_3c7f5ee44f.pdf", checked: "2026-12-25" };
   return [
     { ...src, id: `arn-open-${expiry}`, date: addMonths(expiry, -6), kind: "know", title: "You can start renewing your ARN", text: "Renewal opens six months before it expires. If you are an individual, your NISM certificate has to be renewed first." },
     { ...src, id: `arn-end-${expiry}`, date: expiry, kind: "do", title: "Your ARN expires", text: "Renew before this day. Commission is held back once it has expired." },
@@ -108,19 +107,17 @@ function fold(line: string) {
   return [...out, cur].join("\r\n");
 }
 
-const LABEL: Partial<Record<Status, string>> = { expected: "expected, not confirmed", approx: "date is approximate" };
 /** An all-day calendar file. Deadlines get a reminder three days before, or at 9 that morning if they are closer than that. */
 export function toCalendar(items: MoneyDate[], today: string, stamp = new Date()) {
   const at = `${stamp.toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`;
   const day = (d: string) => d.replace(/-/g, "");
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//This or That//Money dates//EN",
     ...items.flatMap((i) => {
-      const unsure = i.status && LABEL[i.status];
       const about = [i.applies && `This is for you if ${i.applies}`, i.text, i.url && `Source: ${i.url}`, i.kind !== "own" && "Dates can move. Check before you act: https://thisorthatshow.in/money-dates.html"].filter(Boolean).join("\n\n");
       return [
         "BEGIN:VEVENT", `UID:${i.id}@thisorthatshow.in`, `DTSTAMP:${at}`,
         `DTSTART;VALUE=DATE:${day(i.date)}`, `DTEND;VALUE=DATE:${day(iso(utc(i.date) + DAY))}`, "TRANSP:TRANSPARENT",
-        `SUMMARY:${esc(unsure ? `${i.title} (${unsure})` : i.title)}`,
+        `SUMMARY:${esc(i.title)}`,
         ...(about ? [`DESCRIPTION:${esc(about)}`] : []),
         ...(isDeadline(i) ? ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(i.title)}`, `TRIGGER:${daysTo(i.date, today) > 3 ? "-P3D" : "PT9H"}`, "END:VALARM"] : []),
         "END:VEVENT",

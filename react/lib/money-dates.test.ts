@@ -19,8 +19,6 @@ test("every date is real, sourced and belongs to a group people can pick", () =>
     assert.doesNotMatch(`${d.title} ${d.text}`, /\u2014/, d.id);
     assert.match(d.checked ?? "", /^\d{4}-\d{2}-\d{2}$/, d.id);
   }
-  // A date nobody has confirmed must say so in words.
-  for (const d of [...data.dates, ...data.monthly]) assert.ok(d.status === "confirmed" || d.note, d.id);
 });
 test("today follows India, not the reader's clock", () => {
   assert.equal(todayInIndia(Date.parse("2026-12-31T19:00:00Z")), "2027-01-01");
@@ -68,6 +66,5 @@ test("the calendar file is well formed", () => {
   // Two days away: a reminder three days before would never ring.
   assert.match(ics, /UID:belated-2026@[\s\S]*?TRIGGER:PT9H/);
   assert.match(ics, /UID:itr-2027@[\s\S]*?TRIGGER:-P3D/);
-  assert.match(ics.replace(/\r\n /g, ""), /SUMMARY:Union Budget[^\r]*expected\\, not confirmed/);
   for (const l of ics.split("\r\n")) assert.ok(new TextEncoder().encode(l).length <= 75, l);
 });
