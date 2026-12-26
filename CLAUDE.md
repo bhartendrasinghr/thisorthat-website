@@ -103,6 +103,12 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 ## Homepage search
 - Episodes and articles are found by title, and by the everyday words in `react/lib/search-words.ts` when their page really covers the subject. Add a subject there with a count that keeps passing mentions out.
 
+## My portfolio (my-portfolio.html), preview only
+- Shows a made-up portfolio (`SAMPLE` in `react/lib/portfolio.ts`). It does not read statements yet. Noindex, and not linked from the menu, footer or search until the owner says so.
+- Facts only: no score, no verdict, no "buy" or "exit". Everyone gets the same closing question, and nothing from a statement goes with them.
+- When reading is added, a statement opens in the reader's browser. The file, its name, the password and the holdings must never reach a request, the page address or analytics.
+- Say "in equity funds", never "in equity": the site has no data on what each fund holds.
+
 ## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
 - The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.
 - The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.
