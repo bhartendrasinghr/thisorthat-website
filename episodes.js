@@ -117,7 +117,7 @@ window.EPISODES = [
     "n": 59,
     "id": "Ovln0QK254I",
     "title": "Unlisted Shares & Pre-IPO: What Investors Get Wrong",
-    "guest": "Bhartendra (solo)",
+    "guest": "Umesh Agarwal",
     "cat": "Alternates",
     "views": null,
     "published": "2mo ago",
@@ -1196,5 +1196,15 @@ window.GUESTS = [
       1
     ],
     "bg": "bg-alert text-cream"
+  },
+  {
+    "name": "Umesh Agarwal",
+    "role": "Managing Partner, Private Equity, Carnelian Asset Management",
+    "initials": "UA",
+    "eps": 1,
+    "ep_ids": [
+      59
+    ],
+    "bg": "bg-navy text-mustard"
   }
 ];

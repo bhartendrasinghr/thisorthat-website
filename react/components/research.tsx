@@ -6,7 +6,7 @@ const TINT = { research: "#e2f3e9", learn: "#fdeae3", conversations: "#fff0c2", 
 type Frame = { file: string; title: ReactNode; intro: ReactNode; disclaimer: string; children: ReactNode };
 
 /** The site's frame in an area's tint, for a page that lays out its own top. */
-export function TintPage({ area, ...page }: { area: keyof typeof TINT; file: string; disclaimer: string; children: ReactNode }) {
+export function TintPage({ area, ...page }: { area: keyof typeof TINT; file: string; disclaimer: string; children: ReactNode; trail?: [name: string, href: string][] }) {
   return <div className="contents" style={{ "--tint": TINT[area] } as CSSProperties}><SitePage {...page} /></div>;
 }
 

@@ -294,7 +294,7 @@ def build_stats():
 
 def build_sitemap():
     """Generate sitemap.xml (core pages + every episode URL) and robots.txt."""
-    import re as _re, json as _json, datetime as _dt
+    import re as _re, json as _json
     site = 'https://thisorthatshow.in'
     # episode-detail.html is the shell behind the real episode pages and
     # redirects to them, so it is not a URL to offer. brand.html is the
@@ -305,11 +305,19 @@ def build_sitemap():
             'feed.html'}
     core = sorted(p.name for p in ROOT.glob('*.html')
                   if p.name not in skip and not p.name.endswith('-mock.html')
-                  and 'content="noindex' not in p.read_text(encoding='utf-8', errors='ignore')[:600])
+                  and 'content="noindex' not in p.read_text(encoding='utf-8', errors='ignore').split('</head>')[0])
     urls = [f'{site}/' if p == 'index.html' else f'{site}/{p}' for p in core]
-    today = _dt.date.today().isoformat()
-    entries = '\n'.join(
-        f'  <url><loc>{u.replace("&", "&amp;")}</loc><lastmod>{today}</lastmod></url>' for u in urls)
+    # Google uses lastmod only while it is true, so a page gets one only where
+    # its date is known. Stamping every page with the build date taught it nothing.
+    try:
+        written = {'article-' + _re.sub(r'[^a-z0-9]+', '-', _re.sub(r"['\u2019]", '', a['slug'].lower())).strip('-') + '.html': str(a['date'])[:10]
+                   for a in _json.loads(ARTICLES_OUT.read_text(encoding='utf-8')) if a.get('date')}
+    except (OSError, ValueError):
+        written = {}
+    def _entry(u):
+        d = written.get(u.rsplit('/', 1)[-1])
+        return f'  <url><loc>{u.replace("&", "&amp;")}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + '</url>'
+    entries = '\n'.join(_entry(u) for u in urls)
     (ROOT / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
