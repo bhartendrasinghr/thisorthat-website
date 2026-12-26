@@ -2,5 +2,33 @@
   "id": "DMKYbjzJQwo",
   "duration": "11 min",
   "durationISO": "PT11M22S",
-  "uploadDate": "2026-11-28"
+  "uploadDate": "2026-11-28",
+  "summary": "A ₹5,000 SIP earns a distributor only a few rupees in the first month. So what does a distributor do, and what are you paying for? This is a short chat with Wealthy's two co-founders, recorded on 25 November 2026 at the launch of The Human Link, a report by Wealthy and Monitor Deloitte based on a survey of 678 distributors. Some figures spoken in the video are the speakers' own and weren't verified.",
+  "chapters": [
+    {
+      "t": 0,
+      "label": "What a distributor does"
+    },
+    {
+      "t": 165,
+      "label": "Why the trail commission"
+    },
+    {
+      "t": 289,
+      "label": "Doing it yourself, or with a distributor"
+    },
+    {
+      "t": 461,
+      "label": "What the report found"
+    },
+    {
+      "t": 539,
+      "label": "Opening up about money"
+    },
+    {
+      "t": 616,
+      "label": "Finding a good advisor"
+    }
+  ],
+  "disclaimer": "This video is for education only. It is not investment advice, research or a recommendation to buy, sell or hold any product. Investments are subject to market risks, and past returns don't guarantee future ones. Speak to a SEBI registered investment adviser before you act."
 }

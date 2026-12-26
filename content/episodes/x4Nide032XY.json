@@ -2,5 +2,45 @@
   "id": "x4Nide032XY",
   "duration": "50 min",
   "durationISO": "PT50M15S",
-  "uploadDate": "2026-12-15"
+  "uploadDate": "2026-12-15",
+  "summary": "India's stock market went nowhere for two years, then had its best month since April 2020. Amit Nigam, Chief Investment Officer, Equity, at Sundaram Alternates, talks about what two flat years did to share prices, how a popular theme usually plays out, and what the rupee adds to a dollar investment. He also covers what to check before buying US shares directly. This is Part 1.",
+  "chapters": [
+    {
+      "t": 0,
+      "label": "Coming up"
+    },
+    {
+      "t": 102,
+      "label": "What this episode covers"
+    },
+    {
+      "t": 175,
+      "label": "Equity and fixed deposits over long periods"
+    },
+    {
+      "t": 648,
+      "label": "Two flat years, then a sharp rally"
+    },
+    {
+      "t": 1134,
+      "label": "The AI theme and where money has moved"
+    },
+    {
+      "t": 1616,
+      "label": "Indian and international equity"
+    },
+    {
+      "t": 2199,
+      "label": "What drives US stocks"
+    },
+    {
+      "t": 2338,
+      "label": "Buying US shares directly"
+    },
+    {
+      "t": 2721,
+      "label": "How loss-making AI firms plan to profit"
+    }
+  ],
+  "disclaimer": "This video is for education only. It is not investment advice, research or a recommendation to buy, sell or hold any product. Investments are subject to market risks, and past returns don't guarantee future ones. Speak to a SEBI registered investment adviser before you act."
 }

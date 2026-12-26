@@ -1,5 +1,5 @@
 ---
-name: "Krishnan Sharma"
+name: "Krishan Sharma"
 slug: "krishna-sharma"
 category: "Financial Educator"
 role: "Financial Coach"
