@@ -60,13 +60,13 @@ export function SiteSearch({ talks }: { talks: Entry[] }) {
           </div>
           <div className={cn("absolute inset-x-0 top-full z-40 mt-2 overflow-hidden rounded-xl border border-border bg-popover shadow-[0_16px_40px_-16px_rgb(26_24_19/0.28)]", (!open || query.trim().length < 2) && "hidden")}>
             <CommandList className="max-h-[min(460px,60vh)]">
-              {groups.length === 0 && <p className="p-6 text-muted-foreground">Nothing matches yet. Try a shorter word.</p>}
+              {groups.length === 0 && <p className="p-6 text-muted-foreground">Nothing matches that. Try another word, or <a href="ask.html" className="font-semibold text-primary underline underline-offset-4">look through the questions our guests answered</a>.</p>}
               {groups.map((g) => (
                 <CommandGroup key={g.group} heading={g.group} className="p-2 [&_[cmdk-group-heading]]:px-3 [&_[cmdk-group-heading]]:py-2 [&_[cmdk-group-heading]]:text-[14px]">
                   {g.items.map((r) => (
                     <CommandItem key={r.href} value={r.href} onSelect={() => { location.href = r.href; }} className="flex-col items-start gap-0 rounded-lg px-3 py-2.5 data-[selected=true]:bg-tint">
                       <span className="text-base leading-snug font-semibold">{r.title}</span>
-                      {r.note && <span className="text-[14px] text-muted-foreground">{r.note}</span>}
+                      {(r.note || r.why) && <span className="text-[14px] text-muted-foreground">{[r.note, r.why && `Talks about ${r.why}`].filter(Boolean).join(". ")}</span>}
                     </CommandItem>
                   ))}
                 </CommandGroup>

@@ -1,6 +1,7 @@
 import type { Fund } from "./fund-index";
 
-export type Entry = { group: "Conversations" | "Articles" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string };
+export type Entry = { group: "Conversations" | "Articles" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string; covers?: { about: string; also: string }[] };
+export type Found = Entry & { why?: string };
 
 export const PAGES: Entry[] = ([
   ["Conversations", "What’s your money worry?", "ask.html", "ask the show question worry guests said answer"],
@@ -10,7 +11,7 @@ export const PAGES: Entry[] = ([
   ["Tools", "Become a Crorepati", "calc-crorepati.html", "crore invest save"],
   ["Tools", "Asset mix explorer", "asset-allocator.html", "allocation equity debt gold cash"],
   ["Tools", "Equity fund mix explorer", "calc-mf-portfolio.html", "mutual fund category mix large mid small"],
-  ["Tools", "Real Retirement", "calc-retirement.html", "retirement calculator corpus inflation"],
+  ["Tools", "Real Retirement", "calc-retirement.html", "retirement calculator corpus inflation pension"],
   ["Tools", "3-Bucket Strategy", "calc-buckets.html", "three retirement buckets income"],
   ["Tools", "Systematic Withdrawal", "calc-swp.html", "swp retirement income"],
   ["Tools", "Rent vs Buy", "calc-rentbuy.html", "home house rent or buy property"],
@@ -21,6 +22,7 @@ export const PAGES: Entry[] = ([
   ["Tools", "Lifestyle Inflation", "calc-lifestyle.html", "lifestyle inflation savings rate"],
   ["Tools", "Rule of 72", "calc-rule72.html", "double money rate"],
   ["Tools", "How money grows", "wealth-levers.html", "save return time compounding levers"],
+  ["Tools", "A money list for your family", "family-money-list.html", "nominee nomination will inheritance wife husband spouse partner bank accounts insurance papers print"],
   ["Tools", "Money dates", "money-dates.html", "calendar due deadline tax return itr advance tax ppf gold bonds sgb rbi rule changes arn renewal"],
   ["Research", "Market Pulse", "market-pulse.html", "oil rupee rates inflation repo market"],
   ["Research", "Mutual Fund Industry Pulse", "mf-pulse.html", "amfi aum sip flows industry"],
@@ -43,7 +45,8 @@ export function score(query: string, text: string) {
   let total = 0;
   for (const w of norm(query).split(/\s+/).filter(Boolean)) {
     const at = t.indexOf(w);
-    if (at < 0) return 0;
+    // "nominees" should still find "nominee".
+    if (at < 0) { if (w.length > 3 && w.endsWith("s") && t.includes(w.slice(0, -1))) { total += 1; continue; } return 0; }
     total += at === 0 || new RegExp(`[^a-z0-9]${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`).test(t) ? 3 : 1;
   }
   return total;
@@ -51,12 +54,21 @@ export function score(query: string, text: string) {
 
 const LIMIT = { Conversations: 5, Articles: 3, Tools: 3, Research: 3, Learn: 3, Funds: 4 };
 
+/** How well one entry answers. What its title says counts for more than what it covers further in. */
+function rate(query: string, e: Entry): { s: number; why?: string } {
+  const named = score(query, `${e.title} ${e.note ?? ""}`);
+  if (named) return { s: named + 100 };
+  const c = e.covers?.find((x) => score(query, `${x.about} ${x.also}`) > 0);
+  if (c) return { s: 50 + score(query, `${c.about} ${c.also}`), why: c.about };
+  return { s: score(query, `${e.title} ${e.note ?? ""} ${e.words ?? ""}`) };
+}
+
 /** Results in groups, the best group first being conversations, as the show has the most to say. */
-export function searchSite(query: string, entries: Entry[], funds: Fund[]) {
+export function searchSite(query: string, entries: Entry[], funds: Fund[]): { group: Entry["group"]; items: Found[] }[] {
   if (query.trim().length < 2) return [];
-  const best = <T extends Entry>(list: T[], n: number) => list
-    .map((e) => ({ e, s: score(query, `${e.title} ${e.note ?? ""} ${e.words ?? ""}`) }))
-    .filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.e.title.length - b.e.title.length).slice(0, n).map((x) => x.e);
+  const best = (list: Entry[], n: number) => list
+    .map((e) => ({ e, ...rate(query, e) }))
+    .filter((x) => x.s > 0).sort((a, b) => b.s - a.s || a.e.title.length - b.e.title.length).slice(0, n).map((x): Found => ({ ...x.e, why: x.why }));
   return (Object.keys(LIMIT) as Entry["group"][]).map((group) => ({
     group,
     items: best(group === "Funds"

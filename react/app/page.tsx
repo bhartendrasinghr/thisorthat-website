@@ -14,8 +14,8 @@ import { inr } from "@/lib/format";
 import { articleCards, cards } from "@/lib/library";
 import { day } from "@/lib/library-text";
 import type { MoneyDates } from "@/lib/money-dates";
+import { searchEntries } from "@/lib/search-entries";
 import { shows, siteData } from "@/lib/site";
-import { topic } from "@/lib/topics";
 
 const base = calcMetadata("", "This or That with Bhartendra: straight answers about your money", "Deep conversations with the people who run India’s money, a lookup for every mutual fund, research and honest calculators. Investor education, never advice.");
 export const metadata = base;
@@ -71,7 +71,7 @@ export default function Page() {
           <div className="min-w-0">
             <h1 className="max-w-[12ch] text-[clamp(40px,5vw,68px)] leading-[0.98] font-bold tracking-[-0.04em]">Straight answers about your money</h1>
             <p className="mt-4 mb-6 max-w-[48ch] text-lg text-[#3d3a32]">A podcast with people who manage money for a living, plus the fund data and calculators to check things yourself.</p>
-            <SiteSearch talks={[...episodes.map((e) => ({ group: "Conversations" as const, title: e.title, note: e.guest, href: e.href, words: e.cat })), ...written.map((a) => ({ group: "Articles" as const, title: a.title, note: a.guest && `From the conversation with ${a.guest}`, href: a.href, words: topic(a.topic).label }))]} />
+            <SiteSearch talks={searchEntries()} />
             <div className="mt-4 grid max-w-[544px] grid-cols-[112px_minmax(0,1fr)] gap-x-4 gap-y-3 rounded-xl border border-border bg-background p-4 sm:grid-cols-[180px_minmax(0,1fr)]">
               <a href={latest.href} tabIndex={-1} aria-hidden="true" className="self-start pt-1 sm:row-span-2"><img src={latest.thumb} alt="" width={480} height={270} className="aspect-video w-full rounded-lg bg-foreground/10 object-cover" /></a>
               <div>
