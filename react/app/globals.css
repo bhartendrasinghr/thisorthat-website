@@ -158,3 +158,20 @@
   .reading th, .reading td { padding: 14px 16px 14px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
   .reading a { color: var(--primary); text-decoration: underline; text-underline-offset: 4px; }
 }
+
+/* The family money list, on paper. It is a sibling of the site, so print can hide everything else. */
+@page { margin: 10mm; }
+.family-sheet { display: none; }
+@media print {
+  body:has(> .family-sheet) > :not(.family-sheet) { display: none !important; }
+  .family-sheet { display: block; color: #000; font-size: 9pt; line-height: 1.25; }
+  .family-sheet .fs-title { font-size: 16pt; font-weight: 700; }
+  .family-sheet .fs-sub { margin: 1mm 0 2.5mm; }
+  .family-sheet table { width: 100%; table-layout: fixed; border-collapse: collapse; margin-bottom: 1.6mm; break-inside: avoid; }
+  .family-sheet caption { text-align: left; font-weight: 700; font-size: 10pt; }
+  .family-sheet th { text-align: left; font-weight: 400; font-size: 7.5pt; padding: 0 1.5mm; border: 0.2mm solid #777; }
+  .family-sheet th[data-f="last4"] { width: 20mm; }
+  .family-sheet th[data-f="when"] { width: 26mm; }
+  .family-sheet td { height: 5.7mm; padding: 0.4mm 1.5mm; border: 0.2mm solid #777; overflow-wrap: anywhere; }
+  .family-sheet .fs-foot { font-size: 7.5pt; }
+}

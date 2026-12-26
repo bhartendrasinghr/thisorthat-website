@@ -94,6 +94,15 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - The month calendar opens first and the list is one tap away. Both draw the same items with the same `DateItem`; the only extra on the calendar is later turns of monthly dates.
 - "Add to calendar" opens Google Calendar or downloads an .ics file. Keep both as buttons, never links: `analytics.js` sends the address and text of outside links, and those would hold the name of a date the reader typed. Analytics gets only one/many and google/file.
 
+## Family money list (family-money-list.html)
+- One page where people list the family's accounts, policies, investments, loans and who to call, then print it. Sections and fields are in `react/lib/family-list.ts`; the printed sheet is `Sheet` in `react/components/family-list.tsx`, styled by the print rules in `globals.css`.
+- Nothing a reader types may leave the browser: no form, no links holding their words, nothing in the page address, and analytics only learns that a blank or filled sheet was printed. Keeping a copy in the browser is off until they turn it on.
+- Never add a field for a PIN, password or full account number. The blank sheet must fit one A4 page; check with a PDF after adding a line.
+- The nominee note covers mutual funds and demat accounts only, because that is what SEBI's answer covers.
+
+## Homepage search
+- Episodes and articles are found by title, and by the everyday words in `react/lib/search-words.ts` when their page really covers the subject. Add a subject there with a count that keeps passing mentions out.
+
 ## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
 - The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.
 - The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.

@@ -420,6 +420,11 @@
       "permanent": false
     },
     {
+      "source": "/family-money-list",
+      "destination": "/family-money-list.html",
+      "permanent": false
+    },
+    {
       "source": "/ipo-tracker",
       "destination": "/ipo-tracker.html",
       "permanent": false

@@ -14,6 +14,7 @@ const GROUPS: { title: string; what: string; tools: Tool[] }[] = [
   { title: "Look inside", what: "What a mix really holds.", tools: ["asset-allocator.html", "calc-mf-portfolio.html"] },
 ];
 const READ: [href: string, name: string, what: string][] = [
+  ["family-money-list.html", "A money list for your family", "One page to fill in, print and keep at home"],
   ["market-pulse.html", "Market Pulse", "What moved Indian money this month"],
   ["ipo-checker.html", "IPO check", "One IPO next to the same money in the Nifty"],
   ["ipo-tracker.html", "IPO tracker", "Every mainboard listing, year by year"],
