@@ -2,5 +2,101 @@
   "id": "NqOq7acBujY",
   "duration": "40 min",
   "durationISO": "PT39M47S",
-  "uploadDate": "2026-12-19"
+  "uploadDate": "2026-12-19",
+  "summary": "In Part 2, Amit Nigam of Sundaram Alternates explains how he compares what shares earn with what a 10-year government bond pays, and how his team narrows about 6,000 stocks to 300. Then he turns to the investor: how to judge a mutual fund, why you need not check its price every day, and three mistakes that cost people money. He also shares his personal views on some sectors. They are his opinions, not suggestions.",
+  "chapters": [
+    {
+      "t": 0,
+      "label": "Preview"
+    },
+    {
+      "t": 115,
+      "label": "Bonds, equities and high interest rates"
+    },
+    {
+      "t": 157,
+      "label": "The yield gap: how he values the Indian market"
+    },
+    {
+      "t": 268,
+      "label": "How interest rates affect company earnings and prices"
+    },
+    {
+      "t": 391,
+      "label": "What changed after the rally"
+    },
+    {
+      "t": 433,
+      "label": "Interest rates and inflation"
+    },
+    {
+      "t": 503,
+      "label": "His view on banks"
+    },
+    {
+      "t": 682,
+      "label": "Consumption and the 8th Pay Commission"
+    },
+    {
+      "t": 770,
+      "label": "Manufacturing in India"
+    },
+    {
+      "t": 856,
+      "label": "IT services and AI"
+    },
+    {
+      "t": 1069,
+      "label": "Lenders that are not banks (NBFCs)"
+    },
+    {
+      "t": 1144,
+      "label": "How a PMS differs from a mutual fund"
+    },
+    {
+      "t": 1423,
+      "label": "What happens when a fund manager's call goes wrong?"
+    },
+    {
+      "t": 1482,
+      "label": "Position limits and sector caps"
+    },
+    {
+      "t": 1582,
+      "label": "When an investment isn't working"
+    },
+    {
+      "t": 1717,
+      "label": "How should you judge your mutual fund?"
+    },
+    {
+      "t": 1824,
+      "label": "Rolling returns and recent returns"
+    },
+    {
+      "t": 1889,
+      "label": "Checking your portfolio every day"
+    },
+    {
+      "t": 2010,
+      "label": "What makes a good investor?"
+    },
+    {
+      "t": 2124,
+      "label": "Three mistakes that cost investors money"
+    },
+    {
+      "t": 2163,
+      "label": "How 6,000 stocks become 300"
+    },
+    {
+      "t": 2278,
+      "label": "Valuation and the final risk check"
+    },
+    {
+      "t": 2350,
+      "label": "Closing"
+    }
+  ],
+  "disclaimer": "This video is for education only. It is not investment advice, research or a recommendation to buy, sell or hold any product. Investments are subject to market risks, and past returns don't guarantee future ones. Speak to a SEBI registered investment adviser before you act."
 }

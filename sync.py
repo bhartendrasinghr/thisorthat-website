@@ -129,7 +129,7 @@ def load_cms_roles():
 GUEST_ROLES = {
     'Vijai Mantri': 'Founder, VMFS',
     'Debashish Bose': 'Founder & Managing Partner, Infinite Circle Asset Manager',
-    'Krishnan Sharma': 'Financial Coach',
+    'Krishan Sharma': 'Financial Coach',
     'Mahmood Basha Shaik': 'Head International Business, Baroda BNP Paribas',
     'Kalpen Parekh': 'CEO, DSP Mutual Fund',
     'Kirtan Shah': 'Founder, Credence Wealth, Mutual Fund Distributor',
@@ -317,7 +317,7 @@ def parse_guest(vid, title, stats, known=()):
     for s in stats:
         m = re.match(r'ThisOrThat with Bhartendra and (.+?)(?:\s*-.*)?$', s)
         if m:
-            who = m.group(1).strip().replace('Krishan Sharma', 'Krishnan Sharma').replace('Mahamood', 'Mahmood')
+            who = m.group(1).strip().replace('Krishnan Sharma', 'Krishan Sharma').replace('Krishna Sharma', 'Krishan Sharma').replace('Mahamood', 'Mahmood')
             # YouTube's own podcast metadata sometimes carries the guest's firm
             # instead of the guest, which is how "Finideas Investment Advisor
             # Pvt Ltd" once became a guest on the site. A company is not a

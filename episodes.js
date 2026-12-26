@@ -37,7 +37,7 @@ window.EPISODES = [
     "n": 67,
     "id": "7uG-iJQdpmU",
     "title": "Why Investors Stop SIPs at the Wrong Time | Krishan Sharma",
-    "guest": "Krishnan Sharma",
+    "guest": "Krishan Sharma",
     "cat": "SIP",
     "views": null,
     "published": "2w ago",
@@ -47,7 +47,7 @@ window.EPISODES = [
     "n": 66,
     "id": "HZqrNCLTWys",
     "title": "The Biggest Investing Mistake Nobody Talks About I Krishan Sharma",
-    "guest": "Krishnan Sharma",
+    "guest": "Krishan Sharma",
     "cat": "Behaviour",
     "views": null,
     "published": "2w ago",
@@ -117,7 +117,7 @@ window.EPISODES = [
     "n": 59,
     "id": "Ovln0QK254I",
     "title": "Unlisted Shares & Pre-IPO: What Investors Get Wrong",
-    "guest": "Bhartendra (solo)",
+    "guest": "Umesh Agarwal",
     "cat": "Alternates",
     "views": null,
     "published": "2mo ago",
@@ -277,7 +277,7 @@ window.EPISODES = [
     "n": 43,
     "id": "6t5iaVbTb6U",
     "title": "Gold इतना महंगा है — फिर भी खरीदना सही है?",
-    "guest": "Krishnan Sharma",
+    "guest": "Krishan Sharma",
     "cat": "Commodities",
     "views": "82K",
     "published": "8 months ago",
@@ -387,7 +387,7 @@ window.EPISODES = [
     "n": 32,
     "id": "zw_R7UEBvIQ",
     "title": "How to Become a Good Investor | Why the “Best Fund” Does Not Exist",
-    "guest": "Krishnan Sharma",
+    "guest": "Krishan Sharma",
     "cat": "Investing",
     "views": "125K",
     "published": "1 year ago",
@@ -722,7 +722,7 @@ window.GUESTS = [
     "bg": "bg-navy text-mustard"
   },
   {
-    "name": "Krishnan Sharma",
+    "name": "Krishan Sharma",
     "role": "Financial Coach",
     "initials": "KS",
     "eps": 4,
@@ -1196,5 +1196,15 @@ window.GUESTS = [
       1
     ],
     "bg": "bg-alert text-cream"
+  },
+  {
+    "name": "Umesh Agarwal",
+    "role": "Managing Partner, Private Equity, Carnelian Asset Management",
+    "initials": "UA",
+    "eps": 1,
+    "ep_ids": [
+      59
+    ],
+    "bg": "bg-navy text-mustard"
   }
 ];

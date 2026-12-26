@@ -266,7 +266,7 @@
     "excerpt": "Founder of Credence Wealth and one of India's most-followed CFPs. Guest on This or That on global investing and freedom-through-wealth."
   },
   {
-    "name": "Krishnan Sharma",
+    "name": "Krishan Sharma",
     "slug": "krishna-sharma",
     "category": "Financial Educator",
     "role": "Financial Coach",
@@ -530,6 +530,20 @@
     "quote": "Judge a fund manager over five years, not a couple of underwhelming quarters.",
     "bio_html": "<p>Tell us about this guest…</p>\n<h2>In their own words</h2>\n<blockquote>Judge a fund manager over five years, not a couple of underwhelming quarters.</blockquote>\n<h2>What they care about</h2>\n<p>Thomas Priju is a fund manager with more than 25 years across mutual funds, PMS, hedge funds and AIFs, and he talks about how managers actually think rather than how they pitch. His recurring themes are the honest ones: alpha is the real engine of returns, but stock picking is genuinely hard, which is why sector cycles and business inflection points carry so much weight, and why an oversubscribed IPO of a loss-making company should make you pause.</p>\n<p>The takeaway for a listener is patience over reaction: give a manager five years rather than a few quarters, and weigh process, humility and temperament more than any single clever call.</p>",
     "excerpt": "Tell us about this guest…"
+  },
+  {
+    "name": "Umesh Agarwal",
+    "slug": "umesh-agarwal",
+    "category": "Fund Manager",
+    "role": "Managing Partner, Private Equity, Carnelian Asset Management",
+    "photo": "",
+    "linkedin": "",
+    "twitter": "",
+    "website": "",
+    "featured": false,
+    "quote": "",
+    "bio_html": "<p>Umesh Agarwal is Managing Partner, Private Equity, at Carnelian Asset Management. He came on to explain how private equity works in India: how managers study an unlisted company, how it is valued, and what happens when investors cannot get out.</p>",
+    "excerpt": "Umesh Agarwal is Managing Partner, Private Equity, at Carnelian Asset Management. He came on to explain how private equity works in India: how managers study an…"
   },
   {
     "name": "Vijai Mantri",
