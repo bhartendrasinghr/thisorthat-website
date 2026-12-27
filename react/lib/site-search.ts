@@ -14,6 +14,7 @@ export const PAGES: Entry[] = ([
   ["Tools", "Real Retirement", "calc-retirement.html", "retirement calculator corpus inflation pension"],
   ["Tools", "3-Bucket Strategy", "calc-buckets.html", "three retirement buckets income"],
   ["Tools", "Systematic Withdrawal", "calc-swp.html", "swp retirement income"],
+  ["Tools", "Big house, little cash", "calc-house-income.html", "reverse mortgage downsize smaller home parents senior citizen retirement income sell house rent out"],
   ["Tools", "Rent vs Buy", "calc-rentbuy.html", "home house rent or buy property"],
   ["Tools", "Home Loan Prepayment", "calc-prepay.html", "home loan emi prepay interest"],
   ["Tools", "Dream Home Plan", "calc-dreamhome.html", "home house afford emi down payment"],

@@ -19,6 +19,7 @@ export const TOOLS = {
   "calc-goal.html": ["Goal Planner", "How much to save each month for a goal"],
   "calc-buckets.html": ["3-Bucket Strategy", "How retirement money can be split by when it is needed"],
   "calc-swp.html": ["Systematic Withdrawal", "How long a pot lasts when you draw from it every month"],
+  "calc-house-income.html": ["Big house, little cash", "Four ways a home can help with monthly money"],
   "calc-crorepati.html": ["Become a Crorepati", "When a monthly amount reaches the crore"],
   "calc-dreamhome.html": ["Dream Home Plan", "How big a home loan your income can handle"],
   "calc-rentbuy.html": ["Rent vs Buy", "Both paths, with stamp duty and upkeep counted"],

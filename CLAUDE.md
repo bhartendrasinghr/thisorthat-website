@@ -103,6 +103,10 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - Never add a field for a PIN, password or full account number. The blank sheet must fit one A4 page; check with a PDF after adding a line.
 - The nominee note covers mutual funds and demat accounts only, because that is what SEBI's answer covers.
 
+## Big house, little cash (calc-house-income.html)
+- Four ways a home can help with monthly money. The sums are in `react/lib/house-income.ts`; a test checks them against Bank of Baroda's own example. Never rank the four or call one better.
+- Bank terms shown are one bank's, as an example, with the date they were read. Read both sources again before changing a figure or its date.
+
 ## Homepage search
 - Episodes and articles are found by title, and by the everyday words in `react/lib/search-words.ts` when their page really covers the subject. Add a subject there with a count that keeps passing mentions out.
 
