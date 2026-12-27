@@ -104,7 +104,7 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - The nominee note covers mutual funds and demat accounts only, because that is what SEBI's answer covers.
 
 ## Big house, little cash (calc-house-income.html)
-- Four ways a home can help with monthly money. The sums are in `react/lib/house-income.ts`; a test checks them against Bank of Baroda's own example. Never rank the four or call one better.
+- Four ways a home can help with monthly money. The sums are in `react/lib/house-income.ts`; a test checks them against Bank of Baroda's own example. Never rank the four or call one better. The assumptions and disclaimer stay above the calculator (the user asked for this). Tax on reverse mortgage payments is unconfirmed: state no rule until someone has read the current Act.
 - Bank terms shown are one bank's, as an example, with the date they were read. Read both sources again before changing a figure or its date.
 
 ## Homepage search

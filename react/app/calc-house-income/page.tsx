@@ -41,7 +41,7 @@ export default function Page() {
       <NotesAndNext title="Good to know" next={[["ep-009-women-money-and-mindset-lisa-pallavi-barbora-on.html", "Lisa Pallavi Barbora on women and money"], ["family-money-list.html", "Make a money list for your family"], ["calc-retirement.html", "Work out what retirement needs"], ["ask.html", "What’s your money worry?"]]} notes={[
         ["Who can take a reverse mortgage", <>RBI says a homeowner above 60 can, if the papers are clear and the house is their main home. For a couple, at least one must be above 60. The owner pays the house taxes and looks after the house. Source: <Out href="https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=77">RBI’s questions and answers, question 18</Out>.</>],
         ["Terms differ from bank to bank", <>Bank of Baroda lists a 15-year term that may be extended, a limit of ₹1 crore with interest, and a rate of 10.5%. It can also change the payment every five years, after valuing the house again. Source: <Out href="https://bankofbaroda.bank.in/loans/other-loans/baroda-ashray-reverse-mortgage-loan">Bank of Baroda</Out>. We use its terms only as an example. Ask any bank for its own terms in writing.</>],
-        ["Tax", <>RBI’s page says reverse mortgage payments don’t attract income tax. That page is old, so check today’s rule with a chartered accountant. Ask them about tax on a sale and on rent too.</>],
+        ["Tax", <>We have not confirmed how reverse mortgage payments are taxed under today’s law, so we don’t state a rule here. Ask a chartered accountant about that, and about tax on a sale and on rent.</>],
         ["When we checked", "We read both sources on 27 December 2026. Rates and rules change, so look at them again before you decide."],
       ]} />
     </AreaPage>

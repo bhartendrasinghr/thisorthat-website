@@ -36,6 +36,22 @@ function Way({ name, monthly, unit, need, parts = 1, children }: { name: string;
   );
 }
 
+/** What the sums take for granted, shown before any result. The figures follow what the reader types. */
+function Assumptions({ items }: { items: [string, ReactNode][] }) {
+  return (
+    <section aria-labelledby="assume" className="shell pb-8">
+      <div className="rounded-xl border border-border bg-background p-6 sm:p-8">
+        <h2 id="assume" className="text-2xl font-bold tracking-tight">Read this before the numbers</h2>
+        <p className="mt-3 max-w-[70ch]"><strong>This page is for learning. It is not financial, tax or legal advice, and it is not an offer of a loan.</strong> The figures below are our starting guesses, not quotes. Change them to match your home and your bank.</p>
+        <dl className="mt-6 grid gap-x-12 border-t border-border sm:grid-cols-2">
+          {items.map(([t, d]) => <div key={t} className="border-b border-border py-4"><dt className="font-semibold">{t}</dt><dd className="mt-1 text-muted-foreground">{d}</dd></div>)}
+        </dl>
+        <p className="mt-6 max-w-[70ch]"><strong>What we leave out:</strong> tax, rising prices, house repairs, and the bank’s own fees. Real amounts may be lower. Before you sell, rent or borrow, speak to your family, a chartered accountant and a lawyer.</p>
+      </div>
+    </section>
+  );
+}
+
 const Group = ({ title, children }: { title: string; children: ReactNode }) => <MoreFields title={title}>{children}</MoreFields>;
 
 export function HouseIncome() {
@@ -50,6 +66,12 @@ export function HouseIncome() {
   };
   return (
     <>
+      <Assumptions items={[
+        ["Moving to a smaller home", <>The next home costs {v.smaller}% of this one. Stamp duty, brokerage and moving take another {v.cost}% of its price. The money left over earns {v.interest}% a year.</>],
+        ["Renting out a part", <>The rent is ₹{inr(v.rent)} a month, with {v.empty === 0 ? "no empty months" : v.empty === 1 ? "one empty month" : `${v.empty} empty months`} a year.</>],
+        ["Taking a reverse mortgage", <>The loan, with its interest, can reach {v.lend}% of the house value or ₹{shortINR(v.lendmax)}, whichever is lower. Interest is {v.loanrate}% a year and the payments last {v.loanyears} years.</>],
+        ["Help from the children", <>{v.children === 1 ? "One child pays the full amount." : `${v.children} children share the amount equally.`}</>],
+      ]} />
       <div className="shell grid gap-6 pb-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
         <form onSubmit={(e) => e.preventDefault()} aria-label="Your house and your monthly need" className="min-w-0 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8">
           <Field {...field("house")} />
