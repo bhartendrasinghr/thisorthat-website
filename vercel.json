@@ -320,6 +320,11 @@
       "permanent": false
     },
     {
+      "source": "/calc-house-income",
+      "destination": "/calc-house-income.html",
+      "permanent": false
+    },
+    {
       "source": "/calc-swp",
       "destination": "/calc-swp.html",
       "permanent": false

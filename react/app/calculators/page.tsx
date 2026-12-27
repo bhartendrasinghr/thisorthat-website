@@ -10,7 +10,7 @@ const GROUPS: { title: string; what: string; tools: Tool[] }[] = [
   { title: "Plan", what: "Start from what you want the money to do.", tools: ["calc-plan.html", "calc-goal.html", "calc-lifestyle.html"] },
   { title: "Invest", what: "What time and a monthly amount can do, and what they have done.", tools: ["calc-sip.html", "calc-sip-reality.html", "calc-crorepati.html", "calc-crore-ladder.html", "calc-rule72.html"] },
   { title: "Home", what: "The biggest cheque most families write.", tools: ["calc-dreamhome.html", "calc-rentbuy.html", "calc-prepay.html"] },
-  { title: "Retire", what: "How much, and how to make it last.", tools: ["calc-retirement.html", "calc-buckets.html", "calc-swp.html"] },
+  { title: "Retire", what: "How much, and how to make it last.", tools: ["calc-retirement.html", "calc-buckets.html", "calc-swp.html", "calc-house-income.html"] },
   { title: "Look inside", what: "What a mix really holds.", tools: ["asset-allocator.html", "calc-mf-portfolio.html"] },
 ];
 const READ: [href: string, name: string, what: string][] = [
