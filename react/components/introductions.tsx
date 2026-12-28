@@ -2,7 +2,6 @@
 
 import { ArrowLeft, ArrowRight, Play } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { FilterRow } from "@/components/filter-row";
 import { Area, Choices, Field, isEmail, SendRow, text, Trap, useSend } from "@/components/form";
 import { Button } from "@/components/ui/button";
 import { track } from "@/lib/format";
@@ -10,7 +9,6 @@ import type { Person } from "@/lib/people";
 import { cn } from "@/lib/utils";
 
 const HELP = [["Starting to invest", "Starting to invest"], ["Retirement planning", "Retirement"], ["Kids' education", "Kids' education"], ["Portfolio review", "Portfolio review"], ["Insurance check", "Insurance check"], ["Tax planning", "Tax planning"], ["NRI money matters", "NRI money matters"], ["Something else", "Something else"]] as const;
-const BANDS = ["Under ₹50 Cr", "₹50 to 250 Cr", "₹250 to 1,000 Cr", "Above ₹1,000 Cr"];
 const GOALS = "goals";
 
 function Face({ p, className }: { p: Person; className: string }) {
@@ -107,7 +105,6 @@ function Ask({ p }: { p: Person | null }) {
 
 export function Introductions({ people }: { people: Person[] }) {
   const [at, setAt] = useState<string | null>(null);
-  const [band, setBand] = useState("all");
   const top = useRef<HTMLDivElement>(null);
   const known = useCallback((h: string) => h === GOALS || people.some((p) => p.slug === h), [people]);
 
@@ -121,8 +118,6 @@ export function Introductions({ people }: { people: Person[] }) {
   const back = () => { history.pushState(null, "", location.pathname + location.search); setAt(null); requestAnimationFrame(() => top.current?.scrollIntoView({ block: "start" })); };
 
   const p = people.find((x) => x.slug === at) ?? null;
-  const bands = BANDS.filter((b) => people.some((x) => x.assets === b));
-  const list = people.filter((x) => band === "all" || x.assets === band);
   return (
     <div ref={top} tabIndex={-1} className="shell scroll-mt-28 pb-20 outline-none">
       {at ? (
@@ -153,9 +148,8 @@ export function Introductions({ people }: { people: Person[] }) {
         </>
       ) : (
         <>
-          {bands.length > 1 && <><p className="mb-2 font-semibold">Assets they look after</p><FilterRow label="Assets they look after" value={band} onChange={setBand} options={[{ key: "all", label: "Any", count: people.length }, ...bands.map((b) => ({ key: b, label: b, count: people.filter((x) => x.assets === b).length }))]} /></>}
           <ul className="mt-6 grid gap-x-6 gap-y-6 sm:grid-cols-2 sm:gap-y-10 lg:grid-cols-4">
-            {list.map((x) => (
+            {people.map((x) => (
               <li key={x.slug}>
                 <a href={`#${x.slug}`} className="group grid grid-cols-[6.5rem_minmax(0,1fr)] items-center gap-x-5 sm:block">
                   <Face p={x} className="aspect-square w-full" />
