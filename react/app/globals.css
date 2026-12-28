@@ -175,3 +175,10 @@
   .family-sheet td { height: 5.7mm; padding: 0.4mm 1.5mm; border: 0.2mm solid #777; overflow-wrap: anywhere; }
   .family-sheet .fs-foot { font-size: 7.5pt; }
 }
+
+/* Hindi pages. Devanagari has marks above and below the line, so it needs more height and no tightened letters. */
+:lang(hi) { font-family: "Hanken Grotesk", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif; letter-spacing: 0; }
+main:lang(hi) :is(h1, h2, h3) { line-height: 1.35; }
+main:lang(hi) :is(p, li, dd) { line-height: 1.7; }
+main:lang(hi) h1 { max-width: 18em; font-size: clamp(34px, 5vw, 58px); }
+@media print { .family-sheet:lang(hi) th { line-height: 1.6; padding-top: 0.3mm; } .family-sheet:lang(hi) table { margin-bottom: 1mm; } .family-sheet:lang(hi) td { height: 5.4mm; } }

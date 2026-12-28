@@ -309,7 +309,7 @@ export function AskTheShow({ episodes }: { episodes: Record<string, [number, str
             </p>
 
             <form onSubmit={submit} role="search" className="mt-8 max-w-[860px]">
-              <label htmlFor="ask-q" className="font-semibold">Your question, in English or Hinglish</label>
+              <label htmlFor="ask-q" className="font-semibold">Your question, in English, Hindi or Hinglish</label>
               <div className="mt-2 grid grid-cols-[1fr_auto] gap-2 sm:grid-cols-[1fr_auto_auto]">
                 <Input ref={field} id="ask-q" type="search" value={q} maxLength={200} autoComplete="off" enterKeyHint="search" placeholder={hint}
                   onChange={(e) => setQ(e.target.value)} onFocus={() => setFocused(true)} onBlur={() => setFocused(false)}

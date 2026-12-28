@@ -2,9 +2,10 @@ import { HouseIncome } from "@/components/calc/house-income";
 import { calcMetadata, EDUCATION } from "@/components/calc/page";
 import { Questions } from "@/components/calc/questions";
 import { Out } from "@/components/money-dates-parts";
+import { HINDI } from "@/lib/lang";
 import { AreaPage, NotesAndNext } from "@/components/research";
 
-export const metadata = calcMetadata("calc-house-income.html", "Own a house but short of cash? Four ways it can help, This or That with Bhartendra", "Move to a smaller home, rent out a part, take a reverse mortgage or share the cost with your children. See what each could bring in every month, and the catches.");
+export const metadata = calcMetadata("calc-house-income.html", "Own a house but short of cash? Four ways it can help, This or That with Bhartendra", "Move to a smaller home, rent out a part, take a reverse mortgage or share the cost with your children. See what each could bring in every month, and the catches.", ["calc-house-income.html", "hi-house-income.html"]);
 
 const WAYS: { name: string; house: string; watch: string; back: string }[] = [
   { name: "Move to a smaller home", house: "You sell it and own a smaller one.", watch: "You may owe tax on the sale. You also leave neighbours, doctors and shops you know.", back: "No. Buying the old house back is rarely possible." },
@@ -15,7 +16,7 @@ const WAYS: { name: string; house: string; watch: string; back: string }[] = [
 
 export default function Page() {
   return (
-    <AreaPage area="general" file="calc-house-income.html" title="A big house, but not enough cash"
+    <AreaPage area="general" file="calc-house-income.html" twin={HINDI("hi-house-income.html")} title="A big house, but not enough cash"
       intro="You can own a home worth crores and still run short every month. Here are four ways the house or the family can help, with the sums and the catches. This page doesn’t pick one for you."
       disclaimer={`This page is an illustration for education only. It uses steady rates and leaves out tax, inflation and each bank’s own charges. It is not legal or tax advice. ${EDUCATION}`}>
       <HouseIncome />

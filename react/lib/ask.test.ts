@@ -26,3 +26,14 @@ test("every moment has words, a time and a page", () => {
 test("no two moments share a link", () => {
   assert.equal(new Set(moments.map((m: any) => `${m.v}-${m.t}-${m.q}`)).size, moments.length);
 });
+
+test("a question in Hindi script finds the same kind of answer", () => {
+  for (const q of ["म्यूचुअल फंड", "रिटायरमेंट", "सोना", "क्या मुझे घर खरीदना चाहिए या किराए पर रहना चाहिए?", "गिरावट में SIP बंद करूँ?", "नॉमिनी या वारिस, पैसा किसे मिलता है?", "टर्म इंश्योरेंस कितना लेना चाहिए?", "टैक्स कैसे बचाएँ?"])
+    assert.ok(AskSearch.search(index, q).hits.length > 0, q);
+});
+test("Hindi words with and without the dot below mean the same", () => {
+  assert.deepEqual(AskSearch.terms("फ़ायदा कर्ज़ महँगाई"), AskSearch.terms("फायदा कर्ज महंगाई"));
+});
+test("a Hindi question nobody covered says so", () => {
+  for (const q of ["मुंबई में सबसे अच्छा पिज़्ज़ा कहाँ मिलता है?", "कल मौसम कैसा रहेगा?"]) assert.equal(AskSearch.search(index, q).kind, "none", q);
+});

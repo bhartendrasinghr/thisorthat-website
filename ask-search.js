@@ -74,11 +74,34 @@
     if (w.length > 3) w = w.replace(/s$/, "");
     return w;
   }
+  // Hindi script. Each word is read as the Roman word on its left, then goes through the same search.
+  var HINDI = [
+    "crash:क्रैश गिरावट गिर गिरा गिरे गिरी गिरता गिरती गिरना गिरेगा मंदी करेक्शन", "stop:रोक रोकना रोकें रोकूं रुकना बंद", "sip:सिप एसआईपी",
+    "house:घर मकान फ्लैट प्रॉपर्टी जमीन", "rent:किराया किराए किराये किरायेदार किराएदार", "loan:लोन कर्ज कर्जा उधार ईएमआई", "gold:सोना सोने गोल्ड चांदी",
+    "fd:एफडी", "retire:रिटायर रिटायरमेंट पेंशन सेवानिवृत्ति", "insurance:बीमा इंश्योरेंस इंश्योरंस पॉलिसी", "health:हेल्थ स्वास्थ्य अस्पताल मेडिकल इलाज",
+    "tax:टैक्स", "adviser:एडवाइजर एडवाइजरी सलाहकार डिस्ट्रीब्यूटर", "women:महिला महिलाएं महिलाओं औरत औरतों पत्नी बेटी", "child:बच्चा बच्चे बच्चों पढाई",
+    "start:शुरू शुरुआत", "crypto:क्रिप्टो क्रिप्टोकरेंसी बिटकॉइन", "trading:ट्रेडिंग", "ipo:आईपीओ", "emergency:इमरजेंसी आपातकालीन", "inflation:महंगाई",
+    "panic:डर डरना डरें घबराहट घबराना चिंता", "nominee:नॉमिनी वसीयत वारिस वारिसों विरासत", "foreign:विदेश विदेशी अमेरिका", "news:खबर खबरें खबरों",
+    "save:बचत बचाना बचाएं बचाऊं", "spend:खर्च खर्चा खर्चे", "index:इंडेक्स", "sell:बेचना बेचें बेचूं बेच", "bond:बॉन्ड", "interest:ब्याज",
+    "salary:सैलरी वेतन तनख्वाह कमाई", "parents:माता पिता मां पापा मम्मी बुजुर्ग बुजुर्गों", "husband:पति", "stock:शेयर शेयरों स्टॉक", "fund:फंड फंड्स फंडों म्यूचुअल",
+    "lumpsum:एकमुश्त", "credit:क्रेडिट", "card:कार्ड", "job:नौकरी", "risk:जोखिम रिस्क सुरक्षित सेफ", "loss:नुकसान घाटा फायदा मुनाफा", "learn:सीखना सीखें", "term:टर्म"
+  ];
+  var HINDI_STOP = "क्या है हैं हूं का की के को से में मैं पर और या तो था थी थे हो होता होती होते होना होगा करना करें कर करूं करे किया कितना कितने कितनी कैसे कब क्यों क्यूं कौन कौनसा सा सी कहां मुझे मेरा मेरी मेरे हम हमें हमारा हमारे आप आपका आपके अपना अपने अपनी नहीं न ना भी ही एक दो वो वह वे ये यह जो जब तब अगर लेकिन चाहिए चाहिये सही गलत लिए रहा रहे रही रहना रहें रहूं गया गई लेना लेनी लें लूं ले लो देना पैसा पैसे पैसों निवेश इन्वेस्ट इन्वेस्टमेंट बाजार मार्केट खरीदना खरीदें खरीदूं खरीद अच्छा अच्छी अच्छे बेहतर सकता सकते सकती सकूं बडा बडी कम ज्यादा लगाना लगाएं लगाऊं कुछ कोई बात बारे इस उस इसे इसका किस किसे साल महीने अभी आज कल तक साथ बाद पहले".split(" ");
+  // The same word can be typed with or without its dot and moon marks.
+  function plainHindi(s) { return s.normalize("NFC").replace(/[\u093c\u200c\u200d]/g, "").replace(/\u0901/g, "\u0902"); }
+  var HINDI_KEY = Object.create(null);
+  HINDI.forEach(function (l) { var p = l.split(":"); p[1].split(" ").forEach(function (w) { HINDI_KEY[plainHindi(w)] = p[0]; }); });
+  HINDI_STOP.forEach(function (w) { HINDI_KEY[plainHindi(w)] = ""; });
+  function fromHindi(s) {
+    // An unknown Hindi word is kept, so the search can say honestly that nothing matches it.
+    return plainHindi(s).replace(/[\u0900-\u0963\u0970-\u097f]+/g, function (w) { return w in HINDI_KEY ? " " + HINDI_KEY[w] + " " : w; });
+  }
   function toks(s) {
+    if (/[\u0900-\u097f]/.test(s)) s = fromHindi(s).replace(/ +/g, " ");
     s = s.replace(/\bUS\b/g, "usa").toLowerCase().replace(/[’']/g, "").replace(/f\s*(&|and|n)\s*o\b/g, "fno").replace(/\breal[- ]estate\b/g, "property")
       .replace(/\bestate[- ]planning\b/g, "estateplanning").replace(/\bstep[- ]up\b/g, "stepup").replace(/\btop[- ]up\b/g, "topup").replace(/\blump[- ]?sum\b/g, "lumpsum")
       .replace(/\bfixed deposits?\b/g, "fd").replace(/\b(a|write|my|your|our|make|making|need|registered) will\b(?! (be|have|get|not|happen|take|go))/g, "$1 wills").replace(/\bterm (life )?(insurance|plan|cover)\b/g, "terminsurance insurance").replace(/\bsav(e|ing) (on )?(my )?tax(es)?\b/g, "tax").replace(/\bsocial media\b/g, "media").replace(/\bdebt[- ]funds?\b/g, "debt fund").replace(/\bear(ly)? retire\w*/g, "retire fire");
-    return (s.match(/[a-z0-9]+/g) || []);
+    return (s.match(/[a-z0-9]+|[\u0900-\u0963\u0970-\u097f]+/g) || []);
   }
   function terms(s, keepStop) {
     var out = [];

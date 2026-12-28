@@ -4,18 +4,17 @@ import { Section } from "@/components/pulse";
 import { YearBars } from "@/components/pulse-charts";
 import { AreaPage, NotesAndNext } from "@/components/research";
 import data from "@/content/fund-categories.json";
+import { HINDI } from "@/lib/lang";
+import { downYears as down, NIFTY } from "@/lib/nifty-years";
 
 export const metadata = calcMetadata("understanding-mutual-funds.html", "Understanding Your Mutual Funds, All 42 SEBI Categories · This or That with Bhartendra", "Every SEBI mutual fund category in plain words: what it must hold, the index it is measured against, and how far it has fallen. Education, not advice.");
 
-/** Nifty 50 Total Return Index, calendar years. */
-const NIFTY: [number, number][] = [39.3, 41.9, 56.8, -51.3, 77.6, 19.2, -23.8, 29.4, 8.1, 32.9, -3.0, 4.4, 30.3, 4.6, 13.5, 16.1, 25.6, 5.7, 21.3, 10.1, 11.9].map((v, i) => [2005 + i, v]);
-const down = NIFTY.filter(([, v]) => v < 0).length;
 const LETTERS = [["A", "Safest borrowers"], ["B", "Weaker borrowers, higher interest"], ["C", "Riskiest borrowers"]];
 const NUMERALS = [["I", "Little movement when rates change"], ["II", "Moderate movement"], ["III", "Large movement"]];
 
 export default function Page() {
   return (
-    <AreaPage area="learn" file="understanding-mutual-funds.html" title="Understanding your mutual funds"
+    <AreaPage area="learn" file="understanding-mutual-funds.html" twin={HINDI("hi-mutual-funds.html", "नए हैं? हिंदी में शुरू से समझें")} title="Understanding your mutual funds"
       intro={`Every fund sits in one of ${data.length} categories. The category decides what the fund can buy, which index it is measured against, and how far it can fall.`}
       disclaimer="This page is for education only. It is not investment advice, not a recommendation and not a ranking of any category or scheme. Past returns tell you what happened, not what will. Mutual fund investments are subject to market risk; read all scheme related documents carefully. Before you act on any of it, speak to a SEBI registered investment adviser.">
       <section id="categories" className="shell scroll-mt-24 pb-16">

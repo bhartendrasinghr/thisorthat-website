@@ -107,6 +107,12 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - Four ways a home can help with monthly money. The sums are in `react/lib/house-income.ts`; a test checks them against Bank of Baroda's own example. Never rank the four or call one better. The assumptions and disclaimer stay above the calculator (the user asked for this). Tax on reverse mortgage payments is unconfirmed: state no rule until someone has read the current Act.
 - Bank terms shown are one bank's, as an example, with the date they were read. Read both sources again before changing a figure or its date.
 
+## Hindi pages (hi-*.html)
+- Three pages: `hi-mutual-funds` (a short starter guide, not a translation of the 42-category page), `hi-family-money-list` and `hi-house-income` (twins of the English pages). Header and footer stay English.
+- A twin shares its component with the English page. Words live in `react/lib/family-list-text.ts` and `react/lib/house-income-text.ts`; change both languages together. What people type carries across the two.
+- Use everyday spoken Hindi and keep familiar English words (SIP, NAV, loan). A good Hindi reader checks every line before it goes live.
+- `ask-search.js` reads Hindi script by turning known words into the Roman words it already knows (the `HINDI` list). Add words there, with a test in `react/lib/ask.test.ts`.
+
 ## Homepage search
 - Episodes and articles are found by title, and by the everyday words in `react/lib/search-words.ts` when their page really covers the subject. Add a subject there with a count that keeps passing mentions out.
 
