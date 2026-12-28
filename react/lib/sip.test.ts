@@ -19,3 +19,5 @@ test("reads amounts the way people type them", () => {
   assert.equal(parseAmount("1.5 lakh"), 150_000);
   assert.equal(parseAmount("25,000"), 25_000);
 });
+
+test("amounts typed in Hindi", () => { assert.equal(parseAmount("80 लाख"), 8_000_000); assert.equal(parseAmount("1.5 करोड़"), 15_000_000); assert.equal(parseAmount("40 हज़ार"), 40_000); });

@@ -45,7 +45,9 @@ export function clean(v: unknown): FamilyList {
 }
 
 /** A gentle stop for the two things that should never be on a sheet of paper at home. */
-export function tooMuch(f: FieldDef, value: string): string {
+export function tooMuch(f: FieldDef, typed: string): string {
+  // Hindi digits and the Hindi words for PIN and password count too.
+  const value = typed.replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x966)).replace(/(?<!\p{L})पिन(?![\p{L}\p{M}])(?!\s*कोड)/gu, "pin").replace(/पासवर्ड|ओटीपी/g, "password").replace(/(pin|password)\s+(है|नंबर)/g, "$1");
   if (/\b(pin(?!\s*code)|password|passcode|otp|cvv)\b\W*(is|no\.?|number|code)?\W*\S*\d/i.test(value)) return "Please don’t write a PIN or password here.";
   if (!f.phone && /\d(?:[\s-]?\d){7,}/.test(value)) return "This looks like a full number. The last 4 digits are enough.";
   return "";

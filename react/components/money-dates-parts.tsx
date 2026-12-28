@@ -18,8 +18,8 @@ const field = "mt-2 h-12 bg-white text-lg shadow-none md:text-lg";
 const action = "inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary hover:underline";
 
 /** An outside link that says it opens in a new tab. */
-export function Out({ href, children }: { href: string; children: ReactNode }) {
-  return <a href={href} target="_blank" rel="noopener" className="underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">{children}<span className="sr-only"> (opens in a new tab)</span></a>;
+export function Out({ href, children, says = "(opens in a new tab)" }: { href: string; children: ReactNode; says?: string }) {
+  return <a href={href} target="_blank" rel="noopener" className="underline decoration-foreground/30 underline-offset-4 hover:decoration-foreground">{children}<span className="sr-only"> {says}</span></a>;
 }
 
 type Item = { d: MoneyDate; today: string; before: string; done?: boolean; onDone: (d: MoneyDate) => void; onRemove: (d: MoneyDate) => void; onEdit: (o: Own) => void; onCalendar: (d: MoneyDate, how: "google" | "file") => void };

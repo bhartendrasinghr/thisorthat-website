@@ -13,6 +13,12 @@ const GROUPS: { title: string; what: string; tools: Tool[] }[] = [
   { title: "Retire", what: "How much, and how to make it last.", tools: ["calc-retirement.html", "calc-buckets.html", "calc-swp.html", "calc-house-income.html"] },
   { title: "Look inside", what: "What a mix really holds.", tools: ["asset-allocator.html", "calc-mf-portfolio.html"] },
 ];
+/** Pages written in Hindi. */
+const HINDI: [href: string, name: string][] = [
+  ["hi-mutual-funds.html", "म्यूचुअल फंड कैसे काम करते हैं"],
+  ["hi-family-money-list.html", "परिवार के लिए पैसों की लिस्ट"],
+  ["hi-house-income.html", "घर बड़ा है, पर हाथ में पैसे कम"],
+];
 const READ: [href: string, name: string, what: string][] = [
   ["family-money-list.html", "A money list for your family", "One page to fill in, print and keep at home"],
   ["market-pulse.html", "Market Pulse", "What moved Indian money this month"],
@@ -56,6 +62,12 @@ export default function Page() {
           {READ.map(([href, name, what]) => (
             <li key={href} className="border-b border-border"><a href={href} className="block py-5 hover:text-primary"><strong className="text-lg">{name}</strong><span className="block text-muted-foreground">{what}</span></a></li>
           ))}
+        </ul>
+      </section>
+      <section lang="hi" className="shell pb-20">
+        <h2 className="text-3xl font-bold tracking-tight">हिंदी में पढ़ें</h2>
+        <ul className="mt-6 grid gap-x-16 border-t border-border sm:grid-cols-2">
+          {HINDI.map(([href, name]) => <li key={href} className="border-b border-border"><a href={href} className="block py-5 text-lg font-bold hover:text-primary">{name}</a></li>)}
         </ul>
       </section>
       <Newsletter page="calculators" />

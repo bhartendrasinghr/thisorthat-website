@@ -23,7 +23,7 @@ export function totalPaidIn(monthly: number, years: number, step: number) {
 
 /** Reads "25k", "1.5 lakh", "1 cr", "₹10,000". */
 export function parseAmount(text: string) {
-  let s = text.replace(/[₹\s,%]/g, "").toLowerCase();
+  let s = text.normalize("NFC").replace(/[₹\s,%\u093c]/g, "").toLowerCase().replace(/करोड$/, "cr").replace(/लाख$/, "l").replace(/हजार$/, "k");
   let m = 1;
   if (/cr(ore)?$/.test(s)) { m = 1e7; s = s.replace(/cr(ore)?$/, ""); }
   else if (/l(akh|ac)?$/.test(s)) { m = 1e5; s = s.replace(/l(akh|ac)?$/, ""); }

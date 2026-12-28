@@ -425,6 +425,21 @@
       "permanent": false
     },
     {
+      "source": "/hi-mutual-funds",
+      "destination": "/hi-mutual-funds.html",
+      "permanent": false
+    },
+    {
+      "source": "/hi-family-money-list",
+      "destination": "/hi-family-money-list.html",
+      "permanent": false
+    },
+    {
+      "source": "/hi-house-income",
+      "destination": "/hi-house-income.html",
+      "permanent": false
+    },
+    {
       "source": "/family-money-list",
       "destination": "/family-money-list.html",
       "permanent": false

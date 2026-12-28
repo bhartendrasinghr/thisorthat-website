@@ -1,21 +1,23 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Languages } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import { SitePage } from "@/components/site-page";
+import type { Lang, Twin } from "@/lib/lang";
 
 const TINT = { research: "#e2f3e9", learn: "#fdeae3", conversations: "#fff0c2", general: "#e6effd" };
-type Frame = { file: string; title: ReactNode; intro: ReactNode; disclaimer: string; children: ReactNode };
+type Frame = { file: string; title: ReactNode; intro: ReactNode; disclaimer: string; children: ReactNode; lang?: Lang; /** The same page in the other language. */ twin?: Twin };
 
 /** The site's frame in an area's tint, for a page that lays out its own top. */
-export function TintPage({ area, ...page }: { area: keyof typeof TINT; file: string; disclaimer: string; children: ReactNode; trail?: [name: string, href: string][] }) {
+export function TintPage({ area, ...page }: { area: keyof typeof TINT; file: string; disclaimer: string; children: ReactNode; lang?: Lang; trail?: [name: string, href: string][] }) {
   return <div className="contents" style={{ "--tint": TINT[area] } as CSSProperties}><SitePage {...page} /></div>;
 }
 
 /** The frame every reading page shares: the area's tint, one heading, one sentence of purpose. */
-export function AreaPage({ area, file, title, intro, disclaimer, children }: Frame & { area: keyof typeof TINT }) {
+export function AreaPage({ area, file, title, intro, disclaimer, children, lang, twin }: Frame & { area: keyof typeof TINT }) {
   return (
-    <TintPage area={area} file={file} disclaimer={disclaimer}>
+    <TintPage area={area} file={file} disclaimer={disclaimer} lang={lang}>
         <section className="bg-linear-to-b from-tint to-background">
           <div className="shell pt-12 pb-10 sm:pt-16">
+            {twin && <a href={`/${twin.href}`} hrefLang={twin.lang} lang={twin.lang} className="mb-5 inline-flex min-h-11 items-center gap-2 rounded-lg border border-foreground/25 bg-white/70 px-4 font-semibold hover:border-primary hover:text-primary"><Languages aria-hidden className="size-5" />{twin.label}</a>}
             <h1 className="max-w-[20ch] text-[clamp(40px,6vw,68px)] leading-[1.02] font-bold tracking-[-0.035em]">{title}</h1>
             <p className="mt-4 max-w-[58ch] text-lg text-[#3d3a32] sm:text-xl">{intro}</p>
           </div>

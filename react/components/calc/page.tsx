@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { SitePage } from "@/components/site-page";
 
-export function calcMetadata(file: string, title: string, description: string): Metadata {
+export function calcMetadata(file: string, title: string, description: string, /** The same page in each language, English first. */ both?: [en: string, hi: string]): Metadata {
   return {
     title, description,
-    alternates: { canonical: `/${file}` },
+    alternates: { canonical: `/${file}`, ...(both && { languages: { en: `/${both[0]}`, hi: `/${both[1]}` } }) },
     openGraph: { title, description, url: `/${file}`, siteName: "This or That with Bhartendra", type: "website", images: "/og-image.png" },
     twitter: { card: "summary_large_image", title, description, images: "/og-image.png" },
   };

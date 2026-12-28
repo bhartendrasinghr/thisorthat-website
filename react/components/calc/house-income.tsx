@@ -3,6 +3,8 @@
 import type { ReactNode } from "react";
 import { inr, shortINR } from "@/lib/format";
 import { covers, houseIncome } from "@/lib/house-income";
+import { HOUSE_TEXT, type HouseText } from "@/lib/house-income-text";
+import type { Lang } from "@/lib/lang";
 import { Band, Bar, Choice, Field, MoreFields, Note, useCalc } from "./kit";
 
 const SPECS = {
@@ -37,16 +39,16 @@ function Way({ name, monthly, unit, need, parts = 1, children }: { name: string;
 }
 
 /** What the sums take for granted, shown before any result. The figures follow what the reader types. */
-function Assumptions({ items }: { items: [string, ReactNode][] }) {
+function Assumptions({ t, items }: { t: HouseText; items: [string, string][] }) {
   return (
     <section aria-labelledby="assume" className="shell pb-8">
       <div className="rounded-xl border border-border bg-background p-6 sm:p-8">
-        <h2 id="assume" className="text-2xl font-bold tracking-tight">Read this before the numbers</h2>
-        <p className="mt-3 max-w-[70ch]"><strong>This page is for learning. It is not financial, tax or legal advice, and it is not an offer of a loan.</strong> The figures below are our starting guesses, not quotes. Change them to match your home and your bank.</p>
+        <h2 id="assume" className="text-2xl font-bold tracking-tight">{t.readFirst}</h2>
+        <p className="mt-3 max-w-[70ch]"><strong>{t.learning}</strong> {t.guesses}</p>
         <dl className="mt-6 grid gap-x-12 border-t border-border sm:grid-cols-2">
-          {items.map(([t, d]) => <div key={t} className="border-b border-border py-4"><dt className="font-semibold">{t}</dt><dd className="mt-1 text-muted-foreground">{d}</dd></div>)}
+          {items.map(([k, d]) => <div key={k} className="border-b border-border py-4"><dt className="font-semibold">{k}</dt><dd className="mt-1 text-muted-foreground">{d}</dd></div>)}
         </dl>
-        <p className="mt-6 max-w-[70ch]"><strong>What we leave out:</strong> tax, rising prices, house repairs, and the bank’s own fees. Real amounts may be lower. Before you sell, rent or borrow, speak to your family, a chartered accountant and a lawyer.</p>
+        <p className="mt-6 max-w-[70ch]"><strong>{t.leaveOutTitle}</strong> {t.leaveOut}</p>
       </div>
     </section>
   );
@@ -54,64 +56,55 @@ function Assumptions({ items }: { items: [string, ReactNode][] }) {
 
 const Group = ({ title, children }: { title: string; children: ReactNode }) => <MoreFields title={title}>{children}</MoreFields>;
 
-export function HouseIncome() {
-  const { v, field } = useCalc("calc-house-income", SPECS);
+/** One set of sums in two languages. Both share what the reader typed, so switching language keeps it. */
+export function HouseIncome({ lang = "en" }: { lang?: Lang }) {
+  const t = HOUSE_TEXT[lang];
+  const { v, field: raw } = useCalc("calc-house-income", SPECS);
+  const field = (k: keyof typeof SPECS) => { const f = raw(k); return { ...f, spec: { ...f.spec, ...t.specs[k] } }; };
+  const short = (n: number) => (lang === "hi" ? shortINR(n).replace(" Cr", " करोड़").replace(" L", " लाख") : shortINR(n));
   const r = houseIncome({
     house: v.house, need: v.need, smallerPct: v.smaller, costPct: v.cost, interestPct: v.interest, rent: v.rent, emptyMonths: v.empty,
     lendPct: v.lend, lendMax: v.lendmax, loanPct: v.loanrate, loanYears: v.loanyears, children: v.children,
   });
-  const part = (monthly: number, taxed = false) => {
-    const c = covers(monthly, v.need), tax = taxed ? " before tax" : "";
-    return c === 100 ? `That covers what you need${tax}.` : `That is ${c}% of what you need${tax}.`;
-  };
+  const part = (monthly: number, taxed = false) => t.covers(covers(monthly, v.need), taxed);
   return (
     <>
-      <Assumptions items={[
-        ["Moving to a smaller home", <>The next home costs {v.smaller}% of this one. Stamp duty, brokerage and moving take another {v.cost}% of its price. The money left over earns {v.interest}% a year.</>],
-        ["Renting out a part", <>The rent is ₹{inr(v.rent)} a month, with {v.empty === 0 ? "no empty months" : v.empty === 1 ? "one empty month" : `${v.empty} empty months`} a year.</>],
-        ["Taking a reverse mortgage", <>The loan, with its interest, can reach {v.lend}% of the house value or ₹{shortINR(v.lendmax)}, whichever is lower. Interest is {v.loanrate}% a year and the payments last {v.loanyears} years.</>],
-        ["Help from the children", <>{v.children === 1 ? "One child pays the full amount." : `${v.children} children share the amount equally.`}</>],
+      <Assumptions t={t} items={[
+        [t.aMove, t.aMoveText(v.smaller, v.cost, v.interest)],
+        [t.aRent, t.aRentText(inr(v.rent), t.empty(v.empty))],
+        [t.aReverse, t.aReverseText(v.lend, short(v.lendmax), v.loanrate, v.loanyears)],
+        [t.aFamily, t.aFamilyText(v.children)],
       ]} />
       <div className="shell grid gap-6 pb-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
-        <form onSubmit={(e) => e.preventDefault()} aria-label="Your house and your monthly need" className="min-w-0 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8">
+        <form onSubmit={(e) => e.preventDefault()} aria-label={t.form} className="min-w-0 space-y-5 rounded-xl border border-border bg-background p-6 sm:p-8">
           <Field {...field("house")} />
           <Field {...field("need")} />
-          <Group title="If you move to a smaller home"><Field {...field("smaller")} /><Field {...field("cost")} /><Field {...field("interest")} /></Group>
-          <Group title="If you rent out a part"><Field {...field("rent")} /><Field {...field("empty")} /></Group>
-          <Group title="If you take a reverse mortgage"><Field {...field("lend")} /><Field {...field("lendmax")} /><Field {...field("loanrate")} /><Field {...field("loanyears")} /></Group>
-          <Group title="If the children help"><Choice label={SPECS.children.label} value={v.children} options={[1, 2, 3, 4].map((n) => ({ value: n, label: String(n) }))} onChange={field("children").onChange} /></Group>
-          <p className="border-t border-border pt-5 text-[14px] text-muted-foreground">Your numbers stay in this browser. They are not sent to us.</p>
+          <Group title={t.gMove}><Field {...field("smaller")} /><Field {...field("cost")} /><Field {...field("interest")} /></Group>
+          <Group title={t.gRent}><Field {...field("rent")} /><Field {...field("empty")} /></Group>
+          <Group title={t.gReverse}><Field {...field("lend")} /><Field {...field("lendmax")} /><Field {...field("loanrate")} /><Field {...field("loanyears")} /></Group>
+          <Group title={t.gFamily}><Choice label={field("children").spec.label} value={v.children} options={[1, 2, 3, 4].map((n) => ({ value: n, label: String(n) }))} onChange={field("children").onChange} /></Group>
+          <p className="border-t border-border pt-5 text-[14px] text-muted-foreground">{t.stays}</p>
         </form>
         <section aria-labelledby="ways" className="on-ink min-w-0 rounded-xl bg-foreground p-6 text-white sm:p-8">
-          <h2 id="ways" className="text-lg leading-snug text-[#c9c3b5]">You need <strong className="num text-white">₹{inr(v.need)}</strong> more each month. Here is what each way could bring in.</h2>
+          <h2 id="ways" className="text-lg leading-snug text-[#c9c3b5]">{t.need[0]} <strong className="num text-white">₹{inr(v.need)}</strong> {t.need[1]}</h2>
           <ul className="mt-6">
-            <Way name="Move to a smaller home" monthly={r.move.monthly} unit="a month" need={v.need}>
-              {r.move.freed > 0
-                ? <>A home for ₹{shortINR(r.move.nextHome)} would leave about ₹{shortINR(r.move.freed)} after costs. This is the interest on it. {part(r.move.monthly, true)}</>
-                : <>On these numbers, the next home and the cost of moving use up all the money.</>}
+            <Way name={t.wMove} monthly={r.move.monthly} unit={t.month} need={v.need}>
+              {r.move.freed > 0 ? `${t.wMoveText(short(r.move.nextHome), short(r.move.freed))} ${part(r.move.monthly, true)}` : t.wMoveNone}
             </Way>
-            <Way name="Rent out a part of the house" monthly={r.rent.monthly} unit="a month" need={v.need}>
-              The rent spread over the year, with {v.empty === 0 ? "no empty months" : v.empty === 1 ? "one empty month" : `${v.empty} empty months`}. Repairs are not taken off. {part(r.rent.monthly, true)}
+            <Way name={t.wRent} monthly={r.rent.monthly} unit={t.month} need={v.need}>{t.wRentText(t.empty(v.empty))} {part(r.rent.monthly, true)}</Way>
+            <Way name={t.wReverse} monthly={r.reverse.monthly} unit={t.wReverseUnit(v.loanyears)} need={v.need}>
+              {t.wReverseText(short(r.reverse.owed))} {r.reverse.capped && `${t.wCapped} `}{part(r.reverse.monthly)}
             </Way>
-            <Way name="Take a reverse mortgage" monthly={r.reverse.monthly} unit={`a month, for ${v.loanyears} years`} need={v.need}>
-              The bank pays you, and the loan grows to ₹{shortINR(r.reverse.owed)} with interest. {r.reverse.capped && "The bank’s limit applies here, not the value of the house. "}{part(r.reverse.monthly)}
-            </Way>
-            <Way name="The children share the cost" monthly={r.family.each} unit={v.children === 1 ? "a month" : "a month from each"} need={v.need} parts={v.children}>
-              {v.children === 1 ? "One child pays the full amount." : `The amount you need, split equally between ${v.children} children.`} The house is not touched.
-            </Way>
+            <Way name={t.wFamily} monthly={r.family.each} unit={v.children === 1 ? t.month : t.each} need={v.need} parts={v.children}>{t.wFamilyText(v.children)} {t.untouched}</Way>
           </ul>
-          <Note>These are rough sums, not offers. The amounts will change with prices, interest rates and rent. They do not rise with inflation here, but your costs will.</Note>
+          <Note>{t.rough}</Note>
         </section>
       </div>
-      <Band title="What a reverse mortgage costs"
-        text={<>
-          <p>You pay nothing each month, so it can feel like free money. It is a loan. Interest is added every month until the loan is repaid.</p>
-          <p>RBI says the payments stop when the term ends, but the borrower can go on living in the house. After the last borrower dies, the family can repay the loan and keep the house. They can also sell it, repay the loan and keep what is left.</p>
-        </>}>
+      <Band title={t.costTitle} text={<><p>{t.cost1}</p><p>{t.cost2}</p></>}>
         <div className="space-y-7">
-          <Bar label="Paid to you" note={`over ${v.loanyears} years`} value={`₹${shortINR(r.reverse.received)}`} share={(r.reverse.received / r.reverse.owed) * 100} strong />
-          <Bar label="Interest added" value={`₹${shortINR(r.reverse.interest)}`} share={(r.reverse.interest / r.reverse.owed) * 100} />
-          <Bar label="Owed at the end" note="by you or your family" value={`₹${shortINR(r.reverse.owed)}`} share={100} under="Interest can keep adding up after this if the loan is not repaid." />
+          <Bar label={t.paid} note={t.over(v.loanyears)} value={`₹${short(r.reverse.received)}`} share={(r.reverse.received / r.reverse.owed) * 100} strong />
+          <Bar label={t.added} value={`₹${short(r.reverse.interest)}`} share={(r.reverse.interest / r.reverse.owed) * 100} />
+          <Bar label={t.owed} note={t.by} value={`₹${short(r.reverse.owed)}`} share={100} under={t.owedNote} />
         </div>
       </Band>
     </>

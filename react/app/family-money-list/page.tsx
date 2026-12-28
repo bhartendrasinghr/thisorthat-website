@@ -2,8 +2,9 @@ import { calcMetadata } from "@/components/calc/page";
 import { FamilyMoneyList } from "@/components/family-list";
 import { Out } from "@/components/money-dates-parts";
 import { AreaPage, NotesAndNext } from "@/components/research";
+import { HINDI } from "@/lib/lang";
 
-export const metadata = calcMetadata("family-money-list.html", "A money list for your family, This or That with Bhartendra", "List your family’s bank accounts, insurance, investments, loans and the people to call on one page. Print it, or fill it in by hand. Nothing you type is sent to us.");
+export const metadata = calcMetadata("family-money-list.html", "A money list for your family, This or That with Bhartendra", "List your family’s bank accounts, insurance, investments, loans and the people to call on one page. Print it, or fill it in by hand. Nothing you type is sent to us.", ["family-money-list.html", "hi-family-money-list.html"]);
 
 const SEARCH: [string, string, string][] = [
   ["Old bank accounts", "https://udgam.rbi.org.in/unclaimed-deposits/#/login", "UDGAM, by the Reserve Bank of India"],
@@ -14,7 +15,7 @@ const SEARCH: [string, string, string][] = [
 
 export default function Page() {
   return (
-    <AreaPage area="general" file="family-money-list.html" title="A money list for your family"
+    <AreaPage area="general" file="family-money-list.html" twin={HINDI("hi-family-money-list.html")} title="A money list for your family"
       intro="If you fell ill tomorrow, would your family know which bank to call? Put it all on one page, print it, and keep it at home."
       disclaimer="This page is for education only. It is not legal, tax or investment advice, and the list you make here is not a will. For a will, or a question about who inherits what, speak to a lawyer.">
       <FamilyMoneyList />
