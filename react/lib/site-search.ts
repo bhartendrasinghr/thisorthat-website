@@ -27,6 +27,7 @@ export const PAGES: Entry[] = ([
   ["Tools", "घर बड़ा है, पर हाथ में पैसे कम", "hi-house-income.html", "hindi हिंदी reverse mortgage रिवर्स मॉर्गेज किराया बुजुर्ग माता पिता पेंशन रिटायरमेंट"],
   ["Learn", "म्यूचुअल फंड कैसे काम करते हैं", "hi-mutual-funds.html", "hindi हिंदी mutual fund nav sip direct regular निवेश एसआईपी यूनिट"],
   ["Tools", "A money list for your family", "family-money-list.html", "nominee nomination will inheritance wife husband spouse partner bank accounts insurance papers print"],
+  ["Tools", "Why did I buy this?", "why-i-bought-it.html", "reason write down investment notes journal diary sell hold review portfolio panic price fall"],
   ["Tools", "Money dates", "money-dates.html", "calendar due deadline tax return itr advance tax ppf gold bonds sgb rbi rule changes arn renewal"],
   ["Research", "Market Pulse", "market-pulse.html", "oil rupee rates inflation repo market"],
   ["Research", "Mutual Fund Industry Pulse", "mf-pulse.html", "amfi aum sip flows industry"],

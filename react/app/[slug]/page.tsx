@@ -107,7 +107,7 @@ function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
   return (
     <TintPage area="learn" file="article-detail.html" trail={[["Articles", "articles.html"], [a.title, a.href]]} disclaimer="This article is for education only. It is the writer's view, not investment advice or a recommendation. Figures are illustrations, not promises. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-      <ArticlePage a={a} next={next} tool={a.from ? episode(a.from.href.replace(/\.html$/, "")).tool : null} />
+      <ArticlePage a={a} next={next} tool={a.href === "article-write-down-why-you-bought-it.html" ? { lead: "Write yours here", href: "why-i-bought-it.html", name: "Why did I buy this?", what: "One line for each fund and share you own. Nothing you type is sent to us." } : a.from ? episode(a.from.href.replace(/\.html$/, "")).tool : null} />
       <Newsletter page={slug} />
     </TintPage>
   );
