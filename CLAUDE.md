@@ -103,6 +103,11 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - Never add a field for a PIN, password or full account number. The blank sheet must fit one A4 page; check with a PDF after adding a line.
 - The nominee note covers mutual funds and demat accounts only, because that is what SEBI's answer covers.
 
+## Why did I buy this? (why-i-bought-it.html)
+- Readers write why they bought each fund or share, then mark later whether the reason still holds. Logic in `react/lib/reasons.ts`, page in `react/components/reasons.tsx`.
+- Same privacy rule as the family list: nothing typed leaves the browser, analytics learns only that a line was added, checked or printed, and keeping a copy is off until the reader turns it on.
+- Never judge a reason, score a list, or say what to do with an investment. The answer to "no" must not read as "sell". The blank sheet fits one A4 page.
+
 ## Big house, little cash (calc-house-income.html)
 - Four ways a home can help with monthly money. The sums are in `react/lib/house-income.ts`; a test checks them against Bank of Baroda's own example. Never rank the four or call one better. The assumptions and disclaimer stay above the calculator (the user asked for this). Tax on reverse mortgage payments is unconfirmed: state no rule until someone has read the current Act.
 - Bank terms shown are one bank's, as an example, with the date they were read. Read both sources again before changing a figure or its date.

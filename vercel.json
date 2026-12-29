@@ -440,6 +440,11 @@
       "permanent": false
     },
     {
+      "source": "/why-i-bought-it",
+      "destination": "/why-i-bought-it.html",
+      "permanent": false
+    },
+    {
       "source": "/family-money-list",
       "destination": "/family-money-list.html",
       "permanent": false

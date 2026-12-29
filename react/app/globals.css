@@ -173,6 +173,8 @@
   .family-sheet th[data-f="last4"] { width: 20mm; }
   .family-sheet th[data-f="when"] { width: 26mm; }
   .family-sheet td { height: 5.7mm; padding: 0.4mm 1.5mm; border: 0.2mm solid #777; overflow-wrap: anywhere; }
+  .reasons-sheet table { break-inside: auto; } .reasons-sheet tr { break-inside: avoid; }
+  .reasons-sheet td { height: 24mm; padding: 1.5mm; vertical-align: top; white-space: pre-line; }
   .family-sheet .fs-foot { font-size: 7.5pt; }
 }
 

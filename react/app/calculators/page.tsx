@@ -21,6 +21,7 @@ const HINDI: [href: string, name: string][] = [
 ];
 const READ: [href: string, name: string, what: string][] = [
   ["family-money-list.html", "A money list for your family", "One page to fill in, print and keep at home"],
+  ["why-i-bought-it.html", "Why did I buy this?", "Write your reason for each fund and share, and read it again later"],
   ["market-pulse.html", "Market Pulse", "What moved Indian money this month"],
   ["ipo-checker.html", "IPO check", "One IPO next to the same money in the Nifty"],
   ["ipo-tracker.html", "IPO tracker", "Every mainboard listing, year by year"],

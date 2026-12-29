@@ -10,7 +10,7 @@ import { topic, topicHref } from "@/lib/topics";
 const CRUMB = "inline-flex min-h-11 items-center font-semibold hover:text-primary";
 
 /** One article: the words first, then the conversation it came from, its sources, and what to read next. */
-export function ArticlePage({ a, next, tool }: { a: Article; next: ArticleCard[]; tool: { href: string; name: string; what: string } | null }) {
+export function ArticlePage({ a, next, tool }: { a: Article; next: ArticleCard[]; tool: { lead?: string; href: string; name: string; what: string } | null }) {
   const t = topic(a.topic), side = a.heads.length > 1;
   return (
     <>
@@ -51,7 +51,7 @@ export function ArticlePage({ a, next, tool }: { a: Article; next: ArticleCard[]
           {a.notes && <section className="mt-12 max-w-[66ch]"><h2 className="text-xl font-bold">Sources and working</h2><div className="mt-2 space-y-3 text-muted-foreground [overflow-wrap:anywhere] [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-4" dangerouslySetInnerHTML={{ __html: a.notes }} /></section>}
           {tool && (
             <a href={tool.href} className="group mt-12 flex max-w-[720px] items-center justify-between gap-6 rounded-xl bg-muted p-6">
-              <span><strong className="block text-xl group-hover:text-primary">Try it with your numbers: {tool.name}</strong><span className="mt-1 block text-muted-foreground">{tool.what}</span></span><ArrowRight aria-hidden className="size-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
+              <span><strong className="block text-xl group-hover:text-primary">{tool.lead ?? "Try it with your numbers"}: {tool.name}</strong><span className="mt-1 block text-muted-foreground">{tool.what}</span></span><ArrowRight aria-hidden className="size-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
             </a>
           )}
         </div>
