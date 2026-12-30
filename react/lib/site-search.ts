@@ -28,6 +28,7 @@ export const PAGES: Entry[] = ([
   ["Learn", "म्यूचुअल फंड कैसे काम करते हैं", "hi-mutual-funds.html", "hindi हिंदी mutual fund nav sip direct regular निवेश एसआईपी यूनिट"],
   ["Tools", "A money list for your family", "family-money-list.html", "nominee nomination will inheritance wife husband spouse partner bank accounts insurance papers print"],
   ["Tools", "Why did I buy this?", "why-i-bought-it.html", "reason write down investment notes journal diary sell hold review portfolio panic price fall"],
+  ["Tools", "One money job a month", "one-money-job-a-month.html", "checklist to do list new year resolution 2027 plan yearly monthly routine habit calendar reminder start organise"],
   ["Tools", "Money dates", "money-dates.html", "calendar due deadline tax return itr advance tax ppf gold bonds sgb rbi rule changes arn renewal"],
   ["Research", "Market Pulse", "market-pulse.html", "oil rupee rates inflation repo market"],
   ["Research", "Mutual Fund Industry Pulse", "mf-pulse.html", "amfi aum sip flows industry"],
