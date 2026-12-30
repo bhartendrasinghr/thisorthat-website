@@ -103,6 +103,10 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 - Never add a field for a PIN, password or full account number. The blank sheet must fit one A4 page; check with a PDF after adding a line.
 - The nominee note covers mutual funds and demat accounts only, because that is what SEBI's answer covers.
 
+## One money job a month (one-money-job-a-month.html)
+Twelve jobs in react/lib/money-jobs.ts, one per month, each pointing to pages we already have. Keep official dates and tax
+rules out of it: they belong in content/money-dates.json with a source. Ticks sit in the reader's browser (tot-money-jobs), by year.
+
 ## Why did I buy this? (why-i-bought-it.html)
 - Readers write why they bought each fund or share, then mark later whether the reason still holds. Logic in `react/lib/reasons.ts`, page in `react/components/reasons.tsx`.
 - Same privacy rule as the family list: nothing typed leaves the browser, analytics learns only that a line was added, checked or printed, and keeping a copy is off until the reader turns it on.
