@@ -125,6 +125,12 @@ rules out of it: they belong in content/money-dates.json with a source. Ticks si
 ## Homepage search
 - Episodes and articles are found by title, and by the everyday words in `react/lib/search-words.ts` when their page really covers the subject. Add a subject there with a count that keeps passing mentions out.
 
+## My goals (my-goals.html), preview only
+- A goal planner meant to sit behind a login. There is no login yet: the page opens a made-up account (`sample` in `react/lib/my-goals.ts`) or an empty one, held in memory only. Noindex and not linked anywhere until the owner says so.
+- It does sums on what the person typed. It never names a fund, suggests a mix, or says a goal is "on track": SEBI's definition of investment advice includes financial planning.
+- "Your to-do list" holds changes the person chose and makes themselves elsewhere. Do not add a buy or invest button without the owner's yes and the licence for it.
+- Names, amounts and goals must never reach analytics or the page address.
+
 ## Question page (ask.html), named "What’s your money worry?" on the site; code still says "ask the show"
 - The homepage has its own block for it (`#ask`). The question is handed over through `sessionStorage` (`ask-q`), never in the address, so analytics can't see it.
 - The page people see is React (`react/components/ask-the-show.tsx`); plain `ask.html` is the fallback. Both use the same search and data files. The question slips are in `react/lib/ask-questions.ts`, and a test checks each one has an answer.
