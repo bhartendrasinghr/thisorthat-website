@@ -445,6 +445,11 @@
       "permanent": false
     },
     {
+      "source": "/my-goals",
+      "destination": "/my-goals.html",
+      "permanent": false
+    },
+    {
       "source": "/one-money-job-a-month",
       "destination": "/one-money-job-a-month.html",
       "permanent": false
