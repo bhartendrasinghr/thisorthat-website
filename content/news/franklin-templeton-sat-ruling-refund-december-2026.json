@@ -50,54 +50,61 @@
       ]
     },
     {
-      "type": "table",
+      "type": "change",
       "title": "SEBI's order, and what is left of it",
       "head": [
-        "For the fund house",
         "SEBI, 2021",
-        "SAT, 2026"
+        "Tribunal, 2026"
       ],
       "rows": [
-        [
-          "Refund, with interest",
-          "About ₹512 crore",
-          "Set aside"
-        ],
-        [
-          "Fine",
-          "₹5 crore",
-          "₹50 lakh"
-        ],
-        [
-          "New debt funds",
-          "Two-year ban",
-          "No ban"
-        ]
+        {
+          "icon": "coins",
+          "k": "Refund of fees, with interest",
+          "was": "About ₹512 crore",
+          "now": "Set aside"
+        },
+        {
+          "icon": "gavel",
+          "k": "Fine on the fund house",
+          "was": "₹5 crore",
+          "now": "₹50 lakh"
+        },
+        {
+          "icon": "ban",
+          "k": "New debt funds",
+          "was": "Banned for two years",
+          "now": "No ban"
+        }
       ]
     }
   ],
   "sources": [
     {
-      "name": "Cafemutual on the SAT ruling",
-      "url": "https://cafemutual.com/news/industry/39666-sat-sets-aside-rs-5125-crore-refund-against-franklin-templeton",
-      "kind": "press",
-      "date": "2026-12-24"
-    },
-    {
-      "name": "Morningstar India on SEBI's 2021 order",
-      "url": "https://morningstar.in/posts/63579/sebi-disgorges-rs-512-crore-fee-from-franklin-templeton-amc.aspx",
-      "kind": "press"
-    },
-    {
-      "name": "Business Today on SAT's 2021 stay",
-      "url": "https://www.businesstoday.in/amp/latest/corporate/story/sat-stays-sebi-order-franklin-templeton-gets-interim-relief-299884-2021-06-28",
-      "kind": "press",
-      "date": "2021-06-28"
+      "name": "The tribunal's order, 23 December 2026",
+      "url": "https://www.livelawbiz.com/pdf_upload/2026/12/24/franklin-templeton-asset-management--719151.pdf",
+      "kind": "official"
     },
     {
       "name": "SEBI's order of June 2021",
       "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2021/1623071597911.pdf",
       "kind": "official"
+    },
+    {
+      "name": "Law report on how each member of the tribunal ruled",
+      "url": "https://www.livelawbiz.com/securities-law/sat/securities-appellate-tribunal-partly-allows-franklin-templeton-appeals-sets-aside-two-year-bank-launching-new-debt-schemes-563959",
+      "kind": "press",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Report with the fund house's payout figures",
+      "url": "https://rmaindia.org/sat-sets-aside-sebis-%E2%82%B9452-crore-refund-order-against-franklin-templeton/",
+      "kind": "press"
+    },
+    {
+      "name": "Report on the tribunal's 2021 stay",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/sat-stays-sebi-order-franklin-templeton-gets-interim-relief-299884-2021-06-28",
+      "kind": "press",
+      "date": "2021-06-28"
     }
   ],
   "search": {
@@ -108,5 +115,14 @@
     "href": "understanding-mutual-funds.html",
     "name": "Understanding your mutual funds",
     "what": "What each type of debt fund lends to, in plain English."
+  },
+  "cover": {
+    "type": "change",
+    "tone": "ink",
+    "alt": "The refund of ₹512 crore is crossed out and is now zero.",
+    "icon": "scale",
+    "was": "₹512 crore",
+    "now": "₹0",
+    "what": "to be refunded"
   }
 }

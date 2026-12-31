@@ -1,8 +1,9 @@
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { ReadingProgress } from "@/components/library/reading-progress";
 import { ShareButton } from "@/components/library/share-button";
+import { NewsCover } from "@/components/news/cover";
 import { NewsFigure } from "@/components/news/figure";
-import { StoryRows } from "@/components/news/story-rows";
+import { StoryCards } from "@/components/news/story-cards";
 import { minutes, type Story, type StoryCard } from "@/lib/news";
 import { AUDIENCE, newsDay, newsTime, parts } from "@/lib/news-text";
 
@@ -36,6 +37,7 @@ export function StoryPage({ s, next }: { s: Story; next: StoryCard[] }) {
       </section>
       <ReadingProgress of="story" />
       <div className="shell pb-16">
+        <div data-cover className="mx-auto mb-10 max-w-[960px] overflow-hidden rounded-2xl"><NewsCover c={s.cover} /></div>
         <div className="mx-auto max-w-[760px]">
           {s.correction && <p className="mb-8 border-l-2 border-foreground pl-4"><strong>Correction:</strong> {s.correction}</p>}
           <section aria-labelledby="short" className="rounded-2xl bg-tint p-6 sm:p-7">
@@ -57,11 +59,11 @@ export function StoryPage({ s, next }: { s: Story; next: StoryCard[] }) {
       </div>
       {next.length > 0 && (
         <section className="border-t border-border">
-          <div className="shell py-14"><div className="mx-auto max-w-[760px]">
+          <div className="shell py-14">
             <h2 className="mb-6 text-3xl font-bold tracking-tight">More news</h2>
-            <StoryRows items={next} dated />
+            <StoryCards items={next} />
             <p className="mt-6"><a href="news.html" className="inline-flex min-h-11 items-center gap-1.5 font-semibold text-primary underline-offset-4 hover:underline">All news<ArrowRight aria-hidden className="size-4" /></a></p>
-          </div></div>
+          </div>
         </section>
       )}
     </>

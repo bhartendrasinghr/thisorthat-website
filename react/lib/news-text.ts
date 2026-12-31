@@ -1,8 +1,15 @@
 export type Audience = "investors" | "industry";
 export const AUDIENCE: Record<Audience, string> = { investors: "For investors", industry: "For the industry" };
 
+/** The pictures a story can use, drawn in components/news/icons.tsx. */
+export const ICONS = ["ban", "bell", "building", "calendar", "chart", "check", "clock", "coins", "file", "gavel", "gift", "hourglass", "landmark", "lock", "megaphone", "percent", "person", "phone", "quote", "route", "scale", "send", "shield", "star", "tag", "users", "wallet"] as const;
+export type IconName = (typeof ICONS)[number];
+
 /** Words that turn news into advice. We are not SEBI registered, so a story that uses them is not published. */
 export const NOT_ALLOWED = /\b(best (mutual )?funds?|top[- ]rated|must[- ]buy|you should (buy|sell|switch|invest|exit|redeem|hold)|(guaranteed|assured) returns?|we recommend|our pick|multibagger)\b/i;
+
+/** USER RULE: a story never names another news site. A fact we can't trace to a document waits until we can. */
+export const NEWS_SITES = /\b(cafe ?mutual|value ?research|moneycontrol|ind ?money|livemint|economic times|business standard|business today|moneylife|livelaw|upstox|financial express|hindu businessline|cnbc)\b/i;
 
 const at = (iso: string, o: Intl.DateTimeFormatOptions) => new Date(iso).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", ...o });
 export const newsDay = (iso: string) => at(iso, { day: "numeric", month: "long", year: "numeric" });

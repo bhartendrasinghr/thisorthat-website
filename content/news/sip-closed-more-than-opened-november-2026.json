@@ -1,0 +1,202 @@
+{
+  "slug": "sip-closed-more-than-opened-november-2026",
+  "title": "More SIPs closed than opened again in November. Here is what the numbers say",
+  "summary": "New SIPs fell below 50 lakh in a month for the first time this financial year. The money coming in slipped a little, and is still higher than a year ago.",
+  "audience": "investors",
+  "published": "2027-01-01T02:30:00+05:30",
+  "cover": {
+    "type": "pairs",
+    "tone": "blue",
+    "alt": "New SIPs and closed SIPs for each month from April to November 2026. In November, 49.6 lakh opened and 50.9 lakh closed.",
+    "legend": [
+      "New in November",
+      "Closed in November"
+    ],
+    "unit": "lakh",
+    "rows": [
+      {
+        "k": "Apr",
+        "a": 50.7,
+        "b": 51.3
+      },
+      {
+        "k": "May",
+        "a": 54.2,
+        "b": 51.7
+      },
+      {
+        "k": "Jun",
+        "a": 55.5,
+        "b": 50.6
+      },
+      {
+        "k": "Jul",
+        "a": 61.4,
+        "b": 50.3
+      },
+      {
+        "k": "Aug",
+        "a": 66.4,
+        "b": 53.8
+      },
+      {
+        "k": "Sep",
+        "a": 63.3,
+        "b": 49.7
+      },
+      {
+        "k": "Oct",
+        "a": 50.7,
+        "b": 59.1
+      },
+      {
+        "k": "Nov",
+        "a": 49.6,
+        "b": 50.9
+      }
+    ]
+  },
+  "points": [
+    "In November 2026, 49.6 lakh SIPs were started and 50.9 lakh closed. It was the same in October.",
+    "People put in ₹31,965 crore through SIPs in November, 8.6% more than a year earlier.",
+    "Over the eight months since April, more SIPs have opened than closed."
+  ],
+  "body": [
+    "For the second month in a row, more SIPs closed in India than opened. The figures come from AMFI, the mutual fund industry's own association.",
+    "{figure:1}",
+    "## What changed",
+    "The two months are not the same story. In October, closures jumped to 59.1 lakh. In November they came back to 50.9 lakh, close to a normal month this year.",
+    "What stayed low in November was new SIPs. They have fallen every month since August, from 66.4 lakh to 49.6 lakh. So the November gap is less about people leaving and more about fewer people starting.",
+    "## The money tells a calmer story",
+    "SIP money has slipped for two months, from ₹32,490 crore in September to ₹31,965 crore in November. It is still well above last November.",
+    "{figure:2}",
+    "About 9.99 crore SIP accounts put in money in November. That works out to roughly ₹3,200 for each account.",
+    "## What “closed” means here",
+    "A SIP is an instruction to invest a fixed amount on a fixed date. AMFI counts it as closed when it is stopped, and also when it simply reaches its end date.",
+    "{figure:3}",
+    "The published total doesn't separate these. So it can't tell you how many people gave up on investing.",
+    "## What this means for your own SIP",
+    "Nothing by itself. It is a count of other people's instructions, each with its own reason. If the headline made you wonder about yours, two questions help more: what is this money for, and when will you need it?",
+    "## What to watch next",
+    "AMFI publishes December's figures in January. One more month will show whether new SIPs are still falling or have settled."
+  ],
+  "figures": [
+    {
+      "type": "pairs",
+      "title": "New SIPs and closed SIPs, month by month",
+      "legend": [
+        "New SIPs",
+        "Closed or finished"
+      ],
+      "unit": "lakh, April to November 2026",
+      "rows": [
+        {
+          "k": "Apr",
+          "a": 50.71,
+          "b": 51.29
+        },
+        {
+          "k": "May",
+          "a": 54.16,
+          "b": 51.7
+        },
+        {
+          "k": "Jun",
+          "a": 55.51,
+          "b": 50.64
+        },
+        {
+          "k": "Jul",
+          "a": 61.44,
+          "b": 50.3
+        },
+        {
+          "k": "Aug",
+          "a": 66.4,
+          "b": 53.82
+        },
+        {
+          "k": "Sep",
+          "a": 63.26,
+          "b": 49.68
+        },
+        {
+          "k": "Oct",
+          "a": 50.68,
+          "b": 59.12
+        },
+        {
+          "k": "Nov",
+          "a": 49.62,
+          "b": 50.87
+        }
+      ],
+      "note": "Source: AMFI. Closures were also slightly higher in April."
+    },
+    {
+      "type": "bars",
+      "title": "Money put in through SIPs",
+      "rows": [
+        {
+          "k": "November 2025",
+          "v": 29445,
+          "show": "₹29,445 crore",
+          "quiet": true
+        },
+        {
+          "k": "November 2026",
+          "v": 31965,
+          "show": "₹31,965 crore"
+        }
+      ],
+      "note": "Source: AMFI. Before withdrawals."
+    },
+    {
+      "type": "cards",
+      "title": "Four ways a SIP lands in the “closed” column",
+      "rows": [
+        {
+          "icon": "ban",
+          "k": "You stop it",
+          "t": "You no longer want to invest, or need the money elsewhere."
+        },
+        {
+          "icon": "calendar",
+          "k": "It finishes",
+          "t": "It ran for the period you chose and reached its end date."
+        },
+        {
+          "icon": "wallet",
+          "k": "You change the amount",
+          "t": "Stop a ₹2,000 SIP, start a ₹3,000 one, and you add one to both columns."
+        },
+        {
+          "icon": "route",
+          "k": "You change the fund",
+          "t": "The old SIP closes and a new one opens."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "AMFI, SIP figures for each month up to November 2026",
+      "url": "https://www.amfiindia.com/mutual-fund",
+      "kind": "official"
+    },
+    {
+      "name": "AMFI monthly note, November 2026",
+      "url": "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf",
+      "kind": "official"
+    }
+  ],
+  "search": {
+    "title": "SIP closures vs new SIPs in November 2026, explained",
+    "description": "More SIPs closed than opened in November 2026, for the second month. AMFI's numbers since April, what counts as closed, and what happened to the money."
+  },
+  "next": {
+    "href": "mf-pulse.html",
+    "name": "Mutual Fund Industry Pulse",
+    "what": "Where India's mutual fund money went, month by month."
+  }
+}

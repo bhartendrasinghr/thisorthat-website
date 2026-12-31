@@ -9,7 +9,7 @@ import { StoryPage } from "@/components/news/story-page";
 import { TintPage } from "@/components/research";
 import { type Article, articleCards, articles, cards, episode, episodeHead, profiles } from "@/lib/library";
 import { guestHref } from "@/lib/library-text";
-import { stories, type Story, storyCard, storyHref } from "@/lib/news";
+import { shareImage, stories, type Story, storyCard, storyHref } from "@/lib/news";
 import { NEWS_DISCLAIMER } from "@/lib/news-text";
 
 const SITE = "https://thisorthatshow.in";
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const s = story(slug);
   if (s) {
-    const { title, description } = s.search, images = "/og-image.png";
+    const { title, description } = s.search, images = shareImage(s.slug);
     return {
       title, description, alternates: { canonical: url },
       openGraph: { title: s.title, description, url, siteName: "This or That with Bhartendra", type: "article", publishedTime: s.published, modifiedTime: s.updated ?? s.published, images },
@@ -132,7 +132,7 @@ function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
 function StoryRoute({ s }: { s: Story }) {
   const rest = stories().filter((x) => x.slug !== s.slug), next = [...rest.filter((x) => x.audience === s.audience), ...rest.filter((x) => x.audience !== s.audience)].slice(0, 3).map(storyCard), href = storyHref(s.slug);
   const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "This or That with Bhartendra", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/logo.png` } };
-  const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: s.title, description: s.search.description, datePublished: s.published, dateModified: s.updated ?? s.published, author: { "@type": "Organization", name: "This or That news desk", url: `${SITE}/about.html` }, publisher: org, image: `${SITE}/og-image.png`, mainEntityOfPage: `${SITE}/${href}`, citation: s.sources.map((x) => x.url) };
+  const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: s.title, description: s.search.description, datePublished: s.published, dateModified: s.updated ?? s.published, author: { "@type": "Organization", name: "This or That news desk", url: `${SITE}/about.html` }, publisher: org, image: `${SITE}${shareImage(s.slug)}`, mainEntityOfPage: `${SITE}/${href}`, citation: s.sources.map((x) => x.url) };
   return (
     <TintPage area="research" file="news.html" trail={[["News", "news.html"], [s.title, href]]} disclaimer={NEWS_DISCLAIMER}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />

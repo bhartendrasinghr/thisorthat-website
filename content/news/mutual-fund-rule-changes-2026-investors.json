@@ -14,15 +14,17 @@
     "{figure:1}",
     "## 1. Lower limits on what a fund can charge",
     "The SEBI (Mutual Funds) Regulations, 2026 took effect on 1 April. The limit is now called the base expense ratio. For an open-ended equity fund it is 2.10% a year on the first ₹500 crore. It was 2.25% before.",
+    "{figure:2}",
     "Government charges such as GST are now shown separately, outside that limit. So when you compare a fund's cost with last year's, check that both figures include the same things.",
     "## 2. Fund names have to match what is inside",
     "Value, contra, dividend yield and focused funds must now hold at least 80% in shares, up from 65%. If a fund house runs both a value fund and a contra fund, no more than half of the two portfolios can be the same. Fund houses also have to publish how much their schemes overlap, every month.",
     "A fund's name can no longer stress returns either.",
     "## 3. Life cycle funds are a new category",
     "A life cycle fund has an end date. It starts with more in shares and moves towards debt as the date gets closer. Leaving early costs 3% in the first year, 2% in the second and 1% in the third.",
+    "{figure:3}",
     "## 4. Children's and retirement funds can stay",
     "In February, SEBI's circular said these funds would stop. Many year-end round-ups still say so. But the master circular of 20 March let fund houses keep them, with limits on which life cycle funds they can offer alongside.",
-    "{figure:2}",
+    "{figure:4}",
     "If you hold one of these funds, your fund house decides whether it continues or merges into another fund. Ask it which one it has chosen.",
     "## 5. You can lock your folio",
     "Since 30 April you can lock your folio through MF Central. While it is locked, new withdrawals and switches are blocked. SIPs that are already running carry on. You need a completed KYC, and your own mobile number and email on record.",
@@ -60,6 +62,62 @@
       ]
     },
     {
+      "type": "change",
+      "title": "The most an equity fund can charge",
+      "head": [
+        "Before",
+        "From 1 April 2026"
+      ],
+      "rows": [
+        {
+          "icon": "percent",
+          "k": "A year, on the first ₹500 crore",
+          "was": "2.25%, taxes included",
+          "now": "2.10%, taxes extra"
+        }
+      ],
+      "note": "The two limits don't cover the same things, so the saving isn't simply 0.15%. Source: SEBI, 17 December 2025."
+    },
+    {
+      "type": "ranges",
+      "title": "How a 30-year life cycle fund moves out of shares",
+      "unit": "%",
+      "max": 100,
+      "rows": [
+        {
+          "k": "15 to 30 years left",
+          "from": 65,
+          "to": 95
+        },
+        {
+          "k": "10 to 15 years",
+          "from": 65,
+          "to": 80
+        },
+        {
+          "k": "5 to 10 years",
+          "from": 50,
+          "to": 65
+        },
+        {
+          "k": "3 to 5 years",
+          "from": 35,
+          "to": 50
+        },
+        {
+          "k": "1 to 3 years",
+          "from": 20,
+          "to": 35
+        },
+        {
+          "k": "Under 1 year",
+          "from": 5,
+          "to": 20
+        }
+      ],
+      "note": "Share of the fund that can be in shares. In its last five years a fund may also hold extra shares for arbitrage. Source: SEBI circular, 26 February 2026."
+    },
+    {
       "type": "table",
       "title": "What a fund house can offer",
       "head": [
@@ -84,7 +142,7 @@
           "No limit, all six lengths"
         ]
       ],
-      "note": "From SEBI's master circular of 20 March 2026, as reported by Angel One."
+      "note": "From SEBI's master circular of 20 March 2026."
     }
   ],
   "sources": [
@@ -92,6 +150,12 @@
       "name": "SEBI (Mutual Funds) Regulations, 2026",
       "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783933012694.pdf",
       "kind": "official"
+    },
+    {
+      "name": "SEBI board decisions, with the old and new cost limits",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765977060104.pdf",
+      "kind": "official",
+      "date": "2025-12-17"
     },
     {
       "name": "SEBI circular on fund categories",
@@ -106,19 +170,7 @@
       "date": "2026-03-06"
     },
     {
-      "name": "Cafemutual on the year's changes, including the old and new cost limits",
-      "url": "https://cafemutual.com/news/industry/39700-year-2026-in-a-nutshell-mutual-funds",
-      "kind": "press",
-      "date": "2026-12-29"
-    },
-    {
-      "name": "Cafemutual on children's and retirement funds",
-      "url": "https://cafemutual.com/news/industry/37293-solution-oriented-funds-like-retirement-and-children-funds-will-not-be-discontinued",
-      "kind": "press",
-      "date": "2026-03-23"
-    },
-    {
-      "name": "Angel One on children's and retirement funds",
+      "name": "Explainer on the 20 March rule for children's and retirement funds",
       "url": "https://www.angelone.in/news/mutual-funds/sebi-to-allow-mutual-funds-to-continue-retirement-and-children-s-schemes-with-limits",
       "kind": "press",
       "date": "2026-03-26"
@@ -129,7 +181,7 @@
       "kind": "press"
     },
     {
-      "name": "Business Today on direct plans",
+      "name": "Explainer on direct plans becoming the default",
       "url": "https://www.businesstoday.in/mutual-funds/story/bt-explainer-mutual-fund-direct-plans-to-become-default-on-amc-apps-from-november-1-what-investors-need-to-know-564461-2026-10-29",
       "kind": "press",
       "date": "2026-10-29"
@@ -143,5 +195,18 @@
     "href": "understanding-mutual-funds.html",
     "name": "Understanding your mutual funds",
     "what": "Every SEBI category in plain English."
+  },
+  "cover": {
+    "type": "icons",
+    "tone": "tint",
+    "alt": "Six pictures for six rule changes: costs, fund names, life cycle funds, children's and retirement funds, the folio lock, and direct plans.",
+    "icons": [
+      "percent",
+      "tag",
+      "route",
+      "users",
+      "lock",
+      "phone"
+    ]
   }
 }
