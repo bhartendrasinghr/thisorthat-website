@@ -36,7 +36,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (s) {
     const { title, description } = s.search, images = shareImage(s.slug);
     return {
-      title, description, alternates: { canonical: url },
+      title, description, alternates: { canonical: url, types: { "application/rss+xml": "/news-feed.xml" } },
+      robots: { index: true, follow: true, "max-image-preview": "large" },
       openGraph: { title: s.title, description, url, siteName: "This or That with Bhartendra", type: "article", publishedTime: s.published, modifiedTime: s.updated ?? s.published, images },
       twitter: { card: "summary_large_image", title: s.title, description, images },
     };
