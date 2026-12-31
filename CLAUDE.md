@@ -107,6 +107,10 @@ ThisOrThat is not registered with SEBI as an investment adviser or research anal
 Twelve jobs in react/lib/money-jobs.ts, one per month, each pointing to pages we already have. Keep official dates and tax
 rules out of it: they belong in content/money-dates.json with a source. Ticks sit in the reader's browser (tot-money-jobs), by year.
 
+## Check before you send money (check-before-you-send-money.html)
+- Six things a scam asks for, each with steps, SEBI's own checking page and official sources, in `react/lib/send-check.ts`. Use only SEBI and government sources. Open them again before changing a line, and update `READ_ON` when you do.
+- Never say that a message, app or person is safe. Being registered is not a sign that an investment is good. The example messages are made up and stay labelled so. The 1930 box stays first.
+
 ## Why did I buy this? (why-i-bought-it.html)
 - Readers write why they bought each fund or share, then mark later whether the reason still holds. Logic in `react/lib/reasons.ts`, page in `react/components/reasons.tsx`.
 - Same privacy rule as the family list: nothing typed leaves the browser, analytics learns only that a line was added, checked or printed, and keeping a copy is off until the reader turns it on.
