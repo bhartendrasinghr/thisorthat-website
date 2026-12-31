@@ -1,6 +1,6 @@
 import type { Fund } from "./fund-index";
 
-export type Entry = { group: "Conversations" | "Articles" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string; covers?: { about: string; also: string }[] };
+export type Entry = { group: "Conversations" | "News" | "Articles" | "Tools" | "Research" | "Learn" | "Funds"; title: string; href: string; note?: string; words?: string; covers?: { about: string; also: string }[] };
 export type Found = Entry & { why?: string };
 
 export const PAGES: Entry[] = ([
@@ -41,6 +41,7 @@ export const PAGES: Entry[] = ([
   ["Learn", "Understanding your mutual funds", "understanding-mutual-funds.html", "sebi categories benchmark mutual fund"],
   ["Learn", "Ways to invest in equity", "ways-to-invest-in-equity.html", "shares ipo pms aif esop unlisted global investing"],
   ["Learn", "Multi cap or flexi cap?", "multicap-vs-flexicap.html", "multicap flexicap mutual fund"],
+  ["News", "Mutual fund news", "news.html", "latest news today update sebi amfi rule change distributor amc"],
   ["Articles", "All articles", "articles.html", "articles essays writing notes"],
 ] as const).map(([group, title, href, words]) => ({ group, title, href, words }));
 
@@ -59,7 +60,7 @@ export function score(query: string, text: string) {
   return total;
 }
 
-const LIMIT = { Conversations: 5, Articles: 3, Tools: 3, Research: 3, Learn: 3, Funds: 4 };
+const LIMIT = { Conversations: 5, News: 3, Articles: 3, Tools: 3, Research: 3, Learn: 3, Funds: 4 };
 
 /** How well one entry answers. What its title says counts for more than what it covers further in. */
 function rate(query: string, e: Entry): { s: number; why?: string } {

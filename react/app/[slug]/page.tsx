@@ -5,16 +5,21 @@ import { EpisodeCard, facts, Portrait } from "@/components/library/cards";
 import { Player } from "@/components/library/player";
 import { ShareButton } from "@/components/library/share-button";
 import { Newsletter } from "@/components/newsletter";
+import { StoryPage } from "@/components/news/story-page";
 import { TintPage } from "@/components/research";
 import { type Article, articleCards, articles, cards, episode, episodeHead, profiles } from "@/lib/library";
 import { guestHref } from "@/lib/library-text";
+import { shareImage, stories, type Story, storyCard, storyHref } from "@/lib/news";
+import { NEWS_DISCLAIMER } from "@/lib/news-text";
 
 const SITE = "https://thisorthatshow.in";
 
 export const dynamicParams = false;
-export const generateStaticParams = () => cards().filter((e) => /^ep-.*\.html$/.test(e.href)).map((e) => e.href).concat(articles().map((a) => a.href)).map((href) => ({ slug: href.replace(/\.html$/, "") }));
+export const generateStaticParams = () => cards().filter((e) => /^ep-.*\.html$/.test(e.href)).map((e) => e.href).concat(articles().map((a) => a.href), stories().map((s) => storyHref(s.slug))).map((href) => ({ slug: href.replace(/\.html$/, "") }));
 
 const article = (slug: string) => articles().find((a) => a.href === `${slug}.html`);
+
+const story = (slug: string) => stories().find((s) => storyHref(s.slug) === `${slug}.html`);
 
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -25,6 +30,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title, description, alternates: { canonical: url },
       openGraph: { title: a.title, description, url, siteName: "This or That with Bhartendra", type: "article", publishedTime: a.date, authors: a.author, images },
       twitter: { card: "summary_large_image", title: a.title, description, images },
+    };
+  }
+  const s = story(slug);
+  if (s) {
+    const { title, description } = s.search, images = shareImage(s.slug);
+    return {
+      title, description, alternates: { canonical: url, types: { "application/rss+xml": "/news-feed.xml" } },
+      robots: { index: true, follow: true, "max-image-preview": "large" },
+      openGraph: { title: s.title, description, url, siteName: "This or That with Bhartendra", type: "article", publishedTime: s.published, modifiedTime: s.updated ?? s.published, images },
+      twitter: { card: "summary_large_image", title: s.title, description, images },
     };
   }
   const { title, description, image } = episodeHead(slug);
@@ -38,6 +53,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const { slug } = await params, a = article(slug);
   if (a) return <ArticleRoute a={a} slug={slug} />;
+  const s = story(slug);
+  if (s) return <StoryRoute s={s} />;
   const e = episode(slug), written = articleCards().filter((x) => x.episode === e.n);
   const guest = e.solo ? null : profiles().find((p) => p.name === e.guest);
   return (
@@ -109,6 +126,18 @@ function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <ArticlePage a={a} next={next} tool={a.href === "article-write-down-why-you-bought-it.html" ? { lead: "Write yours here", href: "why-i-bought-it.html", name: "Why did I buy this?", what: "One line for each fund and share you own. Nothing you type is sent to us." } : a.from ? episode(a.from.href.replace(/\.html$/, "")).tool : null} />
       <Newsletter page={slug} />
+    </TintPage>
+  );
+}
+
+function StoryRoute({ s }: { s: Story }) {
+  const rest = stories().filter((x) => x.slug !== s.slug), next = [...rest.filter((x) => x.audience === s.audience), ...rest.filter((x) => x.audience !== s.audience)].slice(0, 3).map(storyCard), href = storyHref(s.slug);
+  const org = { "@type": "Organization", "@id": `${SITE}/#org`, name: "This or That with Bhartendra", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/logo.png` } };
+  const schema = { "@context": "https://schema.org", "@type": "NewsArticle", headline: s.title, description: s.search.description, datePublished: s.published, dateModified: s.updated ?? s.published, author: { "@type": "Organization", name: "This or That news desk", url: `${SITE}/about.html` }, publisher: org, image: `${SITE}${shareImage(s.slug)}`, mainEntityOfPage: `${SITE}/${href}`, citation: s.sources.map((x) => x.url) };
+  return (
+    <TintPage area="research" file="news.html" trail={[["News", "news.html"], [s.title, href]]} disclaimer={NEWS_DISCLAIMER}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
+      <StoryPage s={s} next={next} />
     </TintPage>
   );
 }

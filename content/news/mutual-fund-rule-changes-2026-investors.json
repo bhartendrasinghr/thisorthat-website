@@ -1,0 +1,212 @@
+{
+  "slug": "mutual-fund-rule-changes-2026-investors",
+  "title": "Six mutual fund rules that changed in 2026, and what each one means for you",
+  "summary": "Lower cost limits, direct plans shown first, a lock for your folio, and a correction to something many people heard about children's and retirement funds.",
+  "audience": "investors",
+  "published": "2027-01-01T02:55:00+05:30",
+  "points": [
+    "The cost limits for funds came down from 1 April 2026.",
+    "AMC websites and apps show the direct plan first since 1 November 2026.",
+    "Children's and retirement funds were not simply scrapped. Fund houses may keep them, with limits."
+  ],
+  "body": [
+    "SEBI rewrote much of the mutual fund rulebook in 2026. Most of it happened in circulars that few investors read. Here are the six changes that touch an ordinary investor.",
+    "{figure:1}",
+    "## 1. Lower limits on what a fund can charge",
+    "The SEBI (Mutual Funds) Regulations, 2026 took effect on 1 April. The limit is now called the base expense ratio. For an open-ended equity fund it is 2.10% a year on the first ₹500 crore. It was 2.25% before.",
+    "{figure:2}",
+    "Government charges such as GST are now shown separately, outside that limit. So when you compare a fund's cost with last year's, check that both figures include the same things.",
+    "## 2. Fund names have to match what is inside",
+    "Value, contra, dividend yield and focused funds must now hold at least 80% in shares, up from 65%. If a fund house runs both a value fund and a contra fund, no more than half of the two portfolios can be the same. Fund houses also have to publish how much their schemes overlap, every month.",
+    "A fund's name can no longer stress returns either.",
+    "## 3. Life cycle funds are a new category",
+    "A life cycle fund has an end date. It starts with more in shares and moves towards debt as the date gets closer. Leaving early costs 3% in the first year, 2% in the second and 1% in the third.",
+    "{figure:3}",
+    "## 4. Children's and retirement funds can stay",
+    "In February, SEBI's circular said these funds would stop. Many year-end round-ups still say so. But the master circular of 20 March let fund houses keep them, with limits on which life cycle funds they can offer alongside.",
+    "{figure:4}",
+    "If you hold one of these funds, your fund house decides whether it continues or merges into another fund. Ask it which one it has chosen.",
+    "## 5. You can lock your folio",
+    "Since 30 April you can lock your folio through MF Central. While it is locked, new withdrawals and switches are blocked. SIPs that are already running carry on. You need a completed KYC, and your own mobile number and email on record.",
+    "## 6. Direct plans come first on AMC platforms",
+    "Since 1 November, the direct plan is the default on a fund house's own website and app. Regular plans are still there, and their higher cost has to be shown.",
+    "This doesn't apply to other apps and platforms, and it doesn't convert what you already own. Moving from a regular plan to a direct one counts as selling and buying again, so tax and exit load can apply.",
+    "## What you can check today",
+    "- Whether your plan is direct or regular. Your account statement says so.\n- Whether the mobile number and email on your folio are yours, and not an agent's.\n- If you hold a children's or retirement fund, whether your fund house is keeping it or merging it."
+  ],
+  "figures": [
+    {
+      "type": "timeline",
+      "title": "When each change arrived",
+      "rows": [
+        [
+          "26 February",
+          "New fund categories and overlap limits"
+        ],
+        [
+          "20 March",
+          "Children's and retirement funds allowed to stay"
+        ],
+        [
+          "1 April",
+          "New cost limits begin"
+        ],
+        [
+          "30 April",
+          "Folio lock opens on MF Central"
+        ],
+        [
+          "1 November",
+          "Direct plan shown first on AMC sites and apps"
+        ]
+      ]
+    },
+    {
+      "type": "change",
+      "title": "The most an equity fund can charge",
+      "head": [
+        "Before",
+        "From 1 April 2026"
+      ],
+      "rows": [
+        {
+          "icon": "percent",
+          "k": "A year, on the first ₹500 crore",
+          "was": "2.25%, taxes included",
+          "now": "2.10%, taxes extra"
+        }
+      ],
+      "note": "The two limits don't cover the same things, so the saving isn't simply 0.15%. Source: SEBI, 17 December 2025."
+    },
+    {
+      "type": "ranges",
+      "title": "How a 30-year life cycle fund moves out of shares",
+      "unit": "%",
+      "max": 100,
+      "rows": [
+        {
+          "k": "15 to 30 years left",
+          "from": 65,
+          "to": 95
+        },
+        {
+          "k": "10 to 15 years",
+          "from": 65,
+          "to": 80
+        },
+        {
+          "k": "5 to 10 years",
+          "from": 50,
+          "to": 65
+        },
+        {
+          "k": "3 to 5 years",
+          "from": 35,
+          "to": 50
+        },
+        {
+          "k": "1 to 3 years",
+          "from": 20,
+          "to": 35
+        },
+        {
+          "k": "Under 1 year",
+          "from": 5,
+          "to": 20
+        }
+      ],
+      "note": "Share of the fund that can be in shares. In its last five years a fund may also hold extra shares for arbitrage. Source: SEBI circular, 26 February 2026."
+    },
+    {
+      "type": "table",
+      "title": "What a fund house can offer",
+      "head": [
+        "If it keeps",
+        "Life cycle funds it can't launch"
+      ],
+      "rows": [
+        [
+          "A children's fund",
+          "20-year"
+        ],
+        [
+          "A retirement fund",
+          "30-year"
+        ],
+        [
+          "Both",
+          "20-year and 30-year"
+        ],
+        [
+          "Neither",
+          "No limit, all six lengths"
+        ]
+      ],
+      "note": "From SEBI's master circular of 20 March 2026."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SEBI (Mutual Funds) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1783933012694.pdf",
+      "kind": "official"
+    },
+    {
+      "name": "SEBI board decisions, with the old and new cost limits",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765977060104.pdf",
+      "kind": "official",
+      "date": "2025-12-17"
+    },
+    {
+      "name": "SEBI circular on fund categories",
+      "url": "https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html",
+      "kind": "official",
+      "date": "2026-02-26"
+    },
+    {
+      "name": "SEBI circular on the folio lock",
+      "url": "https://www.sebi.gov.in/legal/circulars/mar-2026/introduction-of-voluntary-lock-in-debit-freeze-facility-to-mutual-fund-folios_100159.html",
+      "kind": "official",
+      "date": "2026-03-06"
+    },
+    {
+      "name": "Explainer on the 20 March rule for children's and retirement funds",
+      "url": "https://www.angelone.in/news/mutual-funds/sebi-to-allow-mutual-funds-to-continue-retirement-and-children-s-schemes-with-limits",
+      "kind": "press",
+      "date": "2026-03-26"
+    },
+    {
+      "name": "HDFC Mutual Fund on how the folio lock works",
+      "url": "https://www.hdfcfund.com/learn/blog/what-mutual-fund-debit-freeze-sebis-new-security-feature-explained",
+      "kind": "press"
+    },
+    {
+      "name": "Explainer on direct plans becoming the default",
+      "url": "https://www.businesstoday.in/mutual-funds/story/bt-explainer-mutual-fund-direct-plans-to-become-default-on-amc-apps-from-november-1-what-investors-need-to-know-564461-2026-10-29",
+      "kind": "press",
+      "date": "2026-10-29"
+    }
+  ],
+  "search": {
+    "title": "SEBI mutual fund rule changes in 2026, explained",
+    "description": "Six SEBI mutual fund changes from 2026 in plain English: cost limits, direct plans, folio lock, life cycle funds, and what happened to children's funds."
+  },
+  "next": {
+    "href": "understanding-mutual-funds.html",
+    "name": "Understanding your mutual funds",
+    "what": "Every SEBI category in plain English."
+  },
+  "cover": {
+    "type": "icons",
+    "tone": "tint",
+    "alt": "Six pictures for six rule changes: costs, fund names, life cycle funds, children's and retirement funds, the folio lock, and direct plans.",
+    "icons": [
+      "percent",
+      "tag",
+      "route",
+      "users",
+      "lock",
+      "phone"
+    ]
+  }
+}

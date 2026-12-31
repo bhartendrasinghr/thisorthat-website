@@ -1,0 +1,128 @@
+{
+  "slug": "franklin-templeton-sat-ruling-refund-december-2026",
+  "title": "Franklin Templeton won't have to refund ₹512 crore, tribunal rules",
+  "summary": "The appeals tribunal set aside the biggest part of SEBI's 2021 order over six closed debt funds. Investors in those funds had already been paid.",
+  "audience": "investors",
+  "published": "2027-01-01T02:54:00+05:30",
+  "points": [
+    "The tribunal, SAT, gave its ruling on 23 December 2026. One of the three members disagreed.",
+    "The refund order and the two-year ban on new debt funds are gone. The AMC's fine falls from ₹5 crore to ₹50 lakh.",
+    "Money already paid to investors in the six funds doesn't change."
+  ],
+  "body": [
+    "In April 2020, Franklin Templeton closed six debt funds overnight and froze its investors' money. More than six years later, the case over how those funds were run has a new ruling.",
+    "{figure:1}",
+    "## What the tribunal decided",
+    "SAT is the Securities Appellate Tribunal. It hears appeals against SEBI's orders.",
+    "In June 2021, SEBI had told the fund house to give back the fees it earned on the six funds between June 2018 and April 2020, with interest. With the interest, that came to about ₹512 crore. SAT has set this aside. It also lifted a two-year ban on launching new debt funds.",
+    "{figure:2}",
+    "SAT did not clear the fund house of everything. It partly upheld findings of lapses in how holdings were valued and checked, so a smaller fine stays. One of the three members, Justice P S Dinesh Kumar, disagreed with the majority, though all three agreed to lift the ban.",
+    "## What it means if you were in those funds",
+    "Your payout doesn't change. The six funds were wound down under the Supreme Court's watch, and the fund house says it has paid out ₹27,548 crore. By its count that is 109.25% of what the funds were worth on 23 April 2020, the day they closed.",
+    "That figure is for all six funds together, over several years. It doesn't mean each investor made 9%, or that the wait cost them nothing.",
+    "## What could happen next",
+    "SEBI can appeal to the Supreme Court. We found no announcement of an appeal as of 1 January 2027.",
+    "## What this case shows about debt funds",
+    "A debt fund lends money. If the borrowers are weaker, the interest is higher, but the loans are harder to sell in a crisis. In April 2020 too many people wanted their money at once and those loans could not be sold fast enough.",
+    "A fund's monthly portfolio lists who it has lent to and the credit rating of each one. It is published on the fund house's website, and it is the place to look if you want to know what a debt fund holds."
+  ],
+  "figures": [
+    {
+      "type": "timeline",
+      "title": "Six years, in order",
+      "rows": [
+        [
+          "April 2020",
+          "Six debt funds are closed and money is frozen"
+        ],
+        [
+          "June 2021",
+          "SEBI orders a refund of fees, a fine and a ban"
+        ],
+        [
+          "June 2021",
+          "SAT puts the order on hold while it hears the appeal"
+        ],
+        [
+          "December 2026",
+          "SAT sets aside the refund and the ban, and cuts the fine"
+        ]
+      ]
+    },
+    {
+      "type": "change",
+      "title": "SEBI's order, and what is left of it",
+      "head": [
+        "SEBI, 2021",
+        "Tribunal, 2026"
+      ],
+      "rows": [
+        {
+          "icon": "coins",
+          "k": "Refund of fees, with interest",
+          "was": "About ₹512 crore",
+          "now": "Set aside"
+        },
+        {
+          "icon": "gavel",
+          "k": "Fine on the fund house",
+          "was": "₹5 crore",
+          "now": "₹50 lakh"
+        },
+        {
+          "icon": "ban",
+          "k": "New debt funds",
+          "was": "Banned for two years",
+          "now": "No ban"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "The tribunal's order, 23 December 2026",
+      "url": "https://www.livelawbiz.com/pdf_upload/2026/12/24/franklin-templeton-asset-management--719151.pdf",
+      "kind": "official"
+    },
+    {
+      "name": "SEBI's order of June 2021",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2021/1623071597911.pdf",
+      "kind": "official"
+    },
+    {
+      "name": "Law report on how each member of the tribunal ruled",
+      "url": "https://www.livelawbiz.com/securities-law/sat/securities-appellate-tribunal-partly-allows-franklin-templeton-appeals-sets-aside-two-year-bank-launching-new-debt-schemes-563959",
+      "kind": "press",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Report with the fund house's payout figures",
+      "url": "https://rmaindia.org/sat-sets-aside-sebis-%E2%82%B9452-crore-refund-order-against-franklin-templeton/",
+      "kind": "press"
+    },
+    {
+      "name": "Report on the tribunal's 2021 stay",
+      "url": "https://www.businesstoday.in/amp/latest/corporate/story/sat-stays-sebi-order-franklin-templeton-gets-interim-relief-299884-2021-06-28",
+      "kind": "press",
+      "date": "2021-06-28"
+    }
+  ],
+  "search": {
+    "title": "Franklin Templeton SAT ruling: what it means for investors",
+    "description": "SAT has set aside SEBI's ₹512 crore refund order against Franklin Templeton. What changed, what stays, and why investors' payouts are not affected."
+  },
+  "next": {
+    "href": "understanding-mutual-funds.html",
+    "name": "Understanding your mutual funds",
+    "what": "What each type of debt fund lends to, in plain English."
+  },
+  "cover": {
+    "type": "change",
+    "tone": "ink",
+    "alt": "The refund of ₹512 crore is crossed out and is now zero.",
+    "icon": "scale",
+    "was": "₹512 crore",
+    "now": "₹0",
+    "what": "to be refunded"
+  }
+}

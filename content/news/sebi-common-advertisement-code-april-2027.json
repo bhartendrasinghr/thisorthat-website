@@ -1,0 +1,181 @@
+{
+  "slug": "sebi-common-advertisement-code-april-2027",
+  "title": "One ad rulebook for advisers, brokers and fund houses starts on 8 April",
+  "summary": "Most ads will no longer need approval before they go out. They will have to be reported within three working days. Fund houses start reporting theirs too.",
+  "audience": "industry",
+  "published": "2027-01-01T02:53:00+05:30",
+  "cover": {
+    "type": "gather",
+    "tone": "blue",
+    "alt": "Seven kinds of SEBI-regulated firms, all joined to one ad code.",
+    "icons": [
+      "building",
+      "person",
+      "chart",
+      "wallet",
+      "landmark",
+      "coins",
+      "file"
+    ],
+    "big": "1",
+    "small": "ad code for seven kinds of firms"
+  },
+  "points": [
+    "The Common Advertisement Code starts on 8 April 2027.",
+    "Advisers, research analysts and brokers move from asking first to reporting after.",
+    "An ad with a celebrity still needs approval before it runs."
+  ],
+  "body": [
+    "Until now, each kind of SEBI-regulated firm has followed its own advertising rules. From 8 April 2027 they share one set, called the Common Advertisement Code. SEBI's circular of 18 December 2026 explains how it will work day to day.",
+    "It covers investment advisers, research analysts, stock brokers, portfolio managers, depository participants, online bond platforms, and mutual funds with their AMCs.",
+    "## What changes for you",
+    "{figure:1}",
+    "## How an ad will move",
+    "Each kind of firm reports to its supervisory body. For fund houses that is AMFI.",
+    "{figure:2}",
+    "A working day here means a day the stock exchanges are open.",
+    "Celebrities can speak for the firm or the brand. They may name a product, but can't make a claim about it. The code counts online creators above a set follower number as celebrities. Founders and senior staff in their own firm's ads are not counted.",
+    "## What an ad can't have",
+    "{figure:3}",
+    "Every ad also needs a line saying that SEBI registration and NISM certification don't guarantee performance or returns. The text has to be at least size 10, and a video has to say its warning aloud.",
+    "## Is your educational post an ad?",
+    "Educational content is outside the code if its branding is minimal and it doesn't ask people to buy or sign up. Once it promotes a product or invites business, it is an ad.",
+    "## What is still not clear",
+    "The circular doesn't mention mutual fund distributors. SEBI's September board paper said AMFI would set separate standards for them. We haven't found those yet.",
+    "It also doesn't say what happens to ads already running on 8 April.",
+    "## Before 8 April",
+    "- List the ads, videos and pinned posts that will still be up on that date.\n- Look for client testimonials and return claims in them.\n- Find out who will report new ads within three working days, and where."
+  ],
+  "figures": [
+    {
+      "type": "change",
+      "title": "Before and after 8 April 2027",
+      "head": [
+        "Until now",
+        "From 8 April"
+      ],
+      "rows": [
+        {
+          "icon": "person",
+          "k": "Investment advisers and research analysts",
+          "was": "Approval before every ad",
+          "now": "Report within 3 working days"
+        },
+        {
+          "icon": "chart",
+          "k": "Stock brokers and online bond platforms",
+          "was": "Approval before every ad",
+          "now": "Report within 3 working days"
+        },
+        {
+          "icon": "building",
+          "k": "Mutual funds and AMCs",
+          "was": "No reporting",
+          "now": "Report to AMFI within 3 working days"
+        }
+      ],
+      "note": "For ads without a celebrity. Source: SEBI board paper, September 2026, and circular of 18 December 2026."
+    },
+    {
+      "type": "paths",
+      "title": "Two routes for an ad",
+      "rows": [
+        {
+          "name": "Without a celebrity",
+          "steps": [
+            {
+              "icon": "megaphone",
+              "k": "It goes out",
+              "t": "No approval needed first"
+            },
+            {
+              "icon": "send",
+              "k": "You report it",
+              "t": "Within 3 working days"
+            },
+            {
+              "icon": "check",
+              "k": "They review it",
+              "t": "Within 4 working days"
+            }
+          ]
+        },
+        {
+          "name": "With a celebrity",
+          "steps": [
+            {
+              "icon": "send",
+              "k": "You ask first",
+              "t": "Send it for approval"
+            },
+            {
+              "icon": "check",
+              "k": "They decide",
+              "t": "Within 4 working days"
+            },
+            {
+              "icon": "star",
+              "k": "It goes out",
+              "t": "Only after approval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Not allowed in any ad",
+      "rows": [
+        {
+          "icon": "quote",
+          "k": "Testimonials",
+          "t": "No client praise, even if it is real."
+        },
+        {
+          "icon": "percent",
+          "k": "Promised returns",
+          "t": "Nothing guaranteed or risk-free, and no loose “high returns”."
+        },
+        {
+          "icon": "gift",
+          "k": "Rewards",
+          "t": "No vouchers for investing, trading or downloading an app."
+        },
+        {
+          "icon": "star",
+          "k": "Unverified ratings",
+          "t": "Only ratings from the SEBI-recognised agency, PaRRVA."
+        }
+      ],
+      "note": "Online bond platforms have an exception for fixed returns."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SEBI circular on the Common Advertisement Code",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf",
+      "kind": "official",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "SEBI (Intermediaries) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-intermediaries-second-amendment-regulations-2026_105152.html",
+      "kind": "official",
+      "date": "2026-10-08"
+    },
+    {
+      "name": "SEBI board paper on the code, September 2026",
+      "url": "https://www.sebi.gov.in/sebi_data/meetingfiles/sep-2026/1790747052409_1.pdf",
+      "kind": "official"
+    }
+  ],
+  "search": {
+    "title": "SEBI Common Advertisement Code from April 2027",
+    "description": "SEBI's Common Advertisement Code starts on 8 April 2027. What changes for RIAs, research analysts, brokers and AMCs, and what an ad can't have."
+  },
+  "next": {
+    "href": "mf-pulse.html",
+    "name": "Mutual Fund Industry Pulse",
+    "what": "Assets, flows and SIP numbers for the industry, month by month."
+  }
+}

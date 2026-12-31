@@ -37,7 +37,7 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Each area has one soft tint, used at the top of its pages (fading to white) and for its band on the homepage: Funds, Tools and general pages `#E6EFFD`, Research `#E2F3E9`, Conversations `#FFF0C2`, Learn `#FDEAE3`. Set by `data-area` on the header (build/chrome.py). Don't use a tint outside its area.
 - The homepage calculator's answer is a solid this-blue panel with a marigold growth area.
 - This-blue marks actions, links, the current choice and the main line on a chart. One solid blue button per view.
-- Marigold is rare: the logo, the "today" dot and the calculator's growth area on charts, and one closing panel on the homepage. Never white text on it.
+- Marigold is rare: the logo, the "today" dot and the calculator's growth area on charts, one closing panel on the homepage, and news covers. Never white text on it.
 - Answer panels on tool pages are ink, whatever the verdict. The words carry the verdict.
 - A panel has a hairline edge or a tint, not a coloured border, a shadow or a blur. Radii: controls 10px, panels 16px.
 - No small label above a heading on new pages, no pills as decoration, no emoji as icons, no pulsing dots.
@@ -64,6 +64,14 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Always circular crop in nav (40px) and footer (40px)
 - Clear space: 1× the cap-height of "T" on every side
 - Never on blue or red — strokes disappear
+
+## News (news.html, news-SLUG.html)
+- One JSON file per story in `content/news/`, shape and checks in `react/lib/news.ts`. A story that fails its checks is left out of the build and named in the log. How to research and write one: `NEWS-SOP.md`.
+- Three stories for investors to one for the industry, counted over the last 20 (`node --experimental-strip-types lib/news-check.ts` inside `react/`).
+- Write from the original document where there is one, in our own words, with every source linked. Never rewrite another site's article. No story is better than a thin one.
+- USER RULE (1 Jan 2027): never name another news site, in a story or in its list of sources. Trace each fact to a document (SEBI, AMFI, a court, a fund house). If only one news site has it, wait. `NEWS_SITES` in `react/lib/news-text.ts` holds back a story that names one.
+- USER RULE (1 Jan 2027): stories are visual. Each has a cover drawn from its own facts (`react/components/news/cover.tsx`) and two or more figures (`figure.tsx`). Marigold is allowed on covers. `build/news_covers.cjs` saves each cover to `news-img/` as the share image.
+- The news sitemap, the RSS feed and the main sitemap's dates come from `build/news_feeds.py`.
 
 ## Search titles for articles
 `content/article-search.json` holds one search title (60 characters or fewer, the words people type) and one description (90 to 160 characters, what the article answers) per article slug. The headline on the page stays as written. Add an entry with every new article; without one, the page falls back to its headline and opening line. The SEBI rules below apply to these lines too.

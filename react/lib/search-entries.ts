@@ -1,4 +1,5 @@
 import { articles, cards } from "./library";
+import { stories, storyHref } from "./news";
 import { siteData } from "./site";
 import { wordsFor } from "./search-words";
 import type { Entry } from "./site-search";
@@ -20,6 +21,7 @@ export function searchEntries(): Entry[] {
   for (const { q, v } of siteData<Quote[]>("ask-data.json")) said.set(v, `${said.get(v) ?? ""}\n${q}`);
   return [
     ...cards().map((e): Entry => ({ group: "Conversations", title: e.title, note: e.guest, href: e.href, words: e.cat, covers: wordsFor(e.title, notes(e.id), said.get(e.id) ?? "") })),
+    ...stories().map((s): Entry => ({ group: "News", title: s.title, note: s.summary, href: storyHref(s.slug) })),
     ...articles().map((a): Entry => ({ group: "Articles", title: a.title, note: a.guest && `From the conversation with ${a.guest}`, href: a.href, words: topic(a.topic).label, covers: wordsFor(a.title, plain(a.body)) })),
   ];
 }
