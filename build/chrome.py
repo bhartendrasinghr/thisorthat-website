@@ -16,6 +16,7 @@ SECTIONS = [
     ('Funds', 'funds.html', r'^(funds|category-compass)\.html$'),
     ('Tools', 'calculators.html', r'^(calculators|calc-.*|asset-allocator)\.html$'),
     ('Research', 'index.html#research', r'^(market-pulse|mf-pulse|ipo-checker|ipo-tracker|feed)\.html$'),
+    ('News', 'news.html', r'^(news|news-.*)\.html$'),
     ('Podcast', 'episodes.html', r'^(episodes|ask|episode-detail|ep-.*|guests|guest-detail|quiet-army)\.html$'),
     ('Articles', 'articles.html', r'^(articles|article-.*)\.html$'),
     ('Learn', 'index.html#learn', r'^(asset-classes|understanding-mutual-funds|ways-to-invest-in-equity|wealth-levers|multicap-vs-flexicap)\.html$'),
@@ -29,7 +30,7 @@ def header(name):
     for t, h, rx in SECTIONS:
         cur = ' aria-current="page"' if re.match(rx, name) else ''
         if cur:
-            area = {'Articles': 'learn', 'Podcast': 'conversations'}.get(t, t.lower())   # site-body.css gives each area its own tint
+            area = {'Articles': 'learn', 'Podcast': 'conversations', 'News': 'research'}.get(t, t.lower())   # site-body.css gives each area its own tint
         links.append(f'<a href="{h}"{cur}>{t}</a>')
     cur_g = ' aria-current="page"' if name == 'be-a-guest.html' else ''
     cur_h = ' aria-current="page"' if name == 'money-person.html' else ''
@@ -51,7 +52,7 @@ FOOTER = '''<footer class="tc-foot">
         <p class="tc-about">A podcast and website that explains money to Indian investors, with free tools and fund data.</p>
       </div>
       <div><h3>Explore</h3><ul>
-        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Podcast</a></li><li><a href="articles.html">Articles</a></li><li><a href="ask.html">What’s your money worry?</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-dates.html">Money dates</a></li><li><a href="family-money-list.html">Family money list</a></li><li><a href="money-person.html">Meet a distributor</a></li>
+        <li><a href="funds.html">Funds</a></li><li><a href="episodes.html">Podcast</a></li><li><a href="news.html">News</a></li><li><a href="articles.html">Articles</a></li><li><a href="ask.html">What’s your money worry?</a></li><li><a href="guests.html">Guests</a></li><li><a href="calculators.html">Tools</a></li><li><a href="money-dates.html">Money dates</a></li><li><a href="family-money-list.html">Family money list</a></li><li><a href="money-person.html">Meet a distributor</a></li>
       </ul></div>
       <div><h3>Research</h3><ul>
         <li><a href="market-pulse.html">Market Pulse</a></li><li><a href="mf-pulse.html">Industry Pulse</a></li><li><a href="ipo-checker.html">IPO study</a></li>

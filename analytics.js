@@ -306,6 +306,10 @@
       track('guest_click', { guest: clip(el.textContent), region: reg });
       return;
     }
+    if (/^news-/.test(path)) {
+      track('news_click', { story: clip(path), region: reg });
+      return;
+    }
     if (/^article/.test(path)) {
       track('article_click', { article: clip(path), region: reg });
       return;

@@ -17,6 +17,8 @@
 .tc-find svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round}
 .tc-burger{display:none;margin-left:auto;background:none;border:1px solid #85827A;border-radius:10px;min-height:40px;padding:0 12px;font:600 15px "Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;color:#1A1813;cursor:pointer}
 .tc-top :focus-visible,.tc-foot :focus-visible{outline:3px solid #0249B1;outline-offset:3px;border-radius:6px}
+/* Seven links and two buttons need a little less room each on a small laptop. */
+@media (min-width:1101px) and (max-width:1200px){.tc-menu{gap:2px;margin-left:8px}.tc-menu a{padding:8px 9px}}
 @media (max-width:1100px){
   .tc-menu{display:none;margin-left:0;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#FFFFFF;border-bottom:1px solid #E5E4E0;padding:8px 24px 16px}
   .tc-menu.open{display:flex}

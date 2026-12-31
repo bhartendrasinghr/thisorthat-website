@@ -225,6 +225,16 @@
       "permanent": false
     },
     {
+      "source": "/news-:slug([^.]+)",
+      "destination": "/news-:slug.html",
+      "permanent": false
+    },
+    {
+      "source": "/news",
+      "destination": "/news.html",
+      "permanent": false
+    },
+    {
       "source": "/articles",
       "destination": "/articles.html",
       "permanent": false

@@ -1,0 +1,89 @@
+{
+  "slug": "mfd-gst-brokerage-paid-together-february-2027",
+  "title": "Distributors to get GST along with brokerage from February",
+  "summary": "GST-registered mutual fund distributors now wait two to three weeks for the tax part of their commission. A new monthly calendar is meant to end that.",
+  "audience": "industry",
+  "published": "2027-01-01T02:00:00+05:30",
+  "points": [
+    "Brokerage and GST are to be credited together, around the 7th or 8th of the month.",
+    "You will have to upload your GST invoice by the 7th.",
+    "Distributors without GST registration are not affected."
+  ],
+  "body": [
+    "If you are a mutual fund distributor registered for GST, you are paid twice each month: brokerage first, and the GST on it later. From February 2027 the two are to arrive together, Cafemutual reported on 29 December, citing AMFI's communication to the industry.",
+    "{figure:1}",
+    "## Why the wait matters",
+    "Today brokerage arrives around the 5th and the GST part 15 to 20 days later. For a small firm that is a cash flow problem every month. The brokerage itself will come two or three days later than it does now, but the whole amount will come at once.",
+    "## What you will need to do",
+    "{figure:2}",
+    "- Check that each AMC has your correct GST number.\n- Look for the invoice by the 5th.\n- Approve and upload it with an OTP by the 7th. Keep the registered mobile number with someone who is available that week.",
+    "The report doesn't say what happens if you miss the 7th. Ask your AMCs before the first cycle.",
+    "## What is still not certain",
+    "The start month has already moved once. Nippon India Mutual Fund first told its distributors January, and then February. We have not seen a public AMFI notice, so this story rests on trade press reports. We will update it when a notice is out."
+  ],
+  "figures": [
+    {
+      "type": "table",
+      "title": "When the money arrives",
+      "head": [
+        "Payment",
+        "Now",
+        "From February"
+      ],
+      "rows": [
+        [
+          "Brokerage",
+          "Around the 5th",
+          "7th or 8th"
+        ],
+        [
+          "GST on it",
+          "15 to 20 days later",
+          "7th or 8th"
+        ]
+      ],
+      "note": "As reported by Cafemutual. Dates are approximate."
+    },
+    {
+      "type": "timeline",
+      "title": "The new month, step by step",
+      "rows": [
+        [
+          "By the 5th",
+          "The AMC prepares your brokerage invoice"
+        ],
+        [
+          "By the 7th",
+          "You upload the GST invoice, using an OTP"
+        ],
+        [
+          "7th or 8th",
+          "Brokerage and GST are credited together"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cafemutual on the new calendar",
+      "url": "https://cafemutual.com/news/industry/39704-happy-new-year-from-amfi-mfds-to-receive-gst-along-with-brokerage-from-february",
+      "kind": "press",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Cafemutual on Nippon India's notice",
+      "url": "https://cafemutual.com/news/industry/39664-nippon-india-mf-to-pay-gst-along-with-brokerage-from-january",
+      "kind": "press",
+      "date": "2026-12-24"
+    }
+  ],
+  "search": {
+    "title": "MFD brokerage and GST together from February 2027",
+    "description": "GST-registered mutual fund distributors are to get brokerage and GST together from February 2027. The new monthly dates, and what you need to do."
+  },
+  "next": {
+    "href": "mf-pulse.html",
+    "name": "Mutual Fund Industry Pulse",
+    "what": "Assets, flows and SIP numbers for the industry, month by month."
+  }
+}

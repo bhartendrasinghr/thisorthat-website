@@ -314,6 +314,10 @@ def build_sitemap():
                    for a in _json.loads(ARTICLES_OUT.read_text(encoding='utf-8')) if a.get('date')}
     except (OSError, ValueError):
         written = {}
+    import importlib.util as _ilu
+    _nspec = _ilu.spec_from_file_location('news_feeds', ROOT / 'build' / 'news_feeds.py')
+    _news = _ilu.module_from_spec(_nspec); _nspec.loader.exec_module(_news)
+    written.update(_news.write(site))
     def _entry(u):
         d = written.get(u.rsplit('/', 1)[-1])
         return f'  <url><loc>{u.replace("&", "&amp;")}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + '</url>'
@@ -323,7 +327,7 @@ def build_sitemap():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'{entries}\n</urlset>\n', encoding='utf-8')
     (ROOT / 'robots.txt').write_text(
-        f'User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {site}/sitemap.xml\n', encoding='utf-8')
+        f'User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {site}/sitemap.xml\nSitemap: {site}/news-sitemap.xml\n', encoding='utf-8')
     print(f'  Wrote sitemap.xml ({len(urls)} URLs) + robots.txt')
 
 def check_redirects():
@@ -379,6 +383,8 @@ ANALYTICS_TAG = r"""<!-- Google tag (gtag.js) -->
     /^(episodes|episode-detail)$/.test(p) ? 'episode_index' :
     p == 'guests' ? 'guest_index' :
     p == 'guest-detail' ? 'guest' :
+    p == 'news' ? 'news_index' :
+    /^news-/.test(p) ? 'news' :
     p == 'articles' ? 'article_index' :
     /^article-/.test(p) ? 'article' :
     /-pulse$/.test(p) ? 'pulse' :
@@ -983,6 +989,7 @@ NAV_ITEMS = [
     ('market-pulse.html', 'Pulse'),
     ('calculators.html',  'Plan'),
     ('funds.html',        'Funds'),
+    ('news.html',         'News'),
     ('articles.html',     'Articles'),
     ('about.html',        'About'),
 ]

@@ -53,7 +53,7 @@ python3 build.py || true
 # replace that page. The build happens in a temporary folder so its 600 MB of
 # packages never sit in the folder Vercel serves. If anything fails, the
 # plain-HTML pages stay. To add a page, add its name here.
-PAGES="index 404 ask money-dates family-money-list why-i-bought-it one-money-job-a-month check-before-you-send-money money-person quiet-army about be-a-guest terms privacy funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome calc-rentbuy calc-prepay calc-buckets calc-house-income hi-mutual-funds hi-family-money-list hi-house-income calc-rule72 calc-sip-reality calc-crore-ladder asset-allocator calc-mf-portfolio calc-plan calculators category-compass ipo-checker ipo-tracker market-pulse mf-pulse understanding-mutual-funds asset-classes ways-to-invest-in-equity wealth-levers multicap-vs-flexicap episodes guests guest-detail articles article-detail"
+PAGES="index 404 news ask money-dates family-money-list why-i-bought-it one-money-job-a-month check-before-you-send-money money-person quiet-army about be-a-guest terms privacy funds calc-sip calc-retirement calc-goal calc-crorepati calc-lifestyle calc-swp calc-dreamhome calc-rentbuy calc-prepay calc-buckets calc-house-income hi-mutual-funds hi-family-money-list hi-house-income calc-rule72 calc-sip-reality calc-crore-ladder asset-allocator calc-mf-portfolio calc-plan calculators category-compass ipo-checker ipo-tracker market-pulse mf-pulse understanding-mutual-funds asset-classes ways-to-invest-in-equity wealth-levers multicap-vs-flexicap episodes guests guest-detail articles article-detail"
 if [ -d react ]; then
   ROOT_DIR=$(pwd)
   REACT_TMP=$(mktemp -d)
@@ -69,6 +69,8 @@ if [ -d react ]; then
     cp "$REACT_TMP"/out/ep-*.html .
     # And one per article, from content/articles. They exist only now, so the sitemap is written again.
     cp "$REACT_TMP"/out/article-*.html .
+    # One per news story, from content/news.
+    cp "$REACT_TMP"/out/news-*.html . 2>/dev/null || true
     python3 -c "import build; build.build_sitemap()" || true
     echo "React pages built: $PAGES and $(ls "$REACT_TMP"/out/ep-*.html | wc -l) episodes"
   else

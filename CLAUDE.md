@@ -65,6 +65,12 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Clear space: 1× the cap-height of "T" on every side
 - Never on blue or red — strokes disappear
 
+## News (news.html, news-SLUG.html)
+- One JSON file per story in `content/news/`, shape and checks in `react/lib/news.ts`. A story that fails its checks is left out of the build and named in the log. How to research and write one: `NEWS-SOP.md`.
+- Three stories for investors to one for the industry, counted over the last 20 (`node --experimental-strip-types lib/news-check.ts` inside `react/`).
+- Write from the original document where there is one, in our own words, with every source linked. Never rewrite another site's article. No story is better than a thin one.
+- The news sitemap, the RSS feed and the main sitemap's dates come from `build/news_feeds.py`.
+
 ## Search titles for articles
 `content/article-search.json` holds one search title (60 characters or fewer, the words people type) and one description (90 to 160 characters, what the article answers) per article slug. The headline on the page stays as written. Add an entry with every new article; without one, the page falls back to its headline and opening line. The SEBI rules below apply to these lines too.
 
