@@ -445,6 +445,11 @@
       "permanent": false
     },
     {
+      "source": "/check-before-you-send-money",
+      "destination": "/check-before-you-send-money.html",
+      "permanent": false
+    },
+    {
       "source": "/one-money-job-a-month",
       "destination": "/one-money-job-a-month.html",
       "permanent": false
