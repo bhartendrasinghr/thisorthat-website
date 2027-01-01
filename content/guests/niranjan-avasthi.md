@@ -2,7 +2,7 @@
 name: "Niranjan Avasthi"
 slug: "niranjan-avasthi"
 category: "CBO"
-role: "Head of Product & Marketing, Edelweiss MF"
+role: "President, Edelweiss Mutual Fund"
 photo: ""
 linkedin: ""
 twitter: ""
@@ -11,7 +11,7 @@ featured: false
 quote: ""
 ---
 
-Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors.
+President of Edelweiss Mutual Fund. On the show with a foundational primer on mutual fund investing for first-time investors.
 
 ## In their own words
 
@@ -19,6 +19,6 @@ Head of Product at Edelweiss Mutual Fund. On the show with a foundational primer
 
 ## What they care about
 
-Niranjan Avasthi, Head of Product at Edelweiss Mutual Fund, is out to make fund investing feel less overwhelming. Faced with 36-plus categories, he hands listeners two plain frameworks: T.I.M.E. to choose your first funds, and F.I.T. to judge the fund house, team and track record instead of chasing whatever performed well recently.
+Niranjan Avasthi, President of Edelweiss Mutual Fund, is out to make fund investing feel less overwhelming. Faced with 36-plus categories, he hands listeners two plain frameworks: T.I.M.E. to choose your first funds, and F.I.T. to judge the fund house, team and track record instead of chasing whatever performed well recently.
 
 His recurring point is that behaviour beats performance: rolling returns tell a more honest story than cherry-picked point-to-point numbers, and knowing when to exit and staying steady matter more than owning the single best fund. The conversation also covers SIPs, NFOs, gold and thematic funds.

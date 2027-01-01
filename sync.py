@@ -152,7 +152,7 @@ GUEST_ROLES = {
     'Roopa Venkatkrishnan': 'Director, Sapient Wealth Advisors and Brokers Pvt Ltd',
     'Raghav Iyengar': 'CEO, 360 One AMC',
     'Mrin Agarwal': 'Founder, Finsafe',
-    'Niranjan Avasthi': 'Head of Product & Marketing, Edelweiss MF',
+    'Niranjan Avasthi': 'President, Edelweiss Mutual Fund',
     'Shaymali Basu': 'Financial Planner',
     'Anupam Tiwari': 'Head of Equities, Groww Mutual Fund',
     'Bhalchandra Joshi': 'Mutual Fund Veteran, COO The Wealth Company',
