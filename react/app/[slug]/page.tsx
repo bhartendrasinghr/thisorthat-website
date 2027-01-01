@@ -11,7 +11,6 @@ import { type Article, articleCards, articles, cards, episode, episodeHead, prof
 import { guestHref } from "@/lib/library-text";
 import { shareImage, stories, type Story, storyCard, storyHref } from "@/lib/news";
 import { NEWS_DISCLAIMER } from "@/lib/news-text";
-import { topic } from "@/lib/topics";
 
 const SITE = "https://thisorthatshow.in";
 
@@ -26,11 +25,10 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params, url = `/${slug}.html`, a = article(slug);
   if (a) {
-    const { title, description } = a.search, images = [{ url: a.image, alt: a.title, ...(a.image.startsWith("/article-img/") && { width: 1200, height: 675 }) }];
+    const { title, description } = a.search, images = a.from?.thumb ?? "/og-image.png";
     return {
-      title, description, alternates: { canonical: url }, authors: [{ name: a.author, url: `${SITE}/about.html` }],
-      robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-      openGraph: { title: a.title, description, url, siteName: "This or That with Bhartendra", locale: "en_IN", type: "article", publishedTime: a.date, modifiedTime: a.updated, section: topic(a.topic).label, authors: a.author, images },
+      title, description, alternates: { canonical: url },
+      openGraph: { title: a.title, description, url, siteName: "This or That with Bhartendra", type: "article", publishedTime: a.date, authors: a.author, images },
       twitter: { card: "summary_large_image", title: a.title, description, images },
     };
   }
@@ -122,7 +120,7 @@ export default async function Page({ params }: Props) {
 
 function ArticleRoute({ a, slug }: { a: Article; slug: string }) {
   const rest = articleCards().filter((x) => x.slug !== a.slug), next = [...rest.filter((x) => x.topic === a.topic), ...rest.filter((x) => x.topic !== a.topic)].slice(0, 3);
-  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.search.description, datePublished: a.date, dateModified: a.updated, inLanguage: "en-IN", articleSection: topic(a.topic).label, image: a.image.startsWith("/") ? `${SITE}${a.image}` : a.image, author: { "@type": "Person", name: a.author, url: `${SITE}/about.html` }, publisher: { "@type": "Organization", "@id": `${SITE}/#org`, name: "This or That with Bhartendra", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/logo.png` } }, mainEntityOfPage: `${SITE}/${a.href}`, ...(a.from && { isBasedOn: `${SITE}/${a.from.href}` }) };
+  const schema = { "@context": "https://schema.org", "@type": "Article", headline: a.title, description: a.search.description, datePublished: a.date, author: { "@type": "Person", name: a.author, url: `${SITE}/about.html` }, publisher: { "@type": "Organization", "@id": `${SITE}/#org`, name: "This or That with Bhartendra", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/logo.png` } }, mainEntityOfPage: `${SITE}/${a.href}`, ...(a.from && { image: a.from.thumb, isBasedOn: `${SITE}/${a.from.href}` }) };
   return (
     <TintPage area="learn" file="article-detail.html" trail={[["Articles", "articles.html"], [a.title, a.href]]} disclaimer="This article is for education only. It is the writer's view, not investment advice or a recommendation. Figures are illustrations, not promises. Mutual fund investments are subject to market risk; read all scheme related documents carefully. For a decision about your own money, speak to a SEBI registered investment adviser.">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />

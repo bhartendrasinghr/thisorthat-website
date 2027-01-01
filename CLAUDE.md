@@ -57,7 +57,7 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Naming: it's "Honest SIP" (renamed from "Brutal SIP" in the warm pass).
 - Explain, show the working, hand the reader the next question. We don't pick for them, promise returns, hedge endlessly, or shout in caps.
 
-**Articles:** `content/articles/*.md`, one page each (`article-SLUG.html`). `topic` is one of the seven in `react/lib/topics.ts`; `episode` links the article, its episode and its guest to each other. Everything after a `---` line is shown as "Sources and working". `build/import_articles.py FOLDER` brings in finished drafts. Previews also list the episodes whose article is still being written; the live site never does. Charts and tables for an article go in `content/article-figures.json` (the same shapes as news figures) and appear where the text says `{figure:1}`. `build/article_covers.cjs` makes the share picture in `article-img/`. After changing a published article, add `updated: YYYY-MM-DD` to its front matter.
+**Articles:** `content/articles/*.md`, one page each (`article-SLUG.html`). `topic` is one of the seven in `react/lib/topics.ts`; `episode` links the article, its episode and its guest to each other. Everything after a `---` line is shown as "Sources and working". `build/import_articles.py FOLDER` brings in finished drafts. Previews also list the episodes whose article is still being written; the live site never does.
 
 **Logo:**
 - `logo.png` — square mark for cover art / avatars / app icon
