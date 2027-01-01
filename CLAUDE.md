@@ -57,7 +57,9 @@ Static website for the "This or That with Bhartendra" Indian personal-finance po
 - Naming: it's "Honest SIP" (renamed from "Brutal SIP" in the warm pass).
 - Explain, show the working, hand the reader the next question. We don't pick for them, promise returns, hedge endlessly, or shout in caps.
 
-**Articles:** `content/articles/*.md`, one page each (`article-SLUG.html`). `topic` is one of the seven in `react/lib/topics.ts`; `episode` links the article, its episode and its guest to each other. Everything after a `---` line is shown as "Sources and working". `build/import_articles.py FOLDER` brings in finished drafts. Previews also list the episodes whose article is still being written; the live site never does.
+**Only public videos (Bhartendra, 1 January 2027):** no private, unlisted or scheduled YouTube video may appear anywhere on the site. `sync.py` rewrites `content/public-videos.json` from the channel's public page each day; run `python3 build/public_videos.py` before every merge. It names any page that uses a video not on that list.
+
+**Articles:** `content/articles/*.md`, one page each (`article-SLUG.html`). `topic` is one of the seven in `react/lib/topics.ts`; `episode` links the article, its episode and its guest to each other. An article that comes from a podcast always carries its `episode`, so that it ends with the link to the podcast, and it goes live only after that video is public on YouTube. Everything after a `---` line is shown as "Sources and working". `build/import_articles.py FOLDER` brings in finished drafts. Previews also list the episodes whose article is still being written; the live site never does.
 
 **Logo:**
 - `logo.png` — square mark for cover art / avatars / app icon

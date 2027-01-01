@@ -67,13 +67,13 @@ jobs:
 
       - name: Commit only if something actually changed
         run: |
-          if [ "${{ steps.diff.outputs.changed }}" != "yes" ]; then
-            echo "Episode list is identical. Only the timestamp moved, so nothing to commit."
+          if [ "${{ steps.diff.outputs.changed }}" != "yes" ] && git diff --quiet -- content/public-videos.json; then
+            echo "Episode and public video lists are identical. Only the timestamp moved, so nothing to commit."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add episodes.js content/episodes content/guests.json 2>/dev/null || git add episodes.js
+          git add episodes.js content/public-videos.json content/episodes content/guests.json 2>/dev/null || git add episodes.js content/public-videos.json
           git commit -m "Sync episodes from YouTube (${{ steps.diff.outputs.count }} total, ${{ steps.diff.outputs.new }} new)
 
           Automated. Pushing this triggers the Vercel deploy that serves it.
@@ -81,3 +81,9 @@ jobs:
           Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>"
           git push
           echo "Pushed. Vercel will redeploy."
+
+      # Only public YouTube videos may show on the site. If one is made private or
+      # unlisted, this fails and names the pages, so it can be taken off.
+      - name: Is every video on the site public?
+        if: always() && steps.sync.outcome == 'success'
+        run: python3 build/public_videos.py

@@ -45,6 +45,7 @@ export function ArticlePage({ a, next, tool }: { a: Article; next: ArticleCard[]
                   <span className="num mt-2 block text-[15px] text-muted-foreground">{facts(a.from)}</span>
                 </span>
               </a>
+              <a href={`https://www.youtube.com/watch?v=${a.from.id}`} target="_blank" rel="noopener" className="group flex min-h-16 items-center justify-between gap-4 border-t border-border px-6 py-3"><strong className="group-hover:text-primary">Watch the full conversation on YouTube</strong><ArrowRight aria-hidden className="size-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" /></a>
               {a.guest && <a href={guestHref(a.guest)} className="group flex min-h-16 items-center gap-4 border-t border-border px-6 py-3"><Portrait name={a.guest} photo={a.photo} className="size-11 text-base" /><span className="grow"><strong className="block group-hover:text-primary">{a.guest}</strong><span className="text-[15px] text-muted-foreground">About the guest</span></span><ArrowRight aria-hidden className="size-5 text-primary transition-transform group-hover:translate-x-1" /></a>}
             </aside>
           )}

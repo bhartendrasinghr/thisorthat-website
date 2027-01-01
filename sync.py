@@ -403,6 +403,12 @@ def main():
         # A broken scrape must never wipe the episode list on the live site.
         raise RuntimeError(f'Podcast playlist returned only {len(playlist)} videos; refusing to sync')
     print(f'  Podcast playlist has {len(playlist)} videos')
+    # Everything public on the channel. build/public_videos.py checks the whole site against it.
+    public = sorted({v['id'] for v in raw if v['id']})
+    if len(public) < 50:
+        raise RuntimeError(f'Channel page returned only {len(public)} public videos; refusing to sync')
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content', 'public-videos.json'), 'w') as f:
+        f.write(json.dumps(public, indent=0) + '\n')
     raw = [v for v in raw if v['id'] in playlist and v['id'] not in EXCLUDE_IDS]
     print(f'  Found {len(raw)} podcast episodes (only videos in the podcast playlist)')
 
