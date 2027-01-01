@@ -1,0 +1,30 @@
+{
+  "how-to-invest-in-2027": [
+    {"type": "bars", "title": "Money going into equity funds dropped in November", "rows": [
+      {"k": "August 2026", "v": 29329, "show": "₹29,329 crore", "quiet": true},
+      {"k": "September 2026", "v": 38307, "show": "₹38,307 crore", "quiet": true},
+      {"k": "October 2026", "v": 32994, "show": "₹32,994 crore", "quiet": true},
+      {"k": "November 2026", "v": 6929, "show": "₹6,929 crore"}
+    ], "note": "Source: AMFI. Money in, minus money taken out."},
+    {"type": "table", "title": "What each part is there to do", "head": ["Part of your money", "Its job", "Ask next December"], "rows": [
+      ["Indian equity", "Grow, over many years", "Do I still have those years?"],
+      ["Gold", "Soften the fall when equity drops", "Did it move differently from my equity?"],
+      ["Overseas equity", "Own what India's market doesn't have", "Is it still the share I chose?"],
+      ["Debt and deposits", "Be there for money you need soon", "Will it be there on the date?"]
+    ], "note": "An example of the idea, not a suggested mix."}
+  ],
+  "sif-who-is-it-for": [
+    {"type": "table", "title": "Is a SIF meant for you?", "head": ["It may suit you if", "Think again if"], "rows": [
+      ["Your main mutual fund portfolio is already in place", "You are still building that portfolio"],
+      ["₹10 lakh is a small part of what you have", "₹10 lakh is most of what you have"],
+      ["You can explain how it makes and loses money", "You can't, and nobody qualified has explained it"],
+      ["You can leave the money alone", "You might need it at short notice"],
+      ["You have a job for it that your funds can't do", "You were drawn by last year's return"]
+    ]},
+    {"type": "table", "title": "What happens when money leaves a SIF", "head": ["If this happens", "Then"], "rows": [
+      ["You want to withdraw", "You wait for the days the fund allows. It can also ask for up to 15 working days' notice."],
+      ["Your withdrawal takes you below ₹10 lakh", "Your units are frozen. You get 30 days to top up, or the rest is paid out to you."],
+      ["A market fall takes you below ₹10 lakh", "You can stay. After that, you can only withdraw all of it."]
+    ], "note": "Source: SEBI. Each fund sets its own days within these rules."}
+  ]
+}
