@@ -1,0 +1,18 @@
+{
+ "should-you-operate-on-your-own-money": [
+  {"type": "table", "title": "What you can hand over, and what you can't", "head": ["You can hand this over", "You keep this"], "rows": [["Comparing funds and doing the paperwork", "Knowing what the money is for"], ["Putting the mix together", "Knowing why each thing is in it"], ["Keeping track and sending reports", "Reading them, and asking about what you don't follow"], ["Suggesting a change", "Saying yes or no"]]},
+  {"type": "bars", "title": "What the regular plan cost in a year, on ₹10 lakh", "rows": [{"k": "A large, actively managed fund", "v": 6900, "show": "about ₹6,900"}, {"k": "A Nifty 50 index fund", "v": 900, "show": "about ₹900", "quiet": true}], "note": "Average over ten years to October 2026. Working is in the notes below."}
+ ],
+ "who-drew-your-money-map": [
+  {"type": "table", "title": "PPF, then and now", "head": ["A year", "1986 to 1999", "Now"], "rows": [["PPF paid", "12%", "7.1%"], ["Prices rose by", "9.2%", "4.7%"], ["You were ahead by", "about 2.5%", "about 2.3%"]], "note": "“Now” uses today’s rate and the average price rise from 2016 to 2025. Sources are in the notes below."},
+  {"type": "table", "title": "What stood behind each rule", "head": ["The rule", "What stood behind it", "Is it still there?"], "rows": [["Buy something in March", "A tax deduction", "Only if you choose the old tax system"], ["A steady job looks after old age", "A pension for life", "Rarely, in private jobs"], ["Study once, then work", "Skills that lasted a career", "Less and less"]]}
+ ],
+ "which-country-is-abroad": [
+  {"type": "bars", "title": "What $100 in Chinese shares became", "rows": [{"k": "End of 2016", "v": 100, "show": "$100", "quiet": true}, {"k": "End of 2017", "v": 151, "show": "$151"}, {"k": "End of 2020", "v": 185, "show": "$185"}, {"k": "End of 2022", "v": 109, "show": "$109"}, {"k": "End of 2025", "v": 141, "show": "$141"}], "note": "Source: MSCI China Index, without dividends. Past returns don’t guarantee future ones."},
+  {"type": "table", "title": "The exchange rate is part of your return", "head": ["The market there", "Its currency against the rupee", "What you get in rupees"], "rows": [["Up 10%", "Up 3%", "Up 13.3%"], ["Up 10%", "Down 8%", "Up 1.2%"], ["Flat", "Up 3%", "Up 3%"]], "note": "Invented figures, before costs and tax."}
+ ],
+ "one-bad-year-two-bad-numbers": [
+  {"type": "table", "title": "One index fund, on three dates", "head": ["On this date", "One-year return", "Three-year return, a year"], "rows": [["31 December 2019", "13.3%", "15.3%"], ["31 March 2020", "-25.4%", "-1.1%"], ["31 March 2021", "72.2%", "14.3%"]], "note": "Worked out from daily fund values. Past returns don’t guarantee future ones."},
+  {"type": "table", "title": "Three-year returns of the same fund, on every day", "head": ["Of 2,658 days", "Return, a year"], "rows": [["The highest", "32.1%"], ["The one in the middle", "13.1%"], ["The lowest", "-4.8%"]], "note": "January 2016 to October 2026."}
+ ]
+}

@@ -290,5 +290,9 @@
  "what-is-your-distributor-for": {
   "title": "What Does a Mutual Fund Distributor Do for You?",
   "description": "You can buy a fund on your phone in four minutes. What a distributor is paid for, what a survey of 678 of them says, and four questions to ask yourself."
- }
+ },
+ "should-you-operate-on-your-own-money": {"title": "DIY Investing or a Financial Adviser? How to Decide", "description": "Who should do the work, and how much should you understand? What you can hand to an adviser, what you can’t, and what the help costs in rupees."},
+ "who-drew-your-money-map": {"title": "Is Your Parents' Money Advice Still Right for You?", "description": "PPF paid 12 percent in 1990 and pays 7.1 percent now. Is the old advice still good? How to check the money rules your family gave you."},
+ "which-country-is-abroad": {"title": "International Investing From India: Three Things to Decide", "description": "Chinese shares rose 51 percent in 2017, yet $100 from 1992 was about $83 by 2025. Three things to decide before you invest outside India."},
+ "one-bad-year-two-bad-numbers": {"title": "Rolling Returns vs 3-Year Returns in Mutual Funds", "description": "An index fund’s three-year return went from 15.3 to -1.1 percent in three months. Why that happens, and how rolling returns help you judge a fund."}
 }

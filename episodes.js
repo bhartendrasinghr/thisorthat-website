@@ -7,7 +7,7 @@ window.EPISODES = [
     "n": 71,
     "id": "k8uS5Fp6HWU",
     "title": "Why Waiting for the Right Time Can Be Your Biggest Mistake | Capt. Raghu Raman",
-    "guest": "Capt. Raghu Raman",
+    "guest": "Captain Raghu Raman",
     "cat": "Behaviour",
     "views": null,
     "published": "2d ago",
@@ -868,21 +868,12 @@ window.GUESTS = [
     "bg": "bg-navy text-mustard"
   },
   {
-    "name": "Capt. Raghu Raman",
-    "role": "Guest expert",
-    "initials": "CR",
-    "eps": 1,
-    "ep_ids": [
-      71
-    ],
-    "bg": "bg-mustard text-navy-ink"
-  },
-  {
     "name": "Captain Raghu Raman",
     "role": "Guest expert",
     "initials": "CR",
-    "eps": 1,
+    "eps": 2,
     "ep_ids": [
+      71,
       70
     ],
     "bg": "bg-alert text-cream"

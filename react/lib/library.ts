@@ -1,7 +1,8 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { TOOLS, type Tool } from "@/components/calc/page";
 import { articleHref, bio, clock, isBlank, pageTitle, plainSlug, tidy, tidyMeta } from "./library-text";
+import type { Figure } from "./news";
 import { shows, siteData, type Show } from "./site";
 import { topicOf, type TopicKey } from "./topics";
 
@@ -68,7 +69,7 @@ export function profiles(): Profile[] {
 
 /** What a list needs. The words of the article stay on its own page. */
 export type ArticleCard = { title: string; slug: string; href: string; topic: TopicKey; date: string; minutes: number; excerpt: string; guest: string; photo: string; episode: number | null; episodeId: string };
-export type Article = ArticleCard & { author: string; subtitle: string; body: string; notes: string; heads: { id: string; text: string }[]; from: Card | null; search: { title: string; description: string } };
+export type Article = ArticleCard & { author: string; subtitle: string; body: string; notes: string; heads: { id: string; text: string }[]; from: Card | null; search: { title: string; description: string }; updated: string; figures: Figure[]; image: string };
 /** An episode whose article is still being written. Shown on previews only, never on the live site. */
 export type Coming = { n: number; guest: string; topic: TopicKey };
 
@@ -79,9 +80,12 @@ const teaser = (s: string, html: string) => (s.endsWith(":") ? `${s} ${html.matc
 /** The title and description search engines show, in the words people search. The headline on the page stays as written. */
 type Search = Record<string, { title: string; description: string }>;
 
+/** Where a picture from content/article-figures.json goes: {figure:1} on a line of its own. */
+export const FIGURE = /<p>\{figure:(\d+)\}<\/p>/g;
+
 export function articles(): Article[] {
-  type A = { title: string; slug: string; category?: string; topic?: string; episode?: number; date?: string; author?: string; read_minutes?: number; subtitle?: string; excerpt?: string; body_html: string; notes_html?: string };
-  const talks = cards(), people = profiles(), search = siteData<Search>("content/article-search.json");
+  type A = { title: string; slug: string; category?: string; topic?: string; episode?: number; date?: string; author?: string; read_minutes?: number; subtitle?: string; excerpt?: string; updated?: string; body_html: string; notes_html?: string };
+  const talks = cards(), people = profiles(), search = siteData<Search>("content/article-search.json"), figures = siteData<Record<string, Figure[]>>("content/article-figures.json");
   return siteData<A[]>("content/articles.json").map((a) => {
     const heads: Article["heads"] = [];
     const body = a.body_html.replace(/<p>\s*#{2,4}\s+([\s\S]*?)<\/p>/g, "<h2>$1</h2>").replace(/\s—\s/g, ", ").replace(/<h2>([\s\S]*?)<\/h2>/g, (_, h: string) => {
@@ -91,11 +95,15 @@ export function articles(): Article[] {
     });
     const from = a.episode ? talks.find((e) => e.n === Number(a.episode)) ?? null : null;
     if (a.episode && !from) throw new Error(`${a.slug}: there is no episode ${a.episode}`);
+    const drawn = figures[plainSlug(a.slug)] ?? [], placed = [...body.matchAll(FIGURE)].map((m) => +m[1]);
+    if (placed.length !== drawn.length || placed.some((n) => !drawn[n - 1])) throw new Error(`${a.slug}: each figure in article-figures.json must appear once, as {figure:1}`);
+    const own = `article-img/${plainSlug(a.slug)}.png`;
     const guest = from && !from.solo ? from.guest : "";
     return {
       title: a.title, slug: plainSlug(a.slug), href: articleHref(a.slug), topic: topicOf(a.topic, a.category ?? from?.cat ?? ""), date: a.date ?? "", author: (a.author ?? "Bhartendra Singh").replace(/ Rajawat$/, ""),
       minutes: a.read_minutes ?? 5, subtitle: a.subtitle ?? "", excerpt: teaser(a.excerpt ?? "", a.body_html), body, notes: a.notes_html ?? "", heads, from,
       guest, photo: people.find((p) => p.name === guest)?.photo ?? "", episode: from?.n ?? null, episodeId: from?.id ?? "",
+      updated: a.updated ?? a.date ?? "", figures: drawn, image: existsSync(path.join(ROOT, own)) ? `/${own}` : from?.thumb ?? "/og-image.png",
       search: search[plainSlug(a.slug)] ?? { title: pageTitle(a.title), description: teaser(a.excerpt ?? "", a.body_html) },
     };
   }).sort((a, b) => b.date.localeCompare(a.date) || (b.episode ?? 0) - (a.episode ?? 0));
