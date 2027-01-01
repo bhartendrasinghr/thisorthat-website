@@ -1,7 +1,7 @@
 ---
 title: "One bad year can spoil two numbers"
 slug: one-bad-year-two-bad-numbers
-date: 2027-01-03
+date: 2027-01-01
 author: Bhartendra Singh
 episode: 69
 topic: funds

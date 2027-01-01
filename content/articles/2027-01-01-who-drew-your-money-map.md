@@ -1,7 +1,7 @@
 ---
 title: "Who drew the map you're using for your money?"
 slug: who-drew-your-money-map
-date: 2027-01-03
+date: 2027-01-01
 author: Bhartendra Singh
 episode: 71
 topic: wealth

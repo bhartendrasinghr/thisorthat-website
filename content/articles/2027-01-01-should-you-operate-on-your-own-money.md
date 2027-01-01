@@ -1,7 +1,7 @@
 ---
 title: "Should you operate on your own money?"
 slug: should-you-operate-on-your-own-money
-date: 2027-01-03
+date: 2027-01-01
 author: Bhartendra Singh
 episode: 70
 topic: funds
