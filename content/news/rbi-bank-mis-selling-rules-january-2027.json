@@ -1,0 +1,99 @@
+{
+  "slug": "rbi-bank-mis-selling-rules-january-2027",
+  "title": "Your bank can't make you buy a fund to get a loan. RBI's new selling rules start today",
+  "summary": "From 1 January 2027, banks need your clear yes before selling you a mutual fund or insurance policy. If a sale is found to be mis-selling, they must refund all you paid.",
+  "audience": "investors",
+  "published": "2027-01-01T12:00:00+05:30",
+  "cover": {
+    "type": "change",
+    "tone": "ink",
+    "icon": "landmark",
+    "was": "“Buy this to get your loan”",
+    "now": "Banned",
+    "what": "by RBI, from 1 January 2027",
+    "alt": "The words “Buy this to get your loan” struck out, with “Banned” written large below."
+  },
+  "points": [
+    "A bank can't make a fund or policy a condition for a loan or any other service.",
+    "It needs your separate yes for each product, and “No” must be the option already selected.",
+    "If mis-selling is established, you get back the full amount you paid, and the bank must make good your loss under its policy."
+  ],
+  "body": [
+    "Many people buy their first mutual fund or insurance policy at a bank branch, from someone they trust with their salary account. From today, 1 January 2027, the Reserve Bank of India has one set of rules for how that sale must happen.",
+    "RBI issued the rules on 15 June 2026. They cover banks, including small finance and co-operative banks, as well as NBFCs and housing finance companies. They apply to the lender's own products and to anything it sells for another company, such as a mutual fund.",
+    "## What counts as mis-selling",
+    "{figure:1}",
+    "The first one matters most. If a product doesn't suit you, your signature on the form doesn't make the sale right.",
+    "A fund losing value is not on this list. The question is how it was sold to you, not how it performed.",
+    "## What a proper sale looks like now",
+    "{figure:2}",
+    "Staff also can't take any reward from a fund house or insurer for selling its product. Calls and visits must stay between 9 am and 7 pm, unless you ask for another time.",
+    "## If you think you were mis-sold",
+    "{figure:3}",
+    "Your complaint to the bank has a time limit. It is the one set by the product's own regulator. If there isn't one, it is 30 days from the day you receive the signed terms. We haven't found a limit that SEBI has set for mutual funds sold by banks, so it is safer to write in within 30 days.",
+    "Going to the RBI Ombudsman is free. You can file at cms.rbi.org.in or call 14448. You have 90 days to do it, counted from the end of the bank's 30 days or from its last reply, whichever is later.",
+    "## What is still not clear",
+    "- **Older purchases.** The rules look ahead. One law firm's reading is that sales made before today are generally outside the new consent and suitability checks, though you can still complain about them.\n- **Who decides.** The bank looks at your complaint first, under its own policy. How strict each bank will be is something we will only learn from real cases.\n- **Other sellers.** These rules are for lenders that RBI regulates. An independent distributor or an investing app comes under SEBI and AMFI rules instead.",
+    "## Before you sign at the branch",
+    "- Ask which company's product it is, and what the bank earns from it.\n- Ask what it costs to leave early.\n- Keep a copy of the signed terms and note the date you got them.\n- If you are told a loan depends on it, ask for that in writing."
+  ],
+  "figures": [
+    {
+      "type": "cards",
+      "title": "Four kinds of mis-selling",
+      "rows": [
+        { "icon": "person", "k": "It doesn't suit you", "t": "Even if you said yes to it." },
+        { "icon": "file", "k": "You weren't told everything", "t": "The information was wrong or incomplete." },
+        { "icon": "ban", "k": "You never clearly agreed", "t": "There was no explicit yes from you." },
+        { "icon": "lock", "k": "You were made to buy it", "t": "It was tied to a loan or another service." }
+      ],
+      "note": "A fifth covers anything the product's own regulator treats as mis-selling."
+    },
+    {
+      "type": "paths",
+      "title": "The sale, step by step",
+      "rows": [
+        {
+          "name": "At the bank",
+          "steps": [
+            { "icon": "scale", "k": "They check it suits you", "t": "Age, income and the risk you can take" },
+            { "icon": "check", "k": "You say yes, or don't", "t": "“No” is already selected" },
+            { "icon": "phone", "k": "They ask you later", "t": "Within 30 days: did you understand it?" }
+          ]
+        }
+      ],
+      "note": "The bank can skip the first check for products its policy treats as suitable for everyone."
+    },
+    {
+      "type": "paths",
+      "title": "How a complaint moves",
+      "rows": [
+        {
+          "name": "Your complaint",
+          "steps": [
+            { "icon": "send", "k": "Write to the bank", "t": "Keep proof of the date" },
+            { "icon": "hourglass", "k": "Give it 30 days", "t": "For a reply" },
+            { "icon": "gavel", "k": "Go to the Ombudsman", "t": "If there is no reply, or you disagree with it" }
+          ]
+        }
+      ],
+      "note": "Source: RBI Integrated Ombudsman Scheme, 2026. Its FAQ doesn't say how mis-selling cases will be treated."
+    }
+  ],
+  "sources": [
+    { "name": "RBI press release, with links to the rules for each kind of lender", "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62938", "kind": "official", "date": "2026-06-15" },
+    { "name": "RBI Integrated Ombudsman Scheme, 2026", "url": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/SCHEME16012026_A.pdf", "kind": "official" },
+    { "name": "RBI's questions and answers on the Ombudsman", "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/RBIOS01072026.pdf", "kind": "official", "date": "2026-07-01" },
+    { "name": "Law firm's paragraph-by-paragraph guide to the rules for banks", "url": "https://vinodkothari.com/wp-content/uploads/2026/06/FAQs-on-Advertising-Marketing-and-Sale-of-Financial-Products-and-Services-agency-and-referral-activities-Commercial-Banks.pdf", "kind": "press", "date": "2026-06-23" },
+    { "name": "Legal note on the rules, with paragraph numbers", "url": "https://www.corplawupdates.in/updates/rbi-tightens-rules-advertising-marketing-sale-financial-products-regulated-entities", "kind": "press" }
+  ],
+  "search": {
+    "title": "RBI mis-selling rules 2027: bank refund on mutual funds",
+    "description": "RBI's mis-selling rules for banks start on 1 January 2027. When you get a full refund on a mutual fund or policy, what banks can't do, and how to complain."
+  },
+  "next": {
+    "href": "check-before-you-send-money.html",
+    "name": "Check before you send money",
+    "what": "Six things a scam asks for, and how to check each one."
+  }
+}
