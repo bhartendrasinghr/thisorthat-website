@@ -1,0 +1,158 @@
+{
+ "slug": "swp-stp-demat-mutual-funds-january-2027",
+ "title": "Mutual funds in a demat account? Automatic monthly withdrawals are due by 31 January",
+ "summary": "SEBI wants you to be able to set up regular withdrawals and transfers once, instead of approving each one. The first kind is due this month, the second by 30 April.",
+ "audience": "investors",
+ "published": "2027-01-01T23:00:00+05:30",
+ "cover": {
+  "type": "change",
+  "tone": "blue",
+  "icon": "calendar",
+  "was": "12 approvals",
+  "now": "1",
+  "what": "for 12 withdrawals",
+  "alt": "Twelve approvals struck out and replaced by one, for a year of monthly withdrawals from a demat account."
+ },
+ "points": [
+  "If your fund units are in a demat account, you can't yet give one instruction that covers every withdrawal.",
+  "Withdrawals of a fixed number of units are due by 31 January 2027. Withdrawals of a fixed amount in rupees are due by 30 April.",
+  "If your units are in an ordinary folio with the fund house, you can already do this. Nothing changes for you."
+ ],
+ "body": [
+  "Suppose you have retired and want money from your mutual fund every month. With an ordinary folio, you fill in one form and the withdrawals run on their own. With units in a demat account, you don't get that.",
+  "SEBI decided to fix this on 17 July 2026. It gave the two depositories, NSDL and CDSL, which hold all demat accounts, two dates to meet. The first is 31 January 2027.",
+  "## What changes for you",
+  "{figure:1}",
+  "The rule covers two things. A systematic withdrawal plan, or SWP, takes money out of a fund at regular intervals and sends it to you. A systematic transfer plan, or STP, moves it at regular intervals from one scheme to another in the same fund house.",
+  "Some brokers already let you schedule withdrawals from demat units. But the units still need your approval each time, unless you have signed a power of attorney or a similar paper, called a DDPI, that lets the broker move them.",
+  "## Why there are two dates",
+  "{figure:2}",
+  "A fixed number of units is simpler for the system, so it comes first. But it doesn't give you a fixed income. What you receive moves with the fund's price.",
+  "{figure:3}",
+  "So if you need the same rupees every month, the April date is the one that matters to you. With a fixed amount, the money stays the same and the number of units sold changes. In months when the price is low, more units go.",
+  "## How signing up may work",
+  "A SEBI working group set out a plan in 2023, and SEBI attached it to its February 2026 paper. Under that plan, you could sign up online and confirm with an OTP, or give a signed form. You could do it through your depository participant or your broker, and cancel it later. Tax-saving ELSS units still in their lock-in would be left out.",
+  "The final steps may differ. SEBI asked the depositories to publish a common framework by 31 October 2026. We looked for it and couldn't find a public copy.",
+  "## What is still not clear",
+  "- **Your app.** The dates are for the depositories. We found no list of which brokers and apps will offer this on the first day.\n- **Charges.** SEBI's circular doesn't say whether you will pay a fee for each withdrawal.\n- **Papers you have already signed.** The circular doesn't say what happens to an existing power of attorney or DDPI.",
+  "## Good to know before you set one up",
+  "- Your consolidated account statement shows which units are in demat and which are in a folio.\n- Every withdrawal is a sale of units. Tax on any gain, and an exit load if your scheme has one, apply as they do to any other sale.\n- An STP is also a sale from the first scheme, so the same applies.\n- Ask your broker three things: the start date, the charge, and how to cancel."
+ ],
+ "figures": [
+  {
+   "type": "change",
+   "title": "Regular withdrawals from demat units",
+   "head": [
+    "Today",
+    "Under the new rule"
+   ],
+   "rows": [
+    {
+     "icon": "check",
+     "k": "Your approval",
+     "was": "Each time, or a signed paper that lets your broker do it",
+     "now": "Once, at the start"
+    },
+    {
+     "icon": "coins",
+     "k": "A fixed number of units",
+     "was": "No single instruction",
+     "now": "Due by 31 January 2027"
+    },
+    {
+     "icon": "wallet",
+     "k": "A fixed amount in rupees",
+     "was": "No single instruction",
+     "now": "Due by 30 April 2027"
+    }
+   ],
+   "note": "Source: SEBI circular of 17 July 2026 and consultation paper of 5 February 2026."
+  },
+  {
+   "type": "timeline",
+   "title": "How it got here",
+   "rows": [
+    [
+     "October 2023",
+     "A SEBI working group suggests doing it in two steps"
+    ],
+    [
+     "5 February 2026",
+     "SEBI asks the public for views"
+    ],
+    [
+     "17 July 2026",
+     "SEBI issues the rule"
+    ],
+    [
+     "31 January 2027",
+     "Last date for withdrawals by number of units"
+    ],
+    [
+     "30 April 2027",
+     "Last date for withdrawals by amount"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Same plan, different months",
+   "head": [
+    "If one unit is worth",
+    "100 units a month pays you",
+    "₹5,000 a month sells"
+   ],
+   "rows": [
+    [
+     "₹45",
+     "₹4,500",
+     "111.1 units"
+    ],
+    [
+     "₹50",
+     "₹5,000",
+     "100 units"
+    ],
+    [
+     "₹55",
+     "₹5,500",
+     "90.9 units"
+    ]
+   ],
+   "note": "Made-up prices, to show how it works. Before tax and any exit load."
+  }
+ ],
+ "sources": [
+  {
+   "name": "SEBI circular on SWP and STP for demat mutual fund units",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784285542603.pdf",
+   "kind": "official",
+   "date": "2026-07-17"
+  },
+  {
+   "name": "SEBI consultation paper on the same facility",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1770296620775.pdf",
+   "kind": "official",
+   "date": "2026-02-05"
+  },
+  {
+   "name": "SEBI working group report, October 2023",
+   "url": "https://www.sebi.gov.in/sebi_data/commondocs/feb-2026/Annexure%201_SWPSTP_p.pdf",
+   "kind": "official"
+  },
+  {
+   "name": "A broker's help page on approving each withdrawal today",
+   "url": "https://support.zerodha.com/category/mutual-funds/features-on-coin/systematic-withdrawal-plan/articles/authorise-swp-units-redemption-cdsl",
+   "kind": "press"
+  }
+ ],
+ "search": {
+  "title": "SWP and STP for demat mutual funds: what starts in 2027",
+  "description": "SWP and STP for mutual funds in a demat account start in two steps, by 31 January and 30 April 2027. What changes, how it works and what is not clear yet."
+ },
+ "next": {
+  "href": "calc-swp.html",
+  "name": "SWP calculator",
+  "what": "See how long your money could last at different monthly withdrawals."
+ }
+}
