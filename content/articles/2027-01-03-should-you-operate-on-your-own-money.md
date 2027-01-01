@@ -6,66 +6,60 @@ author: Bhartendra Singh
 episode: 70
 topic: funds
 ---
-If you were told you had a stone in your kidney, you would read about it that night. You'd look up the operation, the risks and the recovery. You might ask for a second opinion.
+Captain Raghu Raman was trained to jump into enemy territory. After 12 years in the army came about 25 in the corporate world, much of it spent on risk and security. If anyone could be trusted to manage their own money, you'd think it would be the captain.
 
-Then you would let someone else do the cutting.
+So we asked. “No, I don't manage my money myself.”
 
-People who invest are often told to choose between two camps. In one, you learn everything and do it yourself. In the other, you find a good person and leave it all to them. The kidney stone shows that there are two decisions here. How much should you understand? And who should do the work?
+It's easy to hear that as "leave it to the experts". The rest of the conversation says something more useful. There are two decisions here, and most of us notice only one. Who should do the work? And how much do you need to understand?
 
-They have different answers.
+You can hand over the first. The second stays with you.
 
 ## Who should do the work
 
-This one depends on you, and there's no shame in either answer.
-
-Some people enjoy it. They read scheme documents the way others read cricket scores. They have a few hours every month, and they've been through a bad market without doing anything foolish. They can do it themselves, and they'll save on cost.
-
-Others have a clinic to run, or a film to cut, or two small children. An hour spent on their own work earns more than an hour spent comparing funds. They can also find that what makes them good at their work is no help here. Captain Raghu Raman, a soldier who later ran companies, put the question this way on our show:
-
 > “But can I ever become a surgeon who can operate on my own stomach?”
 
-The captain's answer was no. Asked later about managing money alone, the answer was no again.
+The captain's answer was no. If you have a court case and a busy job, you look for a good lawyer. If you have plenty of time and little money, you might study the law and argue it yourself. Both are sensible. It depends on what else you could be doing with those hours.
 
-There is a reason surgeons don't operate on themselves, and skill has little to do with it. The hand shakes when the stomach is yours. In a falling market your own money is the hardest money to be calm about. Ask yourself how you behaved the last time, and you'll have most of your answer.
+It also depends on whether you like it. The captain has a friend from the army who was watching budget speeches as a young second lieutenant. That friend should probably run their own money. Most people aren't that friend.
+
+If you do want to learn, the captain compared it to chess. You can pick up the moves in half an hour. Playing well takes years, and you'll lose some games on the way. Start with an amount you can afford to lose those games with.
 
 ## How much you should understand
 
-Here the answer is the same for everybody. Enough to ask a good question.
+You pay a school to teach your child, and you don't sit in the classroom. But if your child comes home and says that the capital of India is Brussels, you'll be asking questions by evening. You didn't need a teaching degree for that. You needed to know a little, and to be listening.
 
-You pay a school to teach your child. You don't sit in the classroom. But if she comes home and tells you that the capital of India is Brussels, you will be at the school gate the next morning.
+The captain uses the same rule when an adviser suggests something. Crypto came up as the example, because the captain says they understand nothing about it. So the answer is no, even to an adviser they trust.
 
-You didn't need a teaching degree to catch that. You needed to know a little, and to be listening.
+> “Am I losing a huge opportunity by not investing in crypto? I don't know. Maybe I am.”
 
-Money works in the same way. You don't have to know how a fund manager values a bank. You do need to know why you own the fund, what could make it fall, what it costs you, and when you plan to use the money. If somebody suggests something and you can't follow it after two honest attempts, you can say no. You may miss something good. That is a smaller loss than owning a thing you can't judge.
+That is a hard sentence to say. It doesn't claim that the idea is bad. It admits that the idea may do well, and still says no, because the person whose money it is can't judge it.
 
 {figure:1}
 
-## Where it goes wrong
+## What the help costs
 
-Two kinds of people get into trouble, and they look like opposites.
+Most mutual funds come in two versions. You buy the direct plan yourself. The regular plan also pays the distributor who helps you. The manager is the same and so are the shares, so the gap between the two shows you what the help costs.
 
-The first has done well in life and assumes that money will be easy by comparison. The basics do take only an afternoon to learn, like the moves in chess. Playing well takes years, and some of those years are spent losing. That's a fair price if you enjoy the game and start small. It is a high one if you begin with your retirement money.
+We checked two funds over the ten years to October 2026.
 
-The second has handed everything over and feels relieved. The papers are signed where the sticky notes are. When you ask what they own, they give you a person's name. If that person is careful and honest, nothing bad happens for years, and nobody finds out how little was understood. They find out when the person retires, or moves, or turns out to be less careful than they seemed.
+{figure:2}
 
-Each has made one decision and believes they've made both.
+Is ₹6,900 a lot? If it pays for someone who knows when your daughter starts college, and who talks you out of selling in a bad month, it may be the best money you spend all year. If it pays for a list of funds that you were sent once, it's expensive.
 
-## Paying for it
-
-If you do want help, it costs money, and you should know how the person is paid. A SEBI-registered investment adviser charges you a fee. A mutual fund distributor is paid a commission by the fund house, which comes out of the fund's expenses. Both can do good work. Ask either one to tell you, in rupees, what you paid last year.
-
-You'd pay a surgeon and an architect without much argument, because you can see what goes wrong without them. With money it's harder to see, so ask what you are getting. Someone who explains what you own, and who talks you out of a bad idea now and then, is doing the job. If all you get is a list of funds, you could have found that for free.
+A SEBI-registered investment adviser works differently and charges you a fee directly. Whoever helps you, the question is the same: "What did I pay you last year, in rupees, and what did you do for it?" A good one will be happy to answer.
 
 ## The Brussels test
 
-Try this with the biggest thing you own. Explain to someone at home what it is, why you have it, and what would make you sell it. Two minutes is plenty.
+Take the biggest thing you own. Explain to someone at home what it is, why you have it, what could make it fall and what would make you sell it. Give yourself two minutes.
 
-If you can, it doesn't matter who chose it. You are a well-informed patient.
+If you can do it, it doesn't matter who chose it. You are in the same place as the captain, with someone else doing the work and your own hand on the word "no".
 
-If you can't, you have a question for whoever chose it. That may turn out to be you.
+If you can't, don't sell anything tonight. Call the person who chose it and ask them to explain it again. If that person was you, you've learnt something too.
 
 ---
 
-**The conversation.** The surgeon, the school and the chess board come from Captain Raghu Raman's conversation with us. The kidney stone and the two kinds of people are ours.
+**The conversation.** The surgeon, the lawyer, the chess board, the school and the crypto example are Captain Raghu Raman's, from our conversation. Applying them to fund costs is ours.
 
-**How people are paid.** Investment advisers are registered with SEBI, and you can [check a registration on SEBI's website](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes). Mutual fund distributors are registered with AMFI. Direct plans carry no distributor commission, which is why they cost less.
+**What the help costs.** We compared the growth of the regular and direct plans of HDFC Flexi Cap Fund and UTI Nifty 50 Index Fund from 14 October 2016 to 16 October 2026, using the daily values the fund houses report to AMFI. The regular plans grew 0.69 and 0.09 percent a year less. On ₹10 lakh that is about ₹6,900 and ₹900 in a year. The amount in rupees grows as your money grows. The funds are used only as examples. We aren't recommending either of them.
+
+**How people are paid.** You can [check an investment adviser's registration on SEBI's website](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes). Mutual fund distributors are registered with AMFI.

@@ -6,60 +6,64 @@ author: Bhartendra Singh
 episode: 71
 topic: wealth
 ---
-Look at a metro map. The stations are evenly spaced and the lines are straight. Try walking across the city with it and you will be lost in ten minutes.
+In 1990, money in a Public Provident Fund account earned 12 percent a year, with the government standing behind it. At that rate it doubles in about six years. If your parents told you to put your savings in PPF and forget about them, they were giving you very good advice.
 
-The map isn't wrong. It was drawn to tell you where to change trains, and it does that well.
+The same account now pays 7.1 percent. Doubling takes about ten years.
 
-Most of us carry a few rules about money that we have never questioned. Buy a house early. Put something into tax-saving every March. A permanent job takes care of the rest. They came from people who loved us, and they worked for those people. They are maps. Each was drawn by somebody, for a purpose, at a particular time.
+The advice is still passed on in the same words. Nobody mentions the 12 percent, because nobody remembers that it was part of the advice.
 
-## What a map leaves out
+## Every rule is a map
 
-Captain Raghu Raman, a soldier who later ran companies, had this advice for our listeners:
+Captain Raghu Raman, a soldier who later worked in companies for about 25 years, used a metro map to explain this to us. The stations are in the right order, but the distances are wrong. If you tried to walk across the city with it, you'd be lost. That's no fault of the map. It was drawn to tell you where to change trains.
 
 > “In the times of turbulence please stop relying on yesterday's maps.”
 
-A map says nothing about its own age. A rule doesn't either. Nobody says, "Buy a house by thirty, assuming that you'll work in one city until you retire." They only say the first half. The second half was so ordinary at the time that it didn't seem worth mentioning.
+The captain was speaking about education and careers. Money has its maps too. Buy something in March to save tax. Get a steady job and old age will take care of itself. Each was drawn by someone, for a reason, at a particular time. The trouble is that a rule never tells you its age.
 
-So when an old rule stops working, it feels like your fault. You did what you were told and it isn't coming out right. It helps to go and find the missing half.
+## Check before you throw it away
 
-## Three maps, and what has changed
+It's tempting to look at 12 percent and 7.1 percent and decide that PPF is finished. But there is something else in that old picture. Prices were rising much faster then.
 
 {figure:1}
 
-Look at the first one. For years it made sense to buy something in March to save tax. Under the tax system that now applies unless you choose the other, most of those deductions aren't available. Many people still buy, because March feels like the month for it. The product may be fine. The reason for buying it may have gone.
+The rate fell by almost five points. What it left you with, after prices had risen, hardly changed. As a safe place for money you won't need for years, PPF does roughly the job it did for your parents.
 
-The second is bigger. If your father had a pension for life, he could afford to keep his savings in very safe places, since the pension was doing the heavy work. Copy his savings without his pension and you have half of his plan.
+So the rule was old, and it still holds. You couldn't have known that from its age. You had to ask what it was doing for them, and then see if it still does.
 
-And the third touches everything else. If you might have to learn a new trade at forty-five, then you need money that lets you stop earning for some months while you do it. Very few family rules mention that, because few people in the family had to do it.
+## The rules that lost something
 
-## Don't throw all of it away
+Now ask the same of the others.
 
-It is tempting to go to the other extreme, and decide that everything our parents said about money is out of date. Then you end up using a map drawn last month by a stranger on the internet.
+{figure:2}
 
-Roads change. Rivers mostly don't. Spend less than you earn. Keep some money where you can reach it on a bad day. Don't owe more than you can repay if the salary stops. Don't put everything into one thing. I can't find anything in the last fifty years that has made those less true.
+The March rule has lost its reason for many people. Under the tax system that applies unless you choose the other one, most of those deductions aren't available. If you still buy something every March, check whether you are getting anything for it.
 
-You can usually tell the two apart by asking for the reason. "Keep six months of expenses, because jobs can end" still holds, and now holds more than before. "Buy this policy because your uncle did" has no reason in it, so there's nothing to check.
+The pension is the one to think about longest. Someone with a pension for life could afford to keep all their savings in very safe places, because the pension did the heavy work. If you copy their savings without having their pension, you've copied half of a plan.
 
-## The price of redrawing
+And the last one is the captain's own. “Our education system was a map which was made in a world where things were static.” If you may have to learn a new trade at forty-five, you'll need some money that lets you stop earning while you do it. Few families have a rule about that yet.
 
-There is a cost to this. A rule is restful. You follow it and you stop thinking. When you ask where it came from, you have to think again, and you may find you've spent ten years on something that no longer suits you.
+## The harder part
 
-You may also have to explain it at home. Telling your mother that you'd like to rent for a few more years is harder than any sum in this article. It may help to say that she was right, for the city and the job she had. That is usually true.
+Following a rule is restful. Once you ask where it came from, you have to think again, and perhaps explain yourself at home. Telling your mother that you'll rent for a few more years is harder than any sum in this article.
 
-And you will have to do it more than once. The map you draw now will be old one day. Your children will be polite about it.
+It may help to begin by saying that she was right. For the job she had and the prices she paid, she usually was.
 
-## Ask three questions of every rule
+## Three questions for every rule
 
-Write down the five money rules you follow without thinking. Then ask each of them:
+Write down the five money rules that you follow without thinking. Beside each one, answer these:
 
-Who drew it? What was it for? What did they have that I don't?
+What was it for? What did they have that I don't? Does it still do that job?
 
-Some will pass at once. Keep those, and follow them with a lighter heart, because now you know why. One or two won't have an answer. Begin there.
+Some of them will pass. PPF may well be one, and now you'd be keeping it for a reason you've checked. One or two won't have an answer, and those are the ones to begin with. Do it again in ten years. By then, your own rules will be the old ones, and your children will be polite about them.
 
 ---
 
-**Tax.** The new tax regime is the default for individuals. Most deductions for investments, such as PPF, tax-saving funds and life insurance premiums, can't be claimed under it. You can choose the old regime, and for some people it works out better. Please ask a chartered accountant about your own case.
+**PPF rates.** PPF paid 12 percent from April 1986 to January 2000, and has paid 7.1 percent since April 2020, according to the [National Savings Institute](https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=79). The government left it at 7.1 percent for January to March 2027. It can change the rate every quarter. PPF has a 15-year term and a yearly limit.
+
+**Prices.** Consumer prices rose by an average of 9.2 percent a year from 1986 to 1999, and 4.7 percent a year from 2016 to 2025, from [World Bank figures](https://fred.stlouisfed.org/data/FPCPITOTLZGIND). 1.12 ÷ 1.0925 leaves about 2.5 percent. 1.071 ÷ 1.047 leaves about 2.3 percent. Your own prices may have risen faster or slower.
+
+**Tax.** The new tax regime is the default for individuals. Most deductions for investments, including PPF, can't be claimed under it. You can choose the old regime, and for some people it works out better. Please ask a chartered accountant about your own case.
 
 **Pensions.** The National Pension System is [mandatory for central government employees who joined on or after 1 January 2004](https://financialservices.gov.in/beta/en/nps), except in the armed forces. What it pays depends on the market. Since April 2025 these employees can choose the [Unified Pension Scheme](https://pfrda.org.in/web/pfrda/schemes/national-pension-system/unified-pension-scheme), which assures a payout on certain conditions. States have their own rules.
 
-**The conversation.** The metro map and the idea of old maps come from Captain Raghu Raman, who was speaking about careers and education. Applying it to money is ours.
+**The conversation.** The metro map and the idea of old maps are Captain Raghu Raman's. Applying them to money is ours.

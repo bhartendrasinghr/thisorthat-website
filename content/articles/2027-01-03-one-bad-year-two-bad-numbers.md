@@ -6,72 +6,74 @@ author: Bhartendra Singh
 episode: 69
 topic: funds
 ---
-You open the app to look at a fund. The one-year return is poor. You tell yourself to be fair and look at the longer record, so you check the three-year return. That's poor too.
+On the last day of 2019, an ordinary Nifty 50 index fund could show you a three-year return of 15.3 percent a year. It looked steady and sensible.
 
-Now you have two pieces of evidence. Or so it seems. You may have one, and you've counted it twice.
+Three months later, the same fund's three-year return was minus 1.1 percent.
 
-## The same year, wearing two hats
+Nobody had made a mistake. An index fund has no manager picking shares. It simply copies the index. So where did three good years go?
 
-A three-year return is made of three years, and the last of them is the year you've just looked at. If that one was bad enough, it drags the longer figure down with it.
+## The same fall, counted twice
 
-Here is an invented fund. It had three good years and then a bad one.
+They didn't go anywhere. In March 2020 the market fell sharply, and that fall was now the last stretch of the three years. It pulled down the one-year return, and it pulled down the three-year return as well.
 
 {figure:1}
 
-Nothing about the earlier years has changed. The manager made the same decisions in them that looked so clever twelve months ago. But the three-year figure has gone from excellent to ordinary, because a strong year dropped out at one end and a weak one came in at the other.
+Think of how this looks to someone who owns the fund. They see a bad one-year number. They want to be fair, so they check the longer one, and that's bad too. It feels like two pieces of evidence. It is one piece of evidence, seen twice.
 
-It works the other way as well, and this is where it costs people money. One marvellous year lifts the one-year and the three-year figures together. The fund looks both hot and steady. People who would never chase a one-year return will happily buy a three-year one, without knowing that it may be the same thing.
+A year later both numbers looked wonderful again. The fund was still doing what it had always done.
 
-Amit Nigam, CIO of Sundaram Alternates, described the next part to us:
+Amit Nigam, CIO of Sundaram Alternates, warned about this when we spoke:
 
 > “Ek saal baad usi fund ka agar one-year kharab ho gaya, toh uska three-year bhi kharab ho jaayega.”
 
-A year later, if that fund's one-year number has gone bad, its three-year number will go bad too. And the person who bought it for its record will be looking at the app, wondering what happened to it.
+A year on, if the fund's one-year number has gone bad, its three-year number will go bad too. That was about a fund that looks excellent on both today.
 
-## Ask for more than one three-year return
+## It can flatter you as well
 
-The usual three-year return has one ending date, which is today. Move the ending date back by a month and you get another three-year return. Move it again and you get one more. Do it for ten years and you have a long row of them. These are called rolling returns, and many websites and fund houses now show them.
+In March 2023, the same index fund showed a one-year return of 0.4 percent. Its three-year return was 27.5 percent a year.
 
-One number tells you how the fund looks from where you're standing. The row tells you what it has usually been like.
+That second number would look good in any advertisement. But look at where its three years began. They began in March 2020, at the bottom of the fall. The fund hadn't become brilliant. The starting line had moved to a very low place.
 
-Both of these invented funds show 8 percent today.
+A three-year return has two ends, and either of them can fool you.
+
+## Ask for the whole row
+
+The usual three-year return ends today. Move the ending date back by a day and you get another one. Keep going for ten years and you have thousands of them. These are called rolling returns, and many websites and fund houses now show them.
+
+We worked them out for the same index fund, for every day from January 2016 to October 2026.
 
 {figure:2}
 
-If you saw only today's figure, you couldn't tell them apart. With the row in front of you, you can. The first has had one poor stretch after a steady record. The second has been sliding for years, and the latest figure is just the latest step.
-
-The first deserves some patience. The second deserves some questions.
+Any one of these could have been "the three-year return" on the day you happened to look. The middle one tells you far more about what it was usually like to own the fund. The lowest one tells you what you'd have had to sit through.
 
 ## What to do after one bad year
 
-One bad year isn't a reason to leave. It is a reason to start looking, and there are three places to look.
+Amit was clear about what a bad year is worth:
 
-Look at the market first. If the whole market fell 12 percent and your fund fell 10, the fund did its work. Put its benchmark beside it before you blame anyone.
+> “One-year performance not good is never a reason for you to start taking decision.”
 
-Then look at the row. Is this dip unusual for the fund, or is it part of a slide?
+It is a reason to start looking. There are three places to look.
 
-Then look at what the manager is doing. Funds publish what they own every month. You don't need to judge each company. Compare the list with the one from a year ago and see if anything has been changed, or read the manager's note on what went wrong. You're looking for signs that someone has noticed.
+Look at the market first. If the market fell 12 percent and your fund fell 10, the fund did its work.
 
-If they've noticed, and the long record is decent, you can wait. If the row has been falling for two or three years and nothing is being done, you have a proper reason to go, and it'll still be a good reason next week. Check the tax and any exit charge, and then act on it. Having decided, don't spend another year hoping.
+Then look at the row. Put the fund's rolling returns beside its benchmark's. One dip is normal. If the fund has been falling behind for two or three years, that's different.
 
-## How often to look
+Then see what the manager is doing. Funds publish what they own every month. You don't have to judge each company. Compare the list with last year's, or read the manager's note on what went wrong. You want a sign that someone has noticed.
 
-None of this needs to be done daily. The value of your fund tonight tells you nothing that's worth losing sleep for. Once or twice a year is enough for most people.
+If someone has, and the long record is decent, you can wait. If the record has been slipping for years and nothing is being done, you have a proper reason to leave. Check the tax and the exit load, and then do it.
 
-When you do look, give it half an hour. That may be less time than you spend on the app in a week now, a few seconds at a go, each of them a little worrying.
+## Half an hour, once or twice a year
 
-## Before you judge it
+None of this needs to be done daily, and Amit asked our viewers not to watch the daily value at all. But it does need to be done by someone. In Amit's words, “Paisa toh sir aapka hi hai.” The money is yours, after all.
 
-The next time a fund shows you two bad numbers, cover the last twelve months with your thumb, so to speak, and ask how it looked before that.
-
-If it looked fine, you are dealing with one bad year. You'll have a few of those in any fund that you own for long enough.
+The next time a fund shows you two bad numbers, ask what the three-year return was before the last twelve months. If that one was fine, you are looking at one bad year. You will meet a few of those in any fund that you keep for long enough.
 
 ---
 
-**The first table.** The fund is invented. Its yearly returns are 22, 18 and 20 percent, and then a fall of 10 percent. 1.22 × 1.18 × 1.20 is 20 percent a year over three years. 1.18 × 1.20 × 0.90 is 8.4 percent a year.
+**The index fund.** We used the daily values of the UTI Nifty 50 Index Fund, direct plan, which the fund house reports to AMFI. It is here as an example of how the sums behave, and we aren't recommending it. Three-year returns are per year. Where a date was a holiday, we used the last value before it.
 
-**The second table.** Both funds are invented, to show two patterns.
+**The row.** It has 2,658 three-year returns, one for each working day from January 2016 to 16 October 2026. The lowest was on 23 March 2020 and the highest on 23 March 2023.
 
-**Leaving a fund.** Selling can mean tax and an exit load. Please check both first. Past returns, rolling or not, don't tell you what comes next.
+**Leaving a fund.** Selling can mean tax and an exit load. Past returns, rolling or not, don't tell you what comes next.
 
 **The conversation.** Amit Nigam works for a company that manages portfolios for investors. Nothing here refers to its products, and we have left out the returns quoted in the conversation.

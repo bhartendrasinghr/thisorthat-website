@@ -6,68 +6,72 @@ author: Bhartendra Singh
 episode: 68
 topic: beyond
 ---
-If a friend told you they were moving abroad, your first question would be, "Where?"
+In 2017, Chinese shares rose 51 percent in a single year.
 
-When a friend says they are investing abroad, we nod. It sounds like a complete answer. But Japan, Brazil and America have about as much in common for an investor as they do for a person looking for a house. "International" tells you only that it isn't India.
+If you had put $100 into Chinese shares at the end of 1992 and waited until the end of 2025, you'd have had about $83, before dividends. That is 33 years.
 
-So ask for the address. Behind that one word there are three separate decisions, and it's common to make all of them without noticing.
+Both of these are true, and they're about the same market. You can guess which one gets forwarded.
 
-## The first decision is the country
+When someone says they're investing abroad, we nod, as if that were a complete answer. If a friend said they were moving abroad, we'd ask where. Money deserves the same question, and then two more. Which country? Which currency? And how long do you plan to stay?
 
-Countries earn their living in different ways, and their markets follow.
+## Which country
 
-Some depend on things dug out of the ground. When oil or iron is expensive, their markets can do wonderfully. When the price falls, they can give it all back. A few depend heavily on one industry, such as chips. Others have a broad mix, and still go through long spells when nothing happens.
+Amit Nigam, CIO of Sundaram Alternates, made the point about China when we spoke:
 
-What people usually hear about is the good spell. Here is what one looked like, with the years after it left in.
+> “Chinese market have done 40-50% returns in 6 months. But if I plot a 30 year chart … markets have gone nowhere.”
+
+Here is a shorter stretch of the same story.
 
 {figure:1}
 
-Somebody who read about China at the end of 2017 saw a market that had gone up 51 percent in a year. All of that was true. Five years later, most of it was gone.
+Somebody who read about China at the end of 2017 had missed the best year. Somebody who read about it at the end of 2020 was about to lose around 40 percent in two years.
 
-I am not picking on China. You could draw this picture for many markets, in some period or other. It shows that a gain like that is only yours if you leave in time.
+China isn't the only one. Japan's best-known share index, the Nikkei, hit a record on the last trading day of 1989. It didn't pass that level again until February 2024. A person who bought at the top at the age of 30 was 64 by then.
 
-## The second decision is the currency
+Countries earn their living in different ways. Some depend on oil or metals, and do well when those are expensive. Others depend on one industry. Amit's example was commodity companies, where ₹100 can become ₹1,000 and then go back to 100 or 200. Before you buy a country, find out what it sells.
 
-You spend in rupees. So you're paid twice, or charged twice: once by the market, and once by the exchange rate.
+## Which currency
+
+You spend in rupees, so the exchange rate is part of your return.
 
 {figure:2}
 
-Over long periods the rupee has lost value against the dollar, and that has helped Indians who owned American assets. It's tempting to treat it as a bonus that comes with going abroad. But it is a fact about the dollar. It may not hold for the currency of the country you chose, and even with the dollar it doesn't arrive every year.
+Over long periods the rupee has lost value against the dollar. Amit puts it at 3 to 3.5 percent a year, and that has helped Indians who owned American assets. But it is a fact about the dollar. It may not hold for the currency of the country you chose.
 
-If you plan to send a child to college in America, owning something in dollars makes sense for a plain reason: the bill will be in dollars. If all your bills will be in rupees, the currency is one more thing that can go either way.
+If your child may study in America, owning something in dollars makes plain sense, because the bill will be in dollars. If all your bills will be in rupees, the currency is one more thing that can go either way.
 
-## The third decision is when you'll leave
+## How long you plan to stay
 
-This is the one people forget.
+There are two reasons to own a market. You may believe that its companies will earn more and more over many years. You can hold that. Or you may believe that it's about to have a good run. Then you have to get out in time, which means being right twice, about a place whose news you don't usually follow.
 
-There are two reasons to own a market. You may believe that its businesses will earn more and more over many years, so that time is on your side. Or you may believe that it's about to have a good run. The first is something you can hold. The second is something you must get out of.
+Most people who buy for the run don't plan the exit. When it ends, they say they were investing for the long term all along.
 
-Both are possible. The second is much harder, because you have to be right two times, once going in and once coming out. You also need to be watching, from another time zone, a place whose news you don't usually follow. Most people who buy for the good run have no plan for the day it ends. When it does, they tell themselves that they were investing for the long term.
-
-So decide before you buy. If it's for the long term, write down what will make these companies earn more in fifteen years. If it's for a run, write down what will make you sell. If you can't fill in either line, you are going because other people are going.
-
-Amit Nigam, CIO of Sundaram Alternates, has a sentence for that, in two languages:
+There is a third reason, and it's the commonest. Amit has a line for it:
 
 > “Don't just invest because aapka padosi jo hai wo kar raha hai.”
 
-Don't do it because your neighbour is doing it. Sundaram Alternates invests in Indian shares, so you'd expect some fondness for home. The advice holds in every direction. It would be just as good for a neighbour who is buying India.
+Don't do it because your neighbour is doing it. Sundaram Alternates invests in Indian shares, so you'd expect some fondness for home. The advice works in every direction, including for a neighbour who is buying India.
 
 ## Then why go at all?
 
-There's a good case for owning something outside India, and it is about spreading what you depend on. We've [written about it separately](article-your-salary-is-already-in-india.html). But that case is for spreading. It asks for several countries, or for a broad fund that holds many companies, and for patience. It gives you no reason to buy the one market that had the best year.
-
-A single foreign company is the narrowest choice of all. You take on the country, the currency and the company together, and you may learn of a problem after everyone there has gone to bed.
+Because your salary, your house and most of your savings probably depend on one country already. We've [written about that separately](article-your-salary-is-already-in-india.html). It's a good reason to own something outside India. It is also a reason to spread it across several countries and many companies, and to be patient. It gives you no reason to pick the one market that has just had its best year.
 
 ## Ask for the address
 
-Before you put money abroad, finish this sentence: "I am investing in… It earns its living by… Its currency is… And I'll leave when…"
+Before you send money abroad, finish these four lines:
 
-It needs four answers. If you have all four, you've thought about it more than most people do. If you only have the first, you have a holiday plan.
+“I am investing in… It earns its living by… Its currency is… I'll leave when…”
+
+If you can fill in all four, you've thought about it more carefully than most people do. If you can only fill in the first, you have a holiday plan.
+
+And if the reason you're going is a number like 51 percent, ask to see the other 32 years.
 
 ---
 
-**China, 2016 to 2022.** Worked out from the yearly returns in [MSCI's factsheet for the MSCI China Index](https://www.msci.com/documents/10199/255599/msci-china-index-usd-price.pdf), price only, in dollars: 51.10 percent in 2017, then -20.43, 20.94, 27.32, -22.79 and -23.60. Dividends, costs and the rupee are left out. It is an example of how gains can come and go. It is not a view on China now.
+**China.** From [MSCI's factsheet for the MSCI China Index](https://www.msci.com/documents/10199/255599/msci-china-index-usd-price.pdf), price only, in dollars. The yearly returns from 2017 to 2025 were 51.10, -20.43, 20.94, 27.32, -22.79, -23.60, -13.26, 16.26 and 28.05 percent. The factsheet gives -1.24 percent a year from 31 December 1992 to 30 November 2026. Taking out 2026 leaves about $83 from $100 at the end of 2025. The index was launched in 1995, and MSCI worked out the earlier years afterwards. Dividends, costs and the rupee are left out, and dividends would have made the result better. This is an example of how gains come and go. It is not a view on China now.
+
+**Japan.** The Nikkei closed at 38,915.87 on 29 December 1989 and first closed above that on 22 February 2024, [according to Nippon.com](https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html). This too leaves out dividends.
 
 **The currency table.** Invented, to show the sum. A 10 percent gain and an 8 percent fall in the currency give 1.10 × 0.92 = 1.012.
 
-**The conversation.** Amit Nigam spoke about currency, commodity countries and the difference between a trade and compounding. The conversation also covered which markets they prefer. We have left that out, along with their return expectations.
+**The conversation.** It also covered which markets Amit Nigam prefers and what returns to expect. We have left that out.
