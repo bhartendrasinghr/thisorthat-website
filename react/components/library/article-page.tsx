@@ -3,8 +3,7 @@ import { ArticleCards } from "@/components/library/article-list";
 import { facts, Portrait } from "@/components/library/cards";
 import { ReadingProgress } from "@/components/library/reading-progress";
 import { ShareButton } from "@/components/library/share-button";
-import { NewsFigure } from "@/components/news/figure";
-import { type Article, type ArticleCard, FIGURE } from "@/lib/library";
+import type { Article, ArticleCard } from "@/lib/library";
 import { day, guestHref } from "@/lib/library-text";
 import { topic, topicHref } from "@/lib/topics";
 
@@ -35,11 +34,7 @@ export function ArticlePage({ a, next, tool }: { a: Article; next: ArticleCard[]
           </nav>
         )}
         <div className="min-w-0">
-          {a.figures.length === 0 ? <article id="article" className="reading" dangerouslySetInnerHTML={{ __html: a.body }} /> : (
-            <article id="article">
-              {a.body.split(FIGURE).map((part, i) => i % 2 ? <div key={i} className="my-10 max-w-[720px]"><NewsFigure f={a.figures[+part - 1]} /></div> : part.trim() && <div key={i} className="reading" dangerouslySetInnerHTML={{ __html: part }} />)}
-            </article>
-          )}
+          <article id="article" className="reading" dangerouslySetInnerHTML={{ __html: a.body }} />
           {a.from && (
             <aside aria-labelledby="came-from" className="mt-14 max-w-[720px] overflow-hidden rounded-xl border border-border">
               <a href={a.from.href} className="group grid sm:grid-cols-[5fr_7fr]">
