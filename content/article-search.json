@@ -290,5 +290,9 @@
  "what-is-your-distributor-for": {
   "title": "What Does a Mutual Fund Distributor Do for You?",
   "description": "You can buy a fund on your phone in four minutes. What a distributor is paid for, what a survey of 678 of them says, and four questions to ask yourself."
- }
+ },
+ "should-you-operate-on-your-own-money": {"title": "DIY Investing or a Financial Adviser? How to Decide", "description": "Who should do the work, and how much should you understand? They are two separate decisions. What you can hand over to an adviser, and what you can't."},
+ "who-drew-your-money-map": {"title": "Is Your Parents' Money Advice Still Right for You?", "description": "Old money rules were made for other jobs, pensions and tax laws. Three that have changed, the ones that still hold, and three questions to ask of each."},
+ "which-country-is-abroad": {"title": "International Investing From India: Three Things to Decide", "description": "\"International\" isn't one investment. Before you put money abroad, decide on the country, the currency and when you'll leave. With simple examples."},
+ "one-bad-year-two-bad-numbers": {"title": "Rolling Returns vs 3-Year Returns in Mutual Funds", "description": "One bad year can spoil a fund's one-year and three-year returns together. What rolling returns show instead, and what to check before you sell."}
 }

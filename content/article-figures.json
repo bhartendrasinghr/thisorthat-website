@@ -1,2 +1,16 @@
 {
+ "should-you-operate-on-your-own-money": [
+  {"type": "table", "title": "What you can hand over, and what you can't", "head": ["You can hand this over", "You keep this"], "rows": [["Comparing funds and doing the paperwork", "Knowing what the money is for"], ["Putting the mix together", "Knowing why each thing is in it"], ["Keeping track and sending reports", "Reading them, and asking about what you don't follow"], ["Suggesting a change", "Saying yes or no"]]}
+ ],
+ "who-drew-your-money-map": [
+  {"type": "table", "title": "Three old rules, and the half nobody mentioned", "head": ["The rule", "It was drawn when", "What has changed"], "rows": [["Buy tax-saving investments every March", "Most taxpayers could claim a deduction for them", "The default tax regime doesn't allow most of them"], ["A steady job takes care of old age", "Many such jobs came with a pension for life", "Few private jobs promise a full one today"], ["Study once, then work for forty years", "Skills lasted a whole career", "You may need time and money to learn again midway"]], "note": "Tax and pension details are in the notes below."}
+ ],
+ "which-country-is-abroad": [
+  {"type": "bars", "title": "What $100 would have become in Chinese shares", "rows": [{"k": "End of 2016", "v": 100, "show": "$100", "quiet": true}, {"k": "End of 2017", "v": 151, "show": "$151"}, {"k": "End of 2022", "v": 109, "show": "$109"}], "note": "Source: MSCI China Index yearly returns, without dividends. Past returns don't tell you about future ones."},
+  {"type": "table", "title": "The exchange rate is part of your return", "head": ["The market there", "Its currency against the rupee", "What you get in rupees"], "rows": [["Up 10%", "Up 3%", "Up 13.3%"], ["Up 10%", "Down 8%", "Up 1.2%"], ["Flat", "Up 3%", "Up 3%"]], "note": "Invented figures, before costs and tax."}
+ ],
+ "one-bad-year-two-bad-numbers": [
+  {"type": "table", "title": "One new year, and both numbers change", "head": ["What the app shows", "Before the bad year", "After it"], "rows": [["One-year return", "20%", "-10%"], ["Three-year return, a year", "20%", "8.4%"]], "note": "An invented fund that made 22%, 18% and 20%, and then lost 10%."},
+  {"type": "table", "title": "Three-year returns, looked at five times", "head": ["Three years ending", "First fund", "Second fund"], "rows": [["Four years ago", "13%", "14%"], ["Three years ago", "14%", "12%"], ["Two years ago", "12%", "11%"], ["Last year", "14%", "9%"], ["Today", "8%", "8%"]], "note": "Invented funds. Returns are per year."}
+ ]
 }
