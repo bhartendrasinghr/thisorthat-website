@@ -455,6 +455,11 @@
       "permanent": false
     },
     {
+      "source": "/find-forgotten-money",
+      "destination": "/find-forgotten-money.html",
+      "permanent": false
+    },
+    {
       "source": "/check-before-you-send-money",
       "destination": "/check-before-you-send-money.html",
       "permanent": false
