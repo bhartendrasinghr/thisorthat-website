@@ -1,0 +1,264 @@
+{
+ "slug": "gold-funds-closed-to-new-sip-january-2027",
+ "title": "Can't start a new gold fund SIP? Many have been shut to new money since October",
+ "summary": "Several fund houses stopped new SIPs and lump sums in their gold funds from mid-October 2026, and we found no notice that reopens them. The halt is on new money only, so SIPs that were already running continue. Gold ETFs are a different product, and money into them jumped in November.",
+ "audience": "investors",
+ "published": "2027-01-02T23:00:00+05:30",
+ "cover": {
+  "type": "change",
+  "tone": "ink",
+  "icon": "coins",
+  "was": "New gold SIP",
+  "now": "Closed",
+  "what": "at many gold funds",
+  "alt": "New SIPs in many gold funds have been closed since October 2026."
+ },
+ "points": [
+  "Gold funds that invest through a gold ETF stopped taking new SIPs, lump sums and top-ups from 15 or 16 October 2026 at several fund houses.",
+  "SIPs registered before the cut-off go on, and the notices that mention withdrawals say they are not affected.",
+  "No notice we read gives a reason or a reopening date."
+ ],
+ "body": [
+  "If you tried to start a SIP in a gold mutual fund recently and it didn't go through, the fund itself may be closed to new money. Since the middle of October, fund houses including ICICI Prudential, Kotak, UTI, HSBC, DSP, Edelweiss and Mirae Asset have stopped taking fresh money in these funds.",
+  "Most of them called it temporary or \"until further notice\". Kotak's scheme document of 27 November still carried the halt. We looked for a notice that reopens any of these funds up to 2 January 2027 and didn't find one.",
+  "## What is stopped and what isn't",
+  "{figure:1}",
+  "The details differ a little between fund houses, so the notice for your own fund is the one that counts. These are the ones we read. It is not a full list.",
+  "{figure:2}",
+  "## Why this happened",
+  "The notices don't say. We also found nothing published by SEBI that explains it. Press reports at the time linked the halt to talks with the regulator and to pressure on the rupee, because India imports most of its gold. None of the fund house notices we read confirms that.",
+  "## A gold fund and a gold ETF are not the same thing",
+  "The funds that closed are called gold funds of funds. You buy them like any other mutual fund, and the fund then puts your money into a gold ETF. A gold ETF holds the gold, and its units trade on the stock exchange all day, like a share.",
+  "{figure:3}",
+  "The halt we describe here is on the fund of funds. Gold ETF units still trade on the exchange.",
+  "## Where the money went",
+  "In November, gold ETFs took in ₹9,077 crore more than investors took out, by AMFI's count. Equity funds took in ₹6,929 crore, down from ₹32,994 crore in October. Silver ETFs took in ₹9,278 crore.",
+  "{figure:4}",
+  "Two cautions about reading too much into this. The gold ETF number covers every kind of buyer, including large institutions and the gold funds of funds themselves. And one month doesn't show that people moved from closed funds to ETFs. AMFI's numbers don't say who the buyers were.",
+  "## If you have a gold SIP, or wanted one",
+  "- **Your SIP is already running.** It should carry on. Changing the amount may not be allowed, because step-ups and top-ups are stopped too. Cancelling is a separate matter: starting again would count as a new SIP, and those are closed for now.\n- **Your SIP was rejected.** Look for the notice or addendum section on the fund house's website and search for your scheme's name.\n- **You want to know when it reopens.** The fund house has to announce it. Until then, any date you hear is a guess.",
+  "This is information about how these products work, not a view on whether to own gold. If you are deciding that for your own money, a SEBI registered investment adviser can look at your full picture."
+ ],
+ "figures": [
+  {
+   "type": "cards",
+   "title": "In the gold funds that have closed",
+   "rows": [
+    {
+     "icon": "ban",
+     "k": "Stopped: new money",
+     "t": "New SIPs, lump sums, and switches or transfers from another scheme."
+    },
+    {
+     "icon": "lock",
+     "k": "Stopped: adding more",
+     "t": "Top-ups and step-ups on a SIP you already have."
+    },
+    {
+     "icon": "check",
+     "k": "Continues: old SIPs",
+     "t": "SIPs and transfer plans registered before the cut-off date."
+    },
+    {
+     "icon": "wallet",
+     "k": "Continues: taking money out",
+     "t": "Redemptions, in the notices that mention them."
+    }
+   ],
+   "note": "Drawn from the fund house notices listed below. Your fund's own notice has the exact terms."
+  },
+  {
+   "type": "table",
+   "title": "The notices we read",
+   "head": [
+    "Fund house",
+    "Gold fund closed",
+    "For how long"
+   ],
+   "rows": [
+    [
+     "ICICI Prudential",
+     "Gold ETF FOF",
+     "No end date given"
+    ],
+    [
+     "Kotak",
+     "Gold Fund",
+     "No end date given"
+    ],
+    [
+     "UTI",
+     "Gold ETF FoF",
+     "Temporary, till further notice"
+    ],
+    [
+     "HSBC",
+     "Gold ETF FOF",
+     "Till further notice"
+    ],
+    [
+     "DSP",
+     "Gold ETF FoF",
+     "Until further notice"
+    ],
+    [
+     "Edelweiss",
+     "Gold ETF FoF, and Gold and Silver ETF FoF",
+     "Temporary"
+    ],
+    [
+     "Mirae Asset",
+     "Gold ETF FoF, and Gold Silver Passive FoF",
+     "Until further notice"
+    ]
+   ],
+   "note": "All took effect on 15 or 16 October 2026."
+  },
+  {
+   "type": "table",
+   "title": "Gold fund and gold ETF, side by side",
+   "head": [
+    "What to compare",
+    "Gold fund of funds",
+    "Gold ETF"
+   ],
+   "rows": [
+    [
+     "Where you buy it",
+     "Fund house or app",
+     "Stock exchange"
+    ],
+    [
+     "Demat account",
+     "Not needed",
+     "Needed"
+    ],
+    [
+     "Price you get",
+     "The day's NAV",
+     "Market price, above or below NAV"
+    ],
+    [
+     "What it costs",
+     "Its own expenses, plus the ETF's",
+     "ETF expenses, plus brokerage"
+    ]
+   ],
+   "note": "Source: scheme documents of a gold fund of funds and a gold ETF."
+  },
+  {
+   "type": "bars",
+   "title": "Net money into gold ETFs",
+   "rows": [
+    {
+     "k": "August 2026",
+     "v": 2597,
+     "show": "₹2,597 crore",
+     "quiet": true
+    },
+    {
+     "k": "September 2026",
+     "v": 4451,
+     "show": "₹4,451 crore",
+     "quiet": true
+    },
+    {
+     "k": "October 2026",
+     "v": 3474,
+     "show": "₹3,474 crore",
+     "quiet": true
+    },
+    {
+     "k": "November 2026",
+     "v": 9077,
+     "show": "₹9,077 crore"
+    }
+   ],
+   "note": "Money in minus money out. Source: AMFI monthly reports."
+  }
+ ],
+ "sources": [
+  {
+   "name": "ICICI Prudential Mutual Fund notice 012/10/2026",
+   "url": "https://www.icicipruamc.com/blob/announcements/ICICI_012_Notice%20cum%20Addendum_15%20Oct%202026%202.pdf",
+   "kind": "official",
+   "date": "2026-10-15"
+  },
+  {
+   "name": "Kotak Gold Fund scheme document",
+   "url": "https://portal.amfiindia.com/spages/5241.pdf",
+   "kind": "official",
+   "date": "2026-11-27"
+  },
+  {
+   "name": "UTI Mutual Fund addendum 54",
+   "url": "https://d3ce1o48hc5oli.cloudfront.net/s3fs-public/2026-10/addendum_no_54_2026_27_temporary_restrictions_on_subscriptions_in_uti_gold_etf_fof_revised.pdf?VersionId=VeKdfbMJ9WAQg5dM32caVFcIWsSTVECK",
+   "kind": "official",
+   "date": "2026-10-15"
+  },
+  {
+   "name": "HSBC Mutual Fund notice",
+   "url": "https://www.assetmanagement.hsbc.co.in/assets/documents/mutual-funds/en/e7fbf37e-b6a3-4a1c-8975-623b32e79a45/suspension-of-subscriptions-in-hsbc-gold-fof.pdf",
+   "kind": "official",
+   "date": "2026-10-15"
+  },
+  {
+   "name": "DSP Mutual Fund notice 58",
+   "url": "https://www.dspim.com/media/pages/downloads/b20c073378-1792082650/58.-notice-cum-addendum-to-sidkim-temporary-restrictions-on-subscription-in-dsp-gold-etf-fof.pdf",
+   "kind": "official",
+   "date": "2026-10-15"
+  },
+  {
+   "name": "Edelweiss Mutual Fund notice",
+   "url": "https://www.edelweissmf.com/Files/MF/Downloads/NoticeCumAddendum/NoticeCumAddendum/Temporary_Restrictions_on_Subcriptions_in_Designated_Schemes_of_Edelweiss_Mutual_Fund__16102026101812.pdf",
+   "kind": "official",
+   "date": "2026-10-15"
+  },
+  {
+   "name": "Mirae Asset Mutual Fund addendum 90",
+   "url": "https://www.miraeassetmf.co.in/docs/default-source/addendum-2019/ad-no-90--temporary-suspension-on-subscriptions-in-mirae-asset-gold-etf-fund-of-fund-mirea-asset-gold-silver-passive-fof-1_2_15102026.pdf",
+   "kind": "official",
+   "date": "2026-10-15"
+  },
+  {
+   "name": "AMFI monthly report, November 2026",
+   "url": "https://portal.amfiindia.com/spages/amnov2026repo.pdf",
+   "kind": "official"
+  },
+  {
+   "name": "AMFI monthly report, October 2026",
+   "url": "https://portal.amfiindia.com/spages/amoct2026repo.pdf",
+   "kind": "official"
+  },
+  {
+   "name": "AMFI monthly report, September 2026",
+   "url": "https://portal.amfiindia.com/spages/amsep2026repo.pdf",
+   "kind": "official"
+  },
+  {
+   "name": "AMFI monthly report, August 2026",
+   "url": "https://portal.amfiindia.com/spages/amaug2026repo.pdf",
+   "kind": "official"
+  },
+  {
+   "name": "Scheme document of a gold ETF, on SEBI's website",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759900362317.pdf",
+   "kind": "official"
+  },
+  {
+   "name": "World Gold Council, India gold market update",
+   "url": "https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers",
+   "kind": "press",
+   "date": "2026-12-17"
+  }
+ ],
+ "search": {
+  "title": "Gold fund SIP stopped: why new SIPs are closed in 2026-27",
+  "description": "Many gold mutual funds have taken no new SIP or lump sum since October 2026. What is stopped, what continues, and how a gold ETF is different."
+ },
+ "next": {
+  "href": "understanding-mutual-funds.html",
+  "name": "Understanding mutual funds",
+  "what": "The types of fund, in plain words, including gold and funds of funds."
+ }
+}
