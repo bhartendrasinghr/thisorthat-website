@@ -1,0 +1,157 @@
+{
+ "slug": "aif-investor-approval-related-party-rules-2026",
+ "title": "AIFs must now ask investors before doing deals with the manager's relatives",
+ "summary": "SEBI has widened the list of connected deals that need investors' approval. It has also raised the bar for changing a fund's strategy or extending its life.",
+ "audience": "industry",
+ "published": "2027-01-02T12:29:00+05:30",
+ "cover": {
+  "type": "change",
+  "tone": "tint",
+  "icon": "users",
+  "was": "Two-thirds",
+  "now": "75%",
+  "what": "investor approval needed",
+  "alt": "Two-thirds is struck out and replaced by 75%, the share of investors by value who must agree to a change in an AIF's strategy."
+ },
+ "points": [
+  "A deal with a relative of the manager's directors, or with a private company that relative is part of, now needs investors holding 75% of the money to agree.",
+  "The same 75% now applies to a material change of strategy and to extending a fund's life. Both needed two-thirds earlier.",
+  "SEBI's board has also cleared three ways to count votes. We couldn't find the circular that sets out how they will work."
+ ],
+ "body": [
+  "An alternative investment fund, or AIF, is a private fund that pools money for things like startups, unlisted companies, private loans and property. The usual minimum is ₹1 crore. By the end of September 2026, investors had promised these funds ₹18.7 lakh crore, and the funds had invested ₹7.5 lakh crore of it.",
+  "AIFs already needed investors' approval for deals with companies linked to the manager. SEBI found that the definition of a linked company was too narrow. It changed the rules in a notification dated 28 December 2026, which took effect once it was published in the official gazette at the end of the month.",
+  "## What changed",
+  "{figure:1}",
+  "The 75% is counted by money, not by heads. An investor with ₹10 crore in the fund counts ten times as much as one with ₹1 crore.",
+  "## Who counts as connected now",
+  "The old test looked at shareholding. A company was an associate if people such as the manager's directors or partners held more than 15% of it. So a company run by a director's brother could fall outside the rule.",
+  "The new test uses the term related party, which comes from company law. It covers people and companies connected to the AIF's manager or its sponsor, the firm that sets up the fund.",
+  "{figure:2}",
+  "Fees are covered too. If a related party charges a fee to the fund or to a company it has invested in, the fund has to tell investors.",
+  "Angel funds, which back startups, get a different change. They were barred from investing in associates. That bar is gone. SEBI's board said they can invest in related parties if they disclose the conflict when they ask investors to approve the deal.",
+  "## Why the way votes are counted matters",
+  "SEBI says AIFs struggle to get enough approvals because investors don't reply, above all in large funds. So the result can depend on what silence means. On 22 December, SEBI's board said an AIF can choose one of three methods for each scheme. SEBI's June paper shows how far apart they can be.",
+  "{figure:3}",
+  "The fund has to name its method, and the risks that come with it, in its private placement memorandum, the document investors get before they join. It must use the same method for everyone in the scheme.",
+  "## What is still not clear",
+  "- **The voting process.** The new rules say managers must take approval in the manner SEBI specifies. We looked for that circular and couldn't find it.\n- **Older schemes.** The board said existing schemes can keep counting votes the way they do now. The notification has no separate line on them, so it isn't clear if the 75% mark applies to them from now.\n- **Deals already under way.** The notification doesn't mention deals that were agreed but not finished when the rules changed.",
+  "## If you work with AIFs",
+  "- **Managers:** the list of related parties has to cover relatives and their companies, not only shareholdings above 15%.\n- **Distributors:** the memorandum will show which voting method a new scheme uses. Under deemed consent, a client who doesn't reply is counted as a yes.\n- **Investors:** an approval request will have a last date for replying. What happens if you miss it depends on the scheme's method."
+ ],
+ "figures": [
+  {
+   "type": "change",
+   "title": "Approval from AIF investors, by value",
+   "head": [
+    "Earlier",
+    "Now"
+   ],
+   "rows": [
+    {
+     "icon": "route",
+     "k": "A material change in the fund's strategy",
+     "was": "Two-thirds",
+     "now": "75%"
+    },
+    {
+     "icon": "clock",
+     "k": "Extending the life of a close-ended fund",
+     "was": "Two-thirds",
+     "now": "75%"
+    },
+    {
+     "icon": "building",
+     "k": "Deals with connected companies",
+     "was": "75%, for associates",
+     "now": "75%, for all related parties"
+    }
+   ],
+   "note": "Source: SEBI notification of 28 December 2026 and consultation paper of 30 June 2026."
+  },
+  {
+   "type": "cards",
+   "title": "Who is a related party",
+   "rows": [
+    {
+     "icon": "users",
+     "k": "People",
+     "t": "Directors, partners and key managers of the AIF's manager or sponsor, and their relatives."
+    },
+    {
+     "icon": "lock",
+     "k": "Private companies and firms",
+     "t": "Where a director, partner or manager, or a relative of theirs, is a member, director or partner."
+    },
+    {
+     "icon": "chart",
+     "k": "Public companies",
+     "t": "Where one of them is a director and, along with relatives, holds more than 2%."
+    },
+    {
+     "icon": "building",
+     "k": "Group companies",
+     "t": "Holding, subsidiary and associate companies of the manager or sponsor."
+    }
+   ],
+   "note": "The main groups, in short. The notification has the full list."
+  },
+  {
+   "type": "bars",
+   "title": "One vote, three results",
+   "rows": [
+    {
+     "k": "Deemed consent: silence counts as yes",
+     "v": 90,
+     "show": "90%"
+    },
+    {
+     "k": "Present and voting: silence is left out",
+     "v": 75,
+     "show": "75%"
+    },
+    {
+     "k": "Express voting: only a yes counts",
+     "v": 30,
+     "show": "30%",
+     "quiet": true
+    }
+   ],
+   "note": "SEBI's example: 100 investors with 1% each. 30 say yes, 10 say no and 60 don't reply. The mark to reach is 75%. Source: SEBI consultation paper of 30 June 2026."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Text of the SEBI (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+   "url": "https://taxguru.in/sebi/sebi-alternative-investment-funds-fourth-amendment-regulations-2026-investor-approval-related-party-norms.html",
+   "kind": "press",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Text of SEBI's press release on its board meeting",
+   "url": "https://taxguru.in/sebi/sebi-board-approves-major-regulatory-reforms-216th-meeting-22nd-december-2026.html",
+   "kind": "press",
+   "date": "2026-12-22"
+  },
+  {
+   "name": "SEBI consultation paper on investor consent in AIFs",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1782821626013.pdf",
+   "kind": "official",
+   "date": "2026-06-30"
+  },
+  {
+   "name": "SEBI Monthly Bulletin, November 2026",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1796034497050.pdf",
+   "kind": "official"
+  }
+ ],
+ "search": {
+  "title": "SEBI AIF rules: 75% investor approval and related parties",
+  "description": "SEBI's new AIF rules need 75% investor approval for related party deals, strategy changes and extensions. Who is a related party, and how votes are counted."
+ },
+ "next": {
+  "href": "ways-to-invest-in-equity.html",
+  "name": "Ways to invest in equity",
+  "what": "Mutual funds, PMS, AIFs and the other routes, side by side."
+ }
+}
