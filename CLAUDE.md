@@ -126,6 +126,11 @@ rules out of it: they belong in content/money-dates.json with a source. Ticks si
 - We never search, claim or take details for anyone. What a reader ticks is not saved or sent. Never add a field for a PAN, account number or name.
 - Say there is no fee only where an official source says so (insurance, IEPF). Nominee and heir papers differ by company, so send people to ask.
 
+## Do you both know where the money is? (do-you-both-know.html)
+- Two people answer ten questions on one phone, then see what only one of them knows. Logic in `react/lib/both-know.ts`, page in `react/components/both-know.tsx`.
+- Names and answers stay in memory only: nothing saved, sent or put in the address. Analytics learns only that a check was started, finished or copied.
+- Never ask for amounts, account numbers or passwords, never score or blame either person, and never assume who in the home handles the money.
+
 ## Why did I buy this? (why-i-bought-it.html)
 - Readers write why they bought each fund or share, then mark later whether the reason still holds. Logic in `react/lib/reasons.ts`, page in `react/components/reasons.tsx`.
 - Same privacy rule as the family list: nothing typed leaves the browser, analytics learns only that a line was added, checked or printed, and keeping a copy is off until the reader turns it on.
