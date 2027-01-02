@@ -14,5 +14,9 @@
  "one-bad-year-two-bad-numbers": [
   {"type": "table", "title": "One index fund, on three dates", "head": ["On this date", "One-year return", "Three-year return, a year"], "rows": [["31 December 2019", "13.3%", "15.3%"], ["31 March 2020", "-25.4%", "-1.1%"], ["31 March 2021", "72.2%", "14.3%"]], "note": "Worked out from daily fund values. Past returns don’t guarantee future ones."},
   {"type": "table", "title": "Three-year returns of the same fund, on every day", "head": ["Of 2,658 days", "Return, a year"], "rows": [["The highest", "32.1%"], ["The one in the middle", "13.1%"], ["The lowest", "-4.8%"]], "note": "January 2016 to October 2026."}
+ ],
+ "how-to-invest-in-2027": [
+  {"type": "bars", "title": "Money going into equity funds dropped in November", "rows": [{"k": "August 2026", "v": 29329, "show": "₹29,329 crore", "quiet": true}, {"k": "September 2026", "v": 38307, "show": "₹38,307 crore", "quiet": true}, {"k": "October 2026", "v": 32994, "show": "₹32,994 crore", "quiet": true}, {"k": "November 2026", "v": 6929, "show": "₹6,929 crore"}], "note": "Source: AMFI. Money in, minus money taken out."},
+  {"type": "table", "title": "What each part is there to do", "head": ["Part of your money", "Its job", "Ask next December"], "rows": [["Indian equity", "Grow, over many years", "Do I still have those years?"], ["Gold", "Soften the fall when equity drops", "Did it move differently from my equity?"], ["Overseas equity", "Own what India's market doesn't have", "Is it still the share I chose?"], ["Debt and deposits", "Be there for money you need soon", "Will it be there on the date?"]], "note": "An example of the idea, not a suggested mix."}
  ]
 }
