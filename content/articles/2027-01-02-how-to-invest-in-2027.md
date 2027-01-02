@@ -4,6 +4,7 @@ slug: how-to-invest-in-2027
 date: 2027-01-02
 author: Bhartendra Singh
 topic: wealth
+episode: 72
 ---
 2026 has left investors with two temptations. One is to buy what has already run up. The other is to give up on what hasn't.
 
