@@ -23,6 +23,7 @@ const READ: [href: string, name: string, what: string][] = [
   ["family-money-list.html", "A money list for your family", "One page to fill in, print and keep at home"],
   ["one-money-job-a-month.html", "One money job a month", "Twelve small jobs, one for each month, with reminders"],
   ["check-before-you-send-money.html", "Check before you send money", "Tip groups, trading apps, UPI IDs and police calls"],
+  ["do-you-both-know.html", "Do you both know where the money is?", "Ten questions for two people at home, and what to show each other"],
   ["find-forgotten-money.html", "Find money your family forgot", "Old accounts, policies, funds, shares and PF, and where to search"],
   ["why-i-bought-it.html", "Why did I buy this?", "Write your reason for each fund and share, and read it again later"],
   ["market-pulse.html", "Market Pulse", "What moved Indian money this month"],

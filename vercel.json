@@ -455,6 +455,11 @@
       "permanent": false
     },
     {
+      "source": "/do-you-both-know",
+      "destination": "/do-you-both-know.html",
+      "permanent": false
+    },
+    {
       "source": "/find-forgotten-money",
       "destination": "/find-forgotten-money.html",
       "permanent": false

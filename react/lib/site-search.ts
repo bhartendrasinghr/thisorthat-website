@@ -30,6 +30,7 @@ export const PAGES: Entry[] = ([
   ["Tools", "Why did I buy this?", "why-i-bought-it.html", "reason write down investment notes journal diary sell hold review portfolio panic price fall"],
   ["Tools", "One money job a month", "one-money-job-a-month.html", "checklist to do list new year resolution 2027 plan yearly monthly routine habit calendar reminder start organise"],
   ["Tools", "Find money your family forgot", "find-forgotten-money.html", "unclaimed deposit deposits lost forgotten old bank account fd policy lic insurance claim udgam mitra iepf bima bharosa dividend share certificate epf pf provident fund uan inoperative father died death"],
+  ["Tools", "Do you both know where the money is?", "do-you-both-know.html", "couple wife husband spouse partner marriage talk about money parents family check quiz ten questions joint account divorce"],
   ["Tools", "Check before you send money", "check-before-you-send-money.html", "scam fraud fake cheat whatsapp telegram group stock tips trading app upi id sebi check registered digital arrest police call 1930 cyber crime helpline"],
   ["Tools", "Money dates", "money-dates.html", "calendar due deadline tax return itr advance tax ppf gold bonds sgb rbi rule changes arn renewal"],
   ["Research", "Market Pulse", "market-pulse.html", "oil rupee rates inflation repo market"],
